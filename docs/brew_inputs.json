@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-05T17:40:12+00:00",
+ "fetched": "2026-12-05T19:14:37+00:00",
  "sources": [
   {
    "id": "fed_press",
@@ -81,35 +81,9 @@
    "name": "St. Louis Fed: FRED Blog",
    "kind": "official",
    "role": "Short explainers on the data we grade",
-   "items": [
-    {
-     "title": "Is the world economy moving in sync?",
-     "url": "https://fred.stlouisfed.org/blog/2026/12/is-the-world-economy-moving-in-sync",
-     "date": "2026-12-03T08:00-06:00",
-     "new_24h": false,
-     "excerpt": "Since 2000, economic growth rates around the world have increasingly risen and fallen together."
-    },
-    {
-     "title": "CPI excluding energy commodities",
-     "url": "https://fred.stlouisfed.org/blog/2026/11/cpi-excluding-energy-commodities",
-     "date": "2026-11-30T08:00-06:00",
-     "new_24h": false,
-     "excerpt": "The St. Louis Fed now publishes a version of CPI without energy commodities, to reduce the volatility in this price index."
-    }
-   ],
-   "status": "ok",
-   "feed": "https://fredblog.stlouisfed.org/feed/",
-   "feed_items": 50,
-   "latest": "2026-12-03T08:00-06:00"
-  },
-  {
-   "id": "calcrisk",
-   "name": "Calculated Risk (Bill McBride)",
-   "kind": "analysis",
-   "role": "Data releases, housing, recession calls",
    "items": [],
    "status": "failed",
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "id": "hiringlab",
@@ -161,7 +135,7 @@
      "title": "November 2026 Labor Market Recap",
      "url": "https://www.employamerica.org/jobs-day/november-2026-labor-market-recap/",
      "date": "2026-12-04T16:25+00:00",
-     "new_24h": true,
+     "new_24h": false,
      "excerpt": "It's hard to see a labor market reacceleration with today's data, but it still could happen."
     },
     {
@@ -251,7 +225,14 @@
     {
      "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
      "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
-     "date": "2026-12-05T17:36+00:00",
+     "date": "2026-12-05T18:50+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Why Waltz's move from the U.N. to press secretary is actually a promotion",
+     "url": "https://www.axios.com/2026/12/05/waltz-press-secretary-trump-promotion",
+     "date": "2026-12-05T18:35+00:00",
      "new_24h": true,
      "excerpt": "…"
     },
@@ -324,19 +305,12 @@
      "date": "2026-12-04T19:24+00:00",
      "new_24h": true,
      "excerpt": "…"
-    },
-    {
-     "title": "Trump critic John Bolton gets six months behind bars",
-     "url": "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information",
-     "date": "2026-12-04T18:59+00:00",
-     "new_24h": true,
-     "excerpt": "…"
     }
    ],
    "status": "ok",
    "feed": "https://api.axios.com/feed/",
    "feed_items": 100,
-   "latest": "2026-12-05T17:36+00:00"
+   "latest": "2026-12-05T18:50+00:00"
   },
   {
    "id": "marketplace",
@@ -370,318 +344,6 @@
    "feed": "https://www.marketplace.org/feed/podcast/marketplace/",
    "feed_items": 50,
    "latest": "2026-12-05T11:00+00:00"
-  },
-  {
-   "id": "nyt",
-   "name": "New York Times: Economy",
-   "kind": "news",
-   "role": "Headlines only (paywalled)",
-   "items": [
-    {
-     "title": "Here’s the latest.",
-     "url": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-pinned",
-     "date": "2026-12-04T17:33+00:00",
-     "new_24h": true,
-     "excerpt": null
-    },
-    {
-     "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
-     "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
-     "date": "2026-12-04T21:05+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
-     "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
-     "date": "2026-12-04T16:22+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
-     "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
-     "date": "2026-12-04T22:01+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
-     "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
-     "date": "2026-12-04T13:55+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    },
-    {
-     "title": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
-     "url": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
-     "date": "2026-12-04T04:52+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    },
-    {
-     "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
-     "url": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
-     "date": "2026-12-04T10:45+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    }
-   ],
-   "status": "ok",
-   "feed": "https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml",
-   "feed_items": 20,
-   "latest": "2026-12-04T22:01+00:00"
-  },
-  {
-   "id": "bloomberg",
-   "name": "Bloomberg: Economics",
-   "kind": "news",
-   "role": "Headlines only (paywalled)",
-   "items": [
-    {
-     "title": "China Trade Lessons From Carter-Era Treasury Chief: New Economy",
-     "url": "https://www.bloomberg.com/news/newsletters/2026-12-05/china-trade-lessons-from-carter-era-treasury-chief-new-economy",
-     "date": "2026-12-05T11:45+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "World Economy Latest: US Employers Cut Jobs Unexpectedly in November",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-05/world-economy-latest-us-employers-cut-jobs-unexpectedly-in-november",
-     "date": "2026-12-05T10:00+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "Higher Employment Makes the BOC’s Job Easier: Canada Daily",
-     "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/higher-employment-makes-the-boc-s-job-easier-canada-daily",
-     "date": "2026-12-04T22:46+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-04/us-leisure-jobs-set-for-first-non-recession-drop-since-1940s",
-     "date": "2026-12-04T18:09+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "US Jobs See Surprise Drop, Extending Run of Uneven Hiring",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-04/us-employers-unexpectedly-cut-6-000-jobs-unemployment-falls",
-     "date": "2026-12-04T13:32+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    }
-   ],
-   "status": "ok",
-   "feed": "https://feeds.bloomberg.com/economics/news.rss",
-   "feed_items": 5,
-   "latest": "2026-12-05T11:45+00:00"
-  },
-  {
-   "id": "ft",
-   "name": "Financial Times: Global economy",
-   "kind": "news",
-   "role": "Headlines only (paywalled)",
-   "items": [
-    {
-     "title": "Lula says Brazil will pursue solo trade talks as Mercosur schism grows",
-     "url": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e?syn-25a6b1a6=1",
-     "date": "2026-12-04T20:16+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "US economy unexpectedly loses 6,000 jobs in November",
-     "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
-     "date": "2026-12-04T18:04+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "Treading water",
-     "url": "https://www.ft.com/content/973410de-30c4-4499-9e22-0534727bd70a",
-     "date": "2026-12-04T16:44+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "Global carbon tax on ice as US doubles down on threats to shipping nations",
-     "url": "https://www.ft.com/content/7aec1521-4470-4f48-b0dc-3019ee81b220?syn-25a6b1a6=1",
-     "date": "2026-12-04T12:14+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    },
-    {
-     "title": "FirstFT: Crypto crash",
-     "url": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e?syn-25a6b1a6=1",
-     "date": "2026-12-04T10:18+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    },
-    {
-     "title": "AI-led attacks pose ‘significant’ threat to economies, OECD warns",
-     "url": "https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab?syn-25a6b1a6=1",
-     "date": "2026-12-04T10:00+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    },
-    {
-     "title": "UK’s growth upgraded most of any G7 country",
-     "url": "https://www.ft.com/content/5c1f846f-1999-46c4-bf54-650f5dca1ad0?syn-25a6b1a6=1",
-     "date": "2026-12-04T10:00+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    },
-    {
-     "title": "Immigration high on the agenda for Spain’s rightwing coalition talks",
-     "url": "https://www.ft.com/content/831bedc8-ff28-429e-aea4-5e5646debc29?syn-25a6b1a6=1",
-     "date": "2026-12-04T06:00+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    },
-    {
-     "title": "The incredible inefficiency of global trade",
-     "url": "https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1",
-     "date": "2026-12-04T05:00+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    },
-    {
-     "title": "Distillers face up to a global whisky problem",
-     "url": "https://www.ft.com/content/ef6f325b-83fc-45f8-989c-34ec0adeeebd?syn-25a6b1a6=1",
-     "date": "2026-12-04T01:00+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    }
-   ],
-   "status": "ok",
-   "feed": "https://www.ft.com/global-economy?format=rss",
-   "feed_items": 25,
-   "latest": "2026-12-04T20:16+00:00"
-  },
-  {
-   "id": "economist",
-   "name": "The Economist: Finance & economics",
-   "kind": "news",
-   "role": "Headlines only (paywalled)",
-   "items": [
-    {
-     "title": "Is AI to blame for the graduate recession?",
-     "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
-     "date": "2026-12-03T12:15+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    },
-    {
-     "title": "Is OPEC about to implode?",
-     "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
-     "date": "2026-12-03T10:23+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    },
-    {
-     "title": "Diversifying supply chains is hard—just ask Europe",
-     "url": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
-     "date": "2026-12-03T10:19+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    },
-    {
-     "title": "Unpacking Warren Buffett’s remarkable record",
-     "url": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
-     "date": "2026-12-02T22:49+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    },
-    {
-     "title": "China’s communists have too much faith in the stock market",
-     "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
-     "date": "2026-12-01T20:29+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    },
-    {
-     "title": "Youngsters are AI-proofing their future careers",
-     "url": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
-     "date": "2026-12-01T19:47+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    }
-   ],
-   "status": "ok",
-   "feed": "https://www.economist.com/finance-and-economics/rss.xml",
-   "feed_items": 300,
-   "latest": "2026-12-03T12:15+00:00"
-  },
-  {
-   "id": "wsj",
-   "name": "Wall Street Journal: Economy",
-   "kind": "news",
-   "role": "Headlines only (paywalled)",
-   "items": [
-    {
-     "title": "Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions",
-     "url": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-fed-to-lead-busy-week-of-central-bank-decisions-744185ad?mod=rss_socialeconomyfeed",
-     "date": "2026-12-04T18:17+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "The U.S. lost 6,000 jobs in November, the Labor Department said, falling far short of expectations",
-     "url": "https://www.wsj.com/economy/jobs/november-jobs-report-unemployment-e76d4d63?mod=rss_socialeconomyfeed",
-     "date": "2026-12-04T17:09+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "Canada Unemployment Rate Drops to 6.4% in November",
-     "url": "https://www.wsj.com/economy/jobs/canada-unemployment-rate-drops-to-6-4-in-november-638e253c?mod=rss_socialeconomyfeed",
-     "date": "2026-12-04T16:44+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "U.S. Consumer Mood Continuing to Climb in December",
-     "url": "https://www.wsj.com/economy/consumers/u-s-consumer-mood-continuing-to-climb-in-december-83de50dc?mod=rss_socialeconomyfeed",
-     "date": "2026-12-04T15:51+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "Eurozone Retail Sales Rise Despite Cost-of-Living Concerns",
-     "url": "https://www.wsj.com/business/retail/eurozone-retail-sales-rise-despite-cost-of-living-concerns-fd4605d0?mod=rss_socialeconomyfeed",
-     "date": "2026-12-04T11:25+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    },
-    {
-     "title": "Global Economy to Accelerate Next Year as AI Boom Broadens, Says OECD",
-     "url": "https://www.wsj.com/economy/global/global-economy-to-accelerate-next-year-as-ai-boom-broadens-says-oecd-63c5285e?mod=rss_socialeconomyfeed",
-     "date": "2026-12-04T10:14+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    },
-    {
-     "title": "Global Food Prices Ease on Cheaper Sugar, Cereal, UN Says",
-     "url": "https://www.wsj.com/economy/global/global-food-prices-ease-on-cheaper-sugar-cereal-un-says-77c319d5?mod=rss_socialeconomyfeed",
-     "date": "2026-12-04T09:52+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    },
-    {
-     "title": "India Central Bank’s Jumbo Rate Hike Means It’s Serious About Inflation",
-     "url": "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d?mod=rss_socialeconomyfeed",
-     "date": "2026-12-04T08:43+00:00",
-     "new_24h": false,
-     "excerpt": "…"
-    }
-   ],
-   "status": "ok",
-   "feed": "https://feeds.content.dowjones.io/public/rss/socialeconomyfeed",
-   "feed_items": 36,
-   "latest": "2026-12-04T18:17+00:00"
   }
  ],
  "pages": [
@@ -932,5 +594,85 @@
     "score": 36.1
    }
   }
+ },
+ "ai_watch": {
+  "fits": 7,
+  "total": 8,
+  "trigger": false,
+  "signals": [
+   {
+    "key": "output_hours",
+    "name": "Output rising without more work hours",
+    "fits": true,
+    "reading": "Output per hour +2.1% in a year (2010s average +1.3%); hours worked +0.2%",
+    "note": "Businesses producing more without adding labor is the core signature.",
+    "as_of": "2026-07-01",
+    "trigger": false
+   },
+   {
+    "key": "labor_share",
+    "name": "Workers' share of business income falling",
+    "fits": true,
+    "reading": "Labor share index 93.7: -1.5 in a year, -7.0 in five years",
+    "note": "If gains go to owners rather than pay, this keeps falling.",
+    "as_of": "2026-07-01",
+    "trigger": false
+   },
+   {
+    "key": "profits_pay",
+    "name": "Profits growing much faster than pay",
+    "fits": true,
+    "reading": "After-tax profits +18.3% in a year; total wages and salaries +4.1%",
+    "note": "A wide, lasting gap means productivity gains aren't reaching paychecks.",
+    "as_of": "2026-07-01",
+    "trigger": false
+   },
+   {
+    "key": "exposed_jobs",
+    "name": "Jobs in exposed white-collar fields shrinking",
+    "fits": true,
+    "reading": "Information + computer-design jobs -2.7% in a year vs all jobs +0.5%",
+    "note": "Fields most exposed to AI losing ground while total jobs grow.",
+    "as_of": "2026-11-01",
+    "trigger": false
+   },
+   {
+    "key": "postings",
+    "name": "Fewer job postings for AI-exposed roles",
+    "fits": true,
+    "reading": "Indeed postings for exposed roles at 83% of pre-pandemic vs 118% for other roles; +3% vs +9% in a year",
+    "note": "Software, design/media, marketing, data, accounting, admin and customer-service postings. Companies not posting seats is the non-backfill pattern.",
+    "as_of": "2026-11-13",
+    "trigger": false
+   },
+   {
+    "key": "young_grads",
+    "name": "Young college graduates struggling more than everyone else",
+    "fits": true,
+    "reading": "Unemployment for college grads aged 20–24 7.0% vs 4.0% overall (gap +2.6 pts, typical +0.4)",
+    "note": "Entry-level work is what AI does best, and non-backfilling hits new grads first.",
+    "as_of": "2026-11-01",
+    "trigger": false
+   },
+   {
+    "key": "software_capex",
+    "name": "Money shifting from people to software",
+    "fits": false,
+    "reading": "Business software investment +9.6% in a year vs all business investment +12.5% and wages +4.1%",
+    "note": "Budgets moving to tools faster than to payroll.",
+    "as_of": "2026-07-01",
+    "trigger": false
+   },
+   {
+    "key": "hire_fire",
+    "name": "Low hiring, low layoffs",
+    "fits": true,
+    "reading": "Hiring rate 3.4% (2015–19 average 3.8%); jobless claims +0% above their 1-year low",
+    "note": "Companies not replacing people. The danger sign is layoffs rising while hiring stays this low.",
+    "as_of": "2026-10-01",
+    "trigger": false
+   }
+  ],
+  "summary": "7 of 8 signals are consistent with AI-driven restructuring."
  }
 }
