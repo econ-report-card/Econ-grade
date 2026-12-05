@@ -37,6 +37,16 @@ It is an analysis of directional themes across sources, not a news roundup.
   then news headlines.
 - **One thought-provoking question** that the evidence leaves open, with 2–3 links for further reading
   (free, substantive pieces only).
+- **AI & work watch** (every edition): the reader worries that companies will use AI to do more with
+  fewer people, until a downturn turns quiet non-backfilling into mass layoffs that hit the middle
+  class. `ai_watch` in the inputs scores 8 signals of what companies *do* (output vs hours, labor share,
+  profits vs pay, exposed-field jobs and postings, young graduates, software investment, hiring vs
+  layoffs). Copy its readings into `ai_watch` (below) and write a 1–2 sentence `take`: what changed,
+  which signal had new data this week (compare `as_of` with yesterday's brew), and whether the
+  layoff trigger is closer. Treat companies' stated reasons for cuts (in either direction) as
+  unreliable, never as evidence. Say plainly that "fits" means consistent with, not proof of, AI as the
+  cause. If an AI-and-work story appears in the sources, it can be a theme; tie it to these signals.
+  On Sundays, give the whole scorecard a short paragraph of interpretation.
 - **Calendar**: releases and Fed events today (and on Sunday, the week ahead), with why each matters for
   the dashboard. Times in ET.
 - Never invent a link, number or quote. Every link must come from the inputs or a page you opened.
@@ -64,6 +74,12 @@ It is an analysis of directional themes across sources, not a news roundup.
   "calendar": [{"when": "8:30 am ET", "what": "Release or event", "why": "What it means for the dashboard"}],
   "question": {"text": "An open question worth thinking about", "reading": [{"name": "", "title": "", "url": ""}]},
   "headlines": [{"source": "Publication", "title": "Headline", "url": "https://..."}],
+  "ai_watch": {
+    "summary": "N of 8 signals are consistent with AI-driven restructuring.",
+    "take": "1–2 sentences: what changed and what it means.",
+    "trigger": false,
+    "signals": [{"name": "", "fits": true, "reading": "", "as_of": "YYYY-MM-DD", "new": false}]
+  },
   "sources_used": ["Publication names actually drawn on"]
 }
 ```

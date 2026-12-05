@@ -44,6 +44,8 @@ td.when { white-space: nowrap; padding-right: 12px; color: var(--ink-2); width: 
 .arch { font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 14px; }
 .arch b { color: var(--ink); }
 .muted { color: var(--ink-2); font-size: 13px; }
+.dot { font-size: 16px; } .dot.fit { color: var(--serious); } .dot.nofit { color: var(--ink-2); }
+.new { font-size: 11px; background: var(--warning); color: #111; border-radius: 6px; padding: 1px 6px; margin-left: 4px; }
 </style>
 </head>
 <body>
@@ -75,6 +77,13 @@ async function main() {
       <p class="tie">📊 ${esc(t.dashboard)}</p>
       <p>${esc(t.body)}</p>
       <ul class="src">${links(t.sources)}</ul></section>`).join('')}
+    ${b.ai_watch ? `<h2>AI &amp; work watch</h2><section class="card">
+      <p style="margin:0 0 4px"><b>${esc(b.ai_watch.summary)}</b></p>
+      <p style="margin:0 0 10px">${esc(b.ai_watch.take)}</p>
+      <table>${b.ai_watch.signals.map(x => `<tr><td style="width:1%;padding-right:10px">${x.fits ? '<span class="dot fit" title="fits">●</span>' : '<span class="dot nofit" title="doesn’t fit">○</span>'}</td>
+        <td>${esc(x.name)}${x.new ? ' <span class="new">new data</span>' : ''}<span class="sub">${esc(x.reading)}</span></td></tr>`).join('')}</table>
+      <p class="muted" style="margin:8px 0 0">● consistent with companies doing more with fewer people (not proof AI is the cause) · ○ not consistent.
+        Based on what companies do, not what they say. Sources: BLS, BEA and Census via FRED; Indeed Hiring Lab postings.</p></section>` : ''}
     ${b.calendar && b.calendar.length ? `<h2>${b.edition === 'sunday' ? 'Week ahead' : 'Today'}</h2>
       <section class="card"><table>${b.calendar.map(c => `<tr><td class="when">${esc(c.when)}</td>
         <td>${esc(c.what)}<span class="sub">${esc(c.why)}</span></td></tr>`).join('')}</table></section>` : ''}

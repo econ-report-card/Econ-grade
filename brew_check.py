@@ -47,6 +47,14 @@ def check(path):
     # our own words only: quoted article titles may use whatever words their publishers chose
     own = [b.get("headline"), b.get("summary"), (b.get("question") or {}).get("text")]
     own += [t.get(k) for t in th for k in ("title", "body", "dashboard")]
+    aw = b.get("ai_watch")
+    if not aw or not aw.get("take") or not aw.get("signals"):
+        errs.append("missing ai_watch (summary, take, signals)")
+    else:
+        for i, x in enumerate(aw["signals"], 1):
+            if not x.get("name") or "fits" not in x or not x.get("reading"):
+                errs.append(f"ai_watch signal {i}: needs name, fits, reading")
+        own.append(aw.get("take", ""))
     text = " ".join(x for x in own if x)
     for m in set(m.group(0).lower() for m in HYPE.finditer(text)):
         errs.append(f"hype word: {m}")

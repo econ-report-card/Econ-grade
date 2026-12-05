@@ -182,6 +182,11 @@ def main(out_path):
         print(f"{entry['status']:6} {len(entry['items']):3} items  {name}  latest={entry.get('latest')} of {entry.get('feed_items')}" + (f"  ({entry.get('error')})" if entry["status"] != "ok" else ""))
         result["sources"].append(entry)
     result["dashboard"] = dashboard()
+    try:   # AI and the middle class: what companies do, not what they say (see aiwatch.py)
+        import aiwatch
+        result["ai_watch"] = aiwatch.build(refresh=True)
+    except Exception as e:
+        print("AI watch unavailable:", type(e).__name__, e)
     Path(out_path).write_text(json.dumps(result, indent=1, ensure_ascii=False))
 
 
