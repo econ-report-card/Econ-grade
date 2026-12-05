@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-05T20:01:05+00:00",
+ "fetched": "2026-12-05T20:10:19+00:00",
  "sources": [
   {
    "id": "fed_press",
@@ -674,5 +674,222 @@
    }
   ],
   "summary": "7 of 8 signals are consistent with AI-driven restructuring."
+ },
+ "company_watch": {
+  "score": 68,
+  "level": "Caution",
+  "text": "Caution: several pressures lining up. Biggest drivers: owner in cost-cutting mode and housing market.",
+  "change": 0,
+  "signals": [
+   {
+    "key": "warn",
+    "name": "State layoff notice (WARN) filed by Example Co., its owner or a sister company",
+    "auto": true,
+    "status": "no",
+    "note": "None in the last 120 days. Last: A sister company: 8 jobs, layoff, CA (dated 2026-01-15)."
+   },
+   {
+    "key": "earnings",
+    "name": "Owner's Q4 earnings (late Feb): new savings targets, restructuring or severance charges",
+    "status": "pending",
+    "note": "Expected late February 2027."
+   },
+   {
+    "key": "leaders",
+    "name": "New CEO replacing long-time leaders",
+    "status": "no",
+    "note": ""
+   },
+   {
+    "key": "postings",
+    "name": "Sharp drop in Example Co.'s job postings or a hiring freeze",
+    "status": "no",
+    "note": ""
+   },
+   {
+    "key": "buyouts",
+    "name": "Another voluntary buyout round",
+    "status": "no",
+    "note": "Last round: March 2026."
+   },
+   {
+    "key": "agents",
+    "name": "Changes to how front-line staff are employed or paid, or functions moved under the owner's brand",
+    "status": "no",
+    "note": ""
+   }
+  ],
+  "live": {
+   "housing": {
+    "score": 75,
+    "mortgage_rate": 7.21,
+    "rate_as_of": "2026-12-03",
+    "home_sales_m": 3.75,
+    "home_sales_yoy": -8.8,
+    "sales_as_of": "2026-10-01"
+   },
+   "stock": null,
+   "warn": {
+    "recent": [],
+    "last": "A sister company: 8 jobs, layoff, CA (dated 2026-01-15)."
+   }
+  },
+  "judgment_updated": "2026-12-05",
+  "stale": false,
+  "factors": [
+   {
+    "key": "parent",
+    "name": "Owner in cost-cutting mode",
+    "weight": 20,
+    "score": 80,
+    "reading": null,
+    "updated": "2026-12-05"
+   },
+   {
+    "key": "ceo",
+    "name": "New CEO",
+    "weight": 15,
+    "score": 70,
+    "reading": null,
+    "updated": "2026-12-05"
+   },
+   {
+    "key": "housing",
+    "name": "Housing market",
+    "weight": 20,
+    "score": 75,
+    "reading": "30-year mortgage rate 7.21%; existing-home sales 3.75M a year, -8.8% vs a year ago",
+    "updated": "2026-12-05"
+   },
+   {
+    "key": "ai",
+    "name": "AI strategy",
+    "weight": 15,
+    "score": 75,
+    "reading": null,
+    "updated": "2026-12-05"
+   },
+   {
+    "key": "overlap",
+    "name": "Overlap after the merger",
+    "weight": 10,
+    "score": 55,
+    "reading": null,
+    "updated": "2026-12-05"
+   },
+   {
+    "key": "peers",
+    "name": "Competitors cutting",
+    "weight": 10,
+    "score": 65,
+    "reading": null,
+    "updated": "2026-12-05"
+   },
+   {
+    "key": "strength",
+    "name": "Owner's financial strength (lowers pressure)",
+    "weight": 10,
+    "score": 30,
+    "reading": null,
+    "updated": "2026-12-05"
+   }
+  ],
+  "news": [
+   {
+    "id": "cw_industry",
+    "name": "News: real-estate and mortgage layoffs",
+    "kind": "news",
+    "role": "What competitors are doing",
+    "items": [
+     {
+      "title": "Companies announced more job cuts in November, but layoffs are still down from a year ago",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUFJVY2tadXlCYVFOc01ubDg5aHREVjNsOFdlQVN5R3F2a3BtejQ4VFE3a2oyalk4a0gxMlNqMVlwd0xKWTJMMnJ4czRwMmJ3NE1xUl9qekpWYVRSRnRKQkl5NU5qa3RDOTFOUGt4cDFBcW93OVAtTDNIdDNMSmxTNTBqU3lFUFZOelljWU04NlZVMDZEd1VEcWpkLVJxeWk0QUsyWl94dFhhY19XOEZrYWVRTzgxdGhMX3ZlTDFPanBvNXJYX3FrX2hraG0xS2hTdGRmZ3F2czBqcE5yVkE?oc=5",
+      "date": "2026-12-03T10:30+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     },
+     {
+      "title": "Growth Is Slowing. Are Layoffs Incoming?",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOVplZWNqM2p6bFlLYlM3Nnd4bnpIbDQyZkNTOWZTLTFkYXBPWWw0eG5kSVc4SU1mckJEZU1JVVUwSTJ0WkdPU3JxemRONmJ4ZVlSQVA0eVBkSTFoeE9MQU9SSWxSTXd5UHI5T09CSEVUYkpPNE1ELWpqSmFPbGc4SUd0eEN4V1dhbXpZ?oc=5",
+      "date": "2026-12-04T11:59+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Property Portal Watch (https://www.onlinemarketplaces.com)"
+     },
+     {
+      "title": "Staggering number of layoffs from Skydance-Warner Bros. merger revealed: report",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZktLTThFWkhhUDFrdWdCeG1paHZRTXowU2hxWk1LeGozb19Sc3V6TjZoR3RNR1V2VmYtWnlfckhtckNiMkxid3ZvY0xBdlhWYnJaYmJxVjgtbWltc2JXVEhJTnF3SjNuVUg5cFRWelJfc29tLUhhMkUySURzZVJzMG5icUdMaDFabDhBOFA4ZVFaemlyb3NDWGNVdl9PSEMtTkxGNXg0bi1uQQ?oc=5",
+      "date": "2026-12-03T19:26+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     },
+     {
+      "title": "US manufacturers post over 4,500 layoffs in November",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQakV5aGpnSjVFT2ZoUmQwQUdYQmxKbkpYaWdfOGRYS3JmdDRhM054UjEzVXNuWnJIN19lTWNfdEp0RHhYUjB0UEhMc3NMN1JQdlgxMzFNS1Z0aVdhMm8zTklZR2U4Z3p5eDZxRTBuR2ktd1JUd2o0bVBJc2huMnp0R1BjSjB1SnN3V0RYbzdGRQ?oc=5",
+      "date": "2026-12-03T17:36+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     },
+     {
+      "title": "AI blamed for more job losses last month — but still far less than doomers’ dire predictions",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmYtX19DVzNLdGF0SWtCczRoWjY1OWgwN0VRZGswVDNBNHg0cElweVNySmVOV240c2VvaXV4bXNWR2lyV045bGV4TTBpN19SOVBNX0JuYmVnQ0VNVnEyRjhrN1loT2djUWotSmRwTG9xNk5rTDFRaHl3X09qT0pKdmlpZnVCOG5nTWRB?oc=5",
+      "date": "2026-12-04T00:09+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     },
+     {
+      "title": "Cisco Layoffs: What to Know About CSCO Stock Amid a Fresh Wave of Job Cuts",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDlXYXhSeUhBVWVTVFhjM0oyQTN1V1Iyd1JKQU9DVEl4Y0dIV0xVXzFuZHA4dU1vbG1LSGE1elVfR25JVXJLSDlYcDA2T0Y4eWRmOHlQYjVBSGFUc0FZRlhsbVViMUNPd1I4OE9xU0Y0SC0zSlBaRjlTLVdlcG5OV1QxR2hmUlpRNWhNRnl0N0Q3aUh0djFNYV9R?oc=5",
+      "date": "2026-12-02T21:37+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     },
+     {
+      "title": "Bay Area tech giants announce job cuts as Silicon Valley layoffs deepen",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTDZVMndFVENaeWk4a0tKWWRpRVNSNjhudW9WTkdFaFVVRmdsM2Q3LUxOOE9mZzhJV09zc2pkb3oySjBpS21ORjR0S0xDWlZvTW9mZW1seGRwUW1oTXd6Zi1mU1B6cU80SnVuTU1HRFhaU28yTlBsUlA4S2lydG13cF9taVlJdV83RmxlcUJfQ3h6eDFN?oc=5",
+      "date": "2026-12-02T15:00+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     },
+     {
+      "title": "Pharma layoffs are easing, but will it last?",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNelg4T3dqWFJGNFBSMmgyN0h3VE1fbkZ4LWdTMjhXYlBkNEdibzdfVlhid0NMT1NhMWd5Z2hCZW80bFh4c0pnQ2prVUFuZlJSM3VvMUh3bHpqYWVBcUluTFpJQ19CczFURklFUERrdnU0Y3JMeW5aZnMzRm5ZZ3BjWUZvaDZaY25TM3VVeEV1NmE?oc=5",
+      "date": "2026-11-30T14:44+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     },
+     {
+      "title": "Amazon lays off hundreds of corporate employees",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa2gta3hIMWNzWGlkS1hUaVoza1ExUGMyTVRFU0FXdEZUQkR0MW5Bek1lNnJ6MFZsR2FaY3pTaVZZb0Z2NkJBUFgyeHVsY2RyU1VMVkNsQ1V2UHRWTDBLYzJiU3pQelpIX0o0bm9saG5UbEdkNmdFWTl4S01fMWxzN0NROWJfci1GSC1VTzJ4cWR1UDNkX1ZxN2lpSjkxaGdE?oc=5",
+      "date": "2026-12-02T12:43+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     },
+     {
+      "title": "Amazon layoffs update: Jobs slashed before the holidays as e-commerce giant eliminates more white-collar roles",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObDhlUU1xWlNRSlpXR1piUlNkbjlBZzhWaDJnZVM2NUZnaTR4WFFuai15eE5QZ0hCU3ZmZmRDOWxOVjlKNEU2d1Zwb0VTTGVma1ZQanJtdHZjSlZWTkJtQzE5bnR1WlEyRVhsSWNSLVBhd3ZnbDBNRHdjN1JrVjBTYVVMSWVrV0dRNkF4U2wxSjlyUDlYaEdYVTZ2MHdGZw?oc=5",
+      "date": "2026-12-02T13:25+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     },
+     {
+      "title": "Mercedes Promised No German Layoffs Through 2034, So It’s Offering a 52-Year-Old Engineer Up to €422,000 to Quit",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNkZER0JwaVZnTWt4ZXFMNlJtRXZ2UGd2cExtem9uTE80LTBhVlp5cG1FNkVoQ0kwcGpCanl5azluZkZVRkd3V3dlRTV1UHNXMWRtSzR3N3E3TTFzcmhDNjZ2clB4YUp3b1ZYeVpKdGtzWllEMmEtQnBNZDNMcFhGSDJEWFpXZks0MmpwNm42Wk9MVGVJLWhBNWIyNFRiSFBqbkE?oc=5",
+      "date": "2026-12-02T19:00+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     },
+     {
+      "title": "US unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaWZMcDFmeVdlQS1pSmpPdlJXUUJUUlh6NVRZN3I2YXhDQ3BXcjVuckM5dE05VjB2cFJDZGVWUGpOUmpPX1pteGg0MGpjVVRpS0RTNUEzcHpIeTR3c0tTMUtTRUVBTzNIZjlFQzNKZmtPUG5fMFRoVDA2YklCaTRnaHY4Zjd2UkhjQkFpbDFlc0Q?oc=5",
+      "date": "2026-12-03T13:31+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     }
+    ],
+    "status": "ok",
+    "feed_items": 51,
+    "latest": "2026-12-05T11:30+00:00"
+   }
+  ]
  }
 }
