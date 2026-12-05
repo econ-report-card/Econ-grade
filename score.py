@@ -242,18 +242,33 @@ def run(refresh=False):
         if v == 0 and start is not None:
             spans.append([start.strftime("%Y-%m-%d"), d.strftime("%Y-%m-%d")]); start = None
     out["recessions"] = spans
-    # how informative has a low early-warning score been? (weeks below 20 with no recession yet)
+    # Early warning -> plain level, with how often a recession followed readings in that band
     e = area_scores["early"]
     e = e[e.index >= BASELINE_START]
     r = rec.reindex(e.index, method="ffill")
-    ahead = pd.concat([r.shift(-k) for k in range(53)], axis=1).max(axis=1)
+    ahead = pd.concat([r.shift(-k) for k in range(53)], axis=1).max(axis=1)   # recession within 12 months
     ok = (e.index <= rec.index[-1] - pd.DateOffset(months=12)) & (r == 0)
-    low = (e < 20) & ok
-    out["early"]["early"]["stats"] = {
-        "threshold": 20,
-        "recession_within_12m_when_low": round(float(ahead[low].mean()) * 100),
-        "recession_within_12m_base": round(float(ahead[ok].mean()) * 100),
+    levels = [(65, "Calm", "good"), (50, "Normal", "good"), (35, "Watch", "warning"),
+              (20, "Caution", "serious"), (0, "Warning", "critical")]
+    bands, upper = [], 101
+    for lo_, name, tone in levels:
+        inband = ok & (e >= lo_) & (e < upper)
+        bands.append({"name": name, "tone": tone, "min": lo_, "max": upper - 1,
+                      "rate": round(float(ahead[inband].mean()) * 100)})
+        upper = lo_
+    cur = float(e.iloc[-1])
+    band = next(b for b in bands if cur >= b["min"])
+    inds = out["early"]["early"]["indicators"]
+    short = lambda i: (i["label"].split(" (")[0].replace("Chicago Fed ", "").replace("Corporate ", "")
+                       .replace(", Nasdaq", "").lower())
+    out["early"]["early"]["signal"] = {
+        "level": band["name"], "tone": band["tone"], "rate": band["rate"],
+        "base_rate": round(float(ahead[ok].mean()) * 100),
+        "bands": bands,
+        "weak": [short(i) for i in sorted(inds, key=lambda i: i["score"]) if i["score"] < 35],
+        "strong": [short(i) for i in sorted(inds, key=lambda i: -i["score"]) if i["score"] >= 65],
     }
+
     out["generated"] = pd.Timestamp.today().strftime("%Y-%m-%d")
     out["week_of"] = grid[-1].strftime("%Y-%m-%d")
     return out, overall, area_scores

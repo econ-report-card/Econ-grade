@@ -50,7 +50,7 @@ h2 { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: u
          font-weight: 700; color: #fff; flex: none; }
 .badge.warning { color: #0b0b0b; }
 .badge.good { background: var(--good); } .badge.warning { background: var(--warning); }
-.badge.serious { background: var(--serious); } .badge.critical { background: var(--critical); }
+.badge.serious { background: var(--serious); } .badge.neutral { background: var(--grid); color: var(--ink); } .badge.critical { background: var(--critical); }
 .hero .badge { width: 128px; height: 128px; font-size: 64px; margin: 14px 0 8px; letter-spacing: -.02em; }
 .hero .score { font-size: 17px; font-weight: 600; }
 .hero .deltas { display: flex; gap: 18px; justify-content: center; margin-top: 4px; font-size: 13px; }
@@ -130,9 +130,30 @@ details.method td:first-child, details.method th:first-child { text-align: left;
 .type { display: inline-block; font-size: 11px; line-height: 1; padding: 3px 6px; border-radius: 10px;
         border: 1px solid var(--grid); color: var(--ink-2); margin-left: 6px; vertical-align: 1px; }
 .type.leading::before { content: "↗ "; } .type.coincident::before { content: "→ "; } .type.lagging::before { content: "↘ "; }
-.ew { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 14px;
+.ew { display: flex; align-items: center; justify-content: center; gap: 8px; white-space: nowrap; margin-top: 14px;
       padding-top: 14px; border-top: 1px solid var(--grid); font-size: 14px; }
 .ew .badge { width: 30px; height: 30px; font-size: 13px; }
+
+/* early-warning gauge */
+.ew-level { display: flex; align-items: center; gap: 12px; }
+.pill { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 20px;
+        font-weight: 700; font-size: 18px; color: #fff; }
+.pill.good { background: var(--good); } .pill.warning { background: var(--warning); color: #0b0b0b; }
+.pill.serious { background: var(--serious); } .pill.critical { background: var(--critical); }
+.pill.sm { font-size: 13px; padding: 3px 10px; }
+.gauge { position: relative; display: flex; gap: 2px; margin: 26px 0 4px; }
+.gauge i { height: 10px; display: block; }
+.gauge i:first-child { border-radius: 5px 0 0 5px; } .gauge i:last-child { border-radius: 0 5px 5px 0; }
+.gauge i.good { background: var(--good); } .gauge i.warning { background: var(--warning); }
+.gauge i.serious { background: var(--serious); } .gauge i.critical { background: var(--critical); }
+.gauge .mk { position: absolute; top: -18px; transform: translateX(-50%); font-size: 12px; font-weight: 700; }
+.gauge .mk::after { content: ""; display: block; width: 3px; height: 14px; background: var(--ink); margin: 1px auto 0;
+                    border-radius: 2px; box-shadow: 0 0 0 2px var(--surface); }
+.gauge-lbl { display: flex; gap: 2px; font-size: 10.5px; color: var(--ink-2); }
+.gauge-lbl span { text-align: center; overflow: hidden; white-space: nowrap; }
+.ew-text { margin: 14px 0 0; font-size: 15px; }
+.ew-drivers { margin: 12px 0 0; font-size: 13px; color: var(--ink-2); }
+.ew-drivers b { color: var(--ink); font-weight: 600; }
 .note { font-size: 13px; color: var(--ink-2); margin: 8px 4px 0; }
 footer { font-size: 13px; color: var(--ink-2); margin: 36px 4px 0; }
 footer p { margin: 0 0 10px; }
@@ -279,7 +300,7 @@ function areaRows(group, ids, prefix) {
     const a = group[id];
     const last12 = a.history.slice(-12).map(p => p[1]);
     const row = $(`<button class="row" aria-expanded="false">
-      <span class="badge ${tone(a.score)}">${a.grade}</span>
+      <span class="badge ${a.badgeTone ?? tone(a.score)}">${a.badgeText ?? a.grade}</span>
       <span class="name"><b>${esc(a.name)}</b><span>${Math.round(a.score)}/100 · ${deltaHTML(a.change_13w, '13 wk')}</span></span>
       ${spark(last12)}<span class="chev" aria-hidden="true">▶</span></button>`);
     const det = $(`<div class="detail"></div>`);
@@ -327,23 +348,24 @@ async function main() {
     <div class="score">${Math.round(o.score)} / 100</div>
     <div class="deltas"><span>${deltaHTML(o.change_1w, 'vs last week')}</span><span>${deltaHTML(o.change_13w, '13 weeks')}</span></div>
     <p class="summary">${esc(d.summary)}</p>
-    ${d.early ? `<div class="ew"><span class="muted">Early warning</span>
-      <span class="badge ${tone(d.early.early.score)}">${d.early.early.grade}</span>
-      <span>${Math.round(d.early.early.score)}/100 · ${deltaHTML(d.early.early.change_13w, '13 wk')}</span></div>` : ''}
+    ${d.early && d.early.early.signal ? `<div class="ew"><span class="muted">Early warning</span>
+      <span class="pill sm ${d.early.early.signal.tone}">${esc(d.early.early.signal.level)}</span>
+      <span class="small muted">${trendWord(d.early.early.change_13w, true)}</span></div>` : ''}
   </section>`));
 
   app.append($(`<h2>The five areas</h2>`));
   app.append(areaRows(d.areas, ['labor', 'growth', 'inflation', 'financial', 'consumer'], 'a'));
   app.append($(`<p class="note">Tap an area to see what drives its grade.</p>`));
 
-  if (d.early) {
-    const st = d.early.early.stats;
+  if (d.early && d.early.early.signal) {
     app.append($(`<h2>Early warning · leading indicators</h2>`));
-    app.append(areaRows(d.early, ['early'], 'e'));
+    app.append(earlyCard(d.early.early));
+    const list = { early: { ...d.early.early, name: `See the ${d.early.early.indicators.length} signals`,
+                            badgeText: String(d.early.early.indicators.length), badgeTone: 'neutral' } };
+    app.append(areaRows(list, ['early'], 'e'));
     app.append($(`<p class="note">Built only from indicators that tend to turn before the economy does. Not part of the
-      grade above. When it has fallen below ${st.threshold}, a recession followed within a year
-      ${st.recession_within_12m_when_low}% of the time, versus ${st.recession_within_12m_base}% normally. That's a useful
-      “be alert” signal, but it has also given false alarms (1998, 2011, 2016, 2022).</p>`));
+      grade above. Odds are how often a recession began within 12 months of a similar reading since 1990; this is
+      a “be alert” gauge, and it has given false alarms (1998, 2011, 2016, 2022).</p>`));
   }
 
   app.append($(`<h2>Grade history</h2>`));
@@ -520,6 +542,35 @@ function trackSection(d) {
       label: 'Back-tested forecast vs actual score', fmt: v => Math.round(v) });
   });
   return wrap;
+}
+
+/* ---------- early-warning card ---------- */
+function trendWord(c, short) {
+  if (short) return c <= -10 ? '▼ worsening fast' : c <= -3 ? '▼ worsening' : c >= 10 ? '▲ improving fast' : c >= 3 ? '▲ improving' : '• steady';
+  if (c <= -10) return `worsening fast (${signed(c, 0)} in 13 wks)`;
+  if (c <= -3) return `worsening (${signed(c, 0)} in 13 wks)`;
+  if (c >= 10) return `improving fast (${signed(c, 0)} in 13 wks)`;
+  if (c >= 3) return `improving (${signed(c, 0)} in 13 wks)`;
+  return 'steady over 13 wks';
+}
+function oneIn(p) { return p > 0 ? `about 1 in ${Math.max(2, Math.round(100 / p))}` : 'almost never'; }
+function earlyCard(e) {
+  const sg = e.signal, score = e.score;
+  const bands = [...sg.bands].sort((a, b) => a.min - b.min);           // Warning (left) -> Calm (right)
+  const seg = bands.map(b => `<i class="${b.tone}" style="flex:${b.max - b.min + 1}" title="${b.name}"></i>`).join('');
+  const lbl = bands.map(b => `<span style="flex:${b.max - b.min + 1}">${b.name}</span>`).join('');
+  const list = (xs) => xs.length ? xs.join(', ') : 'none';
+  const el = $(`<section class="card">
+    <div class="ew-level"><span class="pill ${sg.tone}">${esc(sg.level)}</span>
+      <span class="small muted">${trendWord(e.change_13w)}</span></div>
+    <div class="gauge" role="img" aria-label="Early warning score ${Math.round(score)} of 100, level ${sg.level}">
+      ${seg}<span class="mk" style="left:${Math.min(Math.max(score, 3), 97)}%">${Math.round(score)}</span></div>
+    <div class="gauge-lbl">${lbl}</div>
+    <p class="ew-text">When leading indicators looked like this, a recession followed within a year
+      <b>${oneIn(sg.rate)} times (${sg.rate}%)</b>. Normally it’s ${oneIn(sg.base_rate)} (${sg.base_rate}%).</p>
+    <p class="ew-drivers"><b>Weak:</b> ${esc(list(sg.weak))}<br><b>Strong:</b> ${esc(list(sg.strong))}</p>
+  </section>`);
+  return el;
 }
 function letter(x) {
   x = Math.round(x);
