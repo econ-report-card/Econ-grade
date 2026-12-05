@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-05T20:18:42+00:00",
+ "fetched": "2026-12-05T20:38:34+00:00",
  "sources": [
   {
    "id": "fed_press",
@@ -128,7 +128,7 @@
      "title": "December 2026 FOMC Preview",
      "url": "https://www.employamerica.org/fomc-meetings/december-2026-fomc-preview/",
      "date": "2026-12-04T18:37+00:00",
-     "new_24h": true,
+     "new_24h": false,
      "excerpt": "We see the median dot at 2 hikes in 2027."
     },
     {
@@ -595,470 +595,337 @@
    }
   }
  },
- "ai_watch": {
-  "fits": 7,
-  "total": 8,
-  "trigger": false,
-  "signals": [
-   {
-    "key": "output_hours",
-    "name": "Output rising without more work hours",
-    "fits": true,
-    "reading": "Output per hour +2.1% in a year (2010s average +1.3%); hours worked +0.2%",
-    "note": "Businesses producing more without adding labor is the core signature.",
-    "as_of": "2026-07-01",
-    "trigger": false
-   },
-   {
-    "key": "labor_share",
-    "name": "Workers' share of business income falling",
-    "fits": true,
-    "reading": "Labor share index 93.7: -1.5 in a year, -7.0 in five years",
-    "note": "If gains go to owners rather than pay, this keeps falling.",
-    "as_of": "2026-07-01",
-    "trigger": false
-   },
-   {
-    "key": "profits_pay",
-    "name": "Profits growing much faster than pay",
-    "fits": true,
-    "reading": "After-tax profits +18.3% in a year; total wages and salaries +4.1%",
-    "note": "A wide, lasting gap means productivity gains aren't reaching paychecks.",
-    "as_of": "2026-07-01",
-    "trigger": false
-   },
-   {
-    "key": "exposed_jobs",
-    "name": "Jobs in exposed white-collar fields shrinking",
-    "fits": true,
-    "reading": "Information + computer-design jobs -2.7% in a year vs all jobs +0.5%",
-    "note": "Fields most exposed to AI losing ground while total jobs grow.",
-    "as_of": "2026-11-01",
-    "trigger": false
-   },
-   {
-    "key": "postings",
-    "name": "Fewer job postings for AI-exposed roles",
-    "fits": true,
-    "reading": "Indeed postings for exposed roles at 83% of pre-pandemic vs 118% for other roles; +3% vs +9% in a year",
-    "note": "Software, design/media, marketing, data, accounting, admin and customer-service postings. Companies not posting seats is the non-backfill pattern.",
-    "as_of": "2026-11-13",
-    "trigger": false
-   },
-   {
-    "key": "young_grads",
-    "name": "Young college graduates struggling more than everyone else",
-    "fits": true,
-    "reading": "Unemployment for college grads aged 20–24 7.0% vs 4.0% overall (gap +2.6 pts, typical +0.4)",
-    "note": "Entry-level work is what AI does best, and non-backfilling hits new grads first.",
-    "as_of": "2026-11-01",
-    "trigger": false
-   },
-   {
-    "key": "software_capex",
-    "name": "Money shifting from people to software",
-    "fits": false,
-    "reading": "Business software investment +9.6% in a year vs all business investment +12.5% and wages +4.1%",
-    "note": "Budgets moving to tools faster than to payroll.",
-    "as_of": "2026-07-01",
-    "trigger": false
-   },
-   {
-    "key": "hire_fire",
-    "name": "Low hiring, low layoffs",
-    "fits": true,
-    "reading": "Hiring rate 3.4% (2015–19 average 3.8%); jobless claims +0% above their 1-year low",
-    "note": "Companies not replacing people. The danger sign is layoffs rising while hiring stays this low.",
-    "as_of": "2026-10-01",
-    "trigger": false
-   }
-  ],
-  "summary": "7 of 8 signals are consistent with AI-driven restructuring."
- },
  "company_watch": {
-  "score": 70,
-  "level": "Caution",
-  "text": "Caution: several pressures lining up. Biggest drivers: owner in cost-cutting mode and housing market.",
-  "change": 2,
-  "signals": [
-   {
-    "key": "warn",
-    "name": "State layoff notice (WARN) filed by Example Co., its owner or a sister company",
-    "auto": true,
-    "status": "no",
-    "note": "None in the last 120 days. Last: A sister company: 8 jobs, layoff, CA (dated 2026-01-15)."
-   },
-   {
-    "key": "earnings",
-    "name": "Owner's Q4 earnings (late Feb): new savings targets, restructuring or severance charges",
-    "status": "pending",
-    "note": "Expected late February 2027."
-   },
-   {
-    "key": "leaders",
-    "name": "New CEO replacing long-time leaders",
-    "status": "no",
-    "note": ""
-   },
-   {
-    "key": "postings",
-    "name": "Sharp drop in Example Co.'s job postings or a hiring freeze",
-    "status": "no",
-    "note": ""
-   },
-   {
-    "key": "buyouts",
-    "name": "Another voluntary buyout round",
-    "status": "no",
-    "note": "Last round: March 2026."
-   },
-   {
-    "key": "agents",
-    "name": "Changes to how front-line staff are employed or paid, or functions moved under the owner's brand",
-    "status": "no",
-    "note": ""
-   }
-  ],
-  "live": {
-   "housing": {
-    "score": 75,
-    "mortgage_rate": 7.21,
-    "rate_as_of": "2026-12-03",
-    "home_sales_m": 3.75,
-    "home_sales_yoy": -8.8,
-    "sales_as_of": "2026-10-01"
-   },
-   "stock": {
-    "from_high": -35.1,
-    "chg_3m": 8.3,
-    "as_of": "2026-12-04"
-   },
-   "warn": {
-    "recent": [],
-    "last": "A sister company: 8 jobs, layoff, CA (dated 2026-01-15)."
-   }
-  },
-  "judgment_updated": "2026-12-05",
-  "stale": false,
-  "factors": [
-   {
-    "key": "parent",
-    "name": "Owner in cost-cutting mode",
-    "weight": 20,
-    "score": 80,
-    "reading": null,
-    "updated": "2026-12-05"
-   },
-   {
-    "key": "ceo",
-    "name": "New CEO",
-    "weight": 15,
-    "score": 70,
-    "reading": null,
-    "updated": "2026-12-05"
-   },
+  "companies": [
    {
     "key": "housing",
-    "name": "Housing market",
-    "weight": 20,
-    "score": 75,
-    "reading": "30-year mortgage rate 7.21%; existing-home sales 3.75M a year, -8.8% vs a year ago",
-    "updated": "2026-12-05"
+    "label": "Housing & mortgage company",
+    "score": 68,
+    "level": "Caution",
+    "text": "Caution. Biggest pressures: owner in cost-cutting mode and housing market.",
+    "change": 0,
+    "signals": [
+     {
+      "key": "warn",
+      "name": "State layoff notice (WARN) filed by the company, its owner or a sister company",
+      "auto": true,
+      "status": "no",
+      "note": "None in the last 120 days. Last: A sister of the housing company: 8 jobs, layoff, CA (dated 2026-01-15)."
+     },
+     {
+      "key": "earnings",
+      "name": "Owner's Q4 results (late Feb): new savings targets, restructuring or severance charges",
+      "status": "pending",
+      "note": "Expected late February 2027."
+     },
+     {
+      "key": "leaders",
+      "name": "New CEO replacing long-time leaders",
+      "status": "no",
+      "note": ""
+     },
+     {
+      "key": "postings",
+      "name": "Sharp drop in job postings or a hiring freeze",
+      "status": "no",
+      "note": ""
+     },
+     {
+      "key": "buyouts",
+      "name": "Another voluntary buyout round",
+      "status": "no",
+      "note": "Last round: March 2026."
+     },
+     {
+      "key": "staff",
+      "name": "Changes to how front-line staff are employed or paid, or functions moved under the owner's brand",
+      "status": "no",
+      "note": ""
+     }
+    ],
+    "live": {
+     "warn": {
+      "recent": [],
+      "last": "A sister of the housing company: 8 jobs, layoff, CA (dated 2026-01-15)."
+     }
+    },
+    "judgment_updated": "2026-12-05",
+    "stale": false,
+    "factors": [
+     {
+      "key": "parent",
+      "name": "Owner in cost-cutting mode",
+      "weight": 20,
+      "score": 80,
+      "reading": null,
+      "updated": "2026-12-05"
+     },
+     {
+      "key": "ceo",
+      "name": "New CEO",
+      "weight": 15,
+      "score": 70,
+      "reading": null,
+      "updated": "2026-12-05"
+     },
+     {
+      "key": "market",
+      "name": "Housing market",
+      "weight": 20,
+      "score": 75,
+      "reading": "30-year mortgage rate 7.21%; existing-home sales 3.75M a year, -8.8% vs a year ago",
+      "updated": "2026-12-05"
+     },
+     {
+      "key": "ai",
+      "name": "AI strategy",
+      "weight": 15,
+      "score": 75,
+      "reading": null,
+      "updated": "2026-12-05"
+     },
+     {
+      "key": "overlap",
+      "name": "Overlap after the merger",
+      "weight": 10,
+      "score": 55,
+      "reading": null,
+      "updated": "2026-12-05"
+     },
+     {
+      "key": "peers",
+      "name": "Competitors cutting",
+      "weight": 10,
+      "score": 65,
+      "reading": null,
+      "updated": "2026-12-05"
+     },
+     {
+      "key": "strength",
+      "name": "Financial strength (lowers pressure)",
+      "weight": 10,
+      "score": 30,
+      "reading": null,
+      "updated": "2026-12-05"
+     }
+    ]
    },
    {
-    "key": "ai",
-    "name": "AI strategy",
-    "weight": 15,
-    "score": 75,
-    "reading": null,
-    "updated": "2026-12-05"
+    "key": "retail",
+    "label": "Retail company",
+    "score": 49,
+    "level": "Watch",
+    "text": "Watch. Biggest pressures: consumer demand and cost-cutting mode.",
+    "change": 0,
+    "signals": [
+     {
+      "key": "warn",
+      "name": "State layoff notice (WARN) filed by the company (store and warehouse closures are routine, so this adds 5 rather than jumping to Warning)",
+      "auto": true,
+      "status": "no",
+      "note": "None in the last 120 days. Last: Retail company: 44 jobs, layoff, Washington D.C., DC (dated 2025-08-27)."
+     },
+     {
+      "key": "earnings",
+      "name": "Q4 results (early March): sales turning negative or a cut to the outlook",
+      "status": "pending",
+      "note": "Expected early March 2027."
+     },
+     {
+      "key": "corporate",
+      "name": "Another round of corporate job cuts",
+      "status": "no",
+      "note": "Last rounds: October 2025 and February 2026."
+     },
+     {
+      "key": "closures",
+      "name": "Wave of store or distribution-center closures",
+      "status": "no",
+      "note": ""
+     },
+     {
+      "key": "hiring",
+      "name": "Smaller seasonal hiring or a hiring freeze",
+      "status": "no",
+      "note": ""
+     }
+    ],
+    "live": {
+     "warn": {
+      "recent": [],
+      "last": "Retail company: 44 jobs, layoff, Washington D.C., DC (dated 2025-08-27)."
+     }
+    },
+    "judgment_updated": "2026-12-05",
+    "stale": false,
+    "factors": [
+     {
+      "key": "cuts",
+      "name": "Cost-cutting mode",
+      "weight": 20,
+      "score": 55,
+      "reading": null,
+      "updated": "2026-12-05"
+     },
+     {
+      "key": "ceo",
+      "name": "New CEO",
+      "weight": 15,
+      "score": 45,
+      "reading": null,
+      "updated": "2026-12-05"
+     },
+     {
+      "key": "market",
+      "name": "Consumer demand",
+      "weight": 20,
+      "score": 62,
+      "reading": "Retail sales after inflation +2.6% vs a year ago; consumer sentiment 48, the lowest since at least 1990",
+      "updated": "2026-12-05"
+     },
+     {
+      "key": "ai",
+      "name": "AI strategy",
+      "weight": 15,
+      "score": 55,
+      "reading": null,
+      "updated": "2026-12-05"
+     },
+     {
+      "key": "results",
+      "name": "How the business is doing",
+      "weight": 10,
+      "score": 25,
+      "reading": null,
+      "updated": "2026-12-05"
+     },
+     {
+      "key": "industry",
+      "name": "Jobs across retail",
+      "weight": 10,
+      "score": 48,
+      "reading": "15.48 million jobs nationwide, +0.2% vs a year ago",
+      "updated": "2026-12-05"
+     },
+     {
+      "key": "strength",
+      "name": "Financial strength (lowers pressure)",
+      "weight": 10,
+      "score": 35,
+      "reading": null,
+      "updated": "2026-12-05"
+     }
+    ]
    },
    {
-    "key": "overlap",
-    "name": "Overlap after the merger",
-    "weight": 10,
-    "score": 55,
-    "reading": null,
-    "updated": "2026-12-05"
-   },
-   {
-    "key": "peers",
-    "name": "Competitors cutting",
-    "weight": 10,
-    "score": 65,
-    "reading": null,
-    "updated": "2026-12-05"
-   },
-   {
-    "key": "strength",
-    "name": "Owner's financial strength (lowers pressure)",
-    "weight": 10,
-    "score": 50,
-    "reading": "Owner's stock -35.1% from its 52-week high, +8.3% in 3 months",
-    "updated": "2026-12-05"
+    "key": "shipping",
+    "label": "Shipping company",
+    "score": 51,
+    "level": "Watch",
+    "text": "Watch. Biggest pressures: cost-cutting mode and automation and network consolidation.",
+    "change": 0,
+    "signals": [
+     {
+      "key": "warn",
+      "name": "State layoff notice (WARN) filed by the company (facility closures are under way, so this adds 5 rather than jumping to Warning)",
+      "auto": true,
+      "status": "no",
+      "note": "None in the last 120 days. Last: Shipping company: 172 jobs, layoff, 5700 Morrison Road, New Orleans, LA 70126, LA (dated 2026-07-30)."
+     },
+     {
+      "key": "earnings",
+      "name": "Q4 results (late January): a new job-cut target or another buyout round",
+      "status": "pending",
+      "note": "Expected late January 2027."
+     },
+     {
+      "key": "closures",
+      "name": "More facility closures announced beyond the 2026 list",
+      "status": "no",
+      "note": ""
+     },
+     {
+      "key": "guidance",
+      "name": "Outlook cut or a drop in package volume beyond the planned wind-down",
+      "status": "no",
+      "note": ""
+     },
+     {
+      "key": "labor",
+      "name": "Labor dispute or contract fight over automation",
+      "status": "no",
+      "note": ""
+     }
+    ],
+    "live": {
+     "warn": {
+      "recent": [],
+      "last": "Shipping company: 172 jobs, layoff, 5700 Morrison Road, New Orleans, LA 70126, LA (dated 2026-07-30)."
+     }
+    },
+    "judgment_updated": "2026-12-05",
+    "stale": false,
+    "factors": [
+     {
+      "key": "cuts",
+      "name": "Cost-cutting mode",
+      "weight": 20,
+      "score": 80,
+      "reading": null,
+      "updated": "2026-12-05"
+     },
+     {
+      "key": "leaders",
+      "name": "Leadership change",
+      "weight": 15,
+      "score": 35,
+      "reading": null,
+      "updated": "2026-12-05"
+     },
+     {
+      "key": "market",
+      "name": "Freight and goods volume",
+      "weight": 20,
+      "score": 42,
+      "reading": "Freight shipments +5.9% vs a year ago; spending on goods after inflation +3.0%",
+      "updated": "2026-12-05"
+     },
+     {
+      "key": "automation",
+      "name": "Automation and network consolidation",
+      "weight": 15,
+      "score": 80,
+      "reading": null,
+      "updated": "2026-12-05"
+     },
+     {
+      "key": "results",
+      "name": "How the business is doing",
+      "weight": 10,
+      "score": 45,
+      "reading": null,
+      "updated": "2026-12-05"
+     },
+     {
+      "key": "industry",
+      "name": "Jobs across delivery",
+      "weight": 10,
+      "score": 13,
+      "reading": "1.08 million jobs nationwide, +3.7% vs a year ago",
+      "updated": "2026-12-05"
+     },
+     {
+      "key": "strength",
+      "name": "Financial strength (lowers pressure)",
+      "weight": 10,
+      "score": 35,
+      "reading": null,
+      "updated": "2026-12-05"
+     }
+    ]
    }
   ],
-  "news": [
-   {
-    "id": "cw_company",
-    "name": "News: Example Co., its owner and sister company",
-    "kind": "news",
-    "role": "Company news",
-    "items": [
-     {
-      "title": "[Example Co.'s owner] Following S&P 500 Inclusion Still Looks Fully Valued",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZGxpTFpzUFpWbmh5c240YzdmcTl4MmpYQWZ1Q042eHBEbWtKN1UwZzhXVldKNmxDUXFXVmduUno4blJBcUx5cDdSbG9LNUhrVFl1eTI5MlBFMnltaF9ZblpVMEhYYkE1YzN1ejdPZ190SEd1ZVJMVXhZRGdBQnpUdHdwUWNETloxWlFzVDlNa3psU1FVTjRCb2RKRmJFZw?oc=5",
-      "date": "2026-12-02T03:10+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
-     },
-     {
-      "title": "Mortgage rates to average 7.1% in 2027, [Example Co.] forecasts",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjBORzI0U2RUalNtazFRTUxzRHFxcWpieXVER0l1LUJiMkFLRDY0NzhxMV9KN1FvUXB6VUpfUTJYLWRyZGYwSHFWSHBDNndOVk90emJqbzdiNm5qazlYWVd2andoenEtNE5zVktDUkZSc3FfazJ6WGttQmk2dWVnMzhTWC1XMDlxNHByU1dSbGV4UHpyMGp5cWNqSF9PVktHU2s0TXlGb2szRzl0c2dPcnVhZE9VMTFOVF9J?oc=5",
-      "date": "2026-12-03T16:56+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Mortgage Professional America (https://www.mpamag.com)"
-     },
-     {
-      "title": "Sellers Outnumber Buyers by Half a Million, Per [Example Co.]: How Buyers Can Use the Leverage",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQblZUX09YQ1plQmtHWW5mOXBiMUhROElfRVRMbUN1ZGlwLWIwVzFYdDlualZWbndqdU4wMDlNVXJUVlBaSlZoeklEV3FFTjg5eW5xczhOT2wyd3hsNVdNdm5oOWYwU1VLWWw3Z1FXRlpRSGZtVzVfdjhXaUZSdkVwU0ZyRE4zWHZnakVV?oc=5",
-      "date": "2026-12-03T23:05+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: The Mortgage Reports (https://themortgagereports.com)"
-     },
-     {
-      "title": "Mortgage rates, home prices, and more: Here’s what Zillow and [Example Co.] economists predict for 2027",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQlE4RjFmSklQNlFVdE52Mk15blNrSUpmbGJwRnpQcW5iYmdYaWd2aUhPNThXOUJaNlhzYVY3VDk3YmdRRHVlX3ItVFNsNUhCV1lLUUoxMVpZSmdmQS0yTXJFVVZUb3d0VVQ5eEU0QTRVOFRtX0ZhQnFLVHV4OUh1MDBfdHB1ZkNkb1ZHdlJCazJJVlBucW1feEtFNlc2TWQweVY2TnBzUExyRHhJM3UyV2dNbGE2QQ?oc=5",
-      "date": "2026-12-04T19:37+00:00",
-      "new_24h": true,
-      "excerpt": "Publisher: Inquirer.com (https://www.inquirer.com)"
-     },
-     {
-      "title": "[Example Co.'s owner] [Example Co.'s owner] Stock Price, Quote, News & History",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1aa2o3M2V1azNGbTFXYkRKY3l5ZGJQcDdIM29PSGlOaFFLYk9sU3pHcU1EVnZZVDdSNjh1NThtRHh2VkFfdnFIU013?oc=5",
-      "date": "2026-12-03T23:53+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Benzinga (https://www.benzinga.com)"
-     },
-     {
-      "title": "[Example Co.'s owner] Joins the S&P 500 on Dec. 4. Should You Buy Before Index Funds Do?",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVlEWGgzZ096VGJHdnhUMFBNd3RQcjdITC1vajIzc1VMa0xxSVlCSmRSUU5CMmM1UHplOWFrU0dqMDBoYUlpSWRkWEhzR1BCQ3BPZmVjSXNvRTdEOUwwUElaSEQtWFB4UGd3czZ4R3JYQWxpOXc3ODJNRlIyZ29WWlpaRlFvdFUydURnWHNIOG9ZeFQ1RkMwQjJlc01IaWlmaTFVNkR2dzhsQWcwUkt3RXRmQWVDUGtVOUJOekhlN2EyU2pxLWc?oc=5",
-      "date": "2026-12-02T01:47+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: The Motley Fool (https://www.fool.com)"
-     },
-     {
-      "title": "A [Example Co.'s owner] Insider Dumped 40 Million Shares at $15 for \"Portfolio Diversification\"",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQckNpdUtrdUJ0ekNNb1N3M1QzLUpRdFQwYVh2eDRNRVNGdXNXSlFTOUdIbk8yZE1HVGZhUm1vUWg2cnBHN3FoemxGWUxYaTJtbGRGc09ZR1pidG4yNlBvR0VERzZVZzlvTFFiR0l2OEk0SmlLVFYzdGZGdUlMUzl6S29LNTRWYlRmdFl5TEFzUDAySUY3U3RQOWw5MnR3TXU5aHItbHJMaHRESndJbGU3WDY1Y3lUQVF6WVV3MWRHYTZyZU1HRDdna0Ftcw?oc=5",
-      "date": "2026-12-05T13:53+00:00",
-      "new_24h": true,
-      "excerpt": "Publisher: 24/7 Wall St. (https://247wallst.com)"
-     },
-     {
-      "title": "Top financial stocks in November: Fiserv, [Example Co.'s owner], Flywire",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUVCMF9kc2lwc04ybWZkTEV2ei00SUoyNTgxWFd2b2NUWDQ3YU9HX2VIUnFSLWVWNDNLLTQySkR2U1dmZWJpakpQUDI0ZmRaaDBfR3FoNkt2blByd2xGQk5oRFFZNGdERGp6WXdoSU9TUFdkd0I1eHJPSGMxMUgzOWRRMkxlZ2tia2s0V0lNeVgtQjBUQi0zamhwRW1LWWZwQUl5M0Z5TzFGUGwzMTZnekNUektucEVaOUN2MFp4Zk51T2ZYTVE?oc=5",
-      "date": "2026-11-30T11:45+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: TradingView (https://www.tradingview.com)"
-     },
-     {
-      "title": "[Example Co.'s owner] Set to Join S&P 500",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wMUVYbEdxY1N1UVRmc3h4VWV5NERHdm9PZzRjdW5ibUNVcjViRzA4aDcwdnJSVDRHa040NklZWEVfZ2x3dkxqS19FVUxVZ3NmTUwtcFhyRDJkOTNiN3dwM0xoN19JTUNYSnVNZU9zVQ?oc=5",
-      "date": "2026-12-02T01:34+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Investing News Network (https://investingnews.com)"
-     },
-     {
-      "title": "[Example Co.'s owner] stock jumps on mortgage giant's looming addition to the S&P 500",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbnZERnoyYThpWmFlYTRBS09yelpNNUc1S04wZE90TjlQVnY4SDFRUXFES1JScFNyaUk4NXl6YnBMWllEbzVvT1B5MjFGRTB5cnhCLTE3UFZOckVaaDFUNEI0cGFUWDItYnJkMXdLU0lNWFQ5MzhmWmp5RE1uQ2ZjVkNXeUthQ29Nd3RkNzN4VGRfYnZ5SUk2NGIyU25ockpaNU9wcUo5Z0wxRFBXaEpseDlaOXRJYkRYMjF5dXlJa2pNalFIMTl0OFhqczg0elhRTlhWWmI5LTRnUQ?oc=5",
-      "date": "2026-12-02T15:52+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
-     },
-     {
-      "title": "Homeowner sues [a sister company] over two ignored loan modifications",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTG9zSHRJV1JlU0VjVWJNdVVzcDRHTk9ORU00WENhZUpmTVlIbTN2NjBDbnF1dUFGeEEwXzhSekkyOHZ6YnhDTTVLQjhyTHBrdC1WMlBuYjVEWEs4OGhhQjVzbDZiVkhOVnhMb1BQTDI0LVpCd2JJX2w0ZFhJcWxuOENaZjlXRk43UlE4ak9EeEg2MlVoS05ieVAwaHRuTkJnaTBvM3NYUXExNEdWNFdtY2s0d3BIMjZ6aFZHNzBkWlhBbGNx?oc=5",
-      "date": "2026-12-01T20:03+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Mortgage Professional America (https://www.mpamag.com)"
-     },
-     {
-      "title": "Why Is [Example Co.'s owner] Stock Soaring Wednesday?",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQWliZ0JHZVd1cGQ5SW9fdk9PNVpoM3NYSUd5RWhoTUgxa1N3RkpOSm9kYXJFR29JNVRDckVOYktUTHprdExEcVo4Rlh6ZlhKa2tGSmN1UTZkRTh6TnUwUUotd0ZscUx4VkVacm9mTzg1YjU2cUo3SzhfVmxESFRYSVJUbHVVZXZlOC1WNjc3QThjOERFTTN5R05zRk5NQ2JZbTZTODVDMDh6Q2hT?oc=5",
-      "date": "2026-12-02T10:44+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Benzinga (https://www.benzinga.com)"
-     }
-    ],
-    "status": "ok",
-    "feed_items": 81,
-    "latest": "2026-12-05T17:38+00:00"
-   },
-   {
-    "id": "cw_company_blog",
-    "name": "Example Co.'s own news and housing data",
-    "kind": "official",
-    "role": "Announcements and housing data",
-    "items": [
-     {
-      "title": "[Example Co.]’s 2027 Predictions: No Rate Relief, But Flat Home Prices and Leverage for Buyers",
-      "url": null,
-      "date": "2026-12-03T13:05+00:00",
-      "new_24h": false,
-      "excerpt": "There won’t be a housing crash in 2027—but there won’t be a boom, either. Don’t count on lower mortgage rates, but homebuyers will get some relief from growing wages and strong negotiating power. The world is changing fast, and nobody knows exactly how it will play out for American households. But housing is one of […] The post [Example Co.]’s 2027 Predictions: No Rate Relief, But Flat Home Prices and Leverage for Buyers appeared first on [Example Co.] Real Estate News .",
-      "link_withheld": true
-     },
-     {
-      "title": "Weak Jobs Report Could Mean a Bit of Rate Relief",
-      "url": null,
-      "date": "2026-12-03T12:55+00:00",
-      "new_24h": false,
-      "excerpt": "Takeaway: A surprisingly weak jobs report could bring a bit of rate relief if it is not a one-off and leads the Fed to curb expectations for 2027 hikes after next week’s 25 bps hike. The economy lost 6,000 jobs in November, and 78,000 fewer jobs were created in the prior two months than previously […] The post Weak Jobs Report Could Mean a Bit of Rate Relief appeared first on [Example Co.] Real Estate News .",
-      "link_withheld": true
-     },
-     {
-      "title": "Home-Sale Prices Tick Down for Fourth Straight Week",
-      "url": null,
-      "date": "2026-12-03T12:45+00:00",
-      "new_24h": false,
-      "excerpt": "Demand remains below year-ago levels, which is one reason homebuyers continue to have significant bargaining power. What to know about the U.S. housing market for the four weeks ending November 29: Home-sale prices ticked down for the fourth week in a row. The median home-sale price was $384,613, down 0.7% year over year. Sellers’ asking […] The post Home-Sale Prices Tick Down for Fourth Straight Week appeared first on [Example Co.] Real Estate News .",
-      "link_withheld": true
-     },
-     {
-      "title": "Mortgage Rates Remain Volatile Amid Shifting Views on AI and Economic Growth",
-      "url": null,
-      "date": "2026-11-30T20:44+00:00",
-      "new_24h": false,
-      "excerpt": "In A Nutshell: Rates will continue to move as views on AI-fueled economic growth fluctuate, and any surprising labor market news this week could add to the volatility. Last Week’s Highlights The last couple of weeks have demonstrated how much of a role AI plays in determining rates. As the AI trade faltered, money […] The post Mortgage Rates Remain Volatile Amid Shifting Views on AI and Economic Growth appeared first on [Example Co.] Real Estate News .",
-      "link_withheld": true
-     }
-    ],
-    "status": "ok",
-    "feed_items": 6,
-    "latest": "2026-12-03T13:05+00:00"
-   },
-   {
-    "id": "cw_owner_pr",
-    "name": "Its owner's press releases",
-    "kind": "official",
-    "role": "Earnings dates, results, deals",
-    "items": [
-     {
-      "title": "[Example Co.'s owner] and [Example Co.] Become First Homeownership Partners of FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2026",
-      "url": null,
-      "date": "2026-11-16T11:16-05:00",
-      "new_24h": false,
-      "excerpt": null,
-      "link_withheld": true
-     },
-     {
-      "title": "[Example Co.'s owner] Appoints Datadog COO Adam Blitzer to Board of Directors",
-      "url": null,
-      "date": "2026-11-12T09:00-05:00",
-      "new_24h": false,
-      "excerpt": null,
-      "link_withheld": true
-     }
-    ],
-    "status": "ok",
-    "feed_items": 10,
-    "latest": "2026-11-16T11:16-05:00"
-   },
-   {
-    "id": "cw_industry",
-    "name": "News: real-estate and mortgage layoffs",
-    "kind": "news",
-    "role": "What competitors are doing",
-    "items": [
-     {
-      "title": "Companies announced more job cuts in November, but layoffs are still down from a year ago",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUFJVY2tadXlCYVFOc01ubDg5aHREVjNsOFdlQVN5R3F2a3BtejQ4VFE3a2oyalk4a0gxMlNqMVlwd0xKWTJMMnJ4czRwMmJ3NE1xUl9qekpWYVRSRnRKQkl5NU5qa3RDOTFOUGt4cDFBcW93OVAtTDNIdDNMSmxTNTBqU3lFUFZOelljWU04NlZVMDZEd1VEcWpkLVJxeWk0QUsyWl94dFhhY19XOEZrYWVRTzgxdGhMX3ZlTDFPanBvNXJYX3FrX2hraG0xS2hTdGRmZ3F2czBqcE5yVkE?oc=5",
-      "date": "2026-12-03T10:30+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
-     },
-     {
-      "title": "Growth Is Slowing. Are Layoffs Incoming?",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOVplZWNqM2p6bFlLYlM3Nnd4bnpIbDQyZkNTOWZTLTFkYXBPWWw0eG5kSVc4SU1mckJEZU1JVVUwSTJ0WkdPU3JxemRONmJ4ZVlSQVA0eVBkSTFoeE9MQU9SSWxSTXd5UHI5T09CSEVUYkpPNE1ELWpqSmFPbGc4SUd0eEN4V1dhbXpZ?oc=5",
-      "date": "2026-12-04T11:59+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Property Portal Watch (https://www.onlinemarketplaces.com)"
-     },
-     {
-      "title": "Staggering number of layoffs from Skydance-Warner Bros. merger revealed: report",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZktLTThFWkhhUDFrdWdCeG1paHZRTXowU2hxWk1LeGozb19Sc3V6TjZoR3RNR1V2VmYtWnlfckhtckNiMkxid3ZvY0xBdlhWYnJaYmJxVjgtbWltc2JXVEhJTnF3SjNuVUg5cFRWelJfc29tLUhhMkUySURzZVJzMG5icUdMaDFabDhBOFA4ZVFaemlyb3NDWGNVdl9PSEMtTkxGNXg0bi1uQQ?oc=5",
-      "date": "2026-12-03T19:26+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
-     },
-     {
-      "title": "US manufacturers post over 4,500 layoffs in November",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQakV5aGpnSjVFT2ZoUmQwQUdYQmxKbkpYaWdfOGRYS3JmdDRhM054UjEzVXNuWnJIN19lTWNfdEp0RHhYUjB0UEhMc3NMN1JQdlgxMzFNS1Z0aVdhMm8zTklZR2U4Z3p5eDZxRTBuR2ktd1JUd2o0bVBJc2huMnp0R1BjSjB1SnN3V0RYbzdGRQ?oc=5",
-      "date": "2026-12-03T17:36+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
-     },
-     {
-      "title": "AI blamed for more job losses last month — but still far less than doomers’ dire predictions",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmYtX19DVzNLdGF0SWtCczRoWjY1OWgwN0VRZGswVDNBNHg0cElweVNySmVOV240c2VvaXV4bXNWR2lyV045bGV4TTBpN19SOVBNX0JuYmVnQ0VNVnEyRjhrN1loT2djUWotSmRwTG9xNk5rTDFRaHl3X09qT0pKdmlpZnVCOG5nTWRB?oc=5",
-      "date": "2026-12-04T00:09+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
-     },
-     {
-      "title": "Cisco Layoffs: What to Know About CSCO Stock Amid a Fresh Wave of Job Cuts",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDlXYXhSeUhBVWVTVFhjM0oyQTN1V1Iyd1JKQU9DVEl4Y0dIV0xVXzFuZHA4dU1vbG1LSGE1elVfR25JVXJLSDlYcDA2T0Y4eWRmOHlQYjVBSGFUc0FZRlhsbVViMUNPd1I4OE9xU0Y0SC0zSlBaRjlTLVdlcG5OV1QxR2hmUlpRNWhNRnl0N0Q3aUh0djFNYV9R?oc=5",
-      "date": "2026-12-02T21:37+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
-     },
-     {
-      "title": "Bay Area tech giants announce job cuts as Silicon Valley layoffs deepen",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTDZVMndFVENaeWk4a0tKWWRpRVNSNjhudW9WTkdFaFVVRmdsM2Q3LUxOOE9mZzhJV09zc2pkb3oySjBpS21ORjR0S0xDWlZvTW9mZW1seGRwUW1oTXd6Zi1mU1B6cU80SnVuTU1HRFhaU28yTlBsUlA4S2lydG13cF9taVlJdV83RmxlcUJfQ3h6eDFN?oc=5",
-      "date": "2026-12-02T15:00+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
-     },
-     {
-      "title": "Pharma layoffs are easing, but will it last?",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNelg4T3dqWFJGNFBSMmgyN0h3VE1fbkZ4LWdTMjhXYlBkNEdibzdfVlhid0NMT1NhMWd5Z2hCZW80bFh4c0pnQ2prVUFuZlJSM3VvMUh3bHpqYWVBcUluTFpJQ19CczFURklFUERrdnU0Y3JMeW5aZnMzRm5ZZ3BjWUZvaDZaY25TM3VVeEV1NmE?oc=5",
-      "date": "2026-11-30T14:44+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
-     },
-     {
-      "title": "Amazon lays off hundreds of corporate employees",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa2gta3hIMWNzWGlkS1hUaVoza1ExUGMyTVRFU0FXdEZUQkR0MW5Bek1lNnJ6MFZsR2FaY3pTaVZZb0Z2NkJBUFgyeHVsY2RyU1VMVkNsQ1V2UHRWTDBLYzJiU3pQelpIX0o0bm9saG5UbEdkNmdFWTl4S01fMWxzN0NROWJfci1GSC1VTzJ4cWR1UDNkX1ZxN2lpSjkxaGdE?oc=5",
-      "date": "2026-12-02T12:43+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
-     },
-     {
-      "title": "Amazon layoffs update: Jobs slashed before the holidays as e-commerce giant eliminates more white-collar roles",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObDhlUU1xWlNRSlpXR1piUlNkbjlBZzhWaDJnZVM2NUZnaTR4WFFuai15eE5QZ0hCU3ZmZmRDOWxOVjlKNEU2d1Zwb0VTTGVma1ZQanJtdHZjSlZWTkJtQzE5bnR1WlEyRVhsSWNSLVBhd3ZnbDBNRHdjN1JrVjBTYVVMSWVrV0dRNkF4U2wxSjlyUDlYaEdYVTZ2MHdGZw?oc=5",
-      "date": "2026-12-02T13:25+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
-     },
-     {
-      "title": "Mercedes Promised No German Layoffs Through 2034, So It’s Offering a 52-Year-Old Engineer Up to €422,000 to Quit",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNkZER0JwaVZnTWt4ZXFMNlJtRXZ2UGd2cExtem9uTE80LTBhVlp5cG1FNkVoQ0kwcGpCanl5azluZkZVRkd3V3dlRTV1UHNXMWRtSzR3N3E3TTFzcmhDNjZ2clB4YUp3b1ZYeVpKdGtzWllEMmEtQnBNZDNMcFhGSDJEWFpXZks0MmpwNm42Wk9MVGVJLWhBNWIyNFRiSFBqbkE?oc=5",
-      "date": "2026-12-02T19:00+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
-     },
-     {
-      "title": "US unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaWZMcDFmeVdlQS1pSmpPdlJXUUJUUlh6NVRZN3I2YXhDQ3BXcjVuckM5dE05VjB2cFJDZGVWUGpOUmpPX1pteGg0MGpjVVRpS0RTNUEzcHpIeTR3c0tTMUtTRUVBTzNIZjlFQzNKZmtPUG5fMFRoVDA2YklCaTRnaHY4Zjd2UkhjQkFpbDFlc0Q?oc=5",
-      "date": "2026-12-03T13:31+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
-     }
-    ],
-    "status": "ok",
-    "feed_items": 51,
-    "latest": "2026-12-05T11:30+00:00"
-   }
-  ]
+  "average": 56,
+  "news": []
  }
 }

@@ -437,9 +437,11 @@
   }
  ],
  "notes": [
-  "Housing stock unavailable this run (URLError); showing the last reading",
-  "Retail stock unavailable this run (URLError); showing the last reading",
-  "Shipping stock unavailable this run (URLError); showing the last reading"
+  "Housing housing market unavailable (TimeoutError)",
+  "Retail consumer demand unavailable (TimeoutError)",
+  "Retail jobs across retail unavailable (TimeoutError)",
+  "Shipping freight and goods volume unavailable (TimeoutError)",
+  "Shipping jobs across delivery unavailable (TimeoutError)"
  ],
  "generated": "2026-12-05"
 }
