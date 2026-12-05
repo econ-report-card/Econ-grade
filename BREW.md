@@ -14,8 +14,8 @@ It is an analysis of directional themes across sources, not a news roundup.
    there is something new, and say what changed.
 3. Open the full text of the 3–6 most important items (official and analysis sources) when the excerpt
    isn't enough. Open the `pages` for today's release calendar and the live GDP/inflation nowcasts when
-   they matter. News sources marked "headlines only" are paywalled: use them only as a signal of what is
-   being discussed, never as evidence for a claim, and don't paraphrase beyond the headline.
+   they matter. **Nothing paywalled**: every link must open free. If a page you open asks for a
+   subscription or sign-in to read (some analysts' posts are subscriber-only), don't use or link it.
 4. Write `docs/brew.json` (schema below).
 5. Run `python3 brew_publish.py`: it checks the file (fix anything it reports and re-run) and archives it
    to `docs/brew/`.
@@ -36,7 +36,7 @@ It is an analysis of directional themes across sources, not a news roundup.
 - **Primary sources outrank commentary**: Fed, NY Fed, St. Louis Fed, BLS/BEA, then independent analysts,
   then news headlines.
 - **One thought-provoking question** that the evidence leaves open, with 2–3 links for further reading
-  (prefer free, substantive pieces).
+  (free, substantive pieces only).
 - **Calendar**: releases and Fed events today (and on Sunday, the week ahead), with why each matters for
   the dashboard. Times in ET.
 - Never invent a link, number or quote. Every link must come from the inputs or a page you opened.
@@ -68,4 +68,5 @@ It is an analysis of directional themes across sources, not a news roundup.
 }
 ```
 
-`headlines`: up to 6 notable headlines from the news sources, as "what's being discussed".
+`headlines`: up to 6 notable economy headlines from the free news sources (Axios, Marketplace), as
+"what's being discussed". Leave out politics and other news unrelated to the economy.

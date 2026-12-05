@@ -82,7 +82,7 @@ async function main() {
       <ul class="src">${links(b.question.reading)}</ul></section>` : ''}
     ${b.headlines && b.headlines.length ? `<h2>What's being discussed</h2><section class="card"><table>
       ${b.headlines.map(h => `<tr><td><a href="${url(h.url)}" target="_blank" rel="noopener">${esc(h.title)}</a><span class="sub">${esc(h.source)}</span></td></tr>`).join('')}
-      </table><p class="muted" style="margin:8px 0 0">Headlines only; some are paywalled.</p></section>` : ''}
+      </table><p class="muted" style="margin:8px 0 0">From free news sources.</p></section>` : ''}
     ${idx.length > 1 ? `<h2>Past editions</h2><div class="arch">${idx.slice(0, 14).map(d => d === b.date ? `<b>${shortDate(d)}</b>`
         : `<a href="?d=${d}">${shortDate(d)}</a>`).join('')}</div>` : ''}
     <p class="muted" style="margin-top:28px">Written each morning by Claude from ${(b.sources_used || []).length || 'a fixed set of'} sources${

@@ -11,6 +11,8 @@ ROOT = Path(__file__).parent
 HYPE = re.compile(r"\b(plung\w*|soar\w*|panic\w*|crash\w*|bloodbath|meltdown|skyexampleowner\w*|collaps\w*|tank(s|ed|ing)?)\b", re.I)
 DIRECTIONS = {"improving", "worsening", "mixed", "steady"}
 CONF = {"high", "medium", "low"}
+PAYWALLED = re.compile(r"https?://([^/]+\.)?(nytimes|wsj|ft|bloomberg|economist|washingtonpost|barrons|theatlantic|"
+                       r"newyorker|businessinsider|wired|foreignaffairs|politico\.com/pro)\.", re.I)
 
 
 def check(path):
@@ -40,6 +42,8 @@ def check(path):
     for u in links:
         if not u or not re.match(r"https?://", u):
             errs.append(f"bad link: {u!r}")
+        elif PAYWALLED.match(u):
+            errs.append(f"paywalled link (not allowed): {u}")
     # our own words only: quoted article titles may use whatever words their publishers chose
     own = [b.get("headline"), b.get("summary"), (b.get("question") or {}).get("text")]
     own += [t.get(k) for t in th for k in ("title", "body", "dashboard")]

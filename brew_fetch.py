@@ -20,7 +20,7 @@ ROOT = Path(__file__).parent
 UA = "Mozilla/5.0 (compatible; econ-grade morning brew)"
 
 # (id, name, kind, role, [feed urls to try in order], lookback days)
-# kind: official | analysis | news (news = headlines only; several are paywalled)
+# kind: official | analysis | news. Free sources only: nothing behind a paywall.
 SOURCES = [
     ("fed_press", "Federal Reserve: press releases", "official", "Policy decisions, statements, minutes",
      ["https://www.federalreserve.gov/feeds/press_all.xml"], 3),
@@ -44,16 +44,6 @@ SOURCES = [
      ["https://api.axios.com/feed/"], 2),
     ("marketplace", "Marketplace", "news", "Plain-language economic news",
      ["https://www.marketplace.org/feed/", "https://www.marketplace.org/feed/podcast/marketplace/"], 2),
-    ("nyt", "New York Times: Economy", "news", "Headlines only (paywalled)",
-     ["https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml"], 2),
-    ("bloomberg", "Bloomberg: Economics", "news", "Headlines only (paywalled)",
-     ["https://feeds.bloomberg.com/economics/news.rss"], 2),
-    ("ft", "Financial Times: Global economy", "news", "Headlines only (paywalled)",
-     ["https://www.ft.com/global-economy?format=rss"], 2),
-    ("economist", "The Economist: Finance & economics", "news", "Headlines only (paywalled)",
-     ["https://www.economist.com/finance-and-economics/rss.xml"], 4),
-    ("wsj", "Wall Street Journal: Economy", "news", "Headlines only (paywalled)",
-     ["https://feeds.content.dowjones.io/public/rss/socialeconomyfeed"], 2),
 ]
 # Pages to read for live numbers and the day's schedule (opened by the writer, not parsed here)
 PAGES = [
