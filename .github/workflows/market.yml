@@ -1,0 +1,33 @@
+name: Market drop alert
+on:
+  schedule:
+    - cron: "41 */2 * * *"   # every 2 hours; FRED posts each close that evening or the next morning
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: market-watch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pandas numpy
+      - name: Restore last check
+        uses: actions/cache/restore@v4
+        with:
+          path: market_state.json
+          key: market-state-${{ github.run_id }}
+          restore-keys: market-state-
+      - name: Check for a 5% one-day drop
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python market_watch.py market_state.json
+      - name: Save last check
+        uses: actions/cache/save@v4
+        with:
+          path: market_state.json
+          key: market-state-${{ github.run_id }}
