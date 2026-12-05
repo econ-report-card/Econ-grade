@@ -189,6 +189,9 @@ button { font-family: inherit; }
 .hz { flex: 1 1 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; white-space: normal; }
 .means { margin: 14px 0 18px; font-size: 19px; font-weight: 600; line-height: 1.35; letter-spacing: -.015em; color: var(--ink); }
 .means span { display: block; font-size: 13px; font-weight: 500; letter-spacing: 0; color: var(--ink-2); margin-bottom: 4px; }
+.dots5 { display: flex; flex-direction: column; gap: 8px; } .dots5 span { display: flex; gap: 6px; }
+.dot5 { width: 22px; height: 22px; border-radius: 50%; display: block; } .dot5.good { background: var(--good); } .dot5.warning { background: var(--warning); } .dot5.critical { background: var(--critical); }
+.dots5 small { font-size: 13px; color: var(--ink-2); }
 .hz2 { display: flex; flex-wrap: wrap; column-gap: 18px; row-gap: 12px; }
 .hz div { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
 .hz span { font-size: 12px; color: var(--ink-2); }
@@ -1089,11 +1092,11 @@ async function main() {
   if (d.forecast && d.forecast.backtest) {
     const b = d.forecast.backtest;
     const ex = b.letter_exact_pct, w1 = b.letter_within_one_pct;
-    add({ id: 'track', icon: 'track', title: 'Forecast track record', short: 'Track record', sub: 'how often the Outlook was right',
-      means: MEANS.track(b), hl: `Close ${w1}% of the time. Exact ${ex}%.`, big: `${w1}%`,
-      tone: trackTone(w1, 75, 50), tag: 'Within one letter grade', sig: ex + '/' + w1,
-      marker: `<div class="hz">${[['Close', trackTone(w1, 75, 50), w1 + '%'], ['Exact', trackTone(ex, 60, 35), ex + '%'],
-        ['Live check', 'neutral', trackLive(d).pill]].map(([k, t, v]) => `<div><span>${k}</span><b class="pill sm ${t}">${v}</b></div>`).join('')}</div>`,
+    const T = trackScore(b);
+    add({ id: 'track', icon: 'track', title: 'Forecast scorecard', short: 'Scorecard', sub: 'our past predictions, graded',
+      means: MEANS.track(b), hl: T.hl, big: `${T.spot + T.close}/${T.n}`,
+      tone: trackTone(w1, 75, 50), tag: `Close or spot on, out of ${T.n}`, sig: ex + '/' + w1,
+      marker: trackDots(T),
       build: () => [trackRead(d), trackSection(d)] });
   }
   app.append($(`<p class="empty" id="feed-empty" hidden></p>`));
@@ -1257,7 +1260,7 @@ const MEANS = {
     return 'People are still spending on going out at a normal pace, so consumers haven’t pulled back yet.';
   },
   track(b) {
-    return b.letter_within_one_pct >= 75 ? 'Trust the forecast for direction, not for the exact grade.'
+    return b.letter_within_one_pct >= 75 ? 'Use the forecast to see which way things are heading, not to bet on the exact grade.'
                                          : 'Treat the forecast as a rough guide; it often misses by more than a letter.';
   },
 };
@@ -1467,16 +1470,30 @@ function trackLive(d) {
   return { pill: new Date(first + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' }),
            text: `Live scoring started ${md(t ? t.started : f.as_of)}. The first forecast gets checked ${md(first)}.` };
 }
+function trackScore(b) {
+  const n = b.letter_exact_pct % 20 === 0 && b.letter_within_one_pct % 20 === 0 ? 5 : 10;
+  const spot = Math.round(b.letter_exact_pct / 100 * n), close = Math.round(b.letter_within_one_pct / 100 * n) - spot, miss = n - spot - close;
+  const hl = spot + close >= n * .75 ? 'Our forecasts are usually close, rarely spot on.'
+           : spot + close >= n * .5 ? 'Our forecasts are close about half the time.' : 'Our forecasts miss more often than not.';
+  return { n, spot, close, miss, hl };
+}
+function trackDots(T) {
+  const dot = t => `<i class="dot5 ${t}"></i>`;
+  return `<div class="dots5"><span>${dot('good').repeat(T.spot)}${dot('warning').repeat(T.close)}${dot('critical').repeat(T.miss)}</span>
+    <small>${T.spot} spot on · ${T.close} close · ${T.miss} missed</small></div>`;
+}
 function trackRead(d) {
-  const b = d.forecast.backtest, g = d.forecast.grade.overall, mon = new Date(d.forecast.target_date + 'T12:00:00').toLocaleDateString('en-US', { month: 'long' });
+  const b = d.forecast.backtest, g = d.forecast.grade.overall, T = trackScore(b);
+  const mon = new Date(d.forecast.target_date + 'T12:00:00').toLocaleDateString('en-US', { month: 'long' });
   const row = (k, pill, v, text) => `<div class="rr"><div class="rr-h"><b>${k}</b>${v ? `<span class="pill sm ${pill}">${v}</span>` : ''}</div><p>${text}</p></div>`;
-  const L = trackLive(d);
+  const L = trackLive(d), A = an(g.grade_forecast);
   return $(`<section class="card risk">
-    ${row('What it checks', '', '', 'Every week the model forecasts the grade 13 weeks ahead. This checks those calls against what actually happened.')}
-    ${row('Close', trackTone(b.letter_within_one_pct, 75, 50), b.letter_within_one_pct + '%', `Tested on past data, it was within one letter, like a D instead of a C, ${timesIn(b.letter_within_one_pct)}.`)}
-    ${row('Exact', trackTone(b.letter_exact_pct, 60, 35), b.letter_exact_pct + '%', `It named the exact letter (A, B, C, D or F) ${timesIn(b.letter_exact_pct)}.`)}
-    ${row('Today’s forecast', tone(g.forecast), g.grade_forecast, `${an(g.grade_forecast)[0].toUpperCase() + an(g.grade_forecast).slice(1)} by ${mon}, but it could land anywhere from ${an(letter(g.lo))} to ${an(letter(g.hi))}.`)}
-    ${row('Live results', 'neutral', L.pill, L.text)}
+    ${row('How it works', '', '', 'Every week we predict the grade 3 months out. Then we wait and check. Below is how we did when we tested it on past years.')}
+    ${row('Spot on', 'good', `${T.spot} of ${T.n}`, 'Got the letter exactly right.')}
+    ${row('Close', 'warning', `${T.close} of ${T.n}`, 'Off by one letter, like a D instead of a C.')}
+    ${row('Missed', 'critical', `${T.miss} of ${T.n}`, 'Off by two letters or more.')}
+    ${row('This week’s call', tone(g.forecast), g.grade_forecast, `${A[0].toUpperCase() + A.slice(1)} by ${mon}. Realistically, anywhere from ${an(letter(g.lo))} to ${an(letter(g.hi))}.`)}
+    ${row('The real test', 'neutral', L.pill, L.text.replace('Live scoring started', 'We started logging real predictions on').replace('The first forecast gets checked', 'The first one gets graded'))}
   </section>`);
 }
 function trackSection(d) {
@@ -1490,10 +1507,11 @@ function trackSection(d) {
   const numRows = nums.filter(n => n.actual !== null).map(n => `<tr><td>${esc(n.label)}<span class="sub">${fmtDate(n.month)}</span></td>
       <td>${numFmt(n, n.forecast)}</td><td>${numFmt(n, n.actual)} <span class="${n.in_range ? 'up' : 'down'}">${n.in_range ? 'in range' : 'missed'}</span></td></tr>`).join('');
   wrap.innerHTML = `
-    <div class="ol-sub" style="margin-top:0">What the model said vs what happened</div>
+    <div class="ol-sub" style="margin-top:0">Our predictions vs reality</div>
+    <p class="small muted" style="margin:4px 0 0">The prediction (dashed) catches the trend but misses the big swings.</p>
     <div class="chart" id="btchart" style="margin-top:8px"></div>
-    <div class="legend"><span><i style="background:var(--line);height:2px;vertical-align:3px"></i>What happened</span>
-      <span><i style="background:none;border-top:2px dashed var(--line2);height:0;width:14px;vertical-align:3px;border-radius:0"></i>Forecast made 13 weeks earlier</span></div>
+    <div class="legend"><span><i style="background:var(--line);height:2px;vertical-align:3px"></i>Reality</span>
+      <span><i style="background:none;border-top:2px dashed var(--line2);height:0;width:14px;vertical-align:3px;border-radius:0"></i>What we predicted 3 months earlier</span></div>
     ${liveRows ? `<div class="ol-sub">Live forecasts</div>
       <table class="ol-table"><tr><td class="muted small">Made</td><td class="muted small">Said</td><td class="muted small">Got</td></tr>${liveRows}</table>` : ''}
     ${numRows ? `<div class="ol-sub">Key-number calls</div>
