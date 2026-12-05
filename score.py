@@ -80,12 +80,19 @@ def transform(s, how):
     if how == "chg3_avg":
         return s.diff(3) / 3
     if how == "yoy":
-        # pick periods-per-year from the series' native frequency
-        per_year = round(365 / np.median(np.diff(s.index.values).astype("timedelta64[D]").astype(int)))
-        if per_year > 60:  # daily: resample to weekly first
-            s = s.resample("W-FRI").last().dropna()
-            per_year = 52
-        return (s / s.shift(per_year) - 1) * 100
+        # compare with the same date a year earlier (date-based, so a missing month such as
+        # the Oct-2025 shutdown gap can't shift the comparison)
+        step = np.median(np.diff(s.index.values).astype("timedelta64[D]").astype(int))
+        if step > 20:   # monthly / quarterly: fill gaps geometrically, then exact year-ago match
+            freq = "MS" if step < 60 else "QS"
+            s = np.exp(np.log(s.resample(freq).mean()).interpolate())
+            prev = s.reindex(s.index - pd.DateOffset(years=1)).values
+        else:           # weekly / daily: weekly grid, nearest observation ~52 weeks earlier
+            if step < 5:
+                s = s.resample("W-FRI").last().dropna()
+            prev = s.reindex(s.index - pd.Timedelta(weeks=52), method="nearest",
+                             tolerance=pd.Timedelta(days=6)).values
+        return (s / prev - 1) * 100
     raise ValueError(how)
 
 
@@ -203,6 +210,9 @@ def run(refresh=False):
 if __name__ == "__main__":
     refresh = "--refresh" in sys.argv
     out, overall, areas = run(refresh)
+    from forecast import build
+    out["forecast"] = build(out, overall, areas, refresh)
     (ROOT / "docs").mkdir(exist_ok=True)
     (ROOT / "docs" / "grade.json").write_text(json.dumps(out, separators=(",", ":")))
     print("Overall:", out["overall"]["grade"], out["overall"]["score"])
+    print("Outlook:", out["forecast"]["summary"])

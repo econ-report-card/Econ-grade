@@ -97,6 +97,36 @@ h2 { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: u
 .legend { font-size: 12px; color: var(--ink-2); margin-top: 8px; display: flex; gap: 14px; flex-wrap: wrap; }
 .legend i { display: inline-block; width: 12px; height: 10px; vertical-align: -1px; margin-right: 4px; border-radius: 2px; }
 
+
+/* outlook */
+.ol-summary { font-size: 15px; margin: 0; }
+.ol-hero { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 18px 0 6px; }
+.ol-hero .badge { width: 56px; height: 56px; font-size: 22px; }
+.ol-hero .arrow { color: var(--ink-2); font-size: 20px; }
+.ol-hero figure { margin: 0; text-align: center; }
+.ol-hero figcaption { font-size: 12px; color: var(--ink-2); margin-top: 4px; }
+.ol-range { text-align: center; font-size: 13px; color: var(--ink-2); }
+.ol-table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 6px; }
+.ol-table td { padding: 9px 0; border-top: 1px solid var(--grid); vertical-align: middle; }
+.ol-table td:not(:first-child) { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ol-table .badge { width: 26px; height: 26px; font-size: 11px; vertical-align: middle; }
+.ol-table .sub { display: block; font-size: 12px; color: var(--ink-2); }
+.ol-sub { font-size: 13px; font-weight: 600; margin: 22px 0 2px; }
+.rec-big { font-size: 40px; font-weight: 600; line-height: 1.1; }
+.watch { display: flex; gap: 10px; padding: 10px 0; border-top: 1px solid var(--grid); align-items: flex-start; }
+.watch .ic { flex: none; width: 22px; height: 22px; border-radius: 50%; display: inline-flex; align-items: center;
+             justify-content: center; font-size: 13px; font-weight: 700; color: #fff; margin-top: 1px; }
+.watch .ic.ok { background: var(--good); } .watch .ic.near { background: var(--warning); color: #0b0b0b; }
+.watch .ic.tripped { background: var(--critical); }
+.watch .w-main { flex: 1; font-size: 14px; }
+.watch .w-main span { display: block; font-size: 12px; color: var(--ink-2); }
+.watch .w-val { font-size: 14px; white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
+.watch .w-val span { display: block; font-size: 12px; color: var(--ink-2); }
+details.method { margin-top: 18px; font-size: 13px; color: var(--ink-2); }
+details.method summary { cursor: pointer; color: var(--ink); font-weight: 600; }
+details.method table { width: 100%; border-collapse: collapse; margin: 8px 0; font-variant-numeric: tabular-nums; }
+details.method td, details.method th { padding: 4px 0; text-align: right; font-weight: normal; border-top: 1px solid var(--grid); }
+details.method td:first-child, details.method th:first-child { text-align: left; }
 .note { font-size: 13px; color: var(--ink-2); margin: 8px 4px 0; }
 footer { font-size: 13px; color: var(--ink-2); margin: 36px 4px 0; }
 footer p { margin: 0 0 10px; }
@@ -307,6 +337,13 @@ async function main() {
   app.append(areaRows(d.context, ['housing', 'markets'], 'c'));
   app.append($(`<p class="note">Housing and stocks are shown for context. They don’t count toward the grade above.</p>`));
 
+  const ol = outlookSection(d);
+  if (ol) {
+    app.append($(`<h2>Outlook · next 13 weeks</h2>`));
+    app.append(ol);
+    app.append($(`<p class="note">Model-based forecast, recalculated every time the data refreshes.</p>`));
+  }
+
   app.append($(`<footer>
     <p><b>How the grade works.</b> Each indicator is compared with every week since 1990. 70% of its score is
     where today’s level ranks; 30% is whether it improved over the last 13 weeks. Indicators average into
@@ -315,6 +352,84 @@ async function main() {
     <p>A ≥ 80 · B ≥ 65 · C ≥ 45 · D ≥ 30 · F below. Inflation scores best near 2%.</p>
     <p>Data: <a href="https://fred.stlouisfed.org">FRED, Federal Reserve Bank of St. Louis</a>. Updated ${fmtDate(d.generated)}.</p>
   </footer>`));
+}
+
+/* ---------- outlook (forecast models) ---------- */
+function outlookSection(d) {
+  const f = d.forecast; if (!f) return null;
+  const g = f.grade, o = g.overall;
+  const wrap = $(`<section class="card"></section>`);
+  const chg = (c) => c >= 3 ? `<span class="up">▲ ${signed(c, 0)}</span>` : c <= -3 ? `<span class="down">▼ ${signed(c, 0)}</span>` : `<span class="muted">• ${signed(c, 0)}</span>`;
+  const icon = { ok: '✓', near: '!', tripped: '✕' }, stLbl = { ok: 'OK', near: 'Close', tripped: 'Tripped' };
+  const mLabel = (m) => fmtDate(m);
+  const areaRowsH = ['labor', 'growth', 'inflation', 'financial', 'consumer'].map(a => {
+    const x = g[a];
+    return `<tr><td>${esc(d.areas[a].name)}${x.model_edge ? '' : '<span class="sub">no tested edge: assumes no change</span>'}</td>
+      <td><span class="badge ${tone(x.now)}">${x.grade_now}</span> → <span class="badge ${tone(x.forecast)}">${x.grade_forecast}</span></td>
+      <td style="width:62px">${chg(x.change)}</td></tr>`;
+  }).join('');
+  const numRows = f.numbers.map(n => `<tr><td>${esc(n.label)}<span class="sub">now ${n.now.toFixed(1)}% (${mLabel(n.now_month)})</span></td>
+      <td><b>${n.forecast.toFixed(1)}%</b><span class="sub">${n.lo.toFixed(1)}–${n.hi.toFixed(1)}% · ${mLabel(n.month)}</span></td></tr>`).join('');
+  const watchRows = f.watch.map(w => {
+    const v = w.unit === 'k' ? Math.round(w.value) + 'k' : w.value.toFixed(2) + (w.unit === '%' ? '%' : '');
+    const t = w.unit === 'k' ? w.threshold + 'k' : w.threshold + (w.unit === '%' ? '%' : '');
+    return `<div class="watch"><span class="ic ${w.status}" role="img" aria-label="${stLbl[w.status]}">${icon[w.status]}</span>
+      <div class="w-main">${esc(w.label)}<span>${esc(w.why)}</span></div>
+      <div class="w-val">${v}<span>${stLbl[w.status]} · alert ${w.side} ${t}</span></div></div>`;
+  }).join('');
+  const r = f.recession, rl = r.prob < 15 ? 'Low' : r.prob < 35 ? 'Moderate' : r.prob < 60 ? 'Elevated' : 'High';
+  const sk = f.skill.grade;
+  const skillRows = ['overall', 'labor', 'growth', 'inflation', 'financial', 'consumer'].map(k =>
+    `<tr><td>${k === 'overall' ? 'Overall' : esc(d.areas[k].name)}</td><td>${sk[k].rmse_model}</td><td>${sk[k].rmse_naive}</td><td>${sk[k].direction_hit_big_moves}%</td></tr>`).join('');
+  const nRows = f.numbers.map(n => `<tr><td>${esc(n.label)}</td><td>${n.skill.rmse_model}</td><td>${n.skill.rmse_naive}</td><td></td></tr>`).join('');
+  const caught = r.skill.caught.map(([m, p]) => `${fmtDate(m)}: ${p}%`).join(', ');
+
+  wrap.innerHTML = `
+    <p class="ol-summary">${esc(f.summary)}</p>
+    <div class="ol-hero">
+      <figure><span class="badge ${tone(o.now)}">${o.grade_now}</span><figcaption>Now</figcaption></figure>
+      <span class="arrow" aria-hidden="true">→</span>
+      <figure><span class="badge ${tone(o.forecast)}">${o.grade_forecast}</span><figcaption>${fmtDate(f.target_date)}</figcaption></figure>
+    </div>
+    <div class="ol-range">Projected score ${Math.round(o.forecast)} · 80% range ${Math.round(o.lo)}–${Math.round(o.hi)}</div>
+
+    <div class="ol-sub">By area, next 13 weeks</div>
+    <table class="ol-table">${areaRowsH}</table>
+
+    <div class="ol-sub">Recession odds, next ${r.horizon_months} months</div>
+    <div class="rec-big">${Math.round(r.prob)}% <span class="small muted" style="font-weight:400">${rl}</span></div>
+    <div class="chart" id="recchart" style="margin-top:10px"></div>
+    <div class="legend"><span><i style="background:var(--line);height:2px;vertical-align:3px"></i>Model odds (tested out-of-sample since 2003)</span>
+      <span><i style="background:var(--rec);outline:1px solid var(--grid)"></i>Recession</span></div>
+
+    <div class="ol-sub">Key numbers ahead</div>
+    <table class="ol-table">${numRows}</table>
+
+    <div class="ol-sub">Recession watch list</div>
+    ${watchRows}
+
+    <details class="method"><summary>How reliable is this?</summary>
+      <p>Each model was tested by replaying history: trained only on data before a given year, then scored on that
+      year, for every year since 2003. The benchmark is a naive guess that nothing changes. The 2020 pandemic shock is
+      left out of training and scoring because no economic indicator could have foreseen it.</p>
+      <table><tr><th>Grade forecast</th><th>Model error</th><th>Naive error</th><th>Direction right*</th></tr>${skillRows}</table>
+      <p>Errors are typical 13-week misses in score points (RMSE). *How often the model called the direction of moves
+      larger than 10 points. Grade forecasts mostly capture drift back toward normal plus signals from leading indicators;
+      the 80% range is wide for a reason.</p>
+      <table><tr><th>Key numbers</th><th>Model error</th><th>Naive error</th><th></th></tr>${nRows}</table>
+      <p>Errors are in percentage points. Inflation forecasts combine known year-ago comparisons with the recent run-rate
+      and gas prices. Recession model: Brier score ${r.skill.brier_model} vs ${r.skill.brier_base_rate} for always
+      guessing the historical average (lower is better). Peak odds in the 6 months before each recession: ${caught}.</p>
+      <p>This is a statistical model, not a crystal ball. It doesn't read the news, and data revisions or surprises
+      (policy changes, shocks) can move things quickly.</p>
+    </details>`;
+  requestAnimationFrame(() => {
+    const cut = new Date(); cut.setFullYear(cut.getFullYear() - 24);
+    lineChart(wrap.querySelector('#recchart'), r.history.filter(p => new Date(p[0]) >= cut), {
+      height: 140, yMin: 0, yMax: 100, yTicks: [0, 25, 50, 75, 100], tickFmt: v => v + '%',
+      label: 'Recession odds history', recessions: d.recessions, fmt: v => Math.round(v) + '%' });
+  });
+  return wrap;
 }
 function letter(x) {
   x = Math.round(x);
