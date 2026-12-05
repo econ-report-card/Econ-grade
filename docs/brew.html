@@ -5,15 +5,15 @@
 <meta http-equiv="Cache-Control" content="no-cache">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="theme-color" content="#F0EFE6" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#141511" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="icon.svg">
 <title>Morning brew · Economy Report Card</title>
 <style>
-:root { color-scheme: light; --page:#F0EFE6; --surface:#fff; --ink:#1E2620; --ink-2:#5F665E; --grid:#E2E0D5;
-  --good:#3F6948; --warning:#FFB331; --serious:#F66B3D; --critical:#E0214D; --good-text:#2F5A38; --bad-text:#B8193D; --link:#3F6948; }
-@media (prefers-color-scheme: dark) { :root { color-scheme: dark; --page:#141511; --surface:#1D1F1A; --ink:#F0EFE6;
-  --ink-2:#A9A99C; --grid:#34362F; --good-text:#7DBA89; --bad-text:#FF6B7E; --link:#6FA87C; } }
+:root { color-scheme: light; --page:#FFFFFF; --surface:#F5F5F7; --ink:#1D1D1F; --ink-2:#6E6E73; --grid:#D2D2D7;
+  --good:#3F6948; --warning:#FFB331; --serious:#F66B3D; --critical:#E0214D; --good-text:#2F5A38; --bad-text:#B8193D; --link:#1D1D1F; }
+@media (prefers-color-scheme: dark) { :root { color-scheme: dark; --page:#000000; --surface:#1C1C1E; --ink:#F5F5F7;
+  --ink-2:#A1A1A6; --grid:#3A3A3C; --good:#4F8A5C; --good-text:#7DBA89; --bad-text:#FF6B7E; --link:#F5F5F7; } }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--page); color: var(--ink);
   font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
@@ -45,7 +45,7 @@ td.when { white-space: nowrap; padding-right: 12px; color: var(--ink-2); width: 
 .arch b { color: var(--ink); }
 .muted { color: var(--ink-2); font-size: 13px; }
 .dot { font-size: 16px; } .dot.fit { color: var(--serious); } .dot.nofit { color: var(--ink-2); }
-.new { font-size: 11px; background: var(--warning); color: #111; border-radius: 6px; padding: 1px 6px; margin-left: 4px; }
+.new { font-size: 11px; font-weight: 600; color: var(--ink); margin-left: 4px; }
 </style>
 </head>
 <body>
