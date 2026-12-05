@@ -13,7 +13,7 @@ DIRECTIONS = {"improving", "worsening", "mixed", "steady"}
 CONF = {"high", "medium", "low"}
 PAYWALLED = re.compile(r"https?://([^/]+\.)?(nytimes|wsj|ft|bloomberg|economist|washingtonpost|barrons|theatlantic|"
                        r"newyorker|businessinsider|wired|foreignaffairs|politico\.com/pro|inman|crainsdetroit|therealdeal|bizjournals|"
-                       r"seattletimes|marketwatch|theinformation|reuters\.com/pro)\.", re.I)
+                       r"seattletimes|marketwatch|theinformation|nationalmortgagenews|americanbanker|reuters\.com/pro)\.", re.I)
 
 
 def check(path):
