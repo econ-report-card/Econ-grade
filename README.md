@@ -1,5 +1,7 @@
 # Economy Report Card
 
+**Live:** https://johnsmcadam.github.io/Econ-grade/
+
 A mobile-friendly weekly grade (A–F) for the US economy, built from public [FRED](https://fred.stlouisfed.org) data.
 
 - **Graded (5 areas):** Labor, Growth, Inflation, Financial conditions, Consumer
