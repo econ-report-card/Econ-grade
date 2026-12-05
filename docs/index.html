@@ -115,6 +115,8 @@ h2 { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: u
 .ol-table td { padding: 9px 0; border-top: 1px solid var(--grid); vertical-align: middle; }
 .ol-table td:not(:first-child) { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .ol-table .badge { width: 26px; height: 26px; font-size: 11px; vertical-align: middle; }
+.brew-link { display: flex; flex-direction: column; gap: 4px; color: inherit; text-decoration: none; margin-top: 12px; }
+.brew-link b { font-size: 16px; line-height: 1.35; font-weight: 600; }
 .ol-table .sub { display: block; font-size: 12px; color: var(--ink-2); }
 .ol-table.stress tr.wire td { border-top: 0; padding: 0 0 8px 12px; font-size: 13px; }
 .ol-table.stress tr.wire td:last-child { padding-left: 0; }
@@ -387,6 +389,7 @@ async function main() {
       <span class="small muted">${d.stress.straws.filter(x => x.status !== 'ok').length} of 4 on watch or tripped</span></div>` : ''}
   </section>`));
 
+  app.append(brewLink());
   app.append($(`<h2>The five areas</h2>`));
   app.append(areaRows(d.areas, ['labor', 'growth', 'inflation', 'financial', 'consumer'], 'a'));
   app.append($(`<p class="note">Tap an area to see what drives its grade.</p>`));
@@ -701,6 +704,19 @@ document.addEventListener('click', (ev) => {
   if (b) hardRefresh(b);
 });
 
+/* ---------- morning brew link ---------- */
+function brewLink() {
+  const a = $(`<a class="card brew-link" href="brew.html" hidden><span class="small muted">☕ Morning brew</span>
+    <b class="bl-head"></b><span class="small muted bl-more">Read today’s themes →</span></a>`);
+  fetch('brew.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(b => {
+    if (!b) return;
+    a.querySelector('.bl-head').textContent = b.headline;
+    const day = new Date(b.date + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+    a.querySelector('.bl-more').textContent = `${day} · ${b.themes.length} themes →`;
+    a.hidden = false;
+  }).catch(() => {});
+  return a;
+}
 /* ---------- stress test ---------- */
 function stressCard(st, recs) {
   const word = { ok: 'Clear', watch: 'Watch', tripped: 'Tripped' };

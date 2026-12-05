@@ -25,11 +25,11 @@ SOURCES = [
     ("fed_press", "Federal Reserve: press releases", "official", "Policy decisions, statements, minutes",
      ["https://www.federalreserve.gov/feeds/press_all.xml"], 3),
     ("fed_speeches", "Federal Reserve: speeches", "official", "What Fed officials are signaling",
-     ["https://www.federalreserve.gov/feeds/speeches.xml"], 4),
+     ["https://www.federalreserve.gov/feeds/speeches.xml"], 7),
     ("fed_notes", "Federal Reserve: FEDS Notes", "official", "Staff research on current questions",
      ["https://www.federalreserve.gov/feeds/feds_notes.xml"], 10),
     ("liberty", "NY Fed: Liberty Street Economics", "official", "Household debt, credit, consumer expectations",
-     ["https://libertystreeteconomics.newyorkfed.org/feed/"], 10),
+     ["https://libertystreeteconomics.newyorkfed.org/feed/"], 14),
     ("fredblog", "St. Louis Fed: FRED Blog", "official", "Short explainers on the data we grade",
      ["https://fredblog.stlouisfed.org/feed/"], 7),
     ("calcrisk", "Calculated Risk (Bill McBride)", "analysis", "Data releases, housing, recession calls",
@@ -41,11 +41,9 @@ SOURCES = [
     ("employamerica", "Employ America", "analysis", "Labor market and Fed policy, worker-focused",
      ["https://www.employamerica.org/feed/"], 7),
     ("apricitas", "Apricitas Economics (Joseph Politano)", "analysis", "Chart-heavy deep dives",
-     ["https://www.apricitas.io/feed"], 14),
+     ["https://www.apricitas.io/feed"], 21),
     ("piie", "Peterson Institute (PIIE)", "analysis", "Trade, tariffs, global economy",
      ["https://www.piie.com/rss/update.xml", "https://www.piie.com/rss.xml", "https://www.piie.com/feed"], 5),
-    ("brookings", "Brookings (economics)", "analysis", "Fiscal and economic policy",
-     ["https://www.brookings.edu/topic/economics/feed/", "https://www.brookings.edu/feed/"], 4),
     ("axios", "Axios (Macro and markets)", "news", "Concise, even-toned news",
      ["https://api.axios.com/feed/"], 2),
     ("marketplace", "Marketplace", "news", "Plain-language economic news",
@@ -190,10 +188,12 @@ def main(out_path):
                 keep.append({"title": title, "url": link, "date": d.isoformat(timespec="minutes") if d else None,
                              "new_24h": bool(d and d >= now - timedelta(hours=26)),
                              "excerpt": text(summ, NEWS_EXCERPT if kind == "news" else EXCERPT) or None})
-            entry.update(items=keep[:12], status="ok", feed=url)
+            dated = [d for _, _, d, _ in items if d]
+            entry.update(items=keep[:12], status="ok", feed=url, feed_items=len(items),
+                         latest=max(dated).isoformat(timespec="minutes") if dated else None)
             entry.pop("error", None)
             break
-        print(f"{entry['status']:6} {len(entry['items']):3} items  {name}" + (f"  ({entry.get('error')})" if entry["status"] != "ok" else ""))
+        print(f"{entry['status']:6} {len(entry['items']):3} items  {name}  latest={entry.get('latest')} of {entry.get('feed_items')}" + (f"  ({entry.get('error')})" if entry["status"] != "ok" else ""))
         result["sources"].append(entry)
     result["dashboard"] = dashboard()
     Path(out_path).write_text(json.dumps(result, indent=1, ensure_ascii=False))

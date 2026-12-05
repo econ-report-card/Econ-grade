@@ -1,0 +1,71 @@
+# Morning brew: how to write it
+
+A daily brief, ready by 5:30 am ET every day, that tells the reader what they should know about the
+US economy, drawn from a fixed set of reliable publications and tied to what the dashboard tracks.
+It is an analysis of directional themes across sources, not a news roundup.
+
+## Steps (run in the repository root)
+
+1. `git pull` so you have this morning's `docs/brew_inputs.json` (GitHub Actions fetches it around
+   3:20–4:20 am ET). If its `fetched` time is more than 8 hours old, run `python3 brew_fetch.py` yourself
+   (some sources may be unreachable from the session; work with what loads).
+2. Read `docs/brew_inputs.json`: the `sources` (items with `new_24h: true` first) and the `dashboard`
+   snapshot. Read yesterday's `docs/brew.json` so you don't repeat it: carry a theme forward only if
+   there is something new, and say what changed.
+3. Open the full text of the 3–6 most important items (official and analysis sources) when the excerpt
+   isn't enough. Open the `pages` for today's release calendar and the live GDP/inflation nowcasts when
+   they matter. News sources marked "headlines only" are paywalled: use them only as a signal of what is
+   being discussed, never as evidence for a claim, and don't paraphrase beyond the headline.
+4. Write `docs/brew.json` (schema below).
+5. Run `python3 brew_publish.py`: it checks the file (fix anything it reports and re-run) and archives it
+   to `docs/brew/`.
+6. Commit `docs/brew.json` and `docs/brew/`, then push to `main` (retry with `git pull --rebase` if the
+   push is rejected). The push sends the phone notification.
+
+## What makes a good brew
+
+- **3 to 5 themes**, each a direction, not an event: "Hiring weakness is broadening", "Inflation's
+  last mile is getting stuck in services". Each theme draws on at least two sources where possible
+  and says where they agree, where they disagree, and how confident one should be.
+- **Tie every theme to the dashboard**: name the area, indicator, stress-test tripwire, K-shape or
+  cushion measure it bears on, with its current reading from the snapshot. That is what makes this
+  useful rather than generic.
+- **Calm, precise tone.** No "plunge", "soar", "panic", "crash", "bloodbath", "shock" unless quoting an
+  official source. State magnitudes and uncertainty. Prefer "slowed from X to Y" to adjectives.
+  It is fine to say a day is quiet.
+- **Primary sources outrank commentary**: Fed, NY Fed, St. Louis Fed, BLS/BEA, then independent analysts,
+  then news headlines.
+- **One thought-provoking question** that the evidence leaves open, with 2–3 links for further reading
+  (prefer free, substantive pieces).
+- **Calendar**: releases and Fed events today (and on Sunday, the week ahead), with why each matters for
+  the dashboard. Times in ET.
+- Never invent a link, number or quote. Every link must come from the inputs or a page you opened.
+- **Sunday edition**: themes cover the past week; calendar covers the week ahead.
+
+## docs/brew.json schema
+
+```json
+{
+  "date": "YYYY-MM-DD",
+  "edition": "daily | sunday",
+  "headline": "One sentence: the single most useful thing to know today.",
+  "summary": "2–3 sentences tying the themes together.",
+  "themes": [
+    {
+      "title": "Short directional statement",
+      "direction": "improving | worsening | mixed | steady",
+      "area": "Labor | Growth | Inflation | Financial | Consumer | Housing | Markets | Policy | Global",
+      "dashboard": "Which dashboard reading it bears on, with the current value",
+      "body": "3–5 sentences of analysis: the evidence, agreement/disagreement, what would change the view.",
+      "confidence": "high | medium | low",
+      "sources": [{"name": "Publication", "title": "Article title", "url": "https://..."}]
+    }
+  ],
+  "calendar": [{"when": "8:30 am ET", "what": "Release or event", "why": "What it means for the dashboard"}],
+  "question": {"text": "An open question worth thinking about", "reading": [{"name": "", "title": "", "url": ""}]},
+  "headlines": [{"source": "Publication", "title": "Headline", "url": "https://..."}],
+  "sources_used": ["Publication names actually drawn on"]
+}
+```
+
+`headlines`: up to 6 notable headlines from the news sources, as "what's being discussed".

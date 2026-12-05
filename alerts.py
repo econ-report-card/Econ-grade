@@ -124,7 +124,7 @@ def telegram_chat(token):
     return None
 
 
-def send(title, body, tag, priority):
+def send(title, body, tag, priority, click=None):
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     if not topic and not token:
@@ -132,7 +132,7 @@ def send(title, body, tag, priority):
         return
     if topic:
         msg = {"topic": topic, "title": title, "message": body, "tags": [tag],
-               "priority": priority, "click": DASH}
+               "priority": priority, "click": click or DASH}
         req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(msg).encode(), method="POST",
                                      headers={"Content-Type": "application/json"})
         urllib.request.urlopen(req, timeout=20)
@@ -140,7 +140,7 @@ def send(title, body, tag, priority):
     if token:
         chat = telegram_chat(token)
         if chat:
-            text = f"{title}\n\n{body}\n\n{DASH}"
+            text = f"{title}\n\n{body}\n\n{click or DASH}"
             data = json.dumps({"chat_id": chat, "text": text, "disable_web_page_preview": True,
                                "disable_notification": priority < 3}).encode()
             req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=data,

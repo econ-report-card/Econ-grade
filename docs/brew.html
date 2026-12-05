@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Cache-Control" content="no-cache">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#f9f9f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0b0b" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.svg">
+<title>Morning brew · Economy Report Card</title>
+<style>
+:root { color-scheme: light; --page:#f9f9f9; --surface:#fff; --ink:#191919; --ink-2:#666; --grid:#e7e7e7;
+  --good:#0aac23; --warning:#fbb315; --serious:#f18a59; --critical:#dc3c3d; --good-text:#006c10; --bad-text:#c42c2d; --link:#1f6fd1; }
+@media (prefers-color-scheme: dark) { :root { color-scheme: dark; --page:#0b0b0b; --surface:#191919; --ink:#efefef;
+  --ink-2:#9c9c9c; --grid:#303030; --good-text:#3fcf55; --bad-text:#eb6263; --link:#6cb0ff; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink);
+  font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  padding: max(16px, env(safe-area-inset-top)) 16px max(32px, env(safe-area-inset-bottom)); }
+main { max-width: 640px; margin: 0 auto; }
+a { color: var(--link); text-decoration: none; }
+.top { display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: var(--ink-2); }
+h1 { font-size: 24px; line-height: 1.25; margin: 14px 0 6px; }
+.date { color: var(--ink-2); font-size: 14px; }
+.summary { font-size: 17px; margin: 10px 0 0; }
+h2 { font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); margin: 28px 4px 10px; }
+.card { background: var(--surface); border-radius: 14px; padding: 16px; margin-bottom: 12px; box-shadow: 0 0 0 1px var(--grid) inset; }
+.theme h3 { font-size: 17px; margin: 0 0 6px; line-height: 1.3; display: flex; gap: 8px; }
+.arrow { flex: none; width: 24px; height: 24px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 14px; color: #fff; margin-top: 1px; }
+.improving { background: var(--good); } .worsening { background: var(--critical); }
+.mixed { background: var(--warning); color: #111; } .steady { background: var(--ink-2); }
+.meta { font-size: 13px; color: var(--ink-2); margin: 0 0 8px; }
+.tie { font-size: 13px; background: var(--page); border-radius: 8px; padding: 6px 10px; margin: 0 0 10px; }
+.theme p { margin: 0 0 8px; }
+.src { font-size: 13px; margin: 0; padding-left: 18px; color: var(--ink-2); }
+.src li { margin: 2px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+td { padding: 8px 0; border-top: 1px solid var(--grid); vertical-align: top; }
+tr:first-child td { border-top: 0; }
+td.when { white-space: nowrap; padding-right: 12px; color: var(--ink-2); width: 1%; }
+.sub { display: block; font-size: 13px; color: var(--ink-2); }
+.q { font-size: 17px; font-style: italic; margin: 0 0 10px; }
+.arch { font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 14px; }
+.arch b { color: var(--ink); }
+.muted { color: var(--ink-2); font-size: 13px; }
+</style>
+</head>
+<body>
+<main id="app"><p class="muted">Loading…</p></main>
+<script>
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const url = u => /^https?:\/\//.test(u || '') ? esc(u) : '#';
+const arrow = { improving: '↑', worsening: '↓', mixed: '↕', steady: '→' };
+const longDate = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+const shortDate = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+async function main() {
+  const want = new URLSearchParams(location.search).get('d');
+  const path = want && /^\d{4}-\d{2}-\d{2}$/.test(want) ? `brew/${want}.json` : 'brew.json';
+  const app = document.getElementById('app');
+  let b, idx = [];
+  try { b = await (await fetch(path + '?t=' + Date.now(), { cache: 'no-store' })).json(); }
+  catch { app.innerHTML = '<p class="muted">No brew yet. The first one arrives at 5:30 am ET.</p>'; return; }
+  try { idx = await (await fetch('brew/index.json?t=' + Date.now(), { cache: 'no-store' })).json(); } catch {}
+  const links = l => (l || []).map(s => `<li><a href="${url(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.name)}</a> · ${esc(s.name)}</li>`).join('');
+  app.innerHTML = `
+    <div class="top"><a href="./">← Report card</a><span>☕ Morning brew</span></div>
+    <div class="date" style="margin-top:14px">${longDate(b.date)}${b.edition === 'sunday' ? ' · Sunday edition' : ''}</div>
+    <h1>${esc(b.headline)}</h1>
+    <p class="summary">${esc(b.summary)}</p>
+    <h2>Themes</h2>
+    ${b.themes.map(t => `<section class="card theme">
+      <h3><span class="arrow ${esc(t.direction)}" aria-label="${esc(t.direction)}">${arrow[t.direction] || '•'}</span><span>${esc(t.title)}</span></h3>
+      <p class="meta">${esc(t.area)} · ${esc(t.direction)} · ${esc(t.confidence)} confidence</p>
+      <p class="tie">📊 ${esc(t.dashboard)}</p>
+      <p>${esc(t.body)}</p>
+      <ul class="src">${links(t.sources)}</ul></section>`).join('')}
+    ${b.calendar && b.calendar.length ? `<h2>${b.edition === 'sunday' ? 'Week ahead' : 'Today'}</h2>
+      <section class="card"><table>${b.calendar.map(c => `<tr><td class="when">${esc(c.when)}</td>
+        <td>${esc(c.what)}<span class="sub">${esc(c.why)}</span></td></tr>`).join('')}</table></section>` : ''}
+    ${b.question ? `<h2>Worth thinking about</h2><section class="card"><p class="q">${esc(b.question.text)}</p>
+      <ul class="src">${links(b.question.reading)}</ul></section>` : ''}
+    ${b.headlines && b.headlines.length ? `<h2>What's being discussed</h2><section class="card"><table>
+      ${b.headlines.map(h => `<tr><td><a href="${url(h.url)}" target="_blank" rel="noopener">${esc(h.title)}</a><span class="sub">${esc(h.source)}</span></td></tr>`).join('')}
+      </table><p class="muted" style="margin:8px 0 0">Headlines only; some are paywalled.</p></section>` : ''}
+    ${idx.length > 1 ? `<h2>Past editions</h2><div class="arch">${idx.slice(0, 14).map(d => d === b.date ? `<b>${shortDate(d)}</b>`
+        : `<a href="?d=${d}">${shortDate(d)}</a>`).join('')}</div>` : ''}
+    <p class="muted" style="margin-top:28px">Written each morning by Claude from ${(b.sources_used || []).length || 'a fixed set of'} sources${
+      b.sources_used ? ': ' + esc(b.sources_used.join(', ')) : ''}. An analysis, not investment advice; follow the links to check the reasoning.</p>`;
+}
+main();
+</script>
+</body>
+</html>
