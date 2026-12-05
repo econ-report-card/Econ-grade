@@ -191,6 +191,12 @@ button { font-family: inherit; }
 .sec-body .card + .card { border-top: .5px solid var(--grid); margin-top: 10px; }
 .sec-body .rows .row { padding-left: 0; padding-right: 0; }
 .sec-body .detail { padding-left: 0; padding-right: 0; }
+.mk-pair { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--ink-2); margin-right: 10px; }
+.why-h { font-size: 21px; line-height: 1.2; letter-spacing: -.02em; margin: 6px 0 14px; }
+.why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.why-grid div { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.why-grid b { font-size: 15px; font-weight: 600; }
+.why-grid div > span:last-child { font-size: 13px; color: var(--ink-2); line-height: 1.4; }
 .cw-mk { display: inline-flex; align-items: center; gap: 3px; font-size: 15px; }
 .cw-detail { padding: 4px 0 12px; }
 .mk-num { font-weight: 700; font-size: 15px; font-variant-numeric: tabular-nums; }
@@ -902,13 +908,15 @@ async function main() {
   }
 
   if (d.forecast) {
-    const g = d.forecast.grade.overall, r = d.forecast.recession;
-    add({ id: 'outlook', icon: 'outlook', title: 'Outlook', short: 'Outlook', sub: 'next 13 weeks',
-      hl: `Recession odds: ${Math.round(r.prob)}%. Next stop: ${an(g.grade_forecast)}.`, big: `${Math.round(r.prob)}%`,
-      tone: r.prob >= 60 ? 'critical' : r.prob >= 35 ? 'serious' : r.prob >= 15 ? 'warning' : 'good',
-      tag: 'Recession odds', sig: Math.round(r.prob) + g.grade_forecast,
-      marker: `<span class="small muted">recession ${Math.round(r.prob)}%</span>${mini(tone(g.forecast), g.grade_forecast)}`,
-      build: () => [outlookSection(d), note('Model-based forecast, recalculated every time the data refreshes.')] });
+    const g = d.forecast.grade.overall, r = d.forecast.recession, p = Math.round(r.prob);
+    const rt = recTone(r.prob), rl = recLevel(r.prob);
+    add({ id: 'outlook', icon: 'outlook', title: 'Outlook', short: 'Outlook', sub: 'Next 13 weeks and recession odds',
+      hl: outlookHL(g, p), big: `${p}%`, tone: rt, tag: `Recession odds, next ${r.horizon_months} months`,
+      story_sub: `${rl} odds. The grade ${moveWord(g.change)} ${g.grade_forecast} over the next 13 weeks.`,
+      sig: p + g.grade_forecast,
+      marker: `<span class="mk-pair"><span>Grade in 13 weeks</span>${mini(tone(g.forecast), g.grade_forecast)}</span>
+        <span class="mk-pair"><span>Recession odds</span><span class="pill sm ${rt}">${p}% · ${rl}</span></span>`,
+      build: () => [whyCard(d), outlookSection(d), note('Model-based forecast, recalculated every time the data refreshes.')] });
   }
 
   add({ id: 'history', icon: 'history', title: 'Grade history', short: 'History', sub: 'overall score since 1990',
@@ -1085,6 +1093,37 @@ function companyCard(r) {
 }
 
 /* ---------- outlook (forecast models) ---------- */
+const recTone = (p) => p >= 60 ? 'critical' : p >= 35 ? 'serious' : p >= 15 ? 'warning' : 'good';
+const recLevel = (p) => p < 15 ? 'Low' : p < 35 ? 'Moderate' : p < 60 ? 'Elevated' : 'High';
+const moveWord = (c) => c >= 3 ? 'climbs to' : c <= -3 ? 'slips to' : 'holds at';
+function outlookHL(g, p) {
+  const weak = g.now < 45;
+  if (p < 15 && weak) return `Weak, but not breaking. ${cap(an(g.grade_now))} economy with just ${p}% recession odds.`;
+  if (p < 15) return `Recession odds just ${p}%. The grade ${moveWord(g.change)} ${an(g.grade_forecast)}.`;
+  if (p < 35) return `Recession odds creep up to ${p}%. The grade ${moveWord(g.change)} ${an(g.grade_forecast)}.`;
+  return `Recession odds hit ${p}%. ${weak ? 'Weak and getting riskier.' : 'Trouble could be ahead.'}`;
+}
+function whyCard(d) {
+  const g = d.forecast.grade.overall, p = Math.round(d.forecast.recession.prob);
+  const A5 = ['labor', 'growth', 'inflation', 'financial', 'consumer'];
+  const worst = A5.map(k => d.areas[k]).sort((a, b) => a.score - b.score).slice(0, 2);
+  const names = worst.map(a => `${a.name.toLowerCase()} (${a.grade})`).join(' and ');
+  const st = d.stress ? d.stress.straws : [];
+  const hit = st.filter(s => (s.key === 'layoffs' || s.key === 'credit') && s.status !== 'ok').map(s => s.name.toLowerCase());
+  const body = p < 15 && !hit.length
+    ? `The weakest areas right now are ${names}. They pull the grade down, but they aren’t the rising layoffs and credit stress that usually come right before a recession${st.length ? ' (both tripwires are clear in the stress test)' : ''}. That’s why the odds stay low.`
+    : p < 15
+    ? `The weakest areas right now are ${names}. The model still puts the odds low, but the stress test is flagging ${hit.join(' and ')}, the kind of signal that usually comes right before a recession. Worth watching.`
+    : `The weakest areas right now are ${names}, and some of the signals that usually come right before a recession are showing up too.`;
+  return $(`<section class="card why">
+    <h3 class="why-h">Why ${an(g.grade_now)} isn’t a recession call</h3>
+    <div class="why-grid">
+      <div><span class="pill sm ${tone(g.now)}">${g.grade_now}</span><b>The grade</b><span>How today compares with every week since 1990. Low means worse than usual.</span></div>
+      <div><span class="pill sm ${recTone(p)}">${p}%</span><b>Recession odds</b><span>The chance the economy actually shrinks in the next 6 months.</span></div>
+    </div>
+    <p class="ew-text">${body}</p></section>`);
+}
+
 function numFmt(n, v, bare) {
   if (v === null || v === undefined) return '–';
   if (n.unit === 'k/mo') return (v < 0 ? '−' : '') + Math.abs(Math.round(v)) + (bare ? 'k' : 'k/mo');
