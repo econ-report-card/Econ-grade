@@ -120,6 +120,7 @@ button { font-family: inherit; }
 .pill.good { background: var(--good); } .pill.warning { background: var(--warning); color: #1D1D1F; }
 .pill.serious { background: var(--serious); color: #1D1D1F; } .pill.critical { background: var(--critical); }
 .pill.sm { font-size: 12.5px; padding: 3px 10px; }
+.pill.neutral { background: transparent; color: var(--ink); border: 1px solid var(--grid); }
 .bg-good { background: var(--good); } .bg-warning { background: var(--warning); color: #0b0b0b !important; }
 .bg-serious { background: var(--serious); color: #1D1D1F !important; } .bg-critical { background: var(--critical); } .bg-neutral { background: var(--ink-2); }
 
@@ -924,28 +925,31 @@ async function main() {
       build: () => [outlookSection(d), note('Model-based forecast, recalculated every time the data refreshes.')] });
   }
 
-  add({ id: 'history', icon: 'history', title: 'Grade history', short: 'History', sub: 'overall score since 1990',
-    hl: `${signed(o.change_13w, 0)} in 13 weeks. Here’s the whole ride since 1990.`, big: signed(o.change_13w, 0),
-    tone: o.change_13w <= -3 ? 'serious' : o.change_13w >= 3 ? 'good' : 'warning', sig: Math.round(o.change_13w),
-    marker: `<span class="small">${deltaHTML(o.change_13w, '13 wk')}</span>`, build: () => {
-    const hist = $(`<section class="card"><div class="chart-head"><span class="small muted">Overall score, monthly</span>
+  const HM = histModel(o);
+  add({ id: 'history', icon: 'history', title: 'Grade history', short: 'History', sub: 'how today compares since 1990',
+    hl: HM.hl, big: o.grade, tone: tone(o.score), sig: Math.round(o.change_13w),
+    tag: 'Overall grade today', story_sub: `${HM.rankLine} ${HM.trendLine}`,
+    marker: histStrip(HM, o), build: () => {
+    const read = histRead(HM, o);
+    const hist = $(`<section class="card"><div class="chart-head"><span class="small muted">Overall grade, 6-month average</span>
       <div class="seg" role="group" aria-label="Time range">
-        <button data-y="5">5Y</button><button data-y="10" aria-pressed="true">10Y</button><button data-y="99">All</button></div></div>
+        <button data-y="10">10Y</button><button data-y="99" aria-pressed="true">All</button></div></div>
       <div class="chart" id="hist"></div>
-      <div class="legend"><span><i style="background:var(--rec);outline:1px solid var(--grid)"></i>Recession</span></div></section>`);
+      <div class="legend"><span><i style="background:var(--rec);outline:1px solid var(--grid)"></i>Recession</span>
+        <span><i style="border-top:2px dashed var(--ink-2);background:none;height:0;border-radius:0;vertical-align:4px"></i>Typical month (50)</span></div></section>`);
     const drawHist = (yrs) => {
       const cut = new Date(); cut.setFullYear(cut.getFullYear() - yrs);
-      const s = o.history.filter(p => new Date(p[0]) >= cut);
-      lineChart(hist.querySelector('#hist'), s, { height: 190, yMin: 0, yMax: 100, yTicks: [0, 30, 45, 65, 100],
-        label: 'Overall score history', recessions: d.recessions, fmt: v => `${Math.round(v)} (${letter(v)})`,
-        refs: [{ v: 50, label: 'typical' }] });
+      lineChart(hist.querySelector('#hist'), HM.smooth.filter(p => new Date(p[0]) >= cut), { height: 200, yMin: 0, yMax: 100,
+        yTicks: [0, 30, 45, 65, 80], tickFmt: v => ({ 0: 'F', 30: 'D', 45: 'C', 65: 'B', 80: 'A' })[v],
+        label: 'Overall grade, 6-month average', recessions: d.recessions, fmt: v => `${letter(v)} (${Math.round(v)})`,
+        refs: [{ v: 50, label: '' }] });
     };
     hist.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => {
       hist.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x === b));
       drawHist(+b.dataset.y);
     }));
-    requestAnimationFrame(() => drawHist(10));
-    return [hist];
+    requestAnimationFrame(() => drawHist(99));
+    return [read, hist, note('Each month is scored against every month since 1990, so 50 is a typical month. The line is a 6-month average to smooth out noisy months; tap it for the grade at any point.')];
   } });
 
   const h = d.context.housing, m = d.context.markets;
@@ -1094,6 +1098,38 @@ function companyCard(r) {
   </section>`);
 }
 
+/* ---------- grade history ---------- */
+function histModel(o) {
+  const h = o.history, vals = h.map(p => p[1]), now = o.score;
+  const worse = vals.filter(v => v > now).length / vals.length;      // share of months that were better than today
+  const frac = x => [[.9, '9 in 10'], [.8, '4 in 5'], [.75, '3 in 4'], [.66, '2 in 3'], [.5, 'half of all']].find(([c]) => x >= c);
+  const fw = frac(worse), fb = frac(1 - worse);
+  const smooth = h.map((p, i) => { const w = vals.slice(Math.max(0, i - 5), i + 1); return [p[0], w.reduce((a, b) => a + b, 0) / w.length]; });
+  const avg = xs => xs.reduce((a, b) => a + b, 0) / xs.length;
+  const last6 = avg(vals.slice(-6)), prev6 = avg(vals.slice(-12, -6)), dt = last6 - prev6;
+  const trend = dt >= 4 ? { word: 'Improving', tone: 'good' } : dt <= -4 ? { word: 'Worsening', tone: 'critical' } : { word: 'Flat', tone: 'warning' };
+  const lo = h.reduce((a, b) => b[1] < a[1] ? b : a), hi = h.reduce((a, b) => b[1] > a[1] ? b : a);
+  const pctl = Math.round((1 - worse) * 100);
+  const band = pctl < 10 ? 'Bottom 10%' : pctl < 25 ? 'Bottom quarter' : pctl < 34 ? 'Bottom third' : pctl < 50 ? 'Below typical'
+             : pctl < 67 ? 'Above typical' : pctl < 75 ? 'Top third' : pctl < 90 ? 'Top quarter' : 'Top 10%';
+  const mo = s => new Date(s).toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+  const hl = fw ? `Worse than ${fw[1]} months since 1990.` : fb ? `Better than ${fb[1]} months since 1990.` : 'Right at a typical month since 1990.';
+  const rankLine = fw ? `Most months since 1990 graded better than today’s ${o.grade}.` : `Today’s ${o.grade} beats most months since 1990.`;
+  const trendLine = trend.word === 'Flat' ? 'And it hasn’t moved much in six months.' : trend.word === 'Improving' ? 'But it’s been climbing for six months.' : 'And it’s been sliding for six months.';
+  return { hl, rankLine, trendLine, pctl, band, trend, last6, prev6, lo: [mo(lo[0]), lo[1]], hi: [mo(hi[0]), hi[1]], smooth };
+}
+function histStrip(M, o) {
+  const cell = (k, tn, w) => `<div><span>${k}</span><b class="pill sm ${tn}">${w}</b></div>`;
+  return `<div class="hz">${cell('Now', tone(o.score), `${o.grade} · ${Math.round(o.score)}`)}${cell('Since 1990', tone(M.pctl), M.band)}${cell('Past 6 months', M.trend.tone, M.trend.word)}</div>`;
+}
+function histRead(M, o) {
+  const row = (k, pill, v, text) => `<div class="rr"><div class="rr-h"><b>${k}</b><span class="pill sm ${pill}">${v}</span></div><p>${text}</p></div>`;
+  return $(`<section class="card risk">
+    ${row('Where it stands', tone(o.score), o.grade, `Better than ${M.pctl}% of months since 1990. A typical month scores 50, a C-.`)}
+    ${row('Which way it’s going', M.trend.tone, M.trend.word, `Averaged ${letter(M.last6)} (${Math.round(M.last6)}) the past six months, vs ${letter(M.prev6)} (${Math.round(M.prev6)}) the six before.`)}
+    ${row('The range', 'neutral', `${letter(M.lo[1])} to ${letter(M.hi[1])}`, `Lowest: ${letter(M.lo[1])} in ${M.lo[0]}. Highest: ${letter(M.hi[1])} in ${M.hi[0]}. Grades dip hard in recessions (gray in the chart).`)}
+  </section>`);
+}
 /* ---------- outlook (forecast models) ---------- */
 function gradeOutlookHL(g, mon) {
   const to = an(g.grade_forecast);
