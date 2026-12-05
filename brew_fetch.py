@@ -32,8 +32,6 @@ SOURCES = [
      ["https://libertystreeteconomics.newyorkfed.org/feed/"], 14),
     ("fredblog", "St. Louis Fed: FRED Blog", "official", "Short explainers on the data we grade",
      ["https://fredblog.stlouisfed.org/feed/"], 7),
-    ("calcrisk", "Calculated Risk (Bill McBride)", "analysis", "Data releases, housing, recession calls",
-     ["https://calculatedrisk.substack.com/feed"], 2),   # the old Blogger feed stopped in Jan 2026
     ("hiringlab", "Indeed Hiring Lab", "analysis", "Job postings and hiring demand",
      ["https://www.hiringlab.org/feed/"], 7),
     ("employamerica", "Employ America", "analysis", "Labor market and Fed policy, worker-focused",
