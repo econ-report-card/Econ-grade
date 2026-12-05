@@ -16,6 +16,8 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
+from brew_check import PAYWALLED
+
 ROOT = Path(__file__).parent
 UA = "Mozilla/5.0 (compatible; econ-grade morning brew)"
 
@@ -44,6 +46,20 @@ SOURCES = [
      ["https://api.axios.com/feed/"], 2),
     ("marketplace", "Marketplace", "news", "Plain-language economic news",
      ["https://www.marketplace.org/feed/", "https://www.marketplace.org/feed/podcast/marketplace/"], 2),
+]
+# Example Co. & Example Co.'s owner watch: company and housing-industry news for the layoff-pressure gauge (exampleco.py).
+# Google News search feeds are free headline aggregators; items from paywalled publishers are dropped.
+GN = "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q="
+exampleco_SOURCES = [
+    ("rf_company", "News: Example Co., Example Co.'s owner, a sister company", "news", "Company news",
+     [GN + "Example Co.+OR+%22Example Co.'s owner+Companies%22+OR+%22Example Co.'s owner+Mortgage%22+OR+%22Mr.+Cooper%22+when:7d"], 7),
+    ("rf_industry", "News: real-estate and mortgage layoffs", "news", "What competitors are doing",
+     [GN + "layoffs+(Zillow+OR+Compass+OR+Opendoor+OR+%22real+estate%22+OR+mortgage+OR+brokerage)+when:7d"], 7),
+    ("rf_exampleco", "Example Co. News (company blog and data)", "official", "Example Co.'s own announcements and housing data",
+     ["https://www.exampleco.com/news/feed/"], 7),
+    ("rf_exampleowner", "Example Co.'s owner press releases", "official", "Earnings dates, results, deals",
+     ["https://ir.exampleownercompanies.com/rss/news-releases.xml",
+      "https://ir.exampleownercompanies.com/rss/PressRelease.aspx?LanguageId=1"], 30),
 ]
 # Pages to read for live numbers and the day's schedule (opened by the writer, not parsed here)
 PAGES = [
@@ -109,11 +125,19 @@ def parse(raw):
                     f.setdefault("link", href)
                 elif c.text and c.text.strip():
                     f.setdefault("link", c.text.strip())
+            elif tag == "source":
+                f["source"], f["source_url"] = (c.text or "").strip(), c.get("url", "")
             elif tag in ("title", "pubDate", "published", "updated", "date", "description", "summary", "encoded", "content"):
                 f.setdefault(tag, (c.text or "") if len(c) == 0 else ET.tostring(c, encoding="unicode", method="text"))
         d = when(f.get("pubDate") or f.get("published") or f.get("date") or f.get("updated"))
         summ = f.get("description") or f.get("summary") or f.get("encoded") or f.get("content") or ""
-        out.append((text(f.get("title"), 300), f.get("link"), d, summ))
+        title = text(f.get("title"), 300)
+        if f.get("source"):            # Google News: keep the publisher, drop paywalled ones
+            if PAYWALLED.match(f.get("source_url", "")):
+                continue
+            title = re.sub(r"\s+-\s+" + re.escape(f["source"]) + r"$", "", title)
+            summ = f"Publisher: {f['source']} ({f.get('source_url', '')})"
+        out.append((title, f.get("link"), d, summ))
     return out
 
 
@@ -153,40 +177,54 @@ def dashboard():
     return snap
 
 
+def source(now, sid, name, kind, role, urls, days):
+    entry = {"id": sid, "name": name, "kind": kind, "role": role, "items": [], "status": "failed"}
+    for url in urls:
+        try:
+            items = parse(get(url))
+        except Exception as e:
+            entry["error"] = f"{type(e).__name__}: {str(e)[:120]}"
+            continue
+        cut = now - timedelta(days=days)
+        keep = []
+        for title, link, d, summ in items:
+            if d is not None and d < cut:
+                continue
+            if d is None and len(keep) >= 5:      # undated feed: take the first few
+                continue
+            keep.append({"title": title, "url": link, "date": d.isoformat(timespec="minutes") if d else None,
+                         "new_24h": bool(d and d >= now - timedelta(hours=26)),
+                         "excerpt": summ if summ.startswith("Publisher:") else
+                         (text(summ, NEWS_EXCERPT if kind == "news" else EXCERPT) or None)})
+        dated = [d for _, _, d, _ in items if d]
+        entry.update(items=keep[:12], status="ok", feed=url, feed_items=len(items),
+                     latest=max(dated).isoformat(timespec="minutes") if dated else None)
+        entry.pop("error", None)
+        break
+    print(f"{entry['status']:6} {len(entry['items']):3} items  {name}  latest={entry.get('latest')} of {entry.get('feed_items')}" + (f"  ({entry.get('error')})" if entry["status"] != "ok" else ""))
+    return entry
+
+
 def main(out_path):
     now = datetime.now(timezone.utc)
     result = {"fetched": now.isoformat(timespec="seconds"), "sources": [], "pages": [{"name": n, "url": u} for n, u in PAGES]}
-    for sid, name, kind, role, urls, days in SOURCES:
-        entry = {"id": sid, "name": name, "kind": kind, "role": role, "items": [], "status": "failed"}
-        for url in urls:
-            try:
-                items = parse(get(url))
-            except Exception as e:
-                entry["error"] = f"{type(e).__name__}: {str(e)[:120]}"
-                continue
-            cut = now - timedelta(days=days)
-            keep = []
-            for title, link, d, summ in items:
-                if d is not None and d < cut:
-                    continue
-                if d is None and len(keep) >= 5:      # undated feed: take the first few
-                    continue
-                keep.append({"title": title, "url": link, "date": d.isoformat(timespec="minutes") if d else None,
-                             "new_24h": bool(d and d >= now - timedelta(hours=26)),
-                             "excerpt": text(summ, NEWS_EXCERPT if kind == "news" else EXCERPT) or None})
-            dated = [d for _, _, d, _ in items if d]
-            entry.update(items=keep[:12], status="ok", feed=url, feed_items=len(items),
-                         latest=max(dated).isoformat(timespec="minutes") if dated else None)
-            entry.pop("error", None)
-            break
-        print(f"{entry['status']:6} {len(entry['items']):3} items  {name}  latest={entry.get('latest')} of {entry.get('feed_items')}" + (f"  ({entry.get('error')})" if entry["status"] != "ok" else ""))
-        result["sources"].append(entry)
+    result["sources"] = [source(now, *x) for x in SOURCES]
     result["dashboard"] = dashboard()
     try:   # AI and the middle class: what companies do, not what they say (see aiwatch.py)
         import aiwatch
         result["ai_watch"] = aiwatch.build(refresh=True)
     except Exception as e:
         print("AI watch unavailable:", type(e).__name__, e)
+    try:   # Example Co. layoff-pressure gauge and the news that bears on it
+        import exampleco
+        g = exampleco.build(refresh=True)
+        exampleco.OUT.write_text(json.dumps(g, indent=1, ensure_ascii=False))
+        result["exampleco_watch"] = {k: g[k] for k in ("score", "level", "text", "change", "signals", "live", "judgment_updated", "stale")}
+        result["exampleco_watch"]["factors"] = [{k: f.get(k) for k in ("key", "name", "weight", "score", "reading", "updated")} for f in g["factors"]]
+    except Exception as e:
+        print("Example Co. gauge unavailable:", type(e).__name__, e)
+        result["exampleco_watch"] = {}
+    result["exampleco_watch"]["news"] = [source(now, *x) for x in exampleco_SOURCES]
     Path(out_path).write_text(json.dumps(result, indent=1, ensure_ascii=False))
 
 

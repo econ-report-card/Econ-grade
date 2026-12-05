@@ -47,6 +47,20 @@ It is an analysis of directional themes across sources, not a news roundup.
   unreliable, never as evidence. Say plainly that "fits" means consistent with, not proof of, AI as the
   cause. If an AI-and-work story appears in the sources, it can be a theme; tie it to these signals.
   On Sundays, give the whole scorecard a short paragraph of interpretation.
+- **Example Co. & Example Co.'s owner watch** (every edition): `exampleco_watch` in the inputs has the Example Co. layoff-pressure
+  gauge (score, level, factors, warning signals) and `news`: the past week's Example Co., Example Co.'s owner and a sister company
+  news, real-estate and mortgage layoffs, Example Co.'s own posts and Example Co.'s owner press releases (paywalled publishers
+  already removed; each Google News item names its publisher in `excerpt`). Pick the 0–4 items that bear on
+  the gauge's factors or signals (cost cutting, the new CEO's moves, AI and automation, housing volume,
+  competitors' cuts, buyouts, earnings, job postings) and say in one line each why it matters. Skip
+  listings, home-price PR and anything that only mentions the companies in passing. Write a 1–2 sentence
+  `take`: the score and level, what moved it, and the next date to watch. It's fine to say nothing new happened.
+  Keep it as calm as the rest. If a piece of reporting clearly changes a judgment factor or warning signal
+  (e.g. a buyout round is announced, Example Co.'s owner books restructuring charges, a peer cuts jobs), update
+  `exampleco_factors.json` (that factor's `score`, `evidence`, `sources` and `updated`, or the signal's `status`
+  to `yes` and `note`; and the top-level `updated`), run `python3 exampleco.py --offline`, and commit
+  `exampleco_factors.json` and `docs/exampleco.json` with the brew. Move a score only on reported facts, by
+  5–10 points at a time, and never on rumor.
 - **Calendar**: releases and Fed events today (and on Sunday, the week ahead), with why each matters for
   the dashboard. Times in ET.
 - Never invent a link, number or quote. Every link must come from the inputs or a page you opened.
@@ -79,6 +93,11 @@ It is an analysis of directional themes across sources, not a news roundup.
     "take": "1–2 sentences: what changed and what it means.",
     "trigger": false,
     "signals": [{"name": "", "fits": true, "reading": "", "as_of": "YYYY-MM-DD", "new": false}]
+  },
+  "exampleco_watch": {
+    "score": 68, "level": "Caution",
+    "take": "1–2 sentences: where the gauge stands, what (if anything) moved it, what to watch next.",
+    "articles": [{"source": "Publisher", "title": "Headline", "url": "https://...", "why": "One line: which factor or signal it bears on"}]
   },
   "sources_used": ["Publication names actually drawn on"]
 }

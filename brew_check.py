@@ -12,7 +12,8 @@ HYPE = re.compile(r"\b(plung\w*|soar\w*|panic\w*|crash\w*|bloodbath|meltdown|sky
 DIRECTIONS = {"improving", "worsening", "mixed", "steady"}
 CONF = {"high", "medium", "low"}
 PAYWALLED = re.compile(r"https?://([^/]+\.)?(nytimes|wsj|ft|bloomberg|economist|washingtonpost|barrons|theatlantic|"
-                       r"newyorker|businessinsider|wired|foreignaffairs|politico\.com/pro)\.", re.I)
+                       r"newyorker|businessinsider|wired|foreignaffairs|politico\.com/pro|inman|crainsdetroit|therealdeal|bizjournals|"
+                       r"seattletimes|marketwatch|theinformation|reuters\.com/pro)\.", re.I)
 
 
 def check(path):
@@ -55,6 +56,20 @@ def check(path):
             if not x.get("name") or "fits" not in x or not x.get("reading"):
                 errs.append(f"ai_watch signal {i}: needs name, fits, reading")
         own.append(aw.get("take", ""))
+    rw = b.get("exampleco_watch")
+    if not rw or not rw.get("take") or rw.get("score") is None:
+        errs.append("missing exampleco_watch (score, level, take, articles)")
+    else:
+        for i, a in enumerate(rw.get("articles", []), 1):
+            if not a.get("title") or not a.get("why"):
+                errs.append(f"exampleco_watch article {i}: needs title, url, why")
+            links.append(a.get("url"))
+        own.append(rw.get("take", ""))
+    for u in links[len(links) - len((rw or {}).get("articles", [])):] if rw else []:
+        if not u or not re.match(r"https?://", u):
+            errs.append(f"bad link: {u!r}")
+        elif PAYWALLED.match(u):
+            errs.append(f"paywalled link (not allowed): {u}")
     text = " ".join(x for x in own if x)
     for m in set(m.group(0).lower() for m in HYPE.finditer(text)):
         errs.append(f"hype word: {m}")

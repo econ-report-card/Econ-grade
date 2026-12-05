@@ -193,6 +193,26 @@ footer { font-size: 13px; color: var(--ink-2); margin: 36px 4px 0; }
 footer p { margin: 0 0 10px; }
 footer a { color: inherit; }
 .err { padding: 40px 16px; text-align: center; }
+/* collapsible sections */
+.sec-tools { display: flex; justify-content: space-between; align-items: center; margin: 22px 4px 8px; }
+.linkbtn { border: 0; background: none; color: var(--line); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; padding: 4px 0; }
+.sec { margin-top: 8px; }
+.sec-head { display: flex; align-items: center; gap: 10px; width: 100%; padding: 13px 14px 13px 16px; border: 0;
+            background: var(--surface); color: inherit; font: inherit; text-align: left; cursor: pointer;
+            border-radius: var(--radius); min-height: 58px; }
+.sec.open .sec-head { border-radius: var(--radius) var(--radius) 0 0; }
+.sec-title { flex: 1; min-width: 0; }
+.sec-title b { display: block; font-weight: 600; font-size: 15px; }
+.sec-title span { display: block; font-size: 12px; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sec-mark { display: flex; align-items: center; gap: 6px; flex: none; white-space: nowrap; }
+.sec-head .chev { color: var(--ink-2); font-size: 11px; transition: transform .2s; flex: none; }
+.sec.open .sec-head .chev { transform: rotate(90deg); }
+.sec-body { padding-bottom: 6px; }
+.sec-body > .card:first-child { border-radius: 0 0 var(--radius) var(--radius); border-top: 1px solid var(--grid); }
+.sec-body > .card + .card { margin-top: 8px; }
+.badge.mini { width: 26px; height: 26px; font-size: 11px; }
+.mk-num { font-weight: 700; font-size: 15px; font-variant-numeric: tabular-nums; }
+
 </style>
 </head>
 <body>
@@ -372,6 +392,7 @@ function areaRows(group, ids, prefix) {
 /* ---------- page ---------- */
 async function main() {
   const app = document.getElementById('app');
+  const examplecoData = fetch('exampleco.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null);
   let d;
   try { d = await (await fetch('grade.json', { cache: 'no-cache' })).json(); }
   catch (e) { app.innerHTML = '<div class="err">Couldn’t load the latest grades. Pull to refresh.</div>'; return; }
@@ -394,90 +415,118 @@ async function main() {
   </section>`));
 
   app.append(brewLink());
-  app.append($(`<h2>The five areas</h2>`));
-  app.append(areaRows(d.areas, ['labor', 'growth', 'inflation', 'financial', 'consumer'], 'a'));
-  app.append($(`<p class="note">Tap an area to see what drives its grade.</p>`));
+  app.append($(`<div class="sec-tools"><span class="small muted">Tap a section for the details</span>
+    <button class="linkbtn" id="toggle-all">Expand all</button></div>`));
+  const mini = (t, txt) => `<span class="badge mini ${t}">${esc(txt)}</span>`;
+  const note = (h) => $(`<p class="note">${h}</p>`);
+  const A5 = ['labor', 'growth', 'inflation', 'financial', 'consumer'];
+
+  app.append(sec('areas', 'The five areas', 'what drives the grade',
+    A5.map(k => mini(tone(d.areas[k].score), d.areas[k].grade)).join(''),
+    () => [areaRows(d.areas, A5, 'a'), note('Tap an area to see what drives its grade.')]));
+
+  const rf = await examplecoData;
+  if (rf) app.append(sec('exampleco', 'Example Co. layoff watch', 'pressure to cut, 0–100',
+    `<span class="mk-num">${rf.score}</span><span class="pill sm ${rf.tone}">${esc(rf.level)}</span>`,
+    () => [examplecoCard(rf), note(`A judgment gauge built from public reporting, not a tested model: there’s no track record
+      to score it against, and it can’t see decisions that haven’t been announced. Housing and Example Co.'s owner’s stock update daily;
+      the other factors are updated when news changes them. A state layoff notice from Example Co., Example Co.'s owner or a sister company
+      sends a phone alert.`)]));
 
   if (d.early && d.early.early.signal) {
-    app.append($(`<h2>Early warning · leading indicators</h2>`));
-    app.append(earlyCard(d.early.early));
-    const list = { early: { ...d.early.early, name: `See the ${d.early.early.indicators.length} signals`,
-                            badgeText: String(d.early.early.indicators.length), badgeTone: 'neutral' } };
-    app.append(areaRows(list, ['early'], 'e'));
-    app.append($(`<p class="note">Built only from indicators that tend to turn before the economy does. Not part of the
-      grade above. Odds are how often a recession began within 12 months of a similar reading since 1990; this is
-      a “be alert” gauge, and it has given false alarms (1998, 2011, 2016, 2022).</p>`));
+    const e = d.early.early;
+    app.append(sec('early', 'Early warning', 'leading indicators',
+      `<span class="pill sm ${e.signal.tone}">${esc(e.signal.level)}</span>`, () => {
+        const list = { early: { ...e, name: `See the ${e.indicators.length} signals`,
+                                badgeText: String(e.indicators.length), badgeTone: 'neutral' } };
+        return [earlyCard(e), areaRows(list, ['early'], 'e'), note(`Built only from indicators that tend to turn before the economy does. Not part of the
+          grade above. Odds are how often a recession began within 12 months of a similar reading since 1990; this is
+          a “be alert” gauge, and it has given false alarms (1998, 2011, 2016, 2022).`)];
+      }));
   }
 
   if (d.stress) {
-    app.append($(`<h2>Stress test · what could tip it over</h2>`));
-    app.append(stressCard(d.stress, d.recessions));
-    app.append($(`<p class="note">Tripwires for the shocks most likely to break this economy: a stock-market drop,
-      a wave of layoffs, a credit shock, and inflation stuck high (which stops the Fed from helping). You get a phone
-      alert when one goes on watch or trips, or the stage changes. Not part of the grade.</p>`));
+    const n = d.stress.straws.filter(x => x.status !== 'ok').length;
+    app.append(sec('stress', 'Stress test', 'what could tip it over',
+      `<span class="small muted">${n} of ${d.stress.straws.length}</span><span class="pill sm ${d.stress.tone}">${esc(d.stress.stage)}</span>`,
+      () => [stressCard(d.stress, d.recessions), note(`Tripwires for the shocks most likely to break this economy: a stock-market drop,
+        a wave of layoffs, a credit shock, and inflation stuck high (which stops the Fed from helping). You get a phone
+        alert when one goes on watch or trips, or the stage changes. Not part of the grade.`)]));
   }
 
-  app.append($(`<h2>Grade history</h2>`));
-  const hist = $(`<section class="card"><div class="chart-head"><span class="small muted">Overall score, monthly</span>
-    <div class="seg" role="group" aria-label="Time range">
-      <button data-y="5">5Y</button><button data-y="10" aria-pressed="true">10Y</button><button data-y="99">All</button></div></div>
-    <div class="chart" id="hist"></div>
-    <div class="legend"><span><i style="background:var(--line);height:2px;vertical-align:3px"></i>Overall score</span>
-      <span><i style="background:var(--rec);outline:1px solid var(--grid)"></i>Recession</span></div></section>`);
-  app.append(hist);
-  const drawHist = (yrs) => {
-    const cut = new Date(); cut.setFullYear(cut.getFullYear() - yrs);
-    const s = o.history.filter(p => new Date(p[0]) >= cut);
-    lineChart(hist.querySelector('#hist'), s, { height: 190, yMin: 0, yMax: 100, yTicks: [0, 30, 45, 65, 100],
-      label: 'Overall score history', recessions: d.recessions, fmt: v => `${Math.round(v)} (${letter(v)})`,
-      refs: [{ v: 50, label: 'typical' }] });
-  };
-  hist.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => {
-    hist.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x === b));
-    drawHist(+b.dataset.y);
+  app.append(sec('history', 'Grade history', 'overall score since 1990',
+    `<span class="small">${deltaHTML(o.change_13w, '13 wk')}</span>`, () => {
+    const hist = $(`<section class="card"><div class="chart-head"><span class="small muted">Overall score, monthly</span>
+      <div class="seg" role="group" aria-label="Time range">
+        <button data-y="5">5Y</button><button data-y="10" aria-pressed="true">10Y</button><button data-y="99">All</button></div></div>
+      <div class="chart" id="hist"></div>
+      <div class="legend"><span><i style="background:var(--line);height:2px;vertical-align:3px"></i>Overall score</span>
+        <span><i style="background:var(--rec);outline:1px solid var(--grid)"></i>Recession</span></div></section>`);
+    const drawHist = (yrs) => {
+      const cut = new Date(); cut.setFullYear(cut.getFullYear() - yrs);
+      const s = o.history.filter(p => new Date(p[0]) >= cut);
+      lineChart(hist.querySelector('#hist'), s, { height: 190, yMin: 0, yMax: 100, yTicks: [0, 30, 45, 65, 100],
+        label: 'Overall score history', recessions: d.recessions, fmt: v => `${Math.round(v)} (${letter(v)})`,
+        refs: [{ v: 50, label: 'typical' }] });
+    };
+    hist.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => {
+      hist.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x === b));
+      drawHist(+b.dataset.y);
+    }));
+    requestAnimationFrame(() => drawHist(10));
+    return [hist];
   }));
-  drawHist(10);
 
-  app.append($(`<h2>Broader economy · not graded</h2>`));
-  app.append(areaRows(d.context, ['housing', 'markets'], 'c'));
-  app.append($(`<p class="note">Housing and stocks are shown for context. They don’t count toward the grade above.</p>`));
+  app.append(sec('broader', 'Broader economy', 'housing and stocks · not graded',
+    ['housing', 'markets'].map(k => mini(tone(d.context[k].score), d.context[k].grade)).join(''),
+    () => [areaRows(d.context, ['housing', 'markets'], 'c'),
+           note('Housing and stocks are shown for context. They don’t count toward the grade above.')]));
 
   if (d.cushions && d.cushions.cushions && d.cushions.cushions.signal) {
     const c = d.cushions.cushions;
-    app.append($(`<h2>Cushions · how well households could absorb a shock</h2>`));
-    app.append(cushionCard(c));
-    app.append(areaRows({ cushions: { ...c, name: `See the ${c.indicators.length} measures`,
-                                      badgeText: String(c.indicators.length), badgeTone: 'neutral' } }, ['cushions'], 'k'));
-    app.append($(`<p class="note">Context only: not part of the grade or the forecasts. These explain why warning signs
-      do or don’t turn into a recession, but in testing they didn’t help predict one.</p>`));
+    app.append(sec('cushions', 'Cushions', 'could households absorb a shock?',
+      `<span class="pill sm ${c.signal.tone}">${esc(c.signal.level)}</span>`,
+      () => [cushionCard(c), areaRows({ cushions: { ...c, name: `See the ${c.indicators.length} measures`,
+                                         badgeText: String(c.indicators.length), badgeTone: 'neutral' } }, ['cushions'], 'k'),
+             note(`Context only: not part of the grade or the forecasts. These explain why warning signs
+               do or don’t turn into a recession, but in testing they didn’t help predict one.`)]));
   }
 
   if (d.kshape && d.kshape.signal) {
-    app.append($(`<h2>K-shape · is the economy splitting?</h2>`));
-    app.append(kshapeCard(d.kshape));
-    app.append($(`<p class="note">Context only: not part of the grade or the forecasts. How to use it: the lower arm
-      (under-$50k households) is the early tell. Worry when expected missed payments, actual card delinquencies and
-      weak pay at the bottom all rise together. The upper arm’s spending rides on stock prices, so a market drop is its risk.</p>`));
+    const k = d.kshape.signal;
+    app.append(sec('kshape', 'K-shape', 'strain on lower-income households',
+      `<span class="pill sm ${k.stress_tone}">${esc(k.stress_level)}</span>`,
+      () => [kshapeCard(d.kshape), note(`Context only: not part of the grade or the forecasts. How to use it: the lower arm
+        (under-$50k households) is the early tell. Worry when expected missed payments, actual card delinquencies and
+        weak pay at the bottom all rise together. The upper arm’s spending rides on stock prices, so a market drop is its risk.`)]));
   }
 
   if (d.fun) {
-    app.append($(`<h2>Just for fun · spare-money indexes</h2>`));
-    app.append(funCard(d.fun, d.recessions));
-    app.append($(`<p class="note">Experimental, in the spirit of the lipstick index. Built from government data on what
-      people spend on conveniences, and scored honestly against every recession since 1960. Not part of the grade.</p>`));
+    app.append(sec('fun', 'Just for fun', 'spare-money indexes',
+      `<span class="small">🛋️ <b>${d.fun.stayin.value}</b> · 🍔 <b>${d.fun.convenience.value}</b></span>`,
+      () => [funCard(d.fun, d.recessions), note(`Experimental, in the spirit of the lipstick index. Built from government data on what
+        people spend on conveniences, and scored honestly against every recession since 1960. Not part of the grade.`)]));
   }
 
-  const ol = outlookSection(d);
-  if (ol) {
-    app.append($(`<h2>Outlook · next 13 weeks</h2>`));
-    app.append(ol);
-    app.append($(`<p class="note">Model-based forecast, recalculated every time the data refreshes.</p>`));
+  if (d.forecast) {
+    const g = d.forecast.grade.overall, r = d.forecast.recession;
+    app.append(sec('outlook', 'Outlook', 'next 13 weeks',
+      `<span class="small muted">recession ${Math.round(r.prob)}%</span>${mini(tone(g.forecast), g.grade_forecast)}`,
+      () => [outlookSection(d), note('Model-based forecast, recalculated every time the data refreshes.')]));
+    if (d.forecast.backtest) app.append(sec('track', 'Forecast track record', 'how often it was right',
+      `<span class="small muted">${d.forecast.backtest.in_range_pct}% in range</span>`, () => [trackSection(d)]));
   }
-  const tr = trackSection(d);
-  if (tr) {
-    app.append($(`<h2>Forecast track record</h2>`));
-    app.append(tr);
-  }
+
+  const tg = app.querySelector('#toggle-all');
+  const syncTg = () => { tg.textContent = [...app.querySelectorAll('.sec')].every(x => x.classList.contains('open')) ? 'Collapse all' : 'Expand all'; };
+  tg.addEventListener('click', () => {
+    const openAll = tg.textContent === 'Expand all';
+    app.querySelectorAll('.sec').forEach(x => x._set(openAll));
+    syncTg();
+  });
+  app.addEventListener('sectoggle', syncTg);
+  syncTg();
+  if (location.hash) { const t = document.getElementById('sec-' + location.hash.slice(1)); if (t) { t._set(true); t.scrollIntoView(); } }
 
   app.append($(`<footer>
     <p><b>How the grade works.</b> Each indicator is compared with every week since 1990. 70% of its score is
@@ -492,6 +541,62 @@ async function main() {
     <a href="https://www.newyorkfed.org/microeconomics/sce">Survey of Consumer Expectations, New York Fed</a>` : ''}. Updated ${fmtDate(d.generated)}.</p>
     ${d.kshape && d.kshape.attribution ? `<p class="small">${esc(d.kshape.attribution)}</p>` : ''}
   </footer>`));
+}
+
+/* ---------- collapsible sections: a one-line marker for scanning, tap for the full card ---------- */
+const OPEN = new Set();          // stays open across data refreshes
+function sec(id, title, sub, marker, build) {
+  const el = $(`<section class="sec" id="sec-${id}">
+    <button class="sec-head" aria-expanded="false" aria-controls="body-${id}">
+      <span class="sec-title"><b>${esc(title)}</b><span>${esc(sub)}</span></span>
+      <span class="sec-mark">${marker}</span><span class="chev" aria-hidden="true">▶</span></button>
+    <div class="sec-body" id="body-${id}" hidden></div></section>`);
+  const head = el.querySelector('.sec-head'), body = el.querySelector('.sec-body');
+  let built = false;
+  el._set = (open) => {
+    if (open && !built) { body.append(...build().filter(Boolean)); built = true; }   // charts measure their width when shown
+    body.hidden = !open; head.setAttribute('aria-expanded', open); el.classList.toggle('open', open);
+    open ? OPEN.add(id) : OPEN.delete(id);
+    el.dispatchEvent(new Event('sectoggle', { bubbles: true }));
+  };
+  head.addEventListener('click', () => el._set(!el.classList.contains('open')));
+  if (OPEN.has(id)) requestAnimationFrame(() => el._set(true));
+  return el;
+}
+
+/* ---------- Example Co. layoff watch ---------- */
+function examplecoCard(r) {
+  const bands = r.bands;                                          // Calm (left) -> Warning (right)
+  const seg = bands.map(b => `<i class="${b.tone}" style="flex:${b.max - b.min + 1}"></i>`).join('');
+  const lbl = bands.map(b => `<span style="flex:${b.max - b.min + 1}">${b.name}</span>`).join('');
+  const ftone = v => v >= 80 ? 'critical' : v >= 60 ? 'serious' : v >= 40 ? 'warning' : 'good';
+  const src = f => (f.sources || []).map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`).join(' · ');
+  const rows = r.factors.map(f => `<tr><td>${esc(f.name)}${f.auto ? ' <span class="type">live</span>' : ''}
+      <span class="sub">${esc(f.reading || f.evidence)}</span>${f.reading ? `<span class="sub">${esc(f.evidence)}</span>` : ''}
+      ${src(f) ? `<span class="sub">${src(f)}</span>` : ''}</td>
+      <td style="width:76px"><span class="pill sm ${ftone(f.score)}">${f.score}</span><span class="sub">${f.weight}% weight</span></td></tr>`).join('');
+  const ic = { yes: ['tripped', '!', 'Yes'], pending: ['near', '…', 'Pending'], no: ['ok', '✓', 'Not yet'], unknown: ['near', '?', 'Unknown'] };
+  const sig = r.signals.map(x => { const [c, i, w] = ic[x.status] || ic.unknown;
+    return `<div class="watch"><span class="ic ${c}" role="img" aria-label="${w}">${i}</span>
+      <div class="w-main">${esc(x.name)}${x.note ? `<span>${esc(x.note)}</span>` : ''}</div>
+      <div class="w-val"><span>${w}</span></div></div>`; }).join('');
+  const ch = r.change ? ` · ${r.change > 0 ? '▲' : '▼'} ${Math.abs(r.change)} since last update` : '';
+  return $(`<section class="card">
+    <div class="ew-level"><span class="pill ${r.tone}">${esc(r.level)}</span>
+      <span class="small muted">${r.score} / 100${ch}</span></div>
+    <div class="gauge" role="img" aria-label="Example Co. layoff pressure ${r.score} of 100, level ${esc(r.level)}">
+      ${seg}<span class="mk" style="left:${Math.min(Math.max(r.score, 3), 97)}%">${r.score}</span></div>
+    <div class="gauge-lbl">${lbl}</div>
+    <p class="ew-text">${esc(r.text)}</p>
+    <div class="ol-sub">What’s pushing it</div>
+    <table class="ol-table">${rows}</table>
+    <div class="ol-sub">Signs that would move it to Warning</div>
+    ${sig}
+    <p class="small muted" style="margin:10px 0 0">Scale: 0–19 Calm · 20–39 Normal · 40–59 Watch · 60–79 Caution (cuts likely within
+      6–12 months) · 80+ Warning (cuts signaled or under way). Each “yes” adds 5; a layoff notice sets it to at least 80.
+      Factors last reviewed ${fmtDate(r.judgment_updated)}${r.stale ? ' (due for a review)' : ''}; live data ${fmtDate(r.generated)}.
+      Layoff notices: <a href="https://github.com/biglocalnews/warn-github-flow" target="_blank" rel="noopener">Big Local News</a>.</p>
+  </section>`);
 }
 
 /* ---------- outlook (forecast models) ---------- */
