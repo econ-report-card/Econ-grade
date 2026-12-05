@@ -928,7 +928,7 @@ async function main() {
   const HM = histModel(o);
   add({ id: 'history', icon: 'history', title: 'Grade history', short: 'History', sub: 'how today compares since 1990',
     hl: HM.hl, big: o.grade, tone: tone(o.score), sig: Math.round(o.change_13w),
-    tag: 'Overall grade today', story_sub: `${HM.rankLine} ${HM.trendLine}`,
+    tag: 'Overall grade today', story_sub: HM.slumpLine || `${HM.rankLine} ${HM.trendLine}`,
     marker: histStrip(HM, o), build: () => {
     const read = histRead(HM, o);
     const hist = $(`<section class="card"><div class="chart-head"><span class="small muted">Overall grade, 6-month average</span>
@@ -1113,10 +1113,20 @@ function histModel(o) {
   const band = pctl < 10 ? 'Bottom 10%' : pctl < 25 ? 'Bottom quarter' : pctl < 34 ? 'Bottom third' : pctl < 50 ? 'Below typical'
              : pctl < 67 ? 'Above typical' : pctl < 75 ? 'Top third' : pctl < 90 ? 'Top quarter' : 'Top 10%';
   const mo = s => new Date(s).toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
-  const hl = fw ? `Worse than ${fw[1]} months since 1990.` : fb ? `Better than ${fb[1]} months since 1990.` : 'Right at a typical month since 1990.';
+  // slumps: consecutive months with the 6-month average below a C- (45)
+  const runs = []; let c = 0;
+  smooth.forEach((p, i) => { if (p[1] < 45) c++; else { if (c) runs.push([c, smooth[i - 1][0]]); c = 0; } });
+  const slump = c ? { n: c, since: mo(smooth[smooth.length - c][0]) } : null;
+  const rec = runs.reduce((a, b) => b[0] > a[0] ? b : a, [0, null]);
+  const record = slump && slump.n > rec[0];
+  const hl = record ? 'The longest slump since 1990.'
+           : slump && slump.n >= 12 ? `Stuck below a C for ${slump.n} months.`
+           : fw ? 'Most months since 1990 were better than this.' : 'Better than most months since 1990.';
   const rankLine = fw ? `Most months since 1990 graded better than today’s ${o.grade}.` : `Today’s ${o.grade} beats most months since 1990.`;
   const trendLine = trend.word === 'Flat' ? 'And it hasn’t moved much in six months.' : trend.word === 'Improving' ? 'But it’s been climbing for six months.' : 'And it’s been sliding for six months.';
-  return { hl, rankLine, trendLine, pctl, band, trend, last6, prev6, lo: [mo(lo[0]), lo[1]], hi: [mo(hi[0]), hi[1]], smooth };
+  const slumpLine = slump && slump.n >= 12 ? `Below a C for ${slump.n} straight months, since ${slump.since}.${
+    rec[0] ? ` ${record ? 'The old record' : 'The record'}: ${rec[0]} months, ending ${mo(rec[1])}.` : ''}` : '';
+  return { hl, rankLine, trendLine, slump, record, slumpLine, pctl, band, trend, last6, prev6, lo: [mo(lo[0]), lo[1]], hi: [mo(hi[0]), hi[1]], smooth };
 }
 function histStrip(M, o) {
   const cell = (k, tn, w) => `<div><span>${k}</span><b class="pill sm ${tn}">${w}</b></div>`;
@@ -1126,6 +1136,7 @@ function histRead(M, o) {
   const row = (k, pill, v, text) => `<div class="rr"><div class="rr-h"><b>${k}</b><span class="pill sm ${pill}">${v}</span></div><p>${text}</p></div>`;
   return $(`<section class="card risk">
     ${row('Where it stands', tone(o.score), o.grade, `Better than ${M.pctl}% of months since 1990. A typical month scores 50, a C-.`)}
+    ${M.slumpLine ? row('How long it’s lasted', M.record ? 'critical' : 'serious', M.record ? 'Record' : `${M.slump.n} months`, `${M.slumpLine} Based on the 6-month average.`) : ''}
     ${row('Which way it’s going', M.trend.tone, M.trend.word, `Averaged ${letter(M.last6)} (${Math.round(M.last6)}) the past six months, vs ${letter(M.prev6)} (${Math.round(M.prev6)}) the six before.`)}
     ${row('The range', 'neutral', `${letter(M.lo[1])} to ${letter(M.hi[1])}`, `Lowest: ${letter(M.lo[1])} in ${M.lo[0]}. Highest: ${letter(M.hi[1])} in ${M.hi[0]}. Grades dip hard in recessions (gray in the chart).`)}
   </section>`);
