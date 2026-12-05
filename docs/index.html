@@ -975,7 +975,7 @@ async function main() {
 
   if (d.cushions && d.cushions.cushions && d.cushions.cushions.signal) {
     const c = d.cushions.cushions;
-    add({ id: 'cushions', icon: 'cushions', title: 'Cushions', short: 'Cushions', sub: 'could households absorb a shock?',
+    add({ id: 'cushions', icon: 'cushions', title: 'Cushions', short: 'Cushions', sub: 'room to absorb a shock',
       hl: `Household cushions are ${c.signal.level.toLowerCase()}.`, big: String(Math.round(c.score)), tone: c.signal.tone,
       tag: c.signal.level, sig: c.signal.level,
       marker: `<span class="pill sm ${c.signal.tone}">${esc(c.signal.level)}</span>`,
