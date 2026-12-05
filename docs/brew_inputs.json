@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-05T17:35:34+00:00",
+ "fetched": "2026-12-05T17:39:45+00:00",
  "sources": [
   {
    "id": "fed_press",
@@ -16,7 +16,9 @@
     }
    ],
    "status": "ok",
-   "feed": "https://www.federalreserve.gov/feeds/press_all.xml"
+   "feed": "https://www.federalreserve.gov/feeds/press_all.xml",
+   "feed_items": 20,
+   "latest": "2026-12-04T21:30+00:00"
   },
   {
    "id": "fed_speeches",
@@ -25,7 +27,9 @@
    "role": "What Fed officials are signaling",
    "items": [],
    "status": "ok",
-   "feed": "https://www.federalreserve.gov/feeds/speeches.xml"
+   "feed": "https://www.federalreserve.gov/feeds/speeches.xml",
+   "feed_items": 15,
+   "latest": "2026-11-25T12:25+00:00"
   },
   {
    "id": "fed_notes",
@@ -42,16 +46,35 @@
     }
    ],
    "status": "ok",
-   "feed": "https://www.federalreserve.gov/feeds/feds_notes.xml"
+   "feed": "https://www.federalreserve.gov/feeds/feds_notes.xml",
+   "feed_items": 15,
+   "latest": "2026-11-25T20:45+00:00"
   },
   {
    "id": "liberty",
    "name": "NY Fed: Liberty Street Economics",
    "kind": "official",
    "role": "Household debt, credit, consumer expectations",
-   "items": [],
+   "items": [
+    {
+     "title": "As Corporate Bond Markets Grow, Is Bank Lending Shrinking?",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/11/as-corporate-bond-markets-grow-is-bank-lending-shrinking/",
+     "date": "2026-11-24T14:00+00:00",
+     "new_24h": false,
+     "excerpt": "The size of global corporate bond markets has increased dramatically over the past three decades. As of the end of 2024, nonfinancial corporate bonds issued by U.S. firms accounted for 29 percent of U.S. GDP. In other advanced economies, though bond markets remain smaller than in the U.S., corporate bonds were on average 11 percent of GDP in the same year. This growth is usually read as a shift from bank to market finance. But the ratio of bonds to GDP can rise either because firms take more debt in general, or because firms shift the composition of their debt toward bonds. In this post, we document growth in bonds to GDP for both the U.S. and other advanced economies, and argue that the…"
+    },
+    {
+     "title": "What Do Foreign Trends Tell Us About Future U.S. Labor Force Dynamics?",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/11/what-do-foreign-trends-tell-us-about-future-u-s-labor-force-dynamics/",
+     "date": "2026-11-23T12:00+00:00",
+     "new_24h": false,
+     "excerpt": "Growth in the U.S. working-age population has fallen to near zero with the recent sharp drop in net immigration. Given the ongoing decline in the native-born working-age population, the available labor supply could soon begin to shrink. The demographic path the U.S. may soon navigate has already been trod by several other advanced economies that have experienced more rapid population aging and historically lower immigration. This post lays out the basic facts about advanced economy (AE) experiences since 2014 and raises the prospect that the demographic headwinds long visible abroad may now be coming into clear view at home."
+    }
+   ],
    "status": "ok",
-   "feed": "https://libertystreeteconomics.newyorkfed.org/feed/"
+   "feed": "https://libertystreeteconomics.newyorkfed.org/feed/",
+   "feed_items": 100,
+   "latest": "2026-11-24T14:00+00:00"
   },
   {
    "id": "fredblog",
@@ -75,7 +98,9 @@
     }
    ],
    "status": "ok",
-   "feed": "https://fredblog.stlouisfed.org/feed/"
+   "feed": "https://fredblog.stlouisfed.org/feed/",
+   "feed_items": 50,
+   "latest": "2026-12-03T08:00-06:00"
   },
   {
    "id": "calcrisk",
@@ -84,7 +109,9 @@
    "role": "Data releases, housing, recession calls",
    "items": [],
    "status": "ok",
-   "feed": "https://www.calculatedriskblog.com/feeds/posts/default?alt=rss"
+   "feed": "https://www.calculatedriskblog.com/feeds/posts/default?alt=rss",
+   "feed_items": 25,
+   "latest": "2026-01-12T08:21-05:00"
   },
   {
    "id": "hiringlab",
@@ -115,7 +142,9 @@
     }
    ],
    "status": "ok",
-   "feed": "https://www.hiringlab.org/feed/"
+   "feed": "https://www.hiringlab.org/feed/",
+   "feed_items": 10,
+   "latest": "2026-12-04T14:30+00:00"
   },
   {
    "id": "employamerica",
@@ -146,7 +175,9 @@
     }
    ],
    "status": "ok",
-   "feed": "https://www.employamerica.org/feed/"
+   "feed": "https://www.employamerica.org/feed/",
+   "feed_items": 15,
+   "latest": "2026-12-04T18:37+00:00"
   },
   {
    "id": "apricitas",
@@ -155,7 +186,9 @@
    "role": "Chart-heavy deep dives",
    "items": [],
    "status": "ok",
-   "feed": "https://www.apricitas.io/feed"
+   "feed": "https://www.apricitas.io/feed",
+   "feed_items": 20,
+   "latest": "2026-10-25T17:30+00:00"
   },
   {
    "id": "piie",
@@ -207,16 +240,9 @@
     }
    ],
    "status": "ok",
-   "feed": "https://www.piie.com/rss/update.xml"
-  },
-  {
-   "id": "brookings",
-   "name": "Brookings (economics)",
-   "kind": "analysis",
-   "role": "Fiscal and economic policy",
-   "items": [],
-   "status": "failed",
-   "error": "ParseError: not well-formed (invalid token): line 115, column 44"
+   "feed": "https://www.piie.com/rss/update.xml",
+   "feed_items": 10,
+   "latest": "2026-12-16T09:00-05:00"
   },
   {
    "id": "axios",
@@ -227,7 +253,7 @@
     {
      "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
      "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
-     "date": "2026-12-05T17:28+00:00",
+     "date": "2026-12-05T17:36+00:00",
      "new_24h": true,
      "excerpt": "…"
     },
@@ -310,7 +336,9 @@
     }
    ],
    "status": "ok",
-   "feed": "https://api.axios.com/feed/"
+   "feed": "https://api.axios.com/feed/",
+   "feed_items": 100,
+   "latest": "2026-12-05T17:36+00:00"
   },
   {
    "id": "marketplace",
@@ -341,7 +369,9 @@
     }
    ],
    "status": "ok",
-   "feed": "https://www.marketplace.org/feed/podcast/marketplace/"
+   "feed": "https://www.marketplace.org/feed/podcast/marketplace/",
+   "feed_items": 50,
+   "latest": "2026-12-05T11:00+00:00"
   },
   {
    "id": "nyt",
@@ -400,7 +430,9 @@
     }
    ],
    "status": "ok",
-   "feed": "https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml"
+   "feed": "https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml",
+   "feed_items": 20,
+   "latest": "2026-12-04T22:01+00:00"
   },
   {
    "id": "bloomberg",
@@ -445,7 +477,9 @@
     }
    ],
    "status": "ok",
-   "feed": "https://feeds.bloomberg.com/economics/news.rss"
+   "feed": "https://feeds.bloomberg.com/economics/news.rss",
+   "feed_items": 5,
+   "latest": "2026-12-05T11:45+00:00"
   },
   {
    "id": "ft",
@@ -525,7 +559,9 @@
     }
    ],
    "status": "ok",
-   "feed": "https://www.ft.com/global-economy?format=rss"
+   "feed": "https://www.ft.com/global-economy?format=rss",
+   "feed_items": 25,
+   "latest": "2026-12-04T20:16+00:00"
   },
   {
    "id": "economist",
@@ -577,7 +613,9 @@
     }
    ],
    "status": "ok",
-   "feed": "https://www.economist.com/finance-and-economics/rss.xml"
+   "feed": "https://www.economist.com/finance-and-economics/rss.xml",
+   "feed_items": 300,
+   "latest": "2026-12-03T12:15+00:00"
   },
   {
    "id": "wsj",
@@ -643,7 +681,9 @@
     }
    ],
    "status": "ok",
-   "feed": "https://feeds.content.dowjones.io/public/rss/socialeconomyfeed"
+   "feed": "https://feeds.content.dowjones.io/public/rss/socialeconomyfeed",
+   "feed_items": 36,
+   "latest": "2026-12-04T18:17+00:00"
   }
  ],
  "pages": [
