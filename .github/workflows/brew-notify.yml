@@ -16,6 +16,9 @@ jobs:
       - name: Mask any real company names (Company watch)
         env:
           WATCH_CONFIG: ${{ secrets.WATCH_CONFIG }}
+          WATCH_HOUSING: ${{ secrets.WATCH_HOUSING }}
+          WATCH_RETAIL: ${{ secrets.WATCH_RETAIL }}
+          WATCH_SHIPPING: ${{ secrets.WATCH_SHIPPING }}
         run: |
           python3 brew_guard.py
           if ! git diff --quiet; then

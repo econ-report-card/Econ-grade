@@ -18,6 +18,9 @@ jobs:
       - run: python brew_fetch.py docs/brew_inputs.json
         env:
           WATCH_CONFIG: ${{ secrets.WATCH_CONFIG }}
+          WATCH_HOUSING: ${{ secrets.WATCH_HOUSING }}
+          WATCH_RETAIL: ${{ secrets.WATCH_RETAIL }}
+          WATCH_SHIPPING: ${{ secrets.WATCH_SHIPPING }}
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
