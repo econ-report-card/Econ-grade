@@ -119,16 +119,16 @@ def build(refresh=False):
         parts.append({"label": label, "side": side, "growth": round(float(g.iloc[-1]), 1),
                       "typical": round(float(g.median()), 1), "since": str(real[code].dropna().index[0].year)})
 
-    def word(x, hi, lo):
-        return hi[0] if x >= 80 else hi[1] if x >= 60 else "Normal" if x > 40 else lo[1] if x > 20 else lo[0]
+    def word(x, hi, mid, lo):     # plain phrases: "Normal" told a new reader nothing
+        return hi[0] if x >= 80 else hi[1] if x >= 60 else mid if x > 40 else lo[1] if x > 20 else lo[0]
 
     s_now, c_now = float(stay.iloc[-1]), float(conv.iloc[-1])
     return {
         "as_of": stay.index[-1].strftime("%Y-%m-%d"),
-        "stayin": {"value": round(s_now), "word": word(s_now, ("Hunkering down", "Staying in more"), ("Out on the town", "Going out more")),
+        "stayin": {"value": round(s_now), "word": word(s_now, ("Hunkering down", "Staying in more"), "Going out as usual", ("Out on the town", "Going out more")),
                    "ratio_growth": round(float(ratio.iloc[-1]), 1), "scorecard": cards["stayin"],
                    "history": [[d.strftime("%Y-%m-%d"), round(float(v), 1)] for d, v in stay.items()]},
-        "convenience": {"value": round(c_now), "word": word(c_now, ("Splurging", "Spending freely"), ("Cutting back hard", "Cutting back")),
+        "convenience": {"value": round(c_now), "word": word(c_now, ("Splurging", "Spending more"), "Spending steady", ("Cutting back hard", "Cutting back")),
                         "growth": round(float(g_out.iloc[-1]), 1), "typical": round(float(g_out.median()), 1),
                         "scorecard": cards["convenience"],
                         "history": [[d.strftime("%Y-%m-%d"), round(float(v), 1)] for d, v in conv.items()]},
