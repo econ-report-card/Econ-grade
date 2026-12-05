@@ -1,0 +1,32 @@
+name: Layoff notice watch (Example Co. / Example Co.'s owner / a sister company)
+on:
+  schedule:
+    - cron: "17 15 * * 1,4"   # Mondays and Thursdays ~10 am ET (twice a week keeps the memory below from expiring)
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: warn-watch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Restore notices already seen
+        uses: actions/cache/restore@v4
+        with:
+          path: warn_state.json
+          key: warn-state-${{ github.run_id }}
+          restore-keys: warn-state-
+      - name: Check WARN notices
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python warn_watch.py warn_state.json
+      - name: Save notices seen
+        uses: actions/cache/save@v4
+        with:
+          path: warn_state.json
+          key: warn-state-${{ github.run_id }}
