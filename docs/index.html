@@ -188,7 +188,7 @@ function lineChart(el, series, o) {
   let yMin = o.yMin ?? Math.min(...allY), yMax = o.yMax ?? Math.max(...allY);
   if (o.yMin === undefined) { const pad = (yMax - yMin) * .08 || 1; yMin -= pad; yMax += pad; }
   const X = t => padL + (t - x0) / (x1 - x0 || 1) * (W - padL - padR);
-  const Y = v => padT + (1 - (v - yMin) / (yMax - yMin)) * (H - padT - padB);
+  const Y = v => padT + (1 - (Math.min(Math.max(v, yMin), yMax) - yMin) / (yMax - yMin)) * (H - padT - padB);
   let g = '';
   (o.recessions || []).forEach(([a, b]) => {
     const ta = Math.max(new Date(a).getTime(), x0), tb = Math.min(new Date(b).getTime(), x1);
@@ -260,7 +260,7 @@ function indicatorHTML(ind, idx) {
     <div class="meter" role="img" aria-label="Better than ${Math.round(lvl)}% of readings since 1990">
       <i style="width:${Math.max(lvl, 2)}%;background:var(--${t})"></i></div>
     <div class="meter-lbl"><span>Better than <b>${Math.round(lvl)}%</b> of readings since 1990</span>
-      <span>score ${Math.round(ind.score)}</span></div>
+      <span>score ${Math.round(ind.score)}${ind.weight !== undefined && ind.weight !== 20 && ind.weight !== 25 && ind.weight !== 33 ? ` · ${ind.weight}% of area` : ''}</span></div>
     <div class="chart ind-chart" data-idx="${idx}" style="margin-top:18px"></div>
   </div>`;
 }
@@ -286,7 +286,14 @@ function areaRows(group, ids, prefix) {
       row.setAttribute('aria-expanded', open); det.classList.toggle('open', open);
       if (open) det.querySelectorAll('.ind-chart').forEach(el => {
         const ind = charts.find(c => c[0] === el.dataset.idx)[1];
+        // scale to the normal range (2nd-98th percentile) so the 2020 spike doesn't flatten everything;
+        // values beyond it are drawn at the edge, and the tooltip still shows the real number
+        const vs = ind.history.map(p => p[1]).sort((a, b) => a - b);
+        const q = (f) => vs[Math.min(vs.length - 1, Math.max(0, Math.round(f * (vs.length - 1))))];
+        const lo = Math.min(q(0.02), ind.value, ind.baseline_median), hi = Math.max(q(0.98), ind.value, ind.baseline_median);
+        const pad = (hi - lo) * 0.08 || 1;
         lineChart(el, ind.history, {
+          yMin: lo - pad, yMax: hi + pad,
           height: 120, label: ind.label, recessions: window.REC,
           refs: [{ v: ind.baseline_median, label: 'typical since 1990' }],
           fmt: v => fmtVal(v, ind.unit),
@@ -360,7 +367,7 @@ async function main() {
   app.append($(`<footer>
     <p><b>How the grade works.</b> Each indicator is compared with every week since 1990. 70% of its score is
     where today’s level ranks; 30% is whether it improved over the last 13 weeks. Indicators average into
-    an area, the five areas average into the overall score, and each score is ranked against its own
+    an area (in Labor, job growth counts for 40%), the five areas average into the overall score, and each score is ranked against its own
     history: 80 means better than 80% of weeks since 1990.</p>
     <p>A ≥ 80 · B ≥ 65 · C ≥ 45 · D ≥ 30 · F below. Inflation scores best near 2%.</p>
     <p>Data: <a href="https://fred.stlouisfed.org">FRED, Federal Reserve Bank of St. Louis</a>. Updated ${fmtDate(d.generated)}.</p>

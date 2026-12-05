@@ -3,13 +3,13 @@
   "made": "2026-12-04",
   "target_date": "2027-03-05",
   "overall": {
-   "now": 42.3,
-   "forecast": 36.9,
-   "lo": 8.8,
-   "hi": 64.3,
-   "grade_forecast": "D"
+   "now": 32.5,
+   "forecast": 30.3,
+   "lo": 2.5,
+   "hi": 55.3,
+   "grade_forecast": "D-"
   },
-  "recession_prob": 6.9,
+  "recession_prob": 6.7,
   "numbers": [
    {
     "label": "Unemployment rate",

@@ -4,7 +4,7 @@
 
 A mobile-friendly weekly grade (A–F) for the US economy, built from public [FRED](https://fred.stlouisfed.org) data.
 
-- **Graded (5 areas):** Labor, Growth, Inflation, Financial conditions, Consumer
+- **Graded (5 areas):** Labor, Growth, Inflation, Financial conditions, Consumer. In Labor, job growth carries 40% and the other four indicators (unemployment, claims, Sahm rule, JOLTS hiring rate) 15% each.
 - **Context only (not graded):** Housing, Stock market
 - **Scoring:** each indicator = 70% level vs. history since 1990 + 30% 13-week momentum, as percentiles. Areas and the overall score are re-ranked against their own history (80 = better than 80% of weeks since 1990).
 - **Updates:** GitHub Action runs `score.py` every Friday and Monday and commits `docs/grade.json`. No API key needed.
@@ -17,7 +17,7 @@ Run locally: `pip install pandas numpy && python score.py --refresh && python -m
 `forecast.py` runs on every refresh and writes `forecast` into `docs/grade.json`:
 
 1. **Grade forecast** — overall and area scores 13 weeks ahead (ridge regression on each score's level and momentum plus yield curve, financial conditions, jobless-claims trend, credit spreads and stocks).
-2. **Recession odds** — probability of a recession within 6 months (logistic regression on the 10y–3m curve, NFCI, claims trend, Sahm rule).
+2. **Recession odds** — probability of a recession within 6 months (logistic regression on the 10y–3m curve, NFCI, claims trend, Sahm rule, job growth).
 3. **Key numbers** — unemployment rate and job growth (3 months ahead), 30-yr mortgage rate (13 weeks), CPI / core PCE inflation (known year-ago base effects + run-rate + gas-price model).
 
 Each model is back-tested out-of-sample year by year since 2003 against a "no change" benchmark; any forecast without a tested edge falls back to "no change". 80% ranges come from the models' own historical misses. The 2020 pandemic window is excluded from training and scoring.

@@ -17,10 +17,12 @@ LEVEL_W, MOM_W, MOM_WEEKS = 0.7, 0.3, 13
 # id, label, transform, direction ('up' higher better, 'down' lower better, ('target', x)), unit
 AREAS = {
     "labor": ("Labor", [
-        ("UNRATE", "Unemployment rate", "level", "down", "%"),
-        ("PAYEMS", "Payroll growth (3-mo avg, k/mo)", "chg3_avg", "up", "k"),
-        ("ICSA", "Initial jobless claims (4-wk avg)", "ma4", "down", "k"),
-        ("SAHMREALTIME", "Sahm recession indicator", "level", "down", "pts"),
+        # job growth carries 40% of the labor grade; the other four share the rest
+        ("PAYEMS", "Payroll growth (3-mo avg, k/mo)", "chg3_avg", "up", "k", 0.40),
+        ("UNRATE", "Unemployment rate", "level", "down", "%", 0.15),
+        ("ICSA", "Initial jobless claims (4-wk avg)", "ma4", "down", "k", 0.15),
+        ("SAHMREALTIME", "Sahm recession indicator", "level", "down", "pts", 0.15),
+        ("JTSHIR", "Hiring rate (JOLTS, % of jobs)", "level", "up", "%", 0.15),
     ]),
     "growth": ("Growth", [
         ("GDPC1", "Real GDP growth (YoY)", "yoy", "up", "%"),
@@ -143,8 +145,9 @@ def run(refresh=False):
     area_scores = {}
     for group, key in [(AREAS, "areas"), (CONTEXT, "context")]:
         for aid, (aname, inds) in group.items():
-            ind_scores, ind_out = [], []
-            for sid, label, how, direction, unit in inds:
+            ind_scores, ind_out, weights = [], [], []
+            for sid, label, how, direction, unit, *w in inds:
+                weights.append(w[0] if w else 1.0)
                 raw, weekly, score, level, mom = score_indicator(sid, how, direction, refresh, grid)
                 ind_scores.append(score.rename(sid))
                 hist = weekly[weekly.index >= "2000-01-01"].resample("ME").last().dropna()
@@ -162,7 +165,14 @@ def run(refresh=False):
                     "direction": direction if isinstance(direction, str) else f"target {direction[1]}",
                     "history": [[d.strftime("%Y-%m"), round(float(v), 2)] for d, v in hist.items()],
                 })
-            a = pd.concat(ind_scores, axis=1).mean(axis=1, skipna=True)
+            # weighted average of the indicators available each week (weights re-normalised,
+            # e.g. before the JOLTS hiring data begins in 2001)
+            S = pd.concat(ind_scores, axis=1)
+            W = S.notna().mul(weights, axis=1)
+            a = (S.fillna(0) * W).sum(axis=1) / W.sum(axis=1).replace(0, np.nan)
+            wsum = sum(weights)
+            for i, wt in zip(ind_out, weights):
+                i["weight"] = round(wt / wsum * 100)
             area_scores[aid] = a
             out[key][aid] = {"name": aname, "indicators": ind_out}
     overall = pd.concat([area_scores[a] for a in AREAS], axis=1).mean(axis=1)

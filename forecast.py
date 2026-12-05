@@ -152,13 +152,15 @@ def recession_model(grid, lead, refresh, horizon_m=6):
     rec = fetch("USREC", refresh)
     m = lead.resample("MS").last()
     m = m[m.index >= "1982-01-01"]
+    pay = fetch("PAYEMS", refresh).resample("MS").last().diff().rolling(3).mean()
+    m["pay3"] = pay.reindex(m.index).ffill(limit=2)   # job growth, 3-mo avg (k/mo)
     usrec = rec.reindex(m.index)
     # target: recession in any of the next `horizon_m` months
     fwd = pd.concat([usrec.shift(-k) for k in range(1, horizon_m + 1)], axis=1).max(axis=1, skipna=False)
     # NBER dates arrive with a long lag: treat the last 12 months of "no recession" as unknown
     known_until = rec.index[-1] - pd.DateOffset(months=12)
     m["target"] = fwd.where(m.index + pd.DateOffset(months=horizon_m) <= known_until)
-    feats = ["curve", "nfci", "claims_chg", "sahm"]
+    feats = ["curve", "nfci", "claims_chg", "sahm", "pay3"]
     fit = lambda X, y: logit(X, y, alpha=2.0)
     pr = backtest(m, feats, "target", fit, lambda mod, X: mod(X), pd.DateOffset(months=horizon_m), skip_covid=False)
     tested = m["target"].notna() & pr.notna()
@@ -167,11 +169,10 @@ def recession_model(grid, lead, refresh, horizon_m=6):
     brier_base = float(((base - m["target"][tested]) ** 2).mean())
     train = m.dropna(subset=feats + ["target"])
     model = fit(train[feats].values, train["target"].values)
-    now = lead[feats].dropna().iloc[[-1]]
+    now = m[feats].dropna().iloc[[-1]]
     p = float(model(now.values)[0])
     # chart history: out-of-sample where available
     hist = pr.dropna()
-    hist.iloc[-1:] = p
     hist = pd.concat([hist, pd.Series([p], index=[lead.index[-1]])])
     hist = hist[~hist.index.duplicated(keep="last")]
     return {
