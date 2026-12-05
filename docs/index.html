@@ -192,6 +192,7 @@ button { font-family: inherit; }
 .sec-body .rows .row { padding-left: 0; padding-right: 0; }
 .sec-body .detail { padding-left: 0; padding-right: 0; }
 .hz { flex: 1 1 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; white-space: normal; }
+.hz2 { grid-template-columns: repeat(2, 1fr); }
 .hz div { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
 .hz span { font-size: 12px; color: var(--ink-2); }
 .hz .pill { font-size: 12.5px; white-space: nowrap; }
@@ -983,7 +984,9 @@ async function main() {
     add({ id: 'fun', icon: 'fun', title: 'Splurge index', short: 'Splurge', sub: 'Are people still treating themselves?',
       hl: `Stay-In Index hits ${v}. Are Americans hiding at home?`, big: String(v),
       tone: v >= 80 ? 'critical' : v >= 60 ? 'warning' : 'good', tag: d.fun.stayin.word, sig: v + '/' + d.fun.convenience.value,
-      marker: `<span class="small">Stay-In <b>${v}</b> · Convenience <b>${d.fun.convenience.value}</b></span>`,
+      marker: (() => { const c = d.fun.convenience, t = x => x >= 80 ? 'critical' : x >= 60 ? 'warning' : 'good';
+        const cell = (k, tn, w) => `<div><span>${k}</span><b class="pill sm ${tn}">${esc(w)}</b></div>`;
+        return `<div class="hz hz2">${cell('Stay-In Index', t(v), `${d.fun.stayin.word} · ${v}`)}${cell('Convenience Index', t(100 - c.value), `${c.word} · ${c.value}`)}</div>`; })(),
       build: () => [funCard(d.fun, d.recessions), note(`Experimental, in the spirit of the lipstick index. Built from government data on what
         people spend on conveniences, and scored honestly against every recession since 1960. Not part of the grade.`)] });
   }
