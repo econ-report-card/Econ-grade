@@ -13,5 +13,5 @@ if b.get("ai_watch"):
     body += "\nAI & work: " + b["ai_watch"]["summary"]
 cw = b.get("company_watch") or {}
 if cw.get("companies"):
-    body += "\nCompany watch: " + " · ".join(f"{c.get('short') or c['label'].split()[0]} {c['score']}" for c in cw["companies"])
+    body += "\nLayoff watch: " + " · ".join(f"{c.get('short') or c['label'].split()[0]} {c['score']}" for c in cw["companies"])
 send(f"Morning brew · {day}", body, "coffee", 3, click=DASH + "brew.html")

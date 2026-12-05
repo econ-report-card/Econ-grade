@@ -84,7 +84,7 @@ async function main() {
         <td>${esc(x.name)}${x.new ? ' <span class="new">new data</span>' : ''}<span class="sub">${esc(x.reading)}</span></td></tr>`).join('')}</table>
       <p class="muted" style="margin:8px 0 0">● consistent with companies doing more with fewer people (not proof AI is the cause) · ○ not consistent.
         Based on what companies do, not what they say. Sources: BLS, BEA and Census via FRED; Indeed Hiring Lab postings.</p></section>` : ''}
-    ${b.company_watch && b.company_watch.companies ? `<h2>Company watch</h2><section class="card">
+    ${b.company_watch && b.company_watch.companies ? `<h2>Layoff watch</h2><section class="card">
       <table style="margin-bottom:8px">${b.company_watch.companies.map(c => `<tr><td>${esc(c.label)}</td>
         <td style="text-align:right;white-space:nowrap"><b>${esc(c.score)}</b> <span class="muted">${esc(c.level)}</span></td></tr>`).join('')}</table>
       <p style="margin:0 0 ${b.company_watch.articles && b.company_watch.articles.length ? 10 : 0}px">${esc(b.company_watch.take)}</p>

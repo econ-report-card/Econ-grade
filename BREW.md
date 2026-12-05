@@ -47,7 +47,7 @@ It is an analysis of directional themes across sources, not a news roundup.
   unreliable, never as evidence. Say plainly that "fits" means consistent with, not proof of, AI as the
   cause. If an AI-and-work story appears in the sources, it can be a theme; tie it to these signals.
   On Sundays, give the whole scorecard a short paragraph of interpretation.
-- **Company watch** (every edition): three large US companies in different industries (a housing &
+- **Layoff watch** (every edition; called company_watch in the JSON): three large US companies in different industries (a housing &
   mortgage company, a retail company and a shipping company) give a real-life look at how US companies are
   doing. `company_watch` in the inputs has each one's layoff-pressure gauge (score, level, factors, warning
   signals) and `news`: the past week's news for each (`company` says which), plus layoffs across their
