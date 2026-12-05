@@ -14,7 +14,17 @@ PATH = Path(__file__).parent / "watch_config.json"
 
 def load():
     raw = os.environ.get("WATCH_CONFIG") or (PATH.read_text() if PATH.exists() else "")
-    return json.loads(raw) if raw.strip() else None
+    if not raw.strip():
+        return None
+    # tolerate common copy-paste changes: curly quotes, non-breaking spaces, a stray byte-order mark
+    fixed = (raw.strip().lstrip("\ufeff").replace("\u201c", '"').replace("\u201d", '"')
+             .replace("\u2018", "'").replace("\u2019", "'").replace("\u00a0", " "))
+    try:
+        return json.loads(fixed)
+    except ValueError as e:     # never print the text itself: the logs are public
+        print(f"WATCH_CONFIG isn't valid JSON ({e.msg} at character {e.pos} of {len(fixed)}); "
+              "skipping the Example Company watch's live parts.")
+        return None
 
 
 def masker(cfg):
