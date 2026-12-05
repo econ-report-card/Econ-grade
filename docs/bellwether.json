@@ -1,9 +1,9 @@
 {
- "score": 68,
+ "score": 70,
  "level": "Caution",
  "tone": "serious",
  "text": "Caution: several pressures lining up. Biggest drivers: owner in cost-cutting mode and housing market.",
- "base": 67.8,
+ "base": 69.8,
  "bumps": 0,
  "bands": [
   {
@@ -37,7 +37,7 @@
    "tone": "critical"
   }
  ],
- "change": 0,
+ "change": 2,
  "factors": [
   {
    "key": "parent",
@@ -99,11 +99,12 @@
    "key": "strength",
    "name": "Owner's financial strength (lowers pressure)",
    "weight": 10,
-   "score": 30,
+   "score": 50,
    "auto": true,
    "updated": "2026-12-05",
    "evidence": "The owner is highly profitable, at its best margins in about five years, so it isn't cutting out of distress. Adjusted live: a big fall in its stock raises pressure.",
-   "sources": []
+   "sources": [],
+   "reading": "Owner's stock -35.1% from its 52-week high, +8.3% in 3 months"
   }
  ],
  "signals": [
@@ -154,22 +155,23 @@
    "home_sales_yoy": -8.8,
    "sales_as_of": "2026-10-01"
   },
-  "stock": null,
+  "stock": {
+   "from_high": -35.1,
+   "chg_3m": 8.3,
+   "as_of": "2026-12-04"
+  },
   "warn": {
    "recent": [],
    "last": "A sister company: 8 jobs, layoff, CA (dated 2026-01-15)."
   }
  },
- "notes": [
-  "stock unavailable this run (LookupError); showing the last reading",
-  "warn unavailable this run (LookupError); showing the last reading"
- ],
+ "notes": [],
  "judgment_updated": "2026-12-05",
  "stale": false,
  "history": [
   [
    "2026-12-05",
-   68
+   70
   ]
  ],
  "generated": "2026-12-05"
