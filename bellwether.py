@@ -1,14 +1,18 @@
-"""Example Co. layoff-pressure gauge (0-100, higher = cuts more likely). Writes docs/exampleco.json.
+"""Company-health watch: layoff pressure at one bellwether US company (0-100, higher = cuts more likely),
+used as a proxy for how US companies are doing. Writes docs/bellwether.json.
+
+The company is named only in the WATCH_CONFIG secret / local watch_config.json (watchcfg.py); everything
+published says "the company", "its owner" and "a sister company".
 
 A judgment scale, not a tested model: there is no track record to score it against. Five factors come
-from public reporting (exampleco_factors.json, updated when the news changes them); two are recalculated
+from public reporting (bellwether_factors.json, updated when the news changes them); two are recalculated
 from live data each run:
   - Housing market: 30-year mortgage rate and existing-home sales vs a year ago (FRED, keyless)
-  - Owner's strength: adjusted by Example Co.'s owner's stock (XYZ) drop from its 52-week high (Yahoo chart feed, keyless)
-A state layoff notice (WARN) from Example Co., Example Co.'s owner or a sister company in the last 120 days lifts the score to at
+  - Owner's strength: adjusted by the owner's stock drop from its 52-week high (Yahoo chart feed, keyless)
+A state layoff notice (WARN) from the company, its owner or a sister company in the last 120 days lifts the score to at
 least 80 (Warning); each other warning signal marked "yes" adds 5.
 
-Usage: python exampleco.py [--offline]
+Usage: python bellwether.py [--offline]
 """
 import json
 import sys
@@ -17,7 +21,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-OUT = ROOT / "docs" / "exampleco.json"
+OUT = ROOT / "docs" / "bellwether.json"
 BANDS = [(0, 19, "Calm", "good"), (20, 39, "Normal", "good"), (40, 59, "Watch", "warning"),
          (60, 79, "Caution", "serious"), (80, 100, "Warning", "critical")]
 RECENT_DAYS = 120
@@ -42,21 +46,27 @@ def housing(refresh):
             "sales_as_of": sales.index[-1].strftime("%Y-%m-%d")}
 
 
-def xyz():
-    url = "https://query1.finance.yahoo.com/v8/finance/chart/XYZ?interval=1d&range=1y"
+def stock():
+    import watchcfg
+    tk = (watchcfg.load() or {}).get("ticker")
+    if not tk:
+        raise LookupError("no ticker configured")
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{tk}?interval=1d&range=1y"
     req = urllib.request.Request(url, headers={"User-Agent": "econ-grade/1.0"})
     r = json.loads(urllib.request.urlopen(req, timeout=30).read())["chart"]["result"][0]
     closes = [c for c in r["indicators"]["quote"][0]["close"] if c is not None]
     last, hi = closes[-1], max(closes)
     q = closes[-64] if len(closes) > 64 else closes[0]
-    return {"price": round(last, 2), "from_high": round((last / hi - 1) * 100, 1), "chg_3m": round((last / q - 1) * 100, 1),
+    return {"from_high": round((last / hi - 1) * 100, 1), "chg_3m": round((last / q - 1) * 100, 1),
             "as_of": date.fromtimestamp(r["timestamp"][-1]).isoformat()}
 
 
 def warn_recent():
     import csv
     import io
-    from warn_watch import URL, describe, matches
+    from warn_watch import URL, WATCH, describe, matches
+    if not WATCH:
+        raise LookupError("no watch config")
     req = urllib.request.Request(URL, headers={"User-Agent": "econ-grade/1.0"})
     rows = csv.DictReader(io.StringIO(urllib.request.urlopen(req, timeout=120).read().decode("utf-8", "replace")))
     hits = list(matches(rows))
@@ -67,10 +77,10 @@ def warn_recent():
 
 
 def build(refresh=True, offline=False):
-    cfg = json.loads((ROOT / "exampleco_factors.json").read_text())
+    cfg = json.loads((ROOT / "bellwether_factors.json").read_text())
     prev = json.loads(OUT.read_text()) if OUT.exists() else {}
     live, notes = {}, []
-    for key, fn in (("housing", lambda: housing(refresh)), ("xyz", xyz), ("warn", warn_recent)):
+    for key, fn in (("housing", lambda: housing(refresh)), ("stock", stock), ("warn", warn_recent)):
         if offline and key != "housing":
             live[key] = (prev.get("live") or {}).get(key)
             continue
@@ -87,10 +97,10 @@ def build(refresh=True, offline=False):
             f["score"] = h["score"]
             f["reading"] = (f"30-year mortgage rate {h['mortgage_rate']:.2f}%; existing-home sales {h['home_sales_m']}M a year"
                             + (f", {h['home_sales_yoy']:+.1f}% vs a year ago" if h["home_sales_yoy"] is not None else ""))
-        if f["key"] == "strength" and live.get("xyz"):
-            k = live["xyz"]
+        if f["key"] == "strength" and live.get("stock"):
+            k = live["stock"]
             f["score"] = round(clamp(f["score"] + min(40, max(0, -k["from_high"] - 15))))
-            f["reading"] = f"Example Co.'s owner stock ${k['price']}, {k['from_high']:+.1f}% from its 52-week high, {k['chg_3m']:+.1f}% in 3 months"
+            f["reading"] = f"Owner's stock {k['from_high']:+.1f}% from its 52-week high, {k['chg_3m']:+.1f}% in 3 months"
         factors.append(f)
     total = sum(f["weight"] for f in factors)
     base = sum(f["weight"] * f["score"] for f in factors) / total
@@ -126,6 +136,6 @@ def build(refresh=True, offline=False):
 if __name__ == "__main__":
     out = build(refresh="--offline" not in sys.argv, offline="--offline" in sys.argv)
     OUT.write_text(json.dumps(out, indent=1, ensure_ascii=False))
-    print(f"Example Co. layoff pressure {out['score']}/100 ({out['level']}); base {out['base']}, +{out['bumps']}")
+    print(f"Company-health watch: layoff pressure {out['score']}/100 ({out['level']}); base {out['base']}, +{out['bumps']}")
     for n in out["notes"]:
         print("  note:", n)

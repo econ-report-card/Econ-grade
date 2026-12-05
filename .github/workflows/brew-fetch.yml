@@ -16,10 +16,12 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install pandas numpy
       - run: python brew_fetch.py docs/brew_inputs.json
+        env:
+          WATCH_CONFIG: ${{ secrets.WATCH_CONFIG }}
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/brew_inputs.json docs/exampleco.json
+          git add docs/brew_inputs.json docs/bellwether.json
           git diff --cached --quiet || git commit -m "Morning brew sources $(date -u +%F)"
           git pull --rebase -q && git push

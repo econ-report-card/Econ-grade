@@ -392,7 +392,7 @@ function areaRows(group, ids, prefix) {
 /* ---------- page ---------- */
 async function main() {
   const app = document.getElementById('app');
-  const examplecoData = fetch('exampleco.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null);
+  const companyData = fetch('bellwether.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null);
   let d;
   try { d = await (await fetch('grade.json', { cache: 'no-cache' })).json(); }
   catch (e) { app.innerHTML = '<div class="err">Couldn’t load the latest grades. Pull to refresh.</div>'; return; }
@@ -425,13 +425,14 @@ async function main() {
     A5.map(k => mini(tone(d.areas[k].score), d.areas[k].grade)).join(''),
     () => [areaRows(d.areas, A5, 'a'), note('Tap an area to see what drives its grade.')]));
 
-  const rf = await examplecoData;
-  if (rf) app.append(sec('exampleco', 'Example Co. layoff watch', 'pressure to cut, 0–100',
+  const rf = await companyData;
+  if (rf) app.append(sec('company', 'Company health watch', 'layoff pressure at a bellwether company',
     `<span class="mk-num">${rf.score}</span><span class="pill sm ${rf.tone}">${esc(rf.level)}</span>`,
-    () => [examplecoCard(rf), note(`A judgment gauge built from public reporting, not a tested model: there’s no track record
-      to score it against, and it can’t see decisions that haven’t been announced. Housing and Example Co.'s owner’s stock update daily;
-      the other factors are updated when news changes them. A state layoff notice from Example Co., Example Co.'s owner or a sister company
-      sends a phone alert.`)]));
+    () => [companyCard(rf), note(`One large US company, followed as a proxy for the health of US companies: when a
+      profitable, well-funded company still faces pressure to cut, that pressure is likely widespread. A judgment gauge
+      built from public reporting, not a tested model: there’s no track record to score it against, and it can’t see
+      decisions that haven’t been announced. Housing and the owner’s stock update daily; the other factors are updated
+      when news changes them. A state layoff notice sends a phone alert.`)]));
 
   if (d.early && d.early.early.signal) {
     const e = d.early.early;
@@ -564,8 +565,8 @@ function sec(id, title, sub, marker, build) {
   return el;
 }
 
-/* ---------- Example Co. layoff watch ---------- */
-function examplecoCard(r) {
+/* ---------- company health watch (one bellwether company, unnamed) ---------- */
+function companyCard(r) {
   const bands = r.bands;                                          // Calm (left) -> Warning (right)
   const seg = bands.map(b => `<i class="${b.tone}" style="flex:${b.max - b.min + 1}"></i>`).join('');
   const lbl = bands.map(b => `<span style="flex:${b.max - b.min + 1}">${b.name}</span>`).join('');
@@ -584,7 +585,7 @@ function examplecoCard(r) {
   return $(`<section class="card">
     <div class="ew-level"><span class="pill ${r.tone}">${esc(r.level)}</span>
       <span class="small muted">${r.score} / 100${ch}</span></div>
-    <div class="gauge" role="img" aria-label="Example Co. layoff pressure ${r.score} of 100, level ${esc(r.level)}">
+    <div class="gauge" role="img" aria-label="Layoff pressure ${r.score} of 100, level ${esc(r.level)}">
       ${seg}<span class="mk" style="left:${Math.min(Math.max(r.score, 3), 97)}%">${r.score}</span></div>
     <div class="gauge-lbl">${lbl}</div>
     <p class="ew-text">${esc(r.text)}</p>

@@ -47,20 +47,24 @@ It is an analysis of directional themes across sources, not a news roundup.
   unreliable, never as evidence. Say plainly that "fits" means consistent with, not proof of, AI as the
   cause. If an AI-and-work story appears in the sources, it can be a theme; tie it to these signals.
   On Sundays, give the whole scorecard a short paragraph of interpretation.
-- **Example Co. & Example Co.'s owner watch** (every edition): `exampleco_watch` in the inputs has the Example Co. layoff-pressure
-  gauge (score, level, factors, warning signals) and `news`: the past week's Example Co., Example Co.'s owner and a sister company
-  news, real-estate and mortgage layoffs, Example Co.'s own posts and Example Co.'s owner press releases (paywalled publishers
-  already removed; each Google News item names its publisher in `excerpt`). Pick the 0–4 items that bear on
-  the gauge's factors or signals (cost cutting, the new CEO's moves, AI and automation, housing volume,
-  competitors' cuts, buyouts, earnings, job postings) and say in one line each why it matters. Skip
-  listings, home-price PR and anything that only mentions the companies in passing. Write a 1–2 sentence
-  `take`: the score and level, what moved it, and the next date to watch. It's fine to say nothing new happened.
-  Keep it as calm as the rest. If a piece of reporting clearly changes a judgment factor or warning signal
-  (e.g. a buyout round is announced, Example Co.'s owner books restructuring charges, a peer cuts jobs), update
-  `exampleco_factors.json` (that factor's `score`, `evidence`, `sources` and `updated`, or the signal's `status`
-  to `yes` and `note`; and the top-level `updated`), run `python3 exampleco.py --offline`, and commit
-  `exampleco_factors.json` and `docs/exampleco.json` with the brew. Move a score only on reported facts, by
-  5–10 points at a time, and never on rumor.
+- **Company-health watch** (every edition): one large US company is followed as a bellwether, a proxy for
+  US company health. `company_watch` in the inputs has its layoff-pressure gauge (score, level, factors,
+  warning signals) and `news`: the past week's news about the company, its owner and a sister company, the
+  company's own posts, the owner's press releases, and real-estate and mortgage layoffs. **Never name the
+  company, its owner, the sister company or their executives, anywhere** (this site is public): the inputs
+  already mask them as [the company], [its owner], [a sister company] and [an executive]; write "the
+  company", "its owner", "a sister company", "the CEO". `brew_check.py` rejects the names. Pick the 0–4 items
+  that bear on the gauge's factors or signals (cost cutting, the new CEO's moves, AI and automation, housing
+  volume, competitors' cuts, buyouts, earnings, job postings), use the masked title as given, and say in one
+  line each why it matters. Items with `link_withheld` have no public link: mention them in the `take`
+  instead. Skip listings, home-price PR and passing mentions. Write a 1–2 sentence `take`: the score and
+  level, what moved it, what it suggests about US company health more broadly, and the next date to watch.
+  It's fine to say nothing new happened. If reporting clearly changes a judgment factor or warning signal
+  (a buyout round, restructuring charges, a peer cutting jobs), update `bellwether_factors.json` (that
+  factor's `score`, `evidence` and `updated`, or the signal's `status` to `yes` and `note`; and the top-level
+  `updated`) in the same unnamed wording, leaving `sources` empty if a link would name the company. Then run
+  `python3 bellwether.py --offline` and commit `bellwether_factors.json` and `docs/bellwether.json` with the
+  brew. Move a score only on reported facts, by 5–10 points at a time, never on rumor.
 - **Calendar**: releases and Fed events today (and on Sunday, the week ahead), with why each matters for
   the dashboard. Times in ET.
 - Never invent a link, number or quote. Every link must come from the inputs or a page you opened.
@@ -94,7 +98,7 @@ It is an analysis of directional themes across sources, not a news roundup.
     "trigger": false,
     "signals": [{"name": "", "fits": true, "reading": "", "as_of": "YYYY-MM-DD", "new": false}]
   },
-  "exampleco_watch": {
+  "company_watch": {
     "score": 68, "level": "Caution",
     "take": "1–2 sentences: where the gauge stands, what (if anything) moved it, what to watch next.",
     "articles": [{"source": "Publisher", "title": "Headline", "url": "https://...", "why": "One line: which factor or signal it bears on"}]

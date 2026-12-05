@@ -47,19 +47,14 @@ SOURCES = [
     ("marketplace", "Marketplace", "news", "Plain-language economic news",
      ["https://www.marketplace.org/feed/", "https://www.marketplace.org/feed/podcast/marketplace/"], 2),
 ]
-# Example Co. & Example Co.'s owner watch: company and housing-industry news for the layoff-pressure gauge (exampleco.py).
-# Google News search feeds are free headline aggregators; items from paywalled publishers are dropped.
+# Company-health watch: news bearing on the bellwether company's layoff-pressure gauge (bellwether.py).
+# Its own feeds come from the private watch config (watchcfg.py); every title and excerpt is masked so the
+# public inputs never name it. Google News search feeds are free headline aggregators; items from
+# paywalled publishers are dropped.
 GN = "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q="
-exampleco_SOURCES = [
-    ("rf_company", "News: Example Co., Example Co.'s owner, a sister company", "news", "Company news",
-     [GN + "Example Co.+OR+%22Example Co.'s owner+Companies%22+OR+%22Example Co.'s owner+Mortgage%22+OR+%22Mr.+Cooper%22+when:7d"], 7),
-    ("rf_industry", "News: real-estate and mortgage layoffs", "news", "What competitors are doing",
+INDUSTRY_SOURCES = [
+    ("cw_industry", "News: real-estate and mortgage layoffs", "news", "What competitors are doing",
      [GN + "layoffs+(Zillow+OR+Compass+OR+Opendoor+OR+%22real+estate%22+OR+mortgage+OR+brokerage)+when:7d"], 7),
-    ("rf_exampleco", "Example Co. News (company blog and data)", "official", "Example Co.'s own announcements and housing data",
-     ["https://www.exampleco.com/news/feed/"], 7),
-    ("rf_exampleowner", "Example Co.'s owner press releases", "official", "Earnings dates, results, deals",
-     ["https://ir.exampleownercompanies.com/rss/news-releases.xml",
-      "https://ir.exampleownercompanies.com/rss/PressRelease.aspx?LanguageId=1"], 30),
 ]
 # Pages to read for live numbers and the day's schedule (opened by the writer, not parsed here)
 PAGES = [
@@ -209,22 +204,36 @@ def main(out_path):
     now = datetime.now(timezone.utc)
     result = {"fetched": now.isoformat(timespec="seconds"), "sources": [], "pages": [{"name": n, "url": u} for n, u in PAGES]}
     result["sources"] = [source(now, *x) for x in SOURCES]
+    import watchcfg
+    mask = watchcfg.masker(watchcfg.load())
+    for src in result["sources"]:          # general news can mention the watched company too
+        for it in src["items"]:
+            it["title"], it["excerpt"] = mask(it["title"]), mask(it["excerpt"])
     result["dashboard"] = dashboard()
     try:   # AI and the middle class: what companies do, not what they say (see aiwatch.py)
         import aiwatch
         result["ai_watch"] = aiwatch.build(refresh=True)
     except Exception as e:
         print("AI watch unavailable:", type(e).__name__, e)
-    try:   # Example Co. layoff-pressure gauge and the news that bears on it
-        import exampleco
-        g = exampleco.build(refresh=True)
-        exampleco.OUT.write_text(json.dumps(g, indent=1, ensure_ascii=False))
-        result["exampleco_watch"] = {k: g[k] for k in ("score", "level", "text", "change", "signals", "live", "judgment_updated", "stale")}
-        result["exampleco_watch"]["factors"] = [{k: f.get(k) for k in ("key", "name", "weight", "score", "reading", "updated")} for f in g["factors"]]
+    try:   # company-health watch: layoff pressure at a bellwether company (names kept private)
+        import bellwether
+        g = bellwether.build(refresh=True)
+        bellwether.OUT.write_text(json.dumps(g, indent=1, ensure_ascii=False))
+        cw = {k: g[k] for k in ("score", "level", "text", "change", "signals", "live", "judgment_updated", "stale")}
+        cw["factors"] = [{k: f.get(k) for k in ("key", "name", "weight", "score", "reading", "updated")} for f in g["factors"]]
     except Exception as e:
-        print("Example Co. gauge unavailable:", type(e).__name__, e)
-        result["exampleco_watch"] = {}
-    result["exampleco_watch"]["news"] = [source(now, *x) for x in exampleco_SOURCES]
+        print("Company-health watch unavailable:", type(e).__name__, e)
+        cw = {}
+    cfg = watchcfg.load()
+    cw["news"] = [source(now, *x) for x in [tuple(f) for f in (cfg or {}).get("feeds", [])] + INDUSTRY_SOURCES]
+    for src in cw["news"]:
+        src.pop("feed", None)                 # feed addresses can name the company
+        src.pop("error", None)
+        for it in src["items"]:
+            it["title"], it["excerpt"] = mask(it["title"]), mask(it["excerpt"])
+            if it.get("url") and mask(it["url"]) != it["url"]:   # an address that names the company
+                it["url"], it["link_withheld"] = None, True
+    result["company_watch"] = cw
     Path(out_path).write_text(json.dumps(result, indent=1, ensure_ascii=False))
 
 

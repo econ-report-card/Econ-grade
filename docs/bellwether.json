@@ -1,9 +1,9 @@
 {
- "score": 70,
+ "score": 68,
  "level": "Caution",
  "tone": "serious",
- "text": "Caution: several pressures lining up. Biggest drivers: parent company in cost-cutting mode and housing market.",
- "base": 69.8,
+ "text": "Caution: several pressures lining up. Biggest drivers: owner in cost-cutting mode and housing market.",
+ "base": 67.8,
  "bumps": 0,
  "bands": [
   {
@@ -37,27 +37,16 @@
    "tone": "critical"
   }
  ],
- "change": 2,
+ "change": 0,
  "factors": [
   {
    "key": "parent",
-   "name": "Parent company in cost-cutting mode",
+   "name": "Owner in cost-cutting mode",
    "weight": 20,
    "score": 80,
    "updated": "2026-12-05",
-   "evidence": "Example Co.'s owner cut about 2% of staff after buying Example Co. (July 2025), says it captured all $140M of planned Example Co. savings, offered voluntary buyouts in March 2026, found $100M of savings beyond its $400M target, and guided Q4 expenses $165M below Q3.",
-   "sources": [
-    {
-     "name": "HousingWire",
-     "title": "Example Co.'s owner offers voluntary employee buyouts after acquisitions",
-     "url": "https://www.housingwire.com/articles/exampleowner-voluntary-separation-acquisitions/"
-    },
-    {
-     "name": "Example Co.'s owner",
-     "title": "Third quarter 2026 results",
-     "url": "https://ir.exampleownercompanies.com/news-and-events/press-releases/press-release-details/2026/Example Co.'s owner-Companies-Announces-Third-Quarter-2026-Results/default.aspx"
-    }
-   ]
+   "evidence": "The owner cut staff after its acquisition, says it has already captured all the planned savings from the deal, offered voluntary buyouts in March 2026, found savings beyond its target and guided next-quarter expenses well below this quarter.",
+   "sources": []
   },
   {
    "key": "ceo",
@@ -65,14 +54,8 @@
    "weight": 15,
    "score": 70,
    "updated": "2026-12-05",
-   "evidence": "the CEO (ex-Meta, Intuit; data and AI background) became Example Co. CEO on Aug 31, 2026. New leaders often reshape teams 6–12 months in, a window that opens around Q1 2027.",
-   "sources": [
-    {
-     "name": "GeekWire",
-     "title": "Example Co. fills CEO role with former Meta VP the CEO",
-     "url": "https://www.geekwire.com/2026/exampleco-fills-ceo-role-with-former-meta-vp-alessio-the CEO-after-acquisition-by-exampleowner/"
-    }
-   ]
+   "evidence": "An outside CEO with a data and AI background took over in late August 2026. New leaders often reshape teams 6–12 months in, a window that opens around Q1 2027.",
+   "sources": []
   },
   {
    "key": "housing",
@@ -81,7 +64,7 @@
    "score": 75,
    "auto": true,
    "updated": "2026-12-05",
-   "evidence": "Brokerage revenue depends on sales volume. Scored live from mortgage rates and existing-home sales; Example Co.'s owner has said conditions will stay tough through 2027.",
+   "evidence": "Revenue depends on home-sales volume. Scored live from mortgage rates and existing-home sales; the owner expects conditions to stay tough through 2027.",
    "sources": [],
    "reading": "30-year mortgage rate 7.21%; existing-home sales 3.75M a year, -8.8% vs a year ago"
   },
@@ -91,22 +74,16 @@
    "weight": 15,
    "score": 75,
    "updated": "2026-12-05",
-   "evidence": "Example Co.'s owner says AI has 'fundamentally altered' its cost structure: AI pulls credit for about 20% of direct-to-consumer loans before a loan officer is involved, and an AI voice system handles 65% of inbound servicing calls. Support, operations and coordination roles are most exposed.",
-   "sources": [
-    {
-     "name": "Motley Fool",
-     "title": "Example Co.'s owner Q3 2026 earnings call transcript",
-     "url": "https://www.fool.com/earnings/call-transcripts/2026/10/30/exampleowner-xyz-q3-2026-earnings-call-transcript/"
-    }
-   ]
+   "evidence": "The owner says AI has fundamentally changed its cost structure: AI now handles a large share of routine loan and customer-service work before a person is involved. Support, operations and coordination roles are most exposed.",
+   "sources": []
   },
   {
    "key": "overlap",
-   "name": "Overlap with Example Co.'s owner",
+   "name": "Overlap after the merger",
    "weight": 10,
    "score": 55,
    "updated": "2026-12-05",
-   "evidence": "Example Co. no longer reports as its own segment, and the one-platform pitch tends to merge shared functions (marketing, finance, HR, engineering). The first obvious duplicates were likely cut in 2025.",
+   "evidence": "The company no longer reports as its own business line, and folding into one platform tends to merge shared functions (marketing, finance, HR, engineering). The first obvious duplicates were likely cut in 2025.",
    "sources": []
   },
   {
@@ -115,50 +92,43 @@
    "weight": 10,
    "score": 65,
    "updated": "2026-12-05",
-   "evidence": "Zillow cut about 500 jobs (7%) in August 2026 citing a flat housing market, after 200 in January; Opendoor moved to smaller AI-native teams; Compass made merger-related cuts.",
-   "sources": [
-    {
-     "name": "GeekWire",
-     "title": "Zillow cuts more than 500 jobs",
-     "url": "https://www.geekwire.com/2026/zillow-cuts-more-than-500-jobs-in-its-largest-layoff-of-the-year/"
-    }
-   ]
+   "evidence": "Several direct competitors cut jobs in 2026, citing a flat housing market or moving to smaller AI-focused teams.",
+   "sources": []
   },
   {
    "key": "strength",
    "name": "Owner's financial strength (lowers pressure)",
    "weight": 10,
-   "score": 50,
+   "score": 30,
    "auto": true,
    "updated": "2026-12-05",
-   "evidence": "Example Co.'s owner earned $709M in Q3 at its best margins in about five years and joined the S&P 500 on Dec 1; Example Co. is valuable as a source of mortgage customers. Adjusted live: a big fall in Example Co.'s owner's stock raises pressure.",
-   "sources": [],
-   "reading": "Example Co.'s owner stock $15.22, -35.1% from its 52-week high, +8.3% in 3 months"
+   "evidence": "The owner is highly profitable, at its best margins in about five years, so it isn't cutting out of distress. Adjusted live: a big fall in its stock raises pressure.",
+   "sources": []
   }
  ],
  "signals": [
   {
    "key": "warn",
-   "name": "State layoff notice (WARN) filed by Example Co., Example Co.'s owner or a sister company",
+   "name": "State layoff notice (WARN) filed by the company, its owner or a sister company",
    "auto": true,
    "status": "no",
-   "note": "None in the last 120 days. Last: a sister company: 8 jobs, layoff, CA (dated 2026-01-15). Filed as “a sister company Mortgage, LLC d/b/a a sister company”."
+   "note": "None in the last 120 days. Last: A sister company: 8 jobs, layoff, CA (dated 2026-01-15)."
   },
   {
    "key": "earnings",
-   "name": "Example Co.'s owner Q4 earnings (late Feb): new savings targets, restructuring or severance charges",
+   "name": "Owner's Q4 earnings (late Feb): new savings targets, restructuring or severance charges",
    "status": "pending",
    "note": "Expected late February 2027."
   },
   {
    "key": "leaders",
-   "name": "New CEO replacing long-time Example Co. leaders",
+   "name": "New CEO replacing long-time leaders",
    "status": "no",
    "note": ""
   },
   {
    "key": "postings",
-   "name": "Sharp drop in Example Co. job postings or a hiring freeze",
+   "name": "Sharp drop in the company's job postings or a hiring freeze",
    "status": "no",
    "note": ""
   },
@@ -170,7 +140,7 @@
   },
   {
    "key": "agents",
-   "name": "Changes to how Example Co. agents are employed or paid, or functions moved under the Example Co.'s owner brand",
+   "name": "Changes to how front-line staff are employed or paid, or functions moved under the owner's brand",
    "status": "no",
    "note": ""
   }
@@ -184,24 +154,21 @@
    "home_sales_yoy": -8.8,
    "sales_as_of": "2026-10-01"
   },
-  "xyz": {
-   "price": 15.22,
-   "from_high": -35.1,
-   "chg_3m": 8.3,
-   "as_of": "2026-12-04"
-  },
+  "stock": null,
   "warn": {
    "recent": [],
-   "last": "a sister company: 8 jobs, layoff, CA (dated 2026-01-15). Filed as “a sister company Mortgage, LLC d/b/a a sister company”."
+   "last": "A sister company: 8 jobs, layoff, CA (dated 2026-01-15)."
   }
  },
- "notes": [],
+ "notes": [
+  "stock unavailable this run (URLError); showing the last reading"
+ ],
  "judgment_updated": "2026-12-05",
  "stale": false,
  "history": [
   [
    "2026-12-05",
-   70
+   68
   ]
  ],
  "generated": "2026-12-05"

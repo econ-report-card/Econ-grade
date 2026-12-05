@@ -1,4 +1,4 @@
-name: Layoff notice watch (Example Co. / Example Co.'s owner / a sister company)
+name: Layoff notice watch (bellwether company)
 on:
   schedule:
     - cron: "17 15 * * 1,4"   # Mondays and Thursdays ~10 am ET (twice a week keeps the memory below from expiring)
@@ -24,6 +24,7 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          WATCH_CONFIG: ${{ secrets.WATCH_CONFIG }}
         run: python warn_watch.py warn_state.json
       - name: Save notices seen
         uses: actions/cache/save@v4

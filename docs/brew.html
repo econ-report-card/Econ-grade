@@ -84,12 +84,12 @@ async function main() {
         <td>${esc(x.name)}${x.new ? ' <span class="new">new data</span>' : ''}<span class="sub">${esc(x.reading)}</span></td></tr>`).join('')}</table>
       <p class="muted" style="margin:8px 0 0">● consistent with companies doing more with fewer people (not proof AI is the cause) · ○ not consistent.
         Based on what companies do, not what they say. Sources: BLS, BEA and Census via FRED; Indeed Hiring Lab postings.</p></section>` : ''}
-    ${b.exampleco_watch ? `<h2>Example Co. &amp; Example Co.'s owner watch</h2><section class="card">
-      <p style="margin:0 0 4px"><b>Layoff pressure ${esc(b.exampleco_watch.score)}/100 · ${esc(b.exampleco_watch.level)}</b></p>
-      <p style="margin:0 0 ${b.exampleco_watch.articles && b.exampleco_watch.articles.length ? 10 : 0}px">${esc(b.exampleco_watch.take)}</p>
-      ${b.exampleco_watch.articles && b.exampleco_watch.articles.length ? `<table>${b.exampleco_watch.articles.map(a => `<tr><td><a href="${url(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a>
+    ${b.company_watch ? `<h2>Company health watch</h2><section class="card">
+      <p style="margin:0 0 4px"><b>Layoff pressure at a bellwether company: ${esc(b.company_watch.score)}/100 · ${esc(b.company_watch.level)}</b></p>
+      <p style="margin:0 0 ${b.company_watch.articles && b.company_watch.articles.length ? 10 : 0}px">${esc(b.company_watch.take)}</p>
+      ${b.company_watch.articles && b.company_watch.articles.length ? `<table>${b.company_watch.articles.map(a => `<tr><td><a href="${url(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a>
         <span class="sub">${esc(a.source)} · ${esc(a.why)}</span></td></tr>`).join('')}</table>` : ''}
-      <p class="muted" style="margin:8px 0 0">A judgment gauge, not a tested model. <a href="index.html#exampleco">See the factors on the dashboard</a>.</p></section>` : ''}
+      <p class="muted" style="margin:8px 0 0">One large US company followed as a proxy for US company health. A judgment gauge, not a tested model. <a href="index.html#company">See the factors on the dashboard</a>.</p></section>` : ''}
     ${b.calendar && b.calendar.length ? `<h2>${b.edition === 'sunday' ? 'Week ahead' : 'Today'}</h2>
       <section class="card"><table>${b.calendar.map(c => `<tr><td class="when">${esc(c.when)}</td>
         <td>${esc(c.what)}<span class="sub">${esc(c.why)}</span></td></tr>`).join('')}</table></section>` : ''}
