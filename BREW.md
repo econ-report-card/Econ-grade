@@ -47,13 +47,13 @@ It is an analysis of directional themes across sources, not a news roundup.
   unreliable, never as evidence. Say plainly that "fits" means consistent with, not proof of, AI as the
   cause. If an AI-and-work story appears in the sources, it can be a theme; tie it to these signals.
   On Sundays, give the whole scorecard a short paragraph of interpretation.
-- **Company-health watch** (every edition): one large US company is followed as a bellwether, a proxy for
+- **Example Company watch** (every edition): one large US company is followed as a bellwether, a proxy for
   US company health. `company_watch` in the inputs has its layoff-pressure gauge (score, level, factors,
-  warning signals) and `news`: the past week's news about the company, its owner and a sister company, the
-  company's own posts, the owner's press releases, and real-estate and mortgage layoffs. **Never name the
-  company, its owner, the sister company or their executives, anywhere** (this site is public): the inputs
-  already mask them as [the company], [its owner], [a sister company] and [an executive]; write "the
-  company", "its owner", "a sister company", "the CEO". `brew_check.py` rejects the names. Pick the 0–4 items
+  warning signals) and `news`: the past week's news about Example Co., its owner and a sister company, the
+  company's own posts, the owner's press releases, and real-estate and mortgage layoffs. **Never use the real
+  names of Example Co., its owner, the sister company or their executives, anywhere** (this site is public): the inputs
+  already mask them as [Example Co.], [Example Co.'s owner], [a sister company] and [an executive]; write "Example
+  Co.", "its owner", "a sister company", "the CEO". `brew_check.py` rejects the names. Pick the 0–4 items
   that bear on the gauge's factors or signals (cost cutting, the new CEO's moves, AI and automation, housing
   volume, competitors' cuts, buyouts, earnings, job postings), use the masked title as given, and say in one
   line each why it matters. Items with `link_withheld` have no public link: mention them in the `take`
@@ -62,7 +62,7 @@ It is an analysis of directional themes across sources, not a news roundup.
   It's fine to say nothing new happened. If reporting clearly changes a judgment factor or warning signal
   (a buyout round, restructuring charges, a peer cutting jobs), update `bellwether_factors.json` (that
   factor's `score`, `evidence` and `updated`, or the signal's `status` to `yes` and `note`; and the top-level
-  `updated`) in the same unnamed wording, leaving `sources` empty if a link would name the company. Then run
+  `updated`) in the same unnamed wording, leaving `sources` empty if a link would name the real company. Then run
   `python3 bellwether.py --offline` and commit `bellwether_factors.json` and `docs/bellwether.json` with the
   brew. Move a score only on reported facts, by 5–10 points at a time, never on rumor.
 - **Calendar**: releases and Fed events today (and on Sunday, the week ahead), with why each matters for

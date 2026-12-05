@@ -1,5 +1,5 @@
 {
- "about": "Judgment factors for the company-health watch (bellwether.py): layoff pressure at one bellwether US company, used as a proxy for US company health. Higher score = more pressure to cut. Never name the company, its owner, sister companies or executives here (this file is public): say 'the company', 'its owner', 'a sister company', 'the CEO'. Leave sources empty when a source's title or address would name them. Factors marked auto are recalculated from live data and their score here is only a fallback.",
+ "about": "Judgment factors for the Example Company watch (bellwether.py): layoff pressure at one bellwether US company, used as a proxy for US company health. Higher score = more pressure to cut. Never use the real names of Example Co., its owner, sister companies or executives here (this file is public): say 'Example Co.', 'its owner', 'a sister company', 'the CEO'. Leave sources empty when a source's title or address would name them. Factors marked auto are recalculated from live data and their score here is only a fallback.",
  "updated": "2026-12-05",
  "factors": [
   {"key": "parent", "name": "Owner in cost-cutting mode", "weight": 20, "score": 80, "updated": "2026-12-05",
@@ -15,7 +15,7 @@
    "evidence": "The owner says AI has fundamentally changed its cost structure: AI now handles a large share of routine loan and customer-service work before a person is involved. Support, operations and coordination roles are most exposed.",
    "sources": []},
   {"key": "overlap", "name": "Overlap after the merger", "weight": 10, "score": 55, "updated": "2026-12-05",
-   "evidence": "The company no longer reports as its own business line, and folding into one platform tends to merge shared functions (marketing, finance, HR, engineering). The first obvious duplicates were likely cut in 2025.",
+   "evidence": "Example Co. no longer reports as its own business line, and folding into one platform tends to merge shared functions (marketing, finance, HR, engineering). The first obvious duplicates were likely cut in 2025.",
    "sources": []},
   {"key": "peers", "name": "Competitors cutting", "weight": 10, "score": 65, "updated": "2026-12-05",
    "evidence": "Several direct competitors cut jobs in 2026, citing a flat housing market or moving to smaller AI-focused teams.",
@@ -25,10 +25,10 @@
    "sources": []}
  ],
  "signals": [
-  {"key": "warn", "name": "State layoff notice (WARN) filed by the company, its owner or a sister company", "auto": true},
+  {"key": "warn", "name": "State layoff notice (WARN) filed by Example Co., its owner or a sister company", "auto": true},
   {"key": "earnings", "name": "Owner's Q4 earnings (late Feb): new savings targets, restructuring or severance charges", "status": "pending", "note": "Expected late February 2027."},
   {"key": "leaders", "name": "New CEO replacing long-time leaders", "status": "no", "note": ""},
-  {"key": "postings", "name": "Sharp drop in the company's job postings or a hiring freeze", "status": "no", "note": ""},
+  {"key": "postings", "name": "Sharp drop in Example Co.'s job postings or a hiring freeze", "status": "no", "note": ""},
   {"key": "buyouts", "name": "Another voluntary buyout round", "status": "no", "note": "Last round: March 2026."},
   {"key": "agents", "name": "Changes to how front-line staff are employed or paid, or functions moved under the owner's brand", "status": "no", "note": ""}
  ]

@@ -1,4 +1,4 @@
-name: Layoff notice watch (bellwether company)
+name: Layoff notice watch (Example Co.)
 on:
   schedule:
     - cron: "17 15 * * 1,4"   # Mondays and Thursdays ~10 am ET (twice a week keeps the memory below from expiring)

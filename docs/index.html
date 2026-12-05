@@ -426,7 +426,7 @@ async function main() {
     () => [areaRows(d.areas, A5, 'a'), note('Tap an area to see what drives its grade.')]));
 
   const rf = await companyData;
-  if (rf) app.append(sec('company', 'Company health watch', 'layoff pressure at a bellwether company',
+  if (rf) app.append(sec('company', 'Example Company watch', 'layoff pressure · a proxy for US company health',
     `<span class="mk-num">${rf.score}</span><span class="pill sm ${rf.tone}">${esc(rf.level)}</span>`,
     () => [companyCard(rf), note(`One large US company, followed as a proxy for the health of US companies: when a
       profitable, well-funded company still faces pressure to cut, that pressure is likely widespread. A judgment gauge
@@ -565,7 +565,7 @@ function sec(id, title, sub, marker, build) {
   return el;
 }
 
-/* ---------- company health watch (one bellwether company, unnamed) ---------- */
+/* ---------- Example Company watch (one real company, unnamed) ---------- */
 function companyCard(r) {
   const bands = r.bands;                                          // Calm (left) -> Warning (right)
   const seg = bands.map(b => `<i class="${b.tone}" style="flex:${b.max - b.min + 1}"></i>`).join('');

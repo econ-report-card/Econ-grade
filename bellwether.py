@@ -1,15 +1,15 @@
-"""Company-health watch: layoff pressure at one bellwether US company (0-100, higher = cuts more likely),
+"""Example Company watch: layoff pressure at one bellwether US company (0-100, higher = cuts more likely),
 used as a proxy for how US companies are doing. Writes docs/bellwether.json.
 
-The company is named only in the WATCH_CONFIG secret / local watch_config.json (watchcfg.py); everything
-published says "the company", "its owner" and "a sister company".
+The real company is named only in the WATCH_CONFIG secret / local watch_config.json (watchcfg.py); everything
+published says "Example Co.", "Example Co.'s owner" and "a sister company".
 
 A judgment scale, not a tested model: there is no track record to score it against. Five factors come
 from public reporting (bellwether_factors.json, updated when the news changes them); two are recalculated
 from live data each run:
   - Housing market: 30-year mortgage rate and existing-home sales vs a year ago (FRED, keyless)
   - Owner's strength: adjusted by the owner's stock drop from its 52-week high (Yahoo chart feed, keyless)
-A state layoff notice (WARN) from the company, its owner or a sister company in the last 120 days lifts the score to at
+A state layoff notice (WARN) from Example Co., its owner or a sister company in the last 120 days lifts the score to at
 least 80 (Warning); each other warning signal marked "yes" adds 5.
 
 Usage: python bellwether.py [--offline]
@@ -136,6 +136,6 @@ def build(refresh=True, offline=False):
 if __name__ == "__main__":
     out = build(refresh="--offline" not in sys.argv, offline="--offline" in sys.argv)
     OUT.write_text(json.dumps(out, indent=1, ensure_ascii=False))
-    print(f"Company-health watch: layoff pressure {out['score']}/100 ({out['level']}); base {out['base']}, +{out['bumps']}")
+    print(f"Example Company watch: layoff pressure {out['score']}/100 ({out['level']}); base {out['base']}, +{out['bumps']}")
     for n in out["notes"]:
         print("  note:", n)

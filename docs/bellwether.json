@@ -83,7 +83,7 @@
    "weight": 10,
    "score": 55,
    "updated": "2026-12-05",
-   "evidence": "The company no longer reports as its own business line, and folding into one platform tends to merge shared functions (marketing, finance, HR, engineering). The first obvious duplicates were likely cut in 2025.",
+   "evidence": "Example Co. no longer reports as its own business line, and folding into one platform tends to merge shared functions (marketing, finance, HR, engineering). The first obvious duplicates were likely cut in 2025.",
    "sources": []
   },
   {
@@ -109,7 +109,7 @@
  "signals": [
   {
    "key": "warn",
-   "name": "State layoff notice (WARN) filed by the company, its owner or a sister company",
+   "name": "State layoff notice (WARN) filed by Example Co., its owner or a sister company",
    "auto": true,
    "status": "no",
    "note": "None in the last 120 days. Last: A sister company: 8 jobs, layoff, CA (dated 2026-01-15)."
@@ -128,7 +128,7 @@
   },
   {
    "key": "postings",
-   "name": "Sharp drop in the company's job postings or a hiring freeze",
+   "name": "Sharp drop in Example Co.'s job postings or a hiring freeze",
    "status": "no",
    "note": ""
   },
@@ -161,7 +161,8 @@
   }
  },
  "notes": [
-  "stock unavailable this run (URLError); showing the last reading"
+  "stock unavailable this run (LookupError); showing the last reading",
+  "warn unavailable this run (LookupError); showing the last reading"
  ],
  "judgment_updated": "2026-12-05",
  "stale": false,

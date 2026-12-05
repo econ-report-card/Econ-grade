@@ -12,5 +12,5 @@ body = b["headline"] + "\n" + "\n".join(f"{arrow.get(t['direction'], '•')} {t[
 if b.get("ai_watch"):
     body += "\nAI & work: " + b["ai_watch"]["summary"]
 if b.get("company_watch"):
-    body += f"\nCompany health watch: {b['company_watch']['score']} · {b['company_watch']['level']}"
+    body += f"\nExample Company watch: {b['company_watch']['score']} · {b['company_watch']['level']}"
 send(f"☕ Morning brew · {day}", body, "coffee", 3, click=DASH + "brew.html")

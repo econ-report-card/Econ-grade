@@ -1,4 +1,4 @@
-"""Layoff-notice watch: ping the phone when the watched company, its owner or a sister company files a WARN notice.
+"""Layoff-notice watch: ping the phone when Example Co., its owner or a sister company files a WARN notice.
 
 WARN notices are the advance warnings (usually 60 days) that employers must file with a state before a
 mass layoff or closure. Several state sites block automated readers, so this reads
@@ -6,7 +6,7 @@ Big Local News's open, daily-updated compilation of ~40 states' notices instead:
 https://github.com/biglocalnews/warn-github-flow (transformer branch). Standard library only.
 
 The companies watched (a bellwether for US company health) are set in the WATCH_CONFIG secret or a
-local watch_config.json (see watchcfg.py); output names them only as "the company", "its owner" and
+local watch_config.json (see watchcfg.py); output names them only as "Example Co.", "Example Co.'s owner" and
 "a sister company". Small cuts (under ~50 people at one site) don't require a notice, so silence isn't proof of no layoffs.
 
 Usage: python warn_watch.py STATE.json   (remembers notices already seen; first run alerts only on recent ones)

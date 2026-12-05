@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-HYPE = re.compile(r"\b(plung\w*|soar\w*|panic\w*|crash\w*|bloodbath|meltdown|skyexampleowner\w*|collaps\w*|tank(s|ed|ing)?)\b", re.I)
+HYPE = re.compile(r"\b(plung\w*|soar\w*|panic\w*|crash\w*|bloodbath|meltdown|explod\w*|collaps\w*|tank(s|ed|ing)?)\b", re.I)
 UNNAMED = {'0f184726684b9899', 'c58dd0a3760008c9', '6f5bf7ad6cfc708b', 'd57748c94dad87ad', 'c38bfad5b4567cb7', '7781113a99f17728',
            '76b7b2738f208541', 'dfa5b46407e48b9f', '613ffd5822b5717f', 'b06514d8bc65875c', '4a8f91ef0636e3e7', '628b659f04525027'}
 DIRECTIONS = {"improving", "worsening", "mixed", "steady"}
@@ -76,11 +76,11 @@ def check(path):
     text = " ".join(x for x in own if x)
     for m in set(m.group(0).lower() for m in HYPE.finditer(text)):
         errs.append(f"hype word: {m}")
-    # the company-health watch must never name the company it follows (stored as hashes, not names)
+    # the Example Company watch must never name the real company it follows (stored as hashes, not names)
     blob = json.dumps(b, ensure_ascii=False).lower()
     for w in set(re.findall(r"[a-z]+", blob)):
         if hashlib.sha256(w.encode()).hexdigest()[:16] in UNNAMED:
-            errs.append("names the watched company or its people: write 'the company', 'its owner', 'a sister company', 'the CEO'")
+            errs.append("names the real company or its people: write 'Example Co.', 'its owner', 'a sister company', 'the CEO'")
             break
     if len(b.get("headline", "")) > 220:
         errs.append("headline too long (220 chars max)")
