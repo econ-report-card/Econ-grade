@@ -6,6 +6,7 @@ A mobile-friendly weekly grade (A–F) for the US economy, built from public [FR
 
 - **Graded (5 areas):** Labor, Growth, Inflation, Financial conditions, Consumer. In Labor, job growth carries 40% and the other four indicators (unemployment, claims, Sahm rule, JOLTS hiring rate) 15% each.
 - **Context only (not graded):** Housing, Stock market
+- **Cushions (not graded, not in forecasts):** real income excl. benefits, saving rate, household net worth, debt payments, credit spread — split into cash flow vs balance sheets.
 - **Early warning (not graded):** leading indicators only — claims trend, yield curve, credit spread, financial conditions, building permits, factory workweek, consumer sentiment, stocks. Every indicator is tagged Leading / Coincident / Lagging.
 - **Scoring:** each indicator = 70% level vs. history since 1990 + 30% 13-week momentum, as percentiles. Areas and the overall score are re-ranked against their own history (80 = better than 80% of weeks since 1990).
 - **Updates:** GitHub Action runs `score.py` every Friday and Monday and commits `docs/grade.json`. No API key needed.

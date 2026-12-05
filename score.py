@@ -74,6 +74,18 @@ EARLY = {
     ]),
 }
 
+# Cushions: how well households could absorb a shock. Context only: not graded, not used in
+# forecasts (back-testing showed they don't improve recession prediction).
+CUSHIONS = {
+    "cushions": ("Cushions", [
+        ("W875RX1", "Real income excl. government benefits (YoY)", "yoy", "up", "%"),
+        ("PSAVERT", "Personal saving rate", "level", "up", "%"),
+        ("TNWBSHNO", "Household net worth (YoY)", "yoy", "up", "%"),
+        ("TDSP", "Household debt payments (% of income)", "level", "down", "%"),
+        ("BAA10Y", "Corporate credit spread (Baa-10y)", "level", "down", "%"),
+    ]),
+}
+
 # Leading = tends to turn before the economy; coincident = moves with it; lagging = after it.
 TYPE = {
     "ICSA": "leading", "T10Y3M": "leading", "T10Y2Y": "leading", "BAA10Y": "leading", "NFCI": "leading",
@@ -84,6 +96,7 @@ TYPE = {
     "RRSFS": "coincident", "DSPIC96": "coincident", "GDPC1": "coincident",
     "UNRATE": "lagging", "SAHMREALTIME": "lagging", "CPIAUCSL": "lagging", "PCEPILFE": "lagging",
     "CSUSHPISA": "lagging", "MSACSR": "lagging",
+    "W875RX1": "coincident", "PSAVERT": "coincident", "TNWBSHNO": "lagging", "TDSP": "lagging",
 }
 
 
@@ -171,8 +184,8 @@ def run(refresh=False):
     grid = pd.date_range("1985-01-04", pd.Timestamp.today(), freq="W-FRI")
     out = {"areas": {}, "context": {}}
     area_scores = {}
-    out["early"] = {}
-    for group, key in [(AREAS, "areas"), (CONTEXT, "context"), (EARLY, "early")]:
+    out["early"], out["cushions"] = {}, {}
+    for group, key in [(AREAS, "areas"), (CONTEXT, "context"), (EARLY, "early"), (CUSHIONS, "cushions")]:
         for aid, (aname, inds) in group.items():
             ind_scores, ind_out, weights = [], [], []
             for sid, label, how, direction, unit, *w in inds:
@@ -220,7 +233,7 @@ def run(refresh=False):
                 "history": [[d.strftime("%Y-%m-%d"), round(float(v), 1)]
                             for d, v in s[s.index >= "1990-01-01"].resample("ME").last().items()]}
 
-    for key, group in [("areas", AREAS), ("context", CONTEXT), ("early", EARLY)]:
+    for key, group in [("areas", AREAS), ("context", CONTEXT), ("early", EARLY), ("cushions", CUSHIONS)]:
         for aid in group:
             out[key][aid].update(summarize(area_scores[aid]))
     out["overall"] = summarize(overall)
@@ -269,6 +282,40 @@ def run(refresh=False):
         "strong": [short(i) for i in sorted(inds, key=lambda i: -i["score"]) if i["score"] >= 65],
     }
 
+    # Cushions -> plain level, split into cash flow (paychecks, savings) vs balance sheets
+    # (wealth, debt, credit), because the two can point in opposite directions
+    c = out["cushions"]["cushions"]
+    by_id = {i["id"]: i["score"] for i in c["indicators"]}
+    cash = float(np.mean([by_id["W875RX1"], by_id["PSAVERT"]]))
+    bal = float(np.mean([by_id["TNWBSHNO"], by_id["TDSP"], by_id["BAA10Y"]]))
+    def lvl(x):
+        return ("Strong", "good") if x >= 65 else ("Adequate", "good") if x >= 45 else \
+               ("Thin", "serious") if x >= 30 else ("Very thin", "critical")
+    if abs(cash - bal) >= 25:
+        level, tone = "Mixed", "warning"
+        if bal > cash:
+            text = ("Balance sheets are solid (wealth is up, debt payments are manageable, credit is available), "
+                    "but paychecks and savings are thin. Households could lean on assets and borrowing in a "
+                    "downturn, but not on income, and wealth can shrink fast if markets fall.")
+        else:
+            text = ("Paychecks and savings are healthy, but balance sheets are weaker (wealth, debt or credit). "
+                    "Households can keep spending from income, with less backup if a shock hits.")
+    else:
+        level, tone = lvl(c["score"])
+        text = {"Strong": "Households have plenty of room to absorb a shock: income, savings and balance sheets are healthy.",
+                "Adequate": "Households have a reasonable buffer if the economy hits a rough patch.",
+                "Thin": "Households have less room than usual to absorb a shock, so a downturn would bite faster.",
+                "Very thin": "Households have little buffer; a shock would quickly force spending cuts."}[level]
+    shortc = lambda i: i["label"].split(" (")[0].lower()
+    c["signal"] = {
+        "level": level, "tone": tone, "text": text,
+        "parts": [{"name": "Cash flow", "detail": "income growth, saving rate", "score": round(cash),
+                   "level": lvl(cash)[0], "tone": lvl(cash)[1]},
+                  {"name": "Balance sheets", "detail": "wealth, debt payments, credit", "score": round(bal),
+                   "level": lvl(bal)[0], "tone": lvl(bal)[1]}],
+        "weak": [shortc(i) for i in sorted(c["indicators"], key=lambda i: i["score"]) if i["score"] < 35],
+        "strong": [shortc(i) for i in sorted(c["indicators"], key=lambda i: -i["score"]) if i["score"] >= 65],
+    }
     out["generated"] = pd.Timestamp.today().strftime("%Y-%m-%d")
     out["week_of"] = grid[-1].strftime("%Y-%m-%d")
     return out, overall, area_scores

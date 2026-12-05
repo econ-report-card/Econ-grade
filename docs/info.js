@@ -146,4 +146,24 @@ window.INFO = {
     read: ["Below 15: calm", "15–20: normal", "20–30: nervous", "Above 30: fear or panic"],
     why: "Spikes when investors are scared. A sustained high VIX tends to go with tightening financial conditions."
   },
+  W875RX1: {
+    what: "Household income from work, businesses and investments, adjusted for inflation, excluding government benefits like Social Security and unemployment pay. Compared with a year earlier.",
+    read: ["Above 3%: strong; households gaining real buying power", "1–3%: normal", "0–1%: barely keeping up with prices", "Below 0: real income shrinking (common in recessions)"],
+    why: "One of the main measures the official recession dating committee watches. It shows whether spending is backed by earnings or by savings and borrowing."
+  },
+  PSAVERT: {
+    what: "The share of after-tax income households save rather than spend.",
+    read: ["Above 7%: plenty of room to absorb a shock", "5–7%: normal", "3.5–5%: thin; spending is stretching incomes", "Below 3.5%: very little buffer (as in 2005–07 and 2022)"],
+    why: "A low saving rate means spending is running close to income, so a job loss or price shock forces cutbacks faster."
+  },
+  TNWBSHNO: {
+    what: "Total household wealth (homes, stocks, savings minus debts) compared with a year earlier. Quarterly, published about 3 months after each quarter ends.",
+    read: ["Above 8%: strong gains (usually stock or home price booms)", "3–8%: normal", "Below 0: wealth falling, which tends to make people spend less"],
+    why: "Rising wealth lets people keep spending even when wages lag. It swings with markets, so it can reverse quickly and isn't a good predictor on its own."
+  },
+  TDSP: {
+    what: "Required household payments on mortgages and consumer debt as a share of after-tax income. Quarterly, from the Federal Reserve.",
+    read: ["Below 10%: light debt burden", "10–11.5%: normal", "11.5–13%: stretched", "Above 13%: heavy (as before 2008)"],
+    why: "When debt payments eat a big share of income, households have less room to keep spending through a downturn."
+  },
 };
