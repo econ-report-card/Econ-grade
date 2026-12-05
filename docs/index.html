@@ -115,6 +115,10 @@ h2 { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: u
 .ol-table td { padding: 9px 0; border-top: 1px solid var(--grid); vertical-align: middle; }
 .ol-table td:not(:first-child) { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .ol-table .badge { width: 26px; height: 26px; font-size: 11px; vertical-align: middle; }
+.fhead { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.fbig { font-size: 34px; font-weight: 700; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.fchips { display: flex; flex-wrap: wrap; gap: 6px 10px; margin-top: 6px; }
+.fchip { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; }
 .brew-link { display: flex; flex-direction: column; gap: 4px; color: inherit; text-decoration: none; margin-top: 12px; }
 .brew-link b { font-size: 16px; line-height: 1.35; font-weight: 600; }
 .ol-table .sub { display: block; font-size: 12px; color: var(--ink-2); }
@@ -456,6 +460,13 @@ async function main() {
       weak pay at the bottom all rise together. The upper arm’s spending rides on stock prices, so a market drop is its risk.</p>`));
   }
 
+  if (d.fun) {
+    app.append($(`<h2>Just for fun · spare-money indexes</h2>`));
+    app.append(funCard(d.fun, d.recessions));
+    app.append($(`<p class="note">Experimental, in the spirit of the lipstick index. Built from government data on what
+      people spend on conveniences, and scored honestly against every recession since 1960. Not part of the grade.</p>`));
+  }
+
   const ol = outlookSection(d);
   if (ol) {
     app.append($(`<h2>Outlook · next 13 weeks</h2>`));
@@ -716,6 +727,47 @@ function brewLink() {
     a.hidden = false;
   }).catch(() => {});
   return a;
+}
+/* ---------- just for fun ---------- */
+function funCard(f, recs) {
+  const chip = r => {
+    const yr = r.start.slice(0, 4);
+    const [cls, txt] = r.result === 'early' ? ['good', `${r.months} mo early`] : r.result === 'late' ? ['serious', r.months ? `${r.months} mo late` : 'on time'] : ['critical', 'missed'];
+    return `<span class="fchip"><b>${yr}</b><span class="pill sm ${cls}">${txt}</span></span>`;
+  };
+  const sc = c => `<div class="fchips">${c.recessions.map(chip).join('')}</div>
+    <p class="small muted" style="margin:6px 0 0">${esc(c.verdict)}${c.false_alarms.length ? ` False alarms: ${c.false_alarms.join(', ')}.` : ''}${
+      c.pending ? ` A warning since ${fmtDate(c.pending + '-01')} is too recent to judge.` : ''}${
+      c.recessions.some(r => r.start.startsWith('2020') && r.result === 'early') ? ' (An “early” call for 2020 was luck: no index foresaw the pandemic.)' : ''}</p>`;
+  const sg = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1) + '%';
+  const rows = side => f.parts.filter(p => p.side === side).map(p => `<tr><td>${esc(p.label)}<span class="sub">typical ${sg(p.typical)} · data since ${p.since}</span></td>
+      <td><b>${sg(p.growth)}</b></td></tr>`).join('');
+  const tone = v => v >= 80 ? 'critical' : v >= 60 ? 'warning' : 'good';
+  const el = $(`<section class="card">
+    <div class="fhead"><div><div class="small muted">🛋️ Stay-In Index</div><div class="fbig">${f.stayin.value}<span class="small muted"> / 100</span></div></div>
+      <span class="pill ${tone(f.stayin.value)}">${esc(f.stayin.word)}</span></div>
+    <p class="small" style="margin:4px 0 0">Are people swapping going out (restaurants, delivery, rides) for staying in (groceries, streaming)?
+      Higher means more staying in; 80+ has been a warning sign.</p>
+    <div class="chart" id="stayin-chart" style="margin-top:8px"></div>
+    <div class="ol-sub" style="margin-top:12px">Scorecard: did it warn before each recession?</div>
+    ${sc(f.stayin.scorecard)}
+    <div class="fhead" style="margin-top:22px"><div><div class="small muted">🍔🚕 Convenience Index</div><div class="fbig">${f.convenience.value}<span class="small muted"> / 100</span></div></div>
+      <span class="pill ${tone(100 - f.convenience.value)}">${esc(f.convenience.word)}</span></div>
+    <p class="small" style="margin:4px 0 0">How fast real spending on meals out, delivery and rides is growing:
+      <b>${sg(f.convenience.growth)}</b> over the past year (typical ${sg(f.convenience.typical)}). Lower means people are cutting back.</p>
+    <div class="ol-sub">Scorecard</div>
+    ${sc(f.convenience.scorecard)}
+    <div class="ol-sub" style="margin-top:22px">The ingredients · real spending growth, past year</div>
+    <table class="ol-table"><tr><td class="small muted" colspan="2">Going out</td></tr>${rows('out')}
+      <tr><td class="small muted" colspan="2">Staying in</td></tr>${rows('in')}</table>
+    <p class="small muted" style="margin:8px 0 0">Source: BEA consumer spending by type, as of ${fmtDate(f.as_of)}. “Taxis and ride-hailing” covers Uber and Lyft
+      today and cabs before them; “video streaming and rental” covers Netflix today and video-store rentals back to 1982.
+      Spending can’t be split by income here, though these conveniences lean toward higher earners.</p>
+  </section>`);
+  requestAnimationFrame(() => lineChart(el.querySelector('#stayin-chart'), f.stayin.history.filter(p => p[0] >= '1990'),
+    { height: 160, yMin: 0, yMax: 100, yTicks: [0, 50, 80, 100], recessions: recs, label: 'Stay-In Index since 1990',
+      fmt: v => Math.round(v) + ' / 100', refs: [{ v: 80, label: 'warning' }] }));
+  return el;
 }
 /* ---------- stress test ---------- */
 function stressCard(st, recs) {

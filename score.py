@@ -351,6 +351,11 @@ if __name__ == "__main__":
     except Exception as e:  # context panel only: never block the grade
         print("Stress test skipped:", type(e).__name__, e)
     try:
+        import funidx
+        out["fun"] = funidx.build(refresh)
+    except Exception as e:  # just-for-fun panel: never block the grade
+        print("Fun indexes skipped:", type(e).__name__, e)
+    try:
         import kshape
         out["kshape"] = kshape.build(refresh)
     except Exception as e:  # context panel only: never block the grade
