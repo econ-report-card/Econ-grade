@@ -164,6 +164,17 @@ button { font-family: inherit; }
 .sec.open .act.more .chev { transform: rotate(180deg); }
 .pop { animation: pop .35s var(--ease); }
 @keyframes pop { 40% { transform: scale(1.35); } }
+.ic-svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; vertical-align: -.2em; }
+.act .ic-svg { width: 21px; height: 21px; }
+.act.react.on { color: var(--brand-3); } .act.react.on .ic-svg { fill: currentColor; }
+.act.save.on { color: var(--brand); } .act.save.on .ic-svg { fill: currentColor; }
+.chip .ic-svg, .streak .ic-svg, .btn .ic-svg, .bl-eye .ic-svg { margin-right: 5px; }
+.streak .ic-svg { color: var(--brand-3); }
+.btn .ic-svg { fill: currentColor; stroke-width: 0; }
+.st-ava .in .ic-svg { width: 28px; height: 28px; color: var(--ink); }
+.ava .ic-svg { width: 20px; height: 20px; color: var(--ink); }
+.st-head .ava .ic-svg { color: #fff; }
+.cw-mk .ic-svg { width: 18px; height: 18px; color: var(--ink-2); }
 .reacts { display: flex; gap: 2px; padding: 0 12px 10px; }
 .reacts[hidden] { display: none; }
 .reacts button { border: 0; background: var(--page); border-radius: 99px; font-size: 22px; width: 44px; height: 44px; cursor: pointer;
@@ -525,12 +536,37 @@ function areaRows(group, ids, prefix) {
   return wrap;
 }
 
+/* ---------- line icons (no emoji) ---------- */
+const ICONS = {
+  grade: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  areas: '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
+  company: '<path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16M15 9h4a1 1 0 0 1 1 1v11M2 21h20M8 8h3M8 12h3M8 16h3"/>',
+  early: '<path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17.5v.01"/>',
+  stress: '<path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/>',
+  outlook: '<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2z"/>',
+  history: '<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
+  broader: '<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10M10 20v-6h4v6"/>',
+  kshape: '<path d="M6 3v18M18 3l-9 9 9 9"/>',
+  cushions: '<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3z"/>',
+  fun: '<path d="M4 12V9a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v3M2 12h20v5H2zM4 17v3M20 17v3"/>',
+  track: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+  housing: '<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/>',
+  retail: '<path d="M3 4h2l2.5 11h11L21 7H6.5"/><circle cx="9" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/>',
+  shipping: '<path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5v-9z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/>',
+  heart: '<path d="M12 20s-7.5-4.6-9.2-9.3C1.7 7.6 3.7 4.5 7 4.5c2 0 3.3 1.1 5 3 1.7-1.9 3-3 5-3 3.3 0 5.3 3.1 4.2 6.2C19.5 15.4 12 20 12 20z"/>',
+  bookmark: '<path d="M6 3h12v18l-6-4.5L6 21V3z"/>',
+  share: '<path d="M12 15V3M7.5 7.5 12 3l4.5 4.5M5 12v8h14v-8"/>',
+  flame: '<path d="M12 21c-4 0-7-2.7-7-6.5 0-3.3 2.4-5.4 4-8 .8 1.6 1.5 2.6 3 3.5 0-2.6 1.2-5 3-7 .7 3.4 5 5.6 5 11.5 0 3.8-3 6.5-8 6.5z"/>',
+  play: '<path d="M7 4.5v15l12-7.5-12-7.5z"/>',
+  cup: '<path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8zM17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 2.5v2.5M12 2.5v2.5"/>',
+};
+const icon = (n, cls = '') => `<svg class="ic-svg ${cls}" viewBox="0 0 24 24" aria-hidden="true">${ICONS[n] || ''}</svg>`;
+
 /* ---------- local, private "social" state: lives only on this phone ---------- */
 const store = {
   get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } },
   set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
 };
-const REACTS = ['😱', '👀', '🔥', '📉', '🙌'];
 function toast(msg) {
   let t = document.querySelector('.toast');
   if (!t) { t = $(`<div class="toast" role="status"></div>`); document.body.append(t); }
@@ -599,21 +635,20 @@ function sec(p) {
   const seen = store.get('econ-sig', {});
   const isNew = seen[p.id] !== undefined && seen[p.id] !== p.sig;
   const saved = store.get('econ-saved', []).includes(p.id);
-  const mine = store.get('econ-react', {})[p.id];
+  const liked = !!store.get('econ-react', {})[p.id];
   const el = $(`<article class="sec reveal" id="sec-${p.id}" data-tone="${p.tone || ''}" data-new="${isNew}">
-    <div class="post-top"><span class="ava" style="--tone:var(--${p.tone || 'grid'})">${p.icon}</span>
+    <div class="post-top"><span class="ava" style="--tone:var(--${p.tone || 'grid'})">${icon(p.icon)}</span>
       <div class="post-who"><b>${esc(p.title)}</b><span>${esc(p.sub)} · ${p.when}</span></div>
       ${isNew ? '<span class="new">NEW</span>' : ''}</div>
     <button class="sec-head" aria-expanded="false" aria-controls="body-${p.id}">
       <span class="post-hl">${esc(p.hl)}</span>
       <span class="sec-mark">${p.marker}</span></button>
     <div class="post-actions">
-      <button class="act react ${mine ? 'on' : ''}" aria-label="React"><span class="e">${mine || '🤍'}</span>${mine ? '' : 'React'}</button>
-      <button class="act save ${saved ? 'on' : ''}" aria-pressed="${saved}" aria-label="Save"><span class="e">${saved ? '🔖' : '📑'}</span>${saved ? 'Saved' : 'Save'}</button>
-      <button class="act share" aria-label="Share"><span class="e">↗</span>Share</button>
+      <button class="act react ${liked ? 'on' : ''}" aria-pressed="${liked}">${icon('heart', 'e')}<span>${liked ? 'Liked' : 'Like'}</span></button>
+      <button class="act save ${saved ? 'on' : ''}" aria-pressed="${saved}">${icon('bookmark', 'e')}<span>${saved ? 'Saved' : 'Save'}</span></button>
+      <button class="act share">${icon('share', 'e')}<span>Share</span></button>
       <button class="act more" aria-hidden="true" tabindex="-1">Details <span class="chev">⌄</span></button>
     </div>
-    <div class="reacts" hidden>${REACTS.map(r => `<button aria-label="React ${r}">${r}</button>`).join('')}</div>
     <div class="sec-body" id="body-${p.id}" hidden></div></article>`);
   const head = el.querySelector('.sec-head'), body = el.querySelector('.sec-body');
   let built = false;
@@ -626,16 +661,15 @@ function sec(p) {
   };
   head.addEventListener('click', () => el._set(!el.classList.contains('open')));
   el.querySelector('.more').addEventListener('click', () => el._set(!el.classList.contains('open')));
-  const rb = el.querySelector('.react'), bar = el.querySelector('.reacts');
-  rb.addEventListener('click', () => { bar.hidden = !bar.hidden; });
-  bar.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
-    const all = store.get('econ-react', {}), r = b.textContent;
-    if (all[p.id] === r) delete all[p.id]; else all[p.id] = r;
+  const rb = el.querySelector('.react');
+  rb.addEventListener('click', () => {
+    const all = store.get('econ-react', {}), on = !all[p.id];
+    if (on) all[p.id] = 1; else delete all[p.id];
     store.set('econ-react', all);
-    rb.classList.toggle('on', !!all[p.id]);
-    rb.innerHTML = `<span class="e pop">${all[p.id] || '🤍'}</span>${all[p.id] ? '' : 'React'}`;
-    bar.hidden = true;
-  }));
+    rb.classList.toggle('on', on); rb.setAttribute('aria-pressed', on);
+    rb.querySelector('span').textContent = on ? 'Liked' : 'Like';
+    rb.querySelector('svg').classList.remove('pop'); void rb.offsetWidth; rb.querySelector('svg').classList.add('pop');
+  });
   const sb = el.querySelector('.save');
   sb.addEventListener('click', () => {
     let s = store.get('econ-saved', []);
@@ -643,8 +677,9 @@ function sec(p) {
     s = on ? [...s, p.id] : s.filter(x => x !== p.id);
     store.set('econ-saved', s);
     sb.classList.toggle('on', on); sb.setAttribute('aria-pressed', on);
-    sb.innerHTML = `<span class="e pop">${on ? '🔖' : '📑'}</span>${on ? 'Saved' : 'Save'}`;
-    toast(on ? 'Saved. Find it under 🔖 Saved' : 'Removed from Saved');
+    sb.querySelector('span').textContent = on ? 'Saved' : 'Save';
+    sb.querySelector('svg').classList.remove('pop'); void sb.offsetWidth; sb.querySelector('svg').classList.add('pop');
+    toast(on ? 'Saved. Find it under Saved' : 'Removed from Saved');
     applyFilter();
   });
   el.querySelector('.share').addEventListener('click', () => sharePost(p));
@@ -673,7 +708,7 @@ function applyFilter() {
     el.hidden = !ok; if (ok) shown++;
   });
   const e = document.getElementById('feed-empty');
-  if (e) { e.hidden = shown > 0; e.textContent = FILTER === 'saved' ? 'Nothing saved yet. Tap 📑 Save on any post.' : 'Nothing’s on fire right now. Enjoy it.'; }
+  if (e) { e.hidden = shown > 0; e.textContent = FILTER === 'saved' ? 'Nothing saved yet. Tap Save on any post.' : 'Nothing’s on fire right now. Enjoy it.'; }
 }
 let revealIO;
 function reveal(el) {
@@ -691,7 +726,7 @@ function storyRail() {
   rail.innerHTML = '';
   POSTS.forEach((p, i) => {
     const b = $(`<button class="st-ava ${seen[p.id] === p.sig ? '' : 'unseen'}" data-id="${p.id}" aria-label="Story: ${esc(p.title)}">
-      <span class="ring"><span class="in">${p.icon}<b class="bg-${p.tone || 'neutral'}">${esc(p.big)}</b></span></span>
+      <span class="ring"><span class="in">${icon(p.icon)}<b class="bg-${p.tone || 'neutral'}">${esc(p.big)}</b></span></span>
       <span class="lbl">${esc(p.short || p.title)}</span></button>`);
     b.addEventListener('click', () => openStory(i));
     rail.append(b);
@@ -712,7 +747,7 @@ function showStory(i) {
   w.classList.remove('paused');
   w.innerHTML = `
     <div class="st-bars">${POSTS.map((_, k) => `<span class="${k < i ? 'done' : k === i ? 'cur' : ''}"><i></i></span>`).join('')}</div>
-    <div class="st-head"><span class="ava">${p.icon}</span><b>${esc(p.title)}</b><span>${p.when}</span>
+    <div class="st-head"><span class="ava">${icon(p.icon)}</span><b>${esc(p.title)}</b><span>${p.when}</span>
       <button class="st-x" aria-label="Close">✕</button></div>
     <div class="st-body">
       ${p.tag ? `<span class="st-tag bg-${p.tone || 'neutral'}">${esc(p.tag)}</span>` : ''}
@@ -783,7 +818,7 @@ async function main() {
     <div class="hero-stat"><span class="pill sm ${tone(o.score)}">${Math.round(o.score)} / 100</span>
       <span>${deltaHTML(o.change_1w, 'this week')}</span><span>${deltaHTML(o.change_13w, '13 weeks')}</span></div>
     <p class="summary">${esc(d.summary)}</p>
-    <div class="hero-cta"><button class="btn primary" id="play">▶ Watch the recap</button>
+    <div class="hero-cta"><button class="btn primary" id="play">${icon('play')}Watch the recap</button>
       <a class="btn ghost" href="brew.html">Morning brew ›</a></div>
     <div class="hero-chips">
     ${d.early && d.early.early.signal ? `<a class="ew" href="#early" data-open="early"><span class="muted">Early warning</span>
@@ -800,21 +835,21 @@ async function main() {
   app.append(brewLink());
   app.append($(`<div class="feed-bar" role="toolbar" aria-label="Filter the feed">
     <button class="chip" data-f="all" aria-pressed="true">For you</button>
-    <button class="chip" data-f="hot" aria-pressed="false">🔥 Hot</button>
-    <button class="chip" data-f="saved" aria-pressed="false">🔖 Saved</button>
+    <button class="chip" data-f="hot" aria-pressed="false">${icon('flame')}Hot</button>
+    <button class="chip" data-f="saved" aria-pressed="false">${icon('bookmark')}Saved</button>
     <span class="sp"></span><button class="linkbtn" id="toggle-all">Expand all</button></div>`));
   const mini = (t, txt) => `<span class="badge mini ${t}">${esc(txt)}</span>`;
   const note = (h) => $(`<p class="note">${h}</p>`);
   const A5 = ['labor', 'growth', 'inflation', 'financial', 'consumer'];
   const add = (p) => { if (p.storyOnly) { POSTS.push({ when, ...p }); return null; } const el = sec({ when, ...p }); app.append(el); return el; };
 
-  add({ storyOnly: true, id: 'grade', icon: '📊', title: 'This week', short: 'The grade', sub: `${Math.round(o.score)}/100`,
+  add({ storyOnly: true, id: 'grade', icon: 'grade', title: 'This week', short: 'The grade', sub: `${Math.round(o.score)}/100`,
     hl: heroHL(o), big: o.grade, tone: tone(o.score), story_sub: d.summary, tag: `${Math.round(o.score)} / 100`, sig: o.grade + Math.round(o.score),
     marker: `<span class="small">${deltaHTML(o.change_1w, 'this week')}</span><span class="small">${deltaHTML(o.change_13w, '13 wk')}</span>`,
     build: () => [$(`<p class="ol-summary" style="margin-top:12px">${esc(d.summary)}</p>`)] });
 
   const worst = A5.map(k => d.areas[k]).sort((a, b) => a.score - b.score)[0];
-  add({ id: 'areas', icon: '🧩', title: 'The five areas', short: 'Five areas', sub: 'what drives the grade',
+  add({ id: 'areas', icon: 'areas', title: 'The five areas', short: 'Five areas', sub: 'what drives the grade',
     hl: areaHL(d.areas, A5), big: worst.grade, tone: tone(worst.score), tag: `Weakest: ${worst.name}`,
     sig: A5.map(k => d.areas[k].grade).join(''),
     marker: A5.map(k => mini(tone(d.areas[k].score), d.areas[k].grade)).join(''),
@@ -823,10 +858,10 @@ async function main() {
   const rf = await companyData;
   if (rf && rf.companies) {
     const top = [...rf.companies].sort((a, b) => b.score - a.score)[0];
-    add({ id: 'company', icon: '🏢', title: 'Company watch', short: 'Layoffs', sub: 'layoff pressure, 3 companies',
-      hl: companyHL(rf), big: String(top.score), tone: top.tone, tag: `${top.icon} ${top.level}`,
+    add({ id: 'company', icon: 'company', title: 'Company watch', short: 'Layoffs', sub: 'layoff pressure, 3 companies',
+      hl: companyHL(rf), big: String(top.score), tone: top.tone, tag: top.level,
       sig: rf.companies.map(c => c.score).join(','),
-      marker: rf.companies.map(c => `<span class="cw-mk" title="${esc(c.label)}">${c.icon}<span class="badge mini ${c.tone}">${c.score}</span></span>`).join(''),
+      marker: rf.companies.map(c => `<span class="cw-mk" title="${esc(c.label)}">${icon(c.key)}<span class="badge mini ${c.tone}">${c.score}</span></span>`).join(''),
       build: () => [companyRows(rf), note(`Three large US companies in different industries (housing and mortgages, retail, and
         shipping), shown by industry only: a real-life look at how US companies are doing. When even profitable companies
         face pressure to cut, that pressure is likely widespread. Judgment gauges built from public reporting, not tested
@@ -837,7 +872,7 @@ async function main() {
 
   if (d.early && d.early.early.signal) {
     const e = d.early.early;
-    add({ id: 'early', icon: '🚨', title: 'Early warning', short: 'Early warning', sub: 'leading indicators',
+    add({ id: 'early', icon: 'early', title: 'Early warning', short: 'Early warning', sub: 'leading indicators',
       hl: earlyHL(e), big: String(Math.round(e.score)), tone: e.signal.tone, tag: e.signal.level, sig: e.signal.level,
       marker: `<span class="pill sm ${e.signal.tone}">${esc(e.signal.level)}</span><span class="small muted">${trendWord(e.change_13w, true)}</span>`,
       build: () => {
@@ -851,7 +886,7 @@ async function main() {
 
   if (d.stress) {
     const n = d.stress.straws.filter(x => x.status !== 'ok').length;
-    add({ id: 'stress', icon: '🧨', title: 'Stress test', short: 'Tripwires', sub: 'what could tip it over',
+    add({ id: 'stress', icon: 'stress', title: 'Stress test', short: 'Tripwires', sub: 'what could tip it over',
       hl: stressHL(d.stress), big: `${n}/${d.stress.straws.length}`, tone: d.stress.tone, tag: d.stress.stage, sig: d.stress.stage + n,
       marker: `<span class="pill sm ${d.stress.tone}">${esc(d.stress.stage)}</span><span class="small muted">${n} of ${d.stress.straws.length} on watch or tripped</span>`,
       build: () => [stressCard(d.stress, d.recessions), note(`Tripwires for the shocks most likely to break this economy: a stock-market drop,
@@ -861,7 +896,7 @@ async function main() {
 
   if (d.forecast) {
     const g = d.forecast.grade.overall, r = d.forecast.recession;
-    add({ id: 'outlook', icon: '🔮', title: 'Outlook', short: 'Outlook', sub: 'next 13 weeks',
+    add({ id: 'outlook', icon: 'outlook', title: 'Outlook', short: 'Outlook', sub: 'next 13 weeks',
       hl: `Recession odds: ${Math.round(r.prob)}%. Next stop: ${an(g.grade_forecast)}.`, big: `${Math.round(r.prob)}%`,
       tone: r.prob >= 60 ? 'critical' : r.prob >= 35 ? 'serious' : r.prob >= 15 ? 'warning' : 'good',
       tag: 'Recession odds', sig: Math.round(r.prob) + g.grade_forecast,
@@ -869,7 +904,7 @@ async function main() {
       build: () => [outlookSection(d), note('Model-based forecast, recalculated every time the data refreshes.')] });
   }
 
-  add({ id: 'history', icon: '📈', title: 'Grade history', short: 'History', sub: 'overall score since 1990',
+  add({ id: 'history', icon: 'history', title: 'Grade history', short: 'History', sub: 'overall score since 1990',
     hl: `${signed(o.change_13w, 0)} in 13 weeks. Here’s the whole ride since 1990.`, big: signed(o.change_13w, 0),
     tone: o.change_13w <= -3 ? 'serious' : o.change_13w >= 3 ? 'good' : 'warning', sig: Math.round(o.change_13w),
     marker: `<span class="small">${deltaHTML(o.change_13w, '13 wk')}</span>`, build: () => {
@@ -894,7 +929,7 @@ async function main() {
   } });
 
   const h = d.context.housing, m = d.context.markets;
-  add({ id: 'broader', icon: '🏘️', title: 'Broader economy', short: 'Homes & stocks', sub: 'housing and stocks · not graded',
+  add({ id: 'broader', icon: 'broader', title: 'Broader economy', short: 'Homes & stocks', sub: 'housing and stocks · not graded',
     hl: `Main Street vs. Wall Street: housing gets ${an(h.grade)}, stocks ${an(m.grade)}.`, big: `${h.grade}·${m.grade}`,
     tone: tone(Math.min(h.score, m.score)), sig: h.grade + m.grade,
     marker: ['housing', 'markets'].map(k => mini(tone(d.context[k].score), d.context[k].grade)).join(''),
@@ -903,7 +938,7 @@ async function main() {
 
   if (d.kshape && d.kshape.signal) {
     const k = d.kshape.signal;
-    add({ id: 'kshape', icon: '⚖️', title: 'K-shape', short: 'K-shape', sub: 'strain on lower-income households',
+    add({ id: 'kshape', icon: 'kshape', title: 'K-shape', short: 'K-shape', sub: 'strain on lower-income households',
       hl: `The K is splitting. Strain on lower-income households: ${k.stress_level}.`, big: 'K', tone: k.stress_tone,
       tag: k.stress_level, sig: k.stress_level + k.split_level,
       marker: `<span class="pill sm ${k.stress_tone}">${esc(k.stress_level)}</span>`,
@@ -914,7 +949,7 @@ async function main() {
 
   if (d.cushions && d.cushions.cushions && d.cushions.cushions.signal) {
     const c = d.cushions.cushions;
-    add({ id: 'cushions', icon: '🛟', title: 'Cushions', short: 'Cushions', sub: 'could households absorb a shock?',
+    add({ id: 'cushions', icon: 'cushions', title: 'Cushions', short: 'Cushions', sub: 'could households absorb a shock?',
       hl: `Could households survive a shock? Cushions: ${c.signal.level}.`, big: String(Math.round(c.score)), tone: c.signal.tone,
       tag: c.signal.level, sig: c.signal.level,
       marker: `<span class="pill sm ${c.signal.tone}">${esc(c.signal.level)}</span>`,
@@ -926,17 +961,17 @@ async function main() {
 
   if (d.fun) {
     const v = d.fun.stayin.value;
-    add({ id: 'fun', icon: '🛋️', title: 'Just for fun', short: 'Stay-In', sub: 'spare-money indexes',
+    add({ id: 'fun', icon: 'fun', title: 'Just for fun', short: 'Stay-In', sub: 'spare-money indexes',
       hl: `Stay-In Index hits ${v}. Are Americans hiding at home?`, big: String(v),
       tone: v >= 80 ? 'critical' : v >= 60 ? 'warning' : 'good', tag: d.fun.stayin.word, sig: v + '/' + d.fun.convenience.value,
-      marker: `<span class="small">🛋️ <b>${v}</b> · 🍔 <b>${d.fun.convenience.value}</b></span>`,
+      marker: `<span class="small">Stay-In <b>${v}</b> · Convenience <b>${d.fun.convenience.value}</b></span>`,
       build: () => [funCard(d.fun, d.recessions), note(`Experimental, in the spirit of the lipstick index. Built from government data on what
         people spend on conveniences, and scored honestly against every recession since 1960. Not part of the grade.`)] });
   }
 
   if (d.forecast && d.forecast.backtest) {
     const b = d.forecast.backtest;
-    add({ id: 'track', icon: '🎯', title: 'Forecast track record', short: 'Track record', sub: 'how often it was right',
+    add({ id: 'track', icon: 'track', title: 'Forecast track record', short: 'Track record', sub: 'how often it was right',
       hl: `Did the model call it? ${b.in_range_pct}% of forecasts landed in range.`, big: `${b.in_range_pct}%`,
       tone: b.in_range_pct >= 75 ? 'good' : 'warning', sig: String(b.in_range_pct),
       marker: `<span class="small muted">${b.in_range_pct}% in range</span>`, build: () => [trackSection(d)] });
@@ -994,7 +1029,7 @@ function companyRows(rf) {
   rf.companies.forEach(c => {
     const row = $(`<button class="row" aria-expanded="false">
       <span class="badge ${c.tone}">${c.score}</span>
-      <span class="name"><b>${c.icon} ${esc(c.label)}</b><span>${esc(c.level)}${c.change ? ` · ${c.change > 0 ? '▲' : '▼'} ${Math.abs(c.change)}` : ''} · ${esc(c.why)}</span></span>
+      <span class="name"><b>${esc(c.label)}</b><span>${esc(c.level)}${c.change ? ` · ${c.change > 0 ? '▲' : '▼'} ${Math.abs(c.change)}` : ''} · ${esc(c.why)}</span></span>
       <span class="chev" aria-hidden="true">▶</span></button>`);
     const det = $(`<div class="detail"></div>`);
     let built = false;
@@ -1265,7 +1300,7 @@ document.addEventListener('click', (ev) => {
 
 /* ---------- morning brew link ---------- */
 function brewLink() {
-  const a = $(`<a class="card brew-link" href="brew.html" hidden><span class="small muted">☕ MORNING BREW · TODAY’S BIG STORY</span>
+  const a = $(`<a class="card brew-link" href="brew.html" hidden><span class="small muted bl-eye">${icon('cup')}MORNING BREW · TODAY’S BIG STORY</span>
     <b class="bl-head"></b><span class="small muted bl-more">Read today’s themes →</span></a>`);
   fetch('brew.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(b => {
     if (!b) return;
@@ -1292,14 +1327,14 @@ function funCard(f, recs) {
       <td><b>${sg(p.growth)}</b></td></tr>`).join('');
   const tone = v => v >= 80 ? 'critical' : v >= 60 ? 'warning' : 'good';
   const el = $(`<section class="card">
-    <div class="fhead"><div><div class="small muted">🛋️ Stay-In Index</div><div class="fbig">${f.stayin.value}<span class="small muted"> / 100</span></div></div>
+    <div class="fhead"><div><div class="small muted">Stay-In Index</div><div class="fbig">${f.stayin.value}<span class="small muted"> / 100</span></div></div>
       <span class="pill ${tone(f.stayin.value)}">${esc(f.stayin.word)}</span></div>
     <p class="small" style="margin:4px 0 0">Are people swapping going out (restaurants, delivery, rides) for staying in (groceries, streaming)?
       Higher means more staying in; 80+ has been a warning sign.</p>
     <div class="chart" id="stayin-chart" style="margin-top:8px"></div>
     <div class="ol-sub" style="margin-top:12px">Scorecard: did it warn before each recession?</div>
     ${sc(f.stayin.scorecard)}
-    <div class="fhead" style="margin-top:22px"><div><div class="small muted">🍔🚕 Convenience Index</div><div class="fbig">${f.convenience.value}<span class="small muted"> / 100</span></div></div>
+    <div class="fhead" style="margin-top:22px"><div><div class="small muted">Convenience Index</div><div class="fbig">${f.convenience.value}<span class="small muted"> / 100</span></div></div>
       <span class="pill ${tone(100 - f.convenience.value)}">${esc(f.convenience.word)}</span></div>
     <p class="small" style="margin:4px 0 0">How fast real spending on meals out, delivery and rides is growing:
       <b>${sg(f.convenience.growth)}</b> over the past year (typical ${sg(f.convenience.typical)}). Lower means people are cutting back.</p>
@@ -1467,7 +1502,7 @@ function letter(x) {
   for (const [c, g] of cuts) if (x >= c) return g; return 'F';
 }
 let rw, lastW = innerWidth; addEventListener('resize', () => { if (innerWidth === lastW) return; lastW = innerWidth; clearTimeout(rw); rw = setTimeout(() => location.reload(), 400); });
-{ const n = streak(); document.getElementById('streak').textContent = n > 1 ? `🔥 ${n}-day streak` : '👋 Day 1'; }
+{ const n = streak(); document.getElementById('streak').innerHTML = n > 1 ? `${icon('flame')}${n}-day streak` : 'Day 1'; }
 storyGestures();
 main();
 checkForUpdate();

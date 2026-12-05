@@ -66,7 +66,7 @@ async function main() {
   try { idx = await (await fetch('brew/index.json?t=' + Date.now(), { cache: 'no-store' })).json(); } catch {}
   const links = l => (l || []).map(s => `<li><a href="${url(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.name)}</a> · ${esc(s.name)}</li>`).join('');
   app.innerHTML = `
-    <div class="top"><a href="./">← Report card</a><span>☕ Morning brew</span></div>
+    <div class="top"><a href="./">← Report card</a><span>Morning brew</span></div>
     <div class="date" style="margin-top:14px">${longDate(b.date)}${b.edition === 'sunday' ? ' · Sunday edition' : ''}</div>
     <h1>${esc(b.headline)}</h1>
     <p class="summary">${esc(b.summary)}</p>
@@ -74,7 +74,7 @@ async function main() {
     ${b.themes.map(t => `<section class="card theme">
       <h3><span class="arrow ${esc(t.direction)}" aria-label="${esc(t.direction)}">${arrow[t.direction] || '•'}</span><span>${esc(t.title)}</span></h3>
       <p class="meta">${esc(t.area)} · ${esc(t.direction)} · ${esc(t.confidence)} confidence</p>
-      <p class="tie">📊 ${esc(t.dashboard)}</p>
+      <p class="tie">Dashboard: ${esc(t.dashboard)}</p>
       <p>${esc(t.body)}</p>
       <ul class="src">${links(t.sources)}</ul></section>`).join('')}
     ${b.ai_watch ? `<h2>AI &amp; work watch</h2><section class="card">

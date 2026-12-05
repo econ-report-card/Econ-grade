@@ -169,7 +169,7 @@ def build(refresh=True, offline=False):
         text = (f"{level}. Biggest pressures: {top[0]['name'].lower()} and {top[1]['name'].lower()}."
                 + (" A state layoff notice has been filed." if floor else ""))
         hist = [h for h in pc.get("history", []) if h[0] != today][-400:] + [[today, score]]
-        companies.append({k: c[k] for k in ("key", "label", "short", "icon", "why")} | {"warn_floor": bool(c.get("warn_floor")),
+        companies.append({k: c[k] for k in ("key", "label", "short", "why")} | {"warn_floor": bool(c.get("warn_floor")),
             "score": score, "level": level, "tone": tone, "text": text, "base": round(base, 1), "bumps": bumps,
             "change": (score - pc["score"]) if pc.get("score") is not None else 0,
             "factors": factors, "signals": signals, "live": live, "judgment_updated": c["updated"],

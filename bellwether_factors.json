@@ -3,7 +3,7 @@
  "updated": "2026-12-05",
  "companies": [
   {
-   "key": "housing", "label": "Housing & mortgage company", "short": "Housing", "icon": "🏠", "warn_floor": true,
+   "key": "housing", "label": "Housing & mortgage company", "short": "Housing", "warn_floor": true,
    "why": "Home sales and mortgages: the most interest-rate-sensitive corner of the economy.",
    "updated": "2026-12-05",
    "factors": [
@@ -32,7 +32,7 @@
    ]
   },
   {
-   "key": "retail", "label": "Retail company", "short": "Retail", "icon": "🛒", "warn_floor": false,
+   "key": "retail", "label": "Retail company", "short": "Retail", "warn_floor": false,
    "why": "A big-box retailer: how middle-income shoppers are doing, and consumer spending is about two-thirds of the economy.",
    "updated": "2026-12-05",
    "factors": [
@@ -60,7 +60,7 @@
    ]
   },
   {
-   "key": "shipping", "label": "Shipping company", "short": "Shipping", "icon": "📦", "warn_floor": false,
+   "key": "shipping", "label": "Shipping company", "short": "Shipping", "warn_floor": false,
    "why": "A package-delivery giant: how much physical stuff is moving, an early read on the goods economy and trade.",
    "updated": "2026-12-05",
    "factors": [
