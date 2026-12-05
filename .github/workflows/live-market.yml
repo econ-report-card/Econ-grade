@@ -1,0 +1,33 @@
+name: 24-hour market drop alert
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # every 15 minutes (GitHub often runs these a few minutes late)
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: live-market
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore recent prices
+        uses: actions/cache/restore@v4
+        with:
+          path: live_state.json
+          key: live-state-${{ github.run_id }}
+          restore-keys: live-state-
+      - name: Check for a 5% drop in 24 hours
+        env:
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 live_watch.py live_state.json
+      - name: Save recent prices
+        if: ${{ hashFiles('live_state.json') != '' }}
+        uses: actions/cache/save@v4
+        with:
+          path: live_state.json
+          key: live-state-${{ github.run_id }}
