@@ -80,8 +80,8 @@ CUSHIONS = {
     "cushions": ("Cushions", [
         ("W875RX1", "Real income excl. government benefits (YoY)", "yoy", "up", "%"),
         ("PSAVERT", "Personal saving rate", "level", "up", "%"),
-        ("TNWBSHNO", "Household net worth (YoY)", "yoy", "up", "%"),
         ("TDSP", "Household debt payments (% of income)", "level", "down", "%"),
+        ("DRCCLACBS", "Credit card delinquency rate", "level", "down", "%"),
         ("BAA10Y", "Corporate credit spread (Baa-10y)", "level", "down", "%"),
     ]),
 }
@@ -96,7 +96,7 @@ TYPE = {
     "RRSFS": "coincident", "DSPIC96": "coincident", "GDPC1": "coincident",
     "UNRATE": "lagging", "SAHMREALTIME": "lagging", "CPIAUCSL": "lagging", "PCEPILFE": "lagging",
     "CSUSHPISA": "lagging", "MSACSR": "lagging",
-    "W875RX1": "coincident", "PSAVERT": "coincident", "TNWBSHNO": "lagging", "TDSP": "lagging",
+    "W875RX1": "coincident", "PSAVERT": "coincident", "TNWBSHNO": "lagging", "TDSP": "lagging", "DRCCLACBS": "lagging",
 }
 
 
@@ -282,37 +282,56 @@ def run(refresh=False):
         "strong": [short(i) for i in sorted(inds, key=lambda i: -i["score"]) if i["score"] >= 65],
     }
 
-    # Cushions -> plain level, split into cash flow (paychecks, savings) vs balance sheets
-    # (wealth, debt, credit), because the two can point in opposite directions
+    # Cushions -> plain level, split into cash flow (paychecks, savings) vs debt stress (can households
+    # and firms keep paying their bills). Household net worth is deliberately NOT counted: it is paper
+    # wealth at market prices, concentrated at the top, and looks strongest at market peaks.
     c = out["cushions"]["cushions"]
     by_id = {i["id"]: i["score"] for i in c["indicators"]}
     cash = float(np.mean([by_id["W875RX1"], by_id["PSAVERT"]]))
-    bal = float(np.mean([by_id["TNWBSHNO"], by_id["TDSP"], by_id["BAA10Y"]]))
+    debt = float(np.mean([by_id["TDSP"], by_id["DRCCLACBS"], by_id["BAA10Y"]]))
+
     def lvl(x):
         return ("Strong", "good") if x >= 65 else ("Adequate", "good") if x >= 45 else \
                ("Thin", "serious") if x >= 30 else ("Very thin", "critical")
-    if abs(cash - bal) >= 25:
+
+    def dlvl(x):
+        return ("Low", "good") if x >= 65 else ("Normal", "good") if x >= 45 else \
+               ("Elevated", "serious") if x >= 30 else ("High", "critical")
+
+    if abs(cash - debt) >= 25:
         level, tone = "Mixed", "warning"
-        if bal > cash:
-            text = ("Balance sheets are solid (wealth is up, debt payments are manageable, credit is available), "
-                    "but paychecks and savings are thin. Households could lean on assets and borrowing in a "
-                    "downturn, but not on income, and wealth can shrink fast if markets fall.")
+        if debt > cash:
+            text = ("Households aren't overloaded with debt (payments are manageable, few are falling behind, "
+                    "credit is available), but paychecks and savings are thin. A downturn would hit spending "
+                    "quickly, and the wealth that looks like a buffer is mostly held by the top and depends on markets.")
         else:
-            text = ("Paychecks and savings are healthy, but balance sheets are weaker (wealth, debt or credit). "
-                    "Households can keep spending from income, with less backup if a shock hits.")
+            text = ("Paychecks and savings are healthy, but debt stress is building (payments, delinquencies or "
+                    "credit conditions). Households can keep spending from income, with less room if a shock hits.")
     else:
-        level, tone = lvl(c["score"])
-        text = {"Strong": "Households have plenty of room to absorb a shock: income, savings and balance sheets are healthy.",
+        level, tone = lvl((cash + debt) / 2)
+        text = {"Strong": "Households have plenty of room to absorb a shock: income and savings are healthy and debt stress is low.",
                 "Adequate": "Households have a reasonable buffer if the economy hits a rough patch.",
                 "Thin": "Households have less room than usual to absorb a shock, so a downturn would bite faster.",
                 "Very thin": "Households have little buffer; a shock would quickly force spending cuts."}[level]
+    # paper wealth, shown separately with who actually holds it
+    nw = fetch("TNWBSHNO", refresh)
+    top1 = fetch("WFRBST01134", refresh)
     shortc = lambda i: i["label"].split(" (")[0].lower()
     c["signal"] = {
         "level": level, "tone": tone, "text": text,
         "parts": [{"name": "Cash flow", "detail": "income growth, saving rate", "score": round(cash),
                    "level": lvl(cash)[0], "tone": lvl(cash)[1]},
-                  {"name": "Balance sheets", "detail": "wealth, debt payments, credit", "score": round(bal),
-                   "level": lvl(bal)[0], "tone": lvl(bal)[1]}],
+                  {"name": "Debt stress", "detail": "debt payments, card delinquencies, credit spreads",
+                   "score": round(debt), "level": dlvl(debt)[0], "tone": dlvl(debt)[1]}],
+        "paper_wealth": {
+            "networth_yoy": round(float((nw.iloc[-1] / nw.iloc[-5] - 1) * 100), 1),
+            "networth_trillions": round(float(nw.iloc[-1]) / 1e6),
+            "as_of": nw.index[-1].strftime("%Y-%m-%d"),
+            "top1_share": round(float(top1.iloc[-1]), 1),
+            "top1_share_1990": round(float(top1["1990"].mean()), 1),
+            "mid40_share": round(float(fetch("WFRBSN09161", refresh).iloc[-1]), 1),
+            "bottom50_share": round(float(fetch("WFRBSB50215", refresh).iloc[-1]), 1),
+        },
         "weak": [shortc(i) for i in sorted(c["indicators"], key=lambda i: i["score"]) if i["score"] < 35],
         "strong": [shortc(i) for i in sorted(c["indicators"], key=lambda i: -i["score"]) if i["score"] >= 65],
     }

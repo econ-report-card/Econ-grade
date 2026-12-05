@@ -161,6 +161,11 @@ window.INFO = {
     read: ["Above 8%: strong gains (usually stock or home price booms)", "3–8%: normal", "Below 0: wealth falling, which tends to make people spend less"],
     why: "Rising wealth lets people keep spending even when wages lag. It swings with markets, so it can reverse quickly and isn't a good predictor on its own."
   },
+  DRCCLACBS: {
+    what: "The share of credit card balances at US banks that are 30 or more days past due. Quarterly, from the Federal Reserve.",
+    read: ["Below 3%: few households falling behind", "3–4%: normal", "4–5%: stress building", "Above 5%: widespread strain (peaked near 6.8% in 2009)"],
+    why: "A direct sign of whether ordinary households can pay their bills. Unlike wealth, it doesn't depend on stock prices, and it reflects the people most likely to cut spending."
+  },
   TDSP: {
     what: "Required household payments on mortgages and consumer debt as a share of after-tax income. Quarterly, from the Federal Reserve.",
     read: ["Below 10%: light debt burden", "10–11.5%: normal", "11.5–13%: stretched", "Above 13%: heavy (as before 2008)"],

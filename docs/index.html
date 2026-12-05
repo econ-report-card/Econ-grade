@@ -679,14 +679,30 @@ document.addEventListener('click', (ev) => {
 
 /* ---------- cushions card ---------- */
 function cushionCard(c) {
-  const sg = c.signal;
+  const sg = c.signal, pw = sg.paper_wealth;
   const parts = sg.parts.map(p => `<tr><td>${esc(p.name)}<span class="sub">${esc(p.detail)}</span></td>
       <td><span class="pill sm ${p.tone}">${esc(p.level)}</span></td></tr>`).join('');
+  const dir = pw && pw.networth_yoy >= 0 ? 'up' : 'down';
+  const wealth = pw ? `
+    <div class="ol-sub">Paper wealth · not counted above</div>
+    <p class="small" style="margin:4px 0 0">Household net worth is <b>USD ${pw.networth_trillions} trillion</b>,
+      ${dir} <b>${Math.abs(pw.networth_yoy)}%</b> in a year (as of ${fmtDate(pw.as_of)}).
+      It isn’t counted as a cushion because it’s valued at today’s market prices and can shrink fast in a downturn,
+      and it’s concentrated:</p>
+    <table class="ol-table" style="margin-top:6px">
+      <tr><td>Top 1% of households</td><td><b>${pw.top1_share}%</b> of wealth<span class="sub">${pw.top1_share_1990}% in 1990</span></td></tr>
+      <tr><td>Next 40% (50th–90th)</td><td><b>${pw.mid40_share}%</b></td></tr>
+      <tr><td>Bottom 50%</td><td><b>${pw.bottom50_share}%</b></td></tr>
+    </table>
+    <p class="small muted" style="margin-top:8px">Stock gains have also been concentrated in a small number of very large
+      companies, which FRED doesn’t measure directly. A market drop would hit this wealth, and the spending of the
+      households who hold it, quickly.</p>` : '';
   return $(`<section class="card">
     <div class="ew-level"><span class="pill ${sg.tone}">${esc(sg.level)}</span>
       <span class="small muted">${trendWord(c.change_13w, true)}</span></div>
     <p class="ew-text">${esc(sg.text)}</p>
     <table class="ol-table" style="margin-top:12px">${parts}</table>
+    ${wealth}
   </section>`);
 }
 function letter(x) {
