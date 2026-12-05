@@ -45,7 +45,11 @@ h2 { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: u
 .small { font-size: 13px; }
 
 /* hero */
-.hero { text-align: center; padding: 28px 16px 22px; }
+.hero { text-align: center; padding: 28px 16px 22px; position: relative; }
+.refresh { position: absolute; top: 10px; right: 10px; width: 36px; height: 36px; border-radius: 50%; border: 0;
+           background: var(--grid); color: var(--ink); font-size: 18px; line-height: 36px; cursor: pointer; padding: 0; }
+.refresh.spin { animation: spin .8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
 .hero .week { font-size: 13px; color: var(--ink-2); }
 .badge { display: inline-flex; align-items: center; justify-content: center; border-radius: 50%;
          font-weight: 700; color: #fff; flex: none; }
@@ -367,6 +371,7 @@ async function main() {
   const o = d.overall;
   app.innerHTML = '';
   app.append($(`<section class="card hero">
+    <button class="refresh" aria-label="Refresh" title="Refresh">↻</button>
     <div class="week">US economy · week of ${fmtDate(d.week_of)}</div>
     <div class="badge ${tone(o.score)}" role="img" aria-label="Grade ${o.grade}">${o.grade}</div>
     <div class="score">${Math.round(o.score)} / 100</div>
@@ -647,6 +652,20 @@ async function checkForUpdate() {
     }
   } catch (e) { /* offline or unsupported: keep the current page */ }
 }
+
+/* ---------- manual refresh: re-download the page, guide and data, then reload fresh ---------- */
+async function hardRefresh(btn) {
+  btn.classList.add('spin');
+  try {
+    await Promise.all(['./', 'info.js', 'grade.json'].map(f => fetch(f, { cache: 'reload' })));
+  } catch (e) { /* offline: just reload */ }
+  sessionStorage.removeItem('econ-reloaded');
+  location.replace(location.pathname + '?r=' + Date.now());
+}
+document.addEventListener('click', (ev) => {
+  const b = ev.target.closest('.refresh');
+  if (b) hardRefresh(b);
+});
 function letter(x) {
   x = Math.round(x);
   const cuts = [[93,'A+'],[85,'A'],[80,'A-'],[75,'B+'],[70,'B'],[65,'B-'],[58,'C+'],[52,'C'],[45,'C-'],[40,'D+'],[35,'D'],[30,'D-']];
