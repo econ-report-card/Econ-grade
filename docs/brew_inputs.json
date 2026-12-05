@@ -1,0 +1,898 @@
+{
+ "fetched": "2026-12-05T17:35:34+00:00",
+ "sources": [
+  {
+   "id": "fed_press",
+   "name": "Federal Reserve: press releases",
+   "kind": "official",
+   "role": "Policy decisions, statements, minutes",
+   "items": [
+    {
+     "title": "Federal Reserve Board announces approval of application by First Bancorp",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+     "date": "2026-12-04T21:30+00:00",
+     "new_24h": true,
+     "excerpt": "Federal Reserve Board announces approval of application by First Bancorp"
+    }
+   ],
+   "status": "ok",
+   "feed": "https://www.federalreserve.gov/feeds/press_all.xml"
+  },
+  {
+   "id": "fed_speeches",
+   "name": "Federal Reserve: speeches",
+   "kind": "official",
+   "role": "What Fed officials are signaling",
+   "items": [],
+   "status": "ok",
+   "feed": "https://www.federalreserve.gov/feeds/speeches.xml"
+  },
+  {
+   "id": "fed_notes",
+   "name": "Federal Reserve: FEDS Notes",
+   "kind": "official",
+   "role": "Staff research on current questions",
+   "items": [
+    {
+     "title": "FEDS Note: The Surprising Stability of Hedge Fund Repo Haircuts",
+     "url": "https://www.federalreserve.gov/econres/notes/feds-notes/the-surprising-stability-of-hedge-fund-repo-haircuts-20261125.html",
+     "date": "2026-11-25T20:45+00:00",
+     "new_24h": false,
+     "excerpt": "Samuel J. Hempel , R. Jay Kahn , Mia R. Kurta, and Ioana Neamtu Haircuts are a primary way cash lenders in the $12 trillion U.S. repo market protect themselves against losses if a borrower defaults. Haircuts in the Treasury repo market have drawn growing attention from policymakers and researchers since March 2020, particularly in the dealer-to-customer segment, such as dealers lending to hedge funds, where zero haircuts are common (Hempel et al. (2023))."
+    }
+   ],
+   "status": "ok",
+   "feed": "https://www.federalreserve.gov/feeds/feds_notes.xml"
+  },
+  {
+   "id": "liberty",
+   "name": "NY Fed: Liberty Street Economics",
+   "kind": "official",
+   "role": "Household debt, credit, consumer expectations",
+   "items": [],
+   "status": "ok",
+   "feed": "https://libertystreeteconomics.newyorkfed.org/feed/"
+  },
+  {
+   "id": "fredblog",
+   "name": "St. Louis Fed: FRED Blog",
+   "kind": "official",
+   "role": "Short explainers on the data we grade",
+   "items": [
+    {
+     "title": "Is the world economy moving in sync?",
+     "url": "https://fred.stlouisfed.org/blog/2026/12/is-the-world-economy-moving-in-sync",
+     "date": "2026-12-03T08:00-06:00",
+     "new_24h": false,
+     "excerpt": "Since 2000, economic growth rates around the world have increasingly risen and fallen together."
+    },
+    {
+     "title": "CPI excluding energy commodities",
+     "url": "https://fred.stlouisfed.org/blog/2026/11/cpi-excluding-energy-commodities",
+     "date": "2026-11-30T08:00-06:00",
+     "new_24h": false,
+     "excerpt": "The St. Louis Fed now publishes a version of CPI without energy commodities, to reduce the volatility in this price index."
+    }
+   ],
+   "status": "ok",
+   "feed": "https://fredblog.stlouisfed.org/feed/"
+  },
+  {
+   "id": "calcrisk",
+   "name": "Calculated Risk (Bill McBride)",
+   "kind": "analysis",
+   "role": "Data releases, housing, recession calls",
+   "items": [],
+   "status": "ok",
+   "feed": "https://www.calculatedriskblog.com/feeds/posts/default?alt=rss"
+  },
+  {
+   "id": "hiringlab",
+   "name": "Indeed Hiring Lab",
+   "kind": "analysis",
+   "role": "Job postings and hiring demand",
+   "items": [
+    {
+     "title": "November 2026 Jobs Report: Stable for Workers, Stuck for Seekers",
+     "url": "https://hiringlab.indeed.com/2026/12/04/november-2026-jobs-report/",
+     "date": "2026-12-04T14:30+00:00",
+     "new_24h": false,
+     "excerpt": "Welcome to a world where falling payrolls and falling unemployment rates can coexist. The post November 2026 Jobs Report: Stable for Workers, Stuck for Seekers appeared first on Indeed Hiring Lab ."
+    },
+    {
+     "title": "Indeed Hiring Lab and the World Economic Forum: Employers Are Offering More Training, but Not for Those Who May Need It Most",
+     "url": "https://hiringlab.indeed.com/2026/12/02/world-economic-forum-future-of-jobs/",
+     "date": "2026-12-02T23:00+00:00",
+     "new_24h": false,
+     "excerpt": "WEF’s global employer survey gives a forward-looking view of employer intentions, while Indeed’s data reveal what employers are doing in real time. The post Indeed Hiring Lab and the World Economic Forum: Employers Are Offering More Training, but Not for Those Who May Need It Most appeared first on Indeed Hiring Lab ."
+    },
+    {
+     "title": "October 2026 JOLTS Report: A Kettle on Low Heat",
+     "url": "https://hiringlab.indeed.com/2026/12/01/october-2026-jolts-report/",
+     "date": "2026-12-01T16:00+00:00",
+     "new_24h": false,
+     "excerpt": "The pressure is building, but low quits and hiring keep the kettle a long way from a whistle. The post October 2026 JOLTS Report: A Kettle on Low Heat appeared first on Indeed Hiring Lab ."
+    }
+   ],
+   "status": "ok",
+   "feed": "https://www.hiringlab.org/feed/"
+  },
+  {
+   "id": "employamerica",
+   "name": "Employ America",
+   "kind": "analysis",
+   "role": "Labor market and Fed policy, worker-focused",
+   "items": [
+    {
+     "title": "December 2026 FOMC Preview",
+     "url": "https://www.employamerica.org/fomc-meetings/december-2026-fomc-preview/",
+     "date": "2026-12-04T18:37+00:00",
+     "new_24h": true,
+     "excerpt": "We see the median dot at 2 hikes in 2027."
+    },
+    {
+     "title": "November 2026 Labor Market Recap",
+     "url": "https://www.employamerica.org/jobs-day/november-2026-labor-market-recap/",
+     "date": "2026-12-04T16:25+00:00",
+     "new_24h": true,
+     "excerpt": "It's hard to see a labor market reacceleration with today's data, but it still could happen."
+    },
+    {
+     "title": "Applauding the House’s Passage of the Bipartisan American Affordability and Jobs Act of 2026",
+     "url": "https://www.employamerica.org/expanding-energy-production/applauding-the-houses-passage-of-the-bipartisan-american-affordability-and-jobs-act-of-2026/",
+     "date": "2026-12-02T00:52+00:00",
+     "new_24h": false,
+     "excerpt": "We are proud to have provided our voice as advocates for BAAJA, which will make it easier to build new, much-needed, electricity generation, transmission, and natural gas infrastructure."
+    }
+   ],
+   "status": "ok",
+   "feed": "https://www.employamerica.org/feed/"
+  },
+  {
+   "id": "apricitas",
+   "name": "Apricitas Economics (Joseph Politano)",
+   "kind": "analysis",
+   "role": "Chart-heavy deep dives",
+   "items": [],
+   "status": "ok",
+   "feed": "https://www.apricitas.io/feed"
+  },
+  {
+   "id": "piie",
+   "name": "Peterson Institute (PIIE)",
+   "kind": "analysis",
+   "role": "Trade, tariffs, global economy",
+   "items": [
+    {
+     "title": "What's next for the EU-UK relationship?",
+     "url": "https://www.piie.com/events/2026/whats-next-eu-uk-relationship",
+     "date": "2026-12-16T09:00-05:00",
+     "new_24h": true,
+     "excerpt": "The United Kingdom voted in June 2016 to leave the European Union and, after long and difficult negotiations, left in January 2020. Brexit, as it is called, has continued to be a divisive issue in the nation, and lately several polls have shown that a majority of UK citizens think that it was a bad decision to leave. Andy Burnham, the new prime minister, has opened the debate around closer cooperation with the European Union and even said that a \"rejoin\" could be discussed. An EU-UK summit held in November took several steps to deepen the relationship between the two, notably in the area of…"
+    },
+    {
+     "title": "Chrystia Freeland on power, politics, and the future of democracy",
+     "url": "https://www.piie.com/events/2026/chrystia-freeland-power-politics-and-future-democracy",
+     "date": "2026-12-09T13:00-05:00",
+     "new_24h": true,
+     "excerpt": "Chrystia Freeland, former deputy prime minister of Canada, delivers a special O. John Olcay Lecture on Ethics and Economics in a conversation about her new book, Unreliable Boyfriend. Drawing on her years at the highest levels of government, Freeland offers a candid, deeply personal account of power, politics, and globalization. As a former journalist, she brings a reporter's perspective to her own political journey, her encounters with authoritarians and plutocrats, the evolving US-Canada relationship, and the challenges facing liberal democracy. The discussion explores the insights and…"
+    },
+    {
+     "title": "Wartime central banking in a European democracy",
+     "url": "https://www.piie.com/events/2026/wartime-central-banking-european-democracy",
+     "date": "2026-12-09T09:00-05:00",
+     "new_24h": true,
+     "excerpt": "Ukraine has faced Russian aggression and occupation of part of its territory since 2014 and full-scale war since February 2022. The war has also affected the National Bank of Ukraine (NBU), both as monetary authority and as the country's bank regulator and supervisor. It also interacted with the aftermath of an intense banking sector restructuring in the mid-2010s. What challenges has the war created for banks, other financial institutions, and the monetary authority itself? How has the NBU managed the macroeconomic uncertainty associated with Ukraine's acute dependency on external financial…"
+    },
+    {
+     "title": "Uncle Sam and the holding company: Why Washington's portfolio needs a Fed-style manager, not a sovereign wealth fund",
+     "url": "https://www.piie.com/blogs/realtime-economics/2026/uncle-sam-and-holding-company-why-washingtons-portfolio-needs-fed",
+     "date": "2026-12-03T10:30-05:00",
+     "new_24h": false,
+     "excerpt": "Under President Donald Trump, the United States has taken $30.8 billion worth of equity and equity-like positions in 41 companies across several strategic sectors key to national defense and economic security, including critical minerals, semiconductors, and quantum computing. Socialism, in its narrowest sense, is on the rise, with the US government increasingly owning, and in some cases steering,[1] the means of production. And if government equity stakes in frontier artificial intelligence (AI) companies materialize, this footprint will grow substantially. Right now, these stakes are…"
+    },
+    {
+     "title": "Martin Chorzempa on what's next for US chip export controls",
+     "url": "https://www.piie.com/newsroom/short-videos/2026/martin-chorzempa-whats-next-us-chip-export-controls",
+     "date": "2026-12-03T07:00-05:00",
+     "new_24h": false,
+     "excerpt": "Martin Chorzempa says the Nvidia scandal has shifted both the White House and Congress to call for more restrictive policies on US chip exports to China and pushed the Commerce Department to close loopholes in existing export control rules. Video excerpt published with permission of CNN International."
+    },
+    {
+     "title": "China's role in the world trading system: An assessment on the 25th anniversary of China joining the WTO",
+     "url": "https://www.piie.com/blogs/realtime-economics/2026/chinas-role-world-trading-system-assessment-25th-anniversary-china",
+     "date": "2026-12-01T11:08-05:00",
+     "new_24h": false,
+     "excerpt": "China took its place as the 143rd member of the World Trade Organization (WTO) on December 11, 2001, the culmination of a 15-year negotiating process. Its accession is no longer universally applauded, certainly not in Washington. A Chinese scholar writing about the anniversary quoted Treasury Secretary Scott Bessent, US Trade Representative Jameison Greer, and Vice President JD Vance each as saying that the United States supporting China's WTO entry was a major historic mistake, one of the most serious strategic misjudgments ever made by several American leaders. My view at the time was and…"
+    }
+   ],
+   "status": "ok",
+   "feed": "https://www.piie.com/rss/update.xml"
+  },
+  {
+   "id": "brookings",
+   "name": "Brookings (economics)",
+   "kind": "analysis",
+   "role": "Fiscal and economic policy",
+   "items": [],
+   "status": "failed",
+   "error": "ParseError: not well-formed (invalid token): line 115, column 44"
+  },
+  {
+   "id": "axios",
+   "name": "Axios (Macro and markets)",
+   "kind": "news",
+   "role": "Concise, even-toned news",
+   "items": [
+    {
+     "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
+     "url": "https://www.axios.com/2026/12/05/openai-anthropic-odni-ai-encryption-fears",
+     "date": "2026-12-05T17:28+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Trump's border wall puts access to a Texas Rangers massacre site in doubt",
+     "url": "https://www.axios.com/2026/12/05/border-wall-texas-massacre-site-latinos-lynching",
+     "date": "2026-12-05T13:42+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Trump picks his third White House press secretary this term",
+     "url": "https://www.axios.com/2026/12/05/trump-mike-waltz-white-house-press-secretary",
+     "date": "2026-12-05T05:08+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
+     "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv",
+     "date": "2026-12-05T01:46+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "China space weapons test puts spotlight on Trump's Golden Dome",
+     "url": "https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space",
+     "date": "2026-12-05T01:11+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Jeffries creates a kitchen Cabinet of close allies",
+     "url": "https://www.axios.com/2026/12/04/jeffries-house-democrats-delbene-horsford-dccc",
+     "date": "2026-12-04T19:45+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Supreme Court clears way for first U.S. military execution in 65 years",
+     "url": "https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan",
+     "date": "2026-12-04T19:44+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "How one GOP senator got Trump to stop tilting at windmills",
+     "url": "https://www.axios.com/2026/12/04/shelly-moore-capito-trump-wind-windmills",
+     "date": "2026-12-04T19:44+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Merz to tell Holocaust survivors he is \"deeply ashamed\" of rising antisemitism in Germany",
+     "url": "https://www.axios.com/2026/12/04/friedrich-merz-ashamed-antisemitism-germany",
+     "date": "2026-12-04T19:42+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Exclusive: Dan Holler, Rubio's \"indispensable\" adviser, leaving State Dept.",
+     "url": "https://www.axios.com/2026/12/04/marco-rubio-state-department-dan-holler",
+     "date": "2026-12-04T19:26+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Trump can proceed with Kennedy Center closure — but not its renaming",
+     "url": "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure",
+     "date": "2026-12-04T19:24+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Trump critic John Bolton gets six months behind bars",
+     "url": "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information",
+     "date": "2026-12-04T18:59+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    }
+   ],
+   "status": "ok",
+   "feed": "https://api.axios.com/feed/"
+  },
+  {
+   "id": "marketplace",
+   "name": "Marketplace",
+   "kind": "news",
+   "role": "Plain-language economic news",
+   "items": [
+    {
+     "title": "Could prediction markets be the new insurance?",
+     "url": "https://www.marketplace.org/episode/2026/12/05/could-prediction-markets-be-the-new-insurance",
+     "date": "2026-12-05T11:00+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "In a disappointing jobs report, one bright spot",
+     "url": "https://www.marketplace.org/episode/2026/12/04/in-a-disappointing-jobs-report-one-bright-spot",
+     "date": "2026-12-04T23:15+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Job seekers are iced out of a frozen labor market",
+     "url": "https://www.marketplace.org/episode/2026/12/03/job-seekers-are-iced-out-of-a-frozen-labor-market",
+     "date": "2026-12-03T23:35+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    }
+   ],
+   "status": "ok",
+   "feed": "https://www.marketplace.org/feed/podcast/marketplace/"
+  },
+  {
+   "id": "nyt",
+   "name": "New York Times: Economy",
+   "kind": "news",
+   "role": "Headlines only (paywalled)",
+   "items": [
+    {
+     "title": "Here’s the latest.",
+     "url": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-pinned",
+     "date": "2026-12-04T17:33+00:00",
+     "new_24h": true,
+     "excerpt": null
+    },
+    {
+     "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
+     "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
+     "date": "2026-12-04T21:05+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
+     "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
+     "date": "2026-12-04T16:22+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
+     "url": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
+     "date": "2026-12-04T22:01+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
+     "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html",
+     "date": "2026-12-04T13:55+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    },
+    {
+     "title": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+     "url": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
+     "date": "2026-12-04T04:52+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    },
+    {
+     "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market",
+     "url": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html",
+     "date": "2026-12-04T10:45+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    }
+   ],
+   "status": "ok",
+   "feed": "https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml"
+  },
+  {
+   "id": "bloomberg",
+   "name": "Bloomberg: Economics",
+   "kind": "news",
+   "role": "Headlines only (paywalled)",
+   "items": [
+    {
+     "title": "China Trade Lessons From Carter-Era Treasury Chief: New Economy",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-05/china-trade-lessons-from-carter-era-treasury-chief-new-economy",
+     "date": "2026-12-05T11:45+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "World Economy Latest: US Employers Cut Jobs Unexpectedly in November",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-05/world-economy-latest-us-employers-cut-jobs-unexpectedly-in-november",
+     "date": "2026-12-05T10:00+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Higher Employment Makes the BOC’s Job Easier: Canada Daily",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/higher-employment-makes-the-boc-s-job-easier-canada-daily",
+     "date": "2026-12-04T22:46+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/us-leisure-jobs-set-for-first-non-recession-drop-since-1940s",
+     "date": "2026-12-04T18:09+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "US Jobs See Surprise Drop, Extending Run of Uneven Hiring",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/us-employers-unexpectedly-cut-6-000-jobs-unemployment-falls",
+     "date": "2026-12-04T13:32+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    }
+   ],
+   "status": "ok",
+   "feed": "https://feeds.bloomberg.com/economics/news.rss"
+  },
+  {
+   "id": "ft",
+   "name": "Financial Times: Global economy",
+   "kind": "news",
+   "role": "Headlines only (paywalled)",
+   "items": [
+    {
+     "title": "Lula says Brazil will pursue solo trade talks as Mercosur schism grows",
+     "url": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e?syn-25a6b1a6=1",
+     "date": "2026-12-04T20:16+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "US economy unexpectedly loses 6,000 jobs in November",
+     "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+     "date": "2026-12-04T18:04+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Treading water",
+     "url": "https://www.ft.com/content/973410de-30c4-4499-9e22-0534727bd70a",
+     "date": "2026-12-04T16:44+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Global carbon tax on ice as US doubles down on threats to shipping nations",
+     "url": "https://www.ft.com/content/7aec1521-4470-4f48-b0dc-3019ee81b220?syn-25a6b1a6=1",
+     "date": "2026-12-04T12:14+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    },
+    {
+     "title": "FirstFT: Crypto crash",
+     "url": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e?syn-25a6b1a6=1",
+     "date": "2026-12-04T10:18+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    },
+    {
+     "title": "AI-led attacks pose ‘significant’ threat to economies, OECD warns",
+     "url": "https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab?syn-25a6b1a6=1",
+     "date": "2026-12-04T10:00+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    },
+    {
+     "title": "UK’s growth upgraded most of any G7 country",
+     "url": "https://www.ft.com/content/5c1f846f-1999-46c4-bf54-650f5dca1ad0?syn-25a6b1a6=1",
+     "date": "2026-12-04T10:00+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    },
+    {
+     "title": "Immigration high on the agenda for Spain’s rightwing coalition talks",
+     "url": "https://www.ft.com/content/831bedc8-ff28-429e-aea4-5e5646debc29?syn-25a6b1a6=1",
+     "date": "2026-12-04T06:00+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    },
+    {
+     "title": "The incredible inefficiency of global trade",
+     "url": "https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1",
+     "date": "2026-12-04T05:00+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    },
+    {
+     "title": "Distillers face up to a global whisky problem",
+     "url": "https://www.ft.com/content/ef6f325b-83fc-45f8-989c-34ec0adeeebd?syn-25a6b1a6=1",
+     "date": "2026-12-04T01:00+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    }
+   ],
+   "status": "ok",
+   "feed": "https://www.ft.com/global-economy?format=rss"
+  },
+  {
+   "id": "economist",
+   "name": "The Economist: Finance & economics",
+   "kind": "news",
+   "role": "Headlines only (paywalled)",
+   "items": [
+    {
+     "title": "Is AI to blame for the graduate recession?",
+     "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
+     "date": "2026-12-03T12:15+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    },
+    {
+     "title": "Is OPEC about to implode?",
+     "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
+     "date": "2026-12-03T10:23+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    },
+    {
+     "title": "Diversifying supply chains is hard—just ask Europe",
+     "url": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
+     "date": "2026-12-03T10:19+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    },
+    {
+     "title": "Unpacking Warren Buffett’s remarkable record",
+     "url": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
+     "date": "2026-12-02T22:49+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    },
+    {
+     "title": "China’s communists have too much faith in the stock market",
+     "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
+     "date": "2026-12-01T20:29+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    },
+    {
+     "title": "Youngsters are AI-proofing their future careers",
+     "url": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+     "date": "2026-12-01T19:47+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    }
+   ],
+   "status": "ok",
+   "feed": "https://www.economist.com/finance-and-economics/rss.xml"
+  },
+  {
+   "id": "wsj",
+   "name": "Wall Street Journal: Economy",
+   "kind": "news",
+   "role": "Headlines only (paywalled)",
+   "items": [
+    {
+     "title": "Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions",
+     "url": "https://www.wsj.com/economy/week-ahead-for-fx-bonds-fed-to-lead-busy-week-of-central-bank-decisions-744185ad?mod=rss_socialeconomyfeed",
+     "date": "2026-12-04T18:17+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "The U.S. lost 6,000 jobs in November, the Labor Department said, falling far short of expectations",
+     "url": "https://www.wsj.com/economy/jobs/november-jobs-report-unemployment-e76d4d63?mod=rss_socialeconomyfeed",
+     "date": "2026-12-04T17:09+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Canada Unemployment Rate Drops to 6.4% in November",
+     "url": "https://www.wsj.com/economy/jobs/canada-unemployment-rate-drops-to-6-4-in-november-638e253c?mod=rss_socialeconomyfeed",
+     "date": "2026-12-04T16:44+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "U.S. Consumer Mood Continuing to Climb in December",
+     "url": "https://www.wsj.com/economy/consumers/u-s-consumer-mood-continuing-to-climb-in-december-83de50dc?mod=rss_socialeconomyfeed",
+     "date": "2026-12-04T15:51+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Eurozone Retail Sales Rise Despite Cost-of-Living Concerns",
+     "url": "https://www.wsj.com/business/retail/eurozone-retail-sales-rise-despite-cost-of-living-concerns-fd4605d0?mod=rss_socialeconomyfeed",
+     "date": "2026-12-04T11:25+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    },
+    {
+     "title": "Global Economy to Accelerate Next Year as AI Boom Broadens, Says OECD",
+     "url": "https://www.wsj.com/economy/global/global-economy-to-accelerate-next-year-as-ai-boom-broadens-says-oecd-63c5285e?mod=rss_socialeconomyfeed",
+     "date": "2026-12-04T10:14+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    },
+    {
+     "title": "Global Food Prices Ease on Cheaper Sugar, Cereal, UN Says",
+     "url": "https://www.wsj.com/economy/global/global-food-prices-ease-on-cheaper-sugar-cereal-un-says-77c319d5?mod=rss_socialeconomyfeed",
+     "date": "2026-12-04T09:52+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    },
+    {
+     "title": "India Central Bank’s Jumbo Rate Hike Means It’s Serious About Inflation",
+     "url": "https://www.wsj.com/economy/central-banking/indias-central-bank-surprises-with-outsized-rate-hike-a1efb26d?mod=rss_socialeconomyfeed",
+     "date": "2026-12-04T08:43+00:00",
+     "new_24h": false,
+     "excerpt": "…"
+    }
+   ],
+   "status": "ok",
+   "feed": "https://feeds.content.dowjones.io/public/rss/socialeconomyfeed"
+  }
+ ],
+ "pages": [
+  {
+   "name": "Atlanta Fed GDPNow (live GDP estimate)",
+   "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+  },
+  {
+   "name": "Cleveland Fed inflation nowcast",
+   "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+  },
+  {
+   "name": "BEA release schedule",
+   "url": "https://www.bea.gov/news/schedule"
+  },
+  {
+   "name": "BLS release calendar",
+   "url": "https://www.bls.gov/schedule/news_release/"
+  },
+  {
+   "name": "Fed calendar (speeches, meetings)",
+   "url": "https://www.federalreserve.gov/newsevents/calendar.htm"
+  }
+ ],
+ "dashboard": {
+  "overall": {
+   "grade": "D-",
+   "score": 32.5,
+   "change_1w": 2.6
+  },
+  "summary": "Inflation and consumer are a drag.",
+  "areas": {
+   "labor": {
+    "name": "Labor",
+    "grade": "C",
+    "score": 52.6
+   },
+   "growth": {
+    "name": "Growth",
+    "grade": "C+",
+    "score": 62.7
+   },
+   "inflation": {
+    "name": "Inflation",
+    "grade": "F",
+    "score": 17.2
+   },
+   "financial": {
+    "name": "Financial conditions",
+    "grade": "D-",
+    "score": 32.7
+   },
+   "consumer": {
+    "name": "Consumer",
+    "grade": "F",
+    "score": 22.1
+   }
+  },
+  "early_warning": {
+   "level": "Caution",
+   "recession_rate": 22,
+   "base_rate": 11
+  },
+  "stress_test": {
+   "stage": "Holding",
+   "straws": {
+    "Stock-market drop": "watch",
+    "Layoffs start": "ok",
+    "Credit shock": "ok",
+    "Inflation stuck high": "watch"
+   },
+   "wires": [
+    "Nasdaq drop from its 1-year high: 11.6% (watch)",
+    "Market fear gauge (VIX, 5-day avg): 20.4 (ok)",
+    "Jobless claims, rise from 1-year low: 0.0% (ok)",
+    "Sahm recession indicator: -0.03 (ok)",
+    "Corporate credit spread, rise in 6 months: 0.12 pts (ok)",
+    "Core inflation (PCE), 3-month pace: 3.6% (watch)"
+   ]
+  },
+  "outlook": "The model expects the grade to hold roughly steady: D- (32) now, D- (30) in 13 weeks (80% range 2–55). Most likely to improve: inflation and financial conditions. Most likely to weaken: growth and labor. Recession odds over the next 6 months: 7% (low). Expected readings: unemployment 4.1% in Feb (now 4.0%), CPI inflation 3.2% in Jan (now 3.9%), core PCE 3.1% in Jan (now 3.3%). No recession warning signs are flashing.",
+  "recession_odds_6m": 6.7,
+  "watch_list": [
+   "Jobless claims (4-wk avg): 194.0k (ok)",
+   "Sahm recession indicator: -0.03 (ok)",
+   "Yield curve (10y-3m): 0.67% (ok)",
+   "Financial conditions (NFCI): -0.41 (ok)",
+   "Corporate credit spread: 1.52% (ok)"
+  ],
+  "kshape": {
+   "lower_income_strain": "Elevated",
+   "gap": "Typical",
+   "text": "Households earning under $50k put their odds of missing a debt payment at 18.4%, close to usual (average 17.6%), versus 8.4% for those over $100k. Actual card delinquencies are below normal (2.8% vs 3.8%). After inflation, pay is down 1.1% for lower-paid workers, flat in the middle and down 2.9% for the top 10%. People feel much worse than they spend: sentiment is near record lows while spending is still growing. The gap between income groups isn't unusually wide on these measures; the clearest split is in who owns the stock market (top 1%: 51% of stocks; bottom half: 0.6%)."
+  },
+  "cushions": {
+   "level": "Mixed",
+   "text": "Households aren't overloaded with debt (payments are manageable, few are falling behind, credit is available), but paychecks and savings are thin. A downturn would hit spending quickly, and the wealth that looks like a buffer is mostly held by the top and depends on markets."
+  },
+  "indicators": {
+   "Payroll growth (3-mo avg, k/mo)": {
+    "value": 47.0,
+    "unit": "k",
+    "as_of": "2026-11-01",
+    "score": 29.0
+   },
+   "Unemployment rate": {
+    "value": 4.0,
+    "unit": "%",
+    "as_of": "2026-11-01",
+    "score": 86.0
+   },
+   "Initial jobless claims (4-wk avg)": {
+    "value": 194.0,
+    "unit": "k",
+    "as_of": "2026-11-28",
+    "score": 91.6
+   },
+   "Sahm recession indicator": {
+    "value": -0.03,
+    "unit": "pts",
+    "as_of": "2026-11-01",
+    "score": 71.5
+   },
+   "Hiring rate (JOLTS, % of jobs)": {
+    "value": 3.4,
+    "unit": "%",
+    "as_of": "2026-10-01",
+    "score": 42.0
+   },
+   "Real GDP growth (YoY)": {
+    "value": 2.29,
+    "unit": "%",
+    "as_of": "2026-07-01",
+    "score": 43.3
+   },
+   "Industrial production (YoY)": {
+    "value": 1.66,
+    "unit": "%",
+    "as_of": "2026-10-01",
+    "score": 45.1
+   },
+   "NY Fed Weekly Economic Index": {
+    "value": 3.75,
+    "unit": "%",
+    "as_of": "2026-11-28",
+    "score": 89.6
+   },
+   "Core PCE inflation (YoY)": {
+    "value": 3.26,
+    "unit": "%",
+    "as_of": "2026-10-01",
+    "score": 17.7
+   },
+   "CPI inflation (YoY)": {
+    "value": 3.95,
+    "unit": "%",
+    "as_of": "2026-10-01",
+    "score": 22.2
+   },
+   "5y5y inflation expectations": {
+    "value": 2.1,
+    "unit": "%",
+    "as_of": "2026-12-04",
+    "score": 68.8
+   },
+   "Gas prices (YoY change)": {
+    "value": 17.42,
+    "unit": "%",
+    "as_of": "2026-11-30",
+    "score": 41.6
+   },
+   "Chicago Fed financial conditions": {
+    "value": -0.41,
+    "unit": "idx",
+    "as_of": "2026-11-27",
+    "score": 28.1
+   },
+   "Yield curve (10y-2y)": {
+    "value": 0.22,
+    "unit": "%",
+    "as_of": "2026-12-04",
+    "score": 23.4
+   },
+   "Corporate credit spread (Baa-10y)": {
+    "value": 1.52,
+    "unit": "%",
+    "as_of": "2026-12-03",
+    "score": 81.4
+   },
+   "Real retail sales (YoY)": {
+    "value": 2.38,
+    "unit": "%",
+    "as_of": "2026-10-01",
+    "score": 51.0
+   },
+   "Consumer sentiment (UMich)": {
+    "value": 48.0,
+    "unit": "idx",
+    "as_of": "2026-10-01",
+    "score": 15.1
+   },
+   "Real disposable income (YoY)": {
+    "value": 1.61,
+    "unit": "%",
+    "as_of": "2026-10-01",
+    "score": 41.0
+   },
+   "Housing starts (k, annualized)": {
+    "value": 1309.0,
+    "unit": "k",
+    "as_of": "2026-10-01",
+    "score": 58.3
+   },
+   "30-yr mortgage rate": {
+    "value": 7.21,
+    "unit": "%",
+    "as_of": "2026-12-03",
+    "score": 20.7
+   },
+   "Home prices, Case-Shiller (YoY)": {
+    "value": 2.1,
+    "unit": "%",
+    "as_of": "2026-09-01",
+    "score": 64.3
+   },
+   "New-home months of supply": {
+    "value": 8.0,
+    "unit": "mo",
+    "as_of": "2026-10-01",
+    "score": 52.3
+   },
+   "Nasdaq Composite (YoY)": {
+    "value": 2.58,
+    "unit": "%",
+    "as_of": "2026-12-04",
+    "score": 20.7
+   },
+   "S&P 500 (YoY)": {
+    "value": 7.8,
+    "unit": "%",
+    "as_of": "2026-12-03",
+    "score": 24.9
+   },
+   "VIX volatility": {
+    "value": 18.46,
+    "unit": "idx",
+    "as_of": "2026-12-03",
+    "score": 36.1
+   }
+  }
+ }
+}
