@@ -172,8 +172,7 @@ button { font-family: inherit; }
 @keyframes pop { 40% { transform: scale(1.35); } }
 .ic-svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; vertical-align: -.2em; }
 .act .ic-svg { width: 20px; height: 20px; stroke-width: 1.6; }
-.act.react.on { color: var(--ink); } .act.react.on .ic-svg { fill: currentColor; }
-.act.save.on { color: var(--brand); } .act.save.on .ic-svg { fill: currentColor; }
+.act.save.on { color: var(--ink); } .act.save.on .ic-svg circle { fill: currentColor; } .act.save.on .ic-svg { stroke-width: 2.2; }
 .chip .ic-svg, .streak .ic-svg, .btn .ic-svg, .bl-eye .ic-svg { margin-right: 5px; }
 
 .btn .ic-svg { fill: currentColor; stroke-width: 0; }
@@ -181,11 +180,6 @@ button { font-family: inherit; }
 .ava .ic-svg { width: 20px; height: 20px; color: var(--ink); }
 .st-head .ava .ic-svg { color: #fff; }
 .cw-mk .ic-svg { width: 18px; height: 18px; color: var(--ink-2); }
-.reacts { display: flex; gap: 2px; padding: 0 12px 10px; }
-.reacts[hidden] { display: none; }
-.reacts button { border: 0; background: var(--page); border-radius: 99px; font-size: 22px; width: 44px; height: 44px; cursor: pointer;
-                 transition: transform .15s var(--ease); }
-.reacts button:active { transform: scale(1.25); }
 .sec-body { border-top: .5px solid var(--grid); padding: 6px 22px 22px; animation: fadeIn .35s var(--ease); }
 @keyframes fadeIn { from { opacity: 0; transform: translateY(-6px); } }
 .sec-body .card { background: none; box-shadow: none; padding: 10px 0 0; border-radius: 0; }
@@ -575,6 +569,7 @@ const ICONS = {
   shipping: '<path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5v-9z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/>',
   heart: '<path d="M12 20s-7.5-4.6-9.2-9.3C1.7 7.6 3.7 4.5 7 4.5c2 0 3.3 1.1 5 3 1.7-1.9 3-3 5-3 3.3 0 5.3 3.1 4.2 6.2C19.5 15.4 12 20 12 20z"/>',
   bookmark: '<path d="M6 3h12v18l-6-4.5L6 21V3z"/>',
+  eye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
   share: '<path d="M12 15V3M7.5 7.5 12 3l4.5 4.5M5 12v8h14v-8"/>',
   flame: '<path d="M12 21c-4 0-7-2.7-7-6.5 0-3.3 2.4-5.4 4-8 .8 1.6 1.5 2.6 3 3.5 0-2.6 1.2-5 3-7 .7 3.4 5 5.6 5 11.5 0 3.8-3 6.5-8 6.5z"/>',
   play: '<path d="M7 4.5v15l12-7.5-12-7.5z"/>',
@@ -653,7 +648,6 @@ function sec(p) {
   const seen = store.get('econ-sig', {});
   const isNew = seen[p.id] !== undefined && seen[p.id] !== p.sig;
   const saved = store.get('econ-saved', []).includes(p.id);
-  const liked = !!store.get('econ-react', {})[p.id];
   const el = $(`<article class="sec reveal" id="sec-${p.id}" data-tone="${p.tone || ''}" data-new="${isNew}">
     <div class="post-top"><span class="ava" style="--tone:var(--${p.tone || 'grid'})">${icon(p.icon)}</span>
       <div class="post-who"><b>${esc(p.title)}</b><span>${esc(cap(p.sub))} · ${p.when}</span></div>
@@ -662,8 +656,7 @@ function sec(p) {
       <span class="post-hl">${esc(p.hl)}</span>
       <span class="sec-mark">${p.marker}</span></button>
     <div class="post-actions">
-      <button class="act react ${liked ? 'on' : ''}" aria-pressed="${liked}">${icon('heart', 'e')}<span>${liked ? 'Liked' : 'Like'}</span></button>
-      <button class="act save ${saved ? 'on' : ''}" aria-pressed="${saved}">${icon('bookmark', 'e')}<span>${saved ? 'Saved' : 'Save'}</span></button>
+      <button class="act save ${saved ? 'on' : ''}" aria-pressed="${saved}">${icon('eye', 'e')}<span>${saved ? 'Watching' : 'Watch'}</span></button>
       <button class="act share">${icon('share', 'e')}<span>Share</span></button>
       <button class="act more" aria-hidden="true" tabindex="-1">Details <span class="chev">⌄</span></button>
     </div>
@@ -679,15 +672,6 @@ function sec(p) {
   };
   head.addEventListener('click', () => el._set(!el.classList.contains('open')));
   el.querySelector('.more').addEventListener('click', () => el._set(!el.classList.contains('open')));
-  const rb = el.querySelector('.react');
-  rb.addEventListener('click', () => {
-    const all = store.get('econ-react', {}), on = !all[p.id];
-    if (on) all[p.id] = 1; else delete all[p.id];
-    store.set('econ-react', all);
-    rb.classList.toggle('on', on); rb.setAttribute('aria-pressed', on);
-    rb.querySelector('span').textContent = on ? 'Liked' : 'Like';
-    rb.querySelector('svg').classList.remove('pop'); void rb.offsetWidth; rb.querySelector('svg').classList.add('pop');
-  });
   const sb = el.querySelector('.save');
   sb.addEventListener('click', () => {
     let s = store.get('econ-saved', []);
@@ -695,9 +679,9 @@ function sec(p) {
     s = on ? [...s, p.id] : s.filter(x => x !== p.id);
     store.set('econ-saved', s);
     sb.classList.toggle('on', on); sb.setAttribute('aria-pressed', on);
-    sb.querySelector('span').textContent = on ? 'Saved' : 'Save';
+    sb.querySelector('span').textContent = on ? 'Watching' : 'Watch';
     sb.querySelector('svg').classList.remove('pop'); void sb.offsetWidth; sb.querySelector('svg').classList.add('pop');
-    toast(on ? 'Saved. Find it under Saved' : 'Removed from Saved');
+    toast(on ? 'Watching. Find it under Watching' : 'Stopped watching');
     applyFilter();
   });
   el.querySelector('.share').addEventListener('click', () => sharePost(p));
@@ -720,13 +704,12 @@ function applyFilter() {
   const saved = store.get('econ-saved', []);
   let shown = 0;
   document.querySelectorAll('#app .sec').forEach(el => {
-    const id = el.id.slice(4), t = el.dataset.tone;
-    const ok = FILTER === 'all' || (FILTER === 'saved' && saved.includes(id))
-            || (FILTER === 'hot' && (t === 'serious' || t === 'critical' || el.dataset.new === 'true'));
+    const id = el.id.slice(4);
+    const ok = FILTER === 'all' || (FILTER === 'saved' && saved.includes(id));
     el.hidden = !ok; if (ok) shown++;
   });
   const e = document.getElementById('feed-empty');
-  if (e) { e.hidden = shown > 0; e.textContent = FILTER === 'saved' ? 'Nothing saved yet. Tap Save on any post.' : 'Nothing’s on fire right now. Enjoy it.'; }
+  if (e) { e.hidden = shown > 0; e.textContent = 'Nothing on your watch list yet. Tap Watch on any section.'; }
 }
 let revealIO;
 function reveal(el) {
@@ -854,8 +837,7 @@ async function main() {
   app.append($(`<h2 class="feed-h">Get the full picture.</h2>`), $(`<p class="feed-sub">Every gauge behind the grade. Tap any one to dig in.</p>`));
   app.append($(`<div class="feed-bar" role="toolbar" aria-label="Filter the feed"><div class="segctl">
     <button class="chip" data-f="all" aria-pressed="true">All</button>
-    <button class="chip" data-f="hot" aria-pressed="false">Hot</button>
-    <button class="chip" data-f="saved" aria-pressed="false">Saved</button></div>
+    <button class="chip" data-f="saved" aria-pressed="false">Watching</button></div>
     <span class="sp"></span><button class="linkbtn" id="toggle-all">Expand all</button></div>`));
   const mini = (t, txt) => `<span class="badge mini ${t}">${esc(txt)}</span>`;
   const note = (h) => $(`<p class="note">${h}</p>`);
