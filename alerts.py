@@ -46,6 +46,7 @@ def changes(prev, new):
                            "rotating_light", 5))
         elif before == "tripped" and w["status"] != "tripped":
             alerts.append((f"Warning sign cleared: {w['label']}", f"Now {w['value']}{w['unit']}.", "white_check_mark", 3))
+    alerts += stress_changes(prev.get("stress") or {}, new.get("stress") or {})
     p_old = prev.get("forecast", {}).get("recession", {}).get("prob")
     p_new = new.get("forecast", {}).get("recession", {}).get("prob")
     if p_old is not None and p_new is not None:
@@ -53,6 +54,38 @@ def changes(prev, new):
             if (p_old < lvl) != (p_new < lvl):
                 alerts.append((f"Recession odds {'above' if p_new >= lvl else 'back below'} {lvl}%",
                                f"Next-6-month odds {p_old:.0f}% → {p_new:.0f}%.", "warning", 4))
+    return alerts
+
+
+STAGES = ["Holding", "Strained", "Breaking"]
+
+
+def stress_changes(ps, ns):
+    """Stress test: alert when a straw moves to watch or tripped, clears, or the overall stage changes."""
+    alerts = []
+    if not ns:
+        return alerts
+    if ps.get("stage") and ps["stage"] != ns["stage"]:
+        worse = STAGES.index(ns["stage"]) > STAGES.index(ps["stage"])
+        alerts.append((f"Stress test: {ps['stage']} → {ns['stage']}", ns["text"],
+                       "rotating_light" if worse else "white_check_mark", 5 if ns["stage"] == "Breaking" else 4 if worse else 3))
+    before = {x["key"]: x["status"] for x in ps.get("straws", [])}
+    rank = {"ok": 0, "watch": 1, "tripped": 2}
+    for x in ns.get("straws", []):
+        b, a = before.get(x["key"]), x["status"]
+        if b is None or a == b:
+            continue
+        wires = [w for w in ns["wires"] if w["straw"] == x["key"] and w["status"] != "ok"] or \
+                [w for w in ns["wires"] if w["straw"] == x["key"]]
+        detail = " ".join(f"{w['label']}: {w['value']}{w['unit']} (watch {w['watch']}{w['unit']}, "
+                          f"trips at {w['trip']}{w['unit']})." for w in wires)
+        if rank[a] > rank[b]:
+            word = "TRIPPED" if a == "tripped" else "on watch"
+            alerts.append((f"Stress test – {x['name']}: {word}", detail + " " + wires[0]["why"],
+                           "warning" if a == "tripped" else "eyes", 4 if a == "tripped" else 3))
+        elif b == "tripped":   # stepping down from watch to clear is silent, to avoid back-and-forth pings
+            alerts.append((f"Stress test – {x['name']}: {'eased to watch' if a == 'watch' else 'cleared'}",
+                           detail, "white_check_mark", 2))
     return alerts
 
 
@@ -64,6 +97,10 @@ def digest(new):
     if new.get("early", {}).get("early"):
         sig = new["early"]["early"].get("signal", {})
         areas += f"\nEarly warning: {sig.get('level')} ({sig.get('rate')}% recession odds historically, normal {sig.get('base_rate')}%)"
+    if new.get("stress"):
+        st = new["stress"]
+        on = [x["name"].lower() for x in st["straws"] if x["status"] != "ok"]
+        areas += f"\nStress test: {st['stage']}" + (f" (watching: {', '.join(on)})" if on else "")
     body = (f"{o['grade']} ({o['score']:.0f}/100, {o['change_1w']:+.0f} vs last week). {new.get('summary', '')}\n"
             f"{areas}\n")
     if fo:

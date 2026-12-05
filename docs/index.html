@@ -116,6 +116,8 @@ h2 { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: u
 .ol-table td:not(:first-child) { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .ol-table .badge { width: 26px; height: 26px; font-size: 11px; vertical-align: middle; }
 .ol-table .sub { display: block; font-size: 12px; color: var(--ink-2); }
+.ol-table.stress tr.wire td { border-top: 0; padding: 0 0 8px 12px; font-size: 13px; }
+.ol-table.stress tr.wire td:last-child { padding-left: 0; }
 .ol-sub { font-size: 13px; font-weight: 600; margin: 22px 0 2px; }
 .rec-big { font-size: 40px; font-weight: 600; line-height: 1.1; }
 .watch { display: flex; gap: 10px; padding: 10px 0; border-top: 1px solid var(--grid); align-items: flex-start; }
@@ -380,6 +382,9 @@ async function main() {
     ${d.early && d.early.early.signal ? `<div class="ew"><span class="muted">Early warning</span>
       <span class="pill sm ${d.early.early.signal.tone}">${esc(d.early.early.signal.level)}</span>
       <span class="small muted">${trendWord(d.early.early.change_13w, true)}</span></div>` : ''}
+    ${d.stress ? `<div class="ew"><span class="muted">Stress test</span>
+      <span class="pill sm ${d.stress.tone}">${esc(d.stress.stage)}</span>
+      <span class="small muted">${d.stress.straws.filter(x => x.status !== 'ok').length} of 4 on watch or tripped</span></div>` : ''}
   </section>`));
 
   app.append($(`<h2>The five areas</h2>`));
@@ -395,6 +400,14 @@ async function main() {
     app.append($(`<p class="note">Built only from indicators that tend to turn before the economy does. Not part of the
       grade above. Odds are how often a recession began within 12 months of a similar reading since 1990; this is
       a “be alert” gauge, and it has given false alarms (1998, 2011, 2016, 2022).</p>`));
+  }
+
+  if (d.stress) {
+    app.append($(`<h2>Stress test · what could tip it over</h2>`));
+    app.append(stressCard(d.stress, d.recessions));
+    app.append($(`<p class="note">Tripwires for the shocks most likely to break this economy: a stock-market drop,
+      a wave of layoffs, a credit shock, and inflation stuck high (which stops the Fed from helping). You get a phone
+      alert when one goes on watch or trips, or the stage changes. Not part of the grade.</p>`));
   }
 
   app.append($(`<h2>Grade history</h2>`));
@@ -688,6 +701,49 @@ document.addEventListener('click', (ev) => {
   if (b) hardRefresh(b);
 });
 
+/* ---------- stress test ---------- */
+function stressCard(st, recs) {
+  const word = { ok: 'Clear', watch: 'Watch', tripped: 'Tripped' };
+  const tone = { ok: 'good', watch: 'warning', tripped: 'critical' };
+  const fmt = (w, v) => v === null ? '–' : (w.unit === '%' ? v.toFixed(1) + '%' : w.unit === ' pts' ? v.toFixed(2) + ' pts' : v.toFixed(w.key === 'sahm' ? 2 : 1));
+  const rows = st.straws.map(x => {
+    const ws = st.wires.filter(w => w.straw === x.key).map(w => `<tr class="wire"><td>${esc(w.label)}
+        <span class="sub">watch ${fmt(w, w.watch)} · trips ${fmt(w, w.trip)}${w.yoy !== undefined ? ` · yearly rate ${w.yoy.toFixed(1)}%` : ''}</span></td>
+        <td><b>${fmt(w, w.value)}</b>${w.status !== 'ok' ? `<span class="sub">${word[w.status].toLowerCase()}</span>` : ''}</td></tr>`).join('');
+    return `<tr><td><b>${esc(x.name)}</b></td><td><span class="pill sm ${tone[x.status]}">${word[x.status]}</span></td></tr>${ws}`;
+  }).join('');
+  const h = st.history, eps = h.breaking_episodes || [];
+  const falseA = eps.filter(e => e.false_alarm);
+  const yr = e => e.start.slice(0, 4);
+  const el = $(`<section class="card">
+    <div class="ew-level"><span class="pill ${st.tone}">${esc(st.stage)}</span>
+      <span class="small muted">as of ${fmtDate(st.as_of)}</span></div>
+    <p class="ew-text">${esc(st.text)}</p>
+    <table class="ol-table stress" style="margin-top:12px">${rows}</table>
+    <div class="ol-sub">Stage since 1990</div>
+    <div class="chart" id="stress-strip"></div>
+    <div class="legend"><span><i style="background:var(--serious)"></i>Strained</span>
+      <span><i style="background:var(--critical)"></i>Breaking</span>
+      <span><i style="background:var(--rec);outline:1px solid var(--grid)"></i>Recession</span></div>
+    <p class="small muted" style="margin:6px 0 0">“Breaking” (layoffs plus a market or credit shock) showed up in every
+      recession since 1990, though usually as it was starting rather than before. Outside recessions it appeared
+      ${falseA.length ? `only briefly (${falseA.map(yr).join(', ')})` : 'never'}. “Strained” is common
+      (${h.Strained.share}% of weeks): one shock alone usually passes.</p>
+  </section>`);
+  requestAnimationFrame(() => {
+    const box = el.querySelector('#stress-strip'), W = box.clientWidth || 340, H = 34;
+    const t = st.timeline, x0 = new Date(t[0][0]).getTime(), x1 = new Date(t[t.length - 1][0]).getTime();
+    const X = d => (new Date(d).getTime() - x0) / (x1 - x0) * W, bw = Math.max(1, W / t.length + 0.5);
+    let g = '';
+    (recs || []).forEach(([a, b]) => { if (new Date(b) < new Date(t[0][0])) return;
+      g += `<rect x="${Math.max(0, X(a))}" y="0" width="${Math.max(2, X(b) - Math.max(0, X(a)))}" height="${H - 14}" fill="var(--rec)"/>`; });
+    t.forEach(([d, v]) => { if (v) g += `<rect x="${X(d)}" y="${v === 2 ? 2 : 8}" width="${bw}" height="${v === 2 ? 16 : 10}" fill="var(--${v === 2 ? 'critical' : 'serious'})"/>`; });
+    for (let y = 1990; y <= new Date(x1).getFullYear(); y += 10)
+      g += `<text x="${X(y + '-01-01')}" y="${H - 2}" text-anchor="${y === 1990 ? 'start' : 'middle'}">${y}</text>`;
+    box.innerHTML = `<svg width="${W}" height="${H}" role="img" aria-label="Stress-test stage since 1990">${g}</svg>`;
+  });
+  return el;
+}
 /* ---------- K-shape card ---------- */
 function kshapeCard(k) {
   const sg = k.signal, sce = k.sce, pay = k.pay, cc = k.card_delinquency, mg = k.mood_gap, st = k.stocks;

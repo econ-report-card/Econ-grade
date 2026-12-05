@@ -346,6 +346,11 @@ if __name__ == "__main__":
     from forecast import build
     out["forecast"] = build(out, overall, areas, refresh)
     try:
+        import stress
+        out["stress"] = stress.build(out["recessions"], refresh)
+    except Exception as e:  # context panel only: never block the grade
+        print("Stress test skipped:", type(e).__name__, e)
+    try:
         import kshape
         out["kshape"] = kshape.build(refresh)
     except Exception as e:  # context panel only: never block the grade
