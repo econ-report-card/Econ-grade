@@ -350,11 +350,28 @@ dialog.story::backdrop { background: #000; }
 .st-x { margin-left: auto; border: 0; background: none; color: #fff; font-size: 26px; cursor: pointer; width: 40px; height: 40px; }
 .st-body { flex: 1; display: flex; flex-direction: column; justify-content: center; animation: stIn .45s var(--ease); }
 @keyframes stIn { from { opacity: 0; transform: scale(.97) translateY(10px); } }
-.st-big { color: var(--st, #F5F5F7); font-size: clamp(96px, 34vw, 160px); font-weight: 700; line-height: .95; letter-spacing: -.06em; }
-.st-hl { font-size: clamp(30px, 8.5vw, 42px); font-weight: 700; line-height: 1.08; letter-spacing: -.03em; margin: 18px 0 0; text-wrap: balance; }
+.st-big { color: var(--st, #F5F5F7); font-size: clamp(72px, 24vw, 120px); font-weight: 700; line-height: .95; letter-spacing: -.06em; }
+.st-hl { font-size: clamp(24px, 6.8vw, 32px); font-weight: 700; line-height: 1.08; letter-spacing: -.03em; margin: 18px 0 0; text-wrap: balance; }
 .st-sub { font-size: 17px; opacity: .8; margin: 14px 0 0; }
 .st-tag { display: inline-flex; align-self: flex-start; font-size: 17px; font-weight: 600; padding: 0; background: none !important;
           color: #A1A1A6 !important; margin-bottom: 8px; }
+.st-kick { font-size: 15px; font-weight: 600; color: #A1A1A6; margin-bottom: 6px; }
+.st-cmp { display: grid; gap: 10px; margin: 20px 0 0; }
+.st-cmp div { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "l v" "b b"; gap: 4px 10px; font-size: 13px; }
+.st-cmp span { grid-area: l; color: #A1A1A6; } .st-cmp b { grid-area: v; font-weight: 600; }
+.st-cmp i { grid-area: b; display: block; height: 8px; border-radius: 4px; background: #48484A; }
+.st-cmp i.lead { background: var(--st, #F5F5F7); }
+.st-why { font-size: 16px; line-height: 1.4; color: #D1D1D6; margin: 18px 0 0; }
+.st-watch { font-size: 15px; line-height: 1.4; color: #D1D1D6; margin: 12px 0 0; padding: 12px 14px; border: 1px solid #3A3A3C; border-radius: 14px; }
+.st-watch b { display: block; font-size: 12px; font-weight: 600; color: #A1A1A6; margin-bottom: 2px; }
+.st-list { list-style: none; counter-reset: n; margin: 18px 0 0; padding: 0; display: grid; gap: 14px; }
+.st-list li { counter-increment: n; display: grid; grid-template-columns: 30px 1fr; gap: 2px 8px; font-size: 15px; line-height: 1.4; color: #D1D1D6; }
+.st-list li::before { content: counter(n); grid-row: span 2; font-size: 22px; font-weight: 700; color: #F5F5F7; }
+.st-list b { color: #F5F5F7; font-weight: 600; }
+.st-acts { position: relative; z-index: 2; display: flex; gap: 10px; justify-content: center; }
+.st-share { border: 1px solid #48484A; background: none; color: #F5F5F7; border-radius: 99px; padding: 11px 20px; font-size: 17px;
+            display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+.st-share .ic-svg { width: 18px; height: 18px; }
 .st-go { position: relative; z-index: 2; align-self: center; border: 0; border-radius: 99px; padding: 12px 26px; font-size: 17px;
          font-weight: 400; background: #F5F5F7; color: #000; cursor: pointer; }
 .st-hint { text-align: center; font-size: 12px; opacity: .55; margin-top: 10px; }
@@ -721,16 +738,89 @@ function reveal(el) {
   revealIO.observe(el);
 }
 
-/* ---------- stories: a swipeable recap, one card per post ---------- */
-let SI = 0;
+/* ---------- stories: this week's takeaways, not a replay of the feed ----------
+   Each card is one surprising, true thing in the data: a big number, what it says, why it matters, what to watch.
+   Built from the data each week; a card only appears when its condition holds. */
+let SI = 0, STORIES = [];
+const pctS = x => (x > 0 ? '+' : x < 0 ? '−' : '') + Math.abs(x).toFixed(1) + '%';
+function buildStories(d, o, rf) {
+  const S = [], k = d.kshape, st = d.stress, H = histModel(o), R = riskModel(d);
+  const wire = key => st && (st.wires || []).find(w => w.key === key);
+  const ord = n => n + (n % 10 === 1 && n % 100 !== 11 ? 'st' : n % 10 === 2 && n % 100 !== 12 ? 'nd' : n % 10 === 3 && n % 100 !== 13 ? 'rd' : 'th');
+  if (k && k.mood_gap && k.mood_gap.gap_pct >= 80) {
+    const m = k.mood_gap;
+    S.push({ id: 'mood', icon: 'fun', kick: 'The mood gap', short: 'Mood gap', big: `${ord(m.sentiment_pct)}`, tone: 'critical', go: 'kshape',
+      sig: m.sentiment_pct + '/' + m.spending_yoy,
+      hl: `Americans feel worse than almost any time since 1990, but they keep spending.`,
+      bars: [['How people feel (percentile)', m.sentiment_pct, `${ord(m.sentiment_pct)}`], ['How they spend (percentile)', m.spending_pct, `${ord(m.spending_pct)}`]],
+      why: `Consumer mood ranks in the ${ord(m.sentiment_pct)} percentile since 1990, yet spending is up ${pctS(m.spending_yoy)} after inflation. Spending, not mood, is what moves the economy.`,
+      watch: 'Spending growth. If it heads toward zero, the bad mood has turned into action.' });
+  }
+  if (H.slump && H.slump.n >= 24) {
+    const old = (() => { let c = 0, best = 0; H.smooth.slice(0, -H.slump.n).forEach(p => { c = p[1] < 45 ? c + 1 : 0; best = Math.max(best, c); }); return best; })();
+    S.push({ id: 'slump', icon: 'history', kick: H.record ? 'A record' : 'The long grind', short: H.record ? 'Record' : 'Slump', big: `${H.slump.n} mo`, tone: 'critical', go: 'history',
+      sig: H.slump.n, hl: `The economy has been below a C for ${H.slump.n} straight months${H.record ? ', the longest stretch since 1990' : ''}.`,
+      bars: old ? [['This slump', H.slump.n, `${H.slump.n} months`], [H.record ? 'Old record' : 'Record', old, `${old} months`]] : null,
+      why: `There’s been no crash, but no recovery either. Since ${H.slump.since}, the grade has stayed stuck.`,
+      watch: 'The streak ends when the 6-month average climbs back to a C.' });
+  }
+  if (R.near && R.far && R.far.mult >= 1.4) {
+    const sahm = wire('sahm');
+    S.push({ id: 'clock', icon: 'early', kick: 'The recession clock', short: 'Recession', big: timesWord(R.far.mult).split(' ')[0], tone: R.far.tone, go: 'early',
+      sig: R.near.p + '/' + R.far.p, hl: `Next year’s recession odds are ${timesWord(R.far.mult)}. The next 6 months look calm.`,
+      bars: [['Next 6 months', R.near.p, R.near.p + '%'], ['Next 12 months', R.far.p, R.far.p + '%'], ['A typical year', R.far.base, R.far.base + '%']],
+      why: 'The signals that warn a year early are flashing. The ones that confirm a recession, jobs and credit, are quiet.',
+      watch: sahm ? `The Sahm indicator: ${sahm.value} today. It reached 0.5 at the start of every recession since 1970.` : 'Weekly jobless claims.' });
+  }
+  if (k && k.stocks && k.stocks.top1 >= 40) {
+    const nd = wire('stocks'), cl = wire('claims');
+    S.push({ id: 'stocks', icon: 'broader', kick: 'Who owns the market', short: 'Stocks', big: `${Math.round(k.stocks.top1)}%`, tone: 'serious', go: 'kshape',
+      sig: k.stocks.top1, hl: `The top 1% own ${Math.round(k.stocks.top1)}% of all stocks. The bottom half owns ${k.stocks.bottom50}%.`,
+      bars: [['Top 1%', k.stocks.top1, k.stocks.top1 + '%'], ['Bottom 50%', k.stocks.bottom50, k.stocks.bottom50 + '%']],
+      why: `${nd ? `Stocks are ${nd.value}% off their high. ` : ''}A market drop mostly hits the wealthy. A layoff wave hits everyone.`,
+      watch: cl ? `Layoffs, not stocks. Jobless claims are ${cl.value > 0 ? `up ${cl.value}%` : 'flat'} from their low.` : 'Layoffs, not stocks.' });
+  }
+  const inf = wire('inflation');
+  if (inf && inf.status !== 'ok') {
+    S.push({ id: 'prices', icon: 'stress', kick: 'Prices are the problem', short: 'Inflation', big: inf.value + '%', tone: inf.status === 'tripped' ? 'critical' : 'serious', go: 'stress',
+      sig: inf.value, hl: `Core inflation is running at ${inf.value}%, above the ${inf.trip}% danger line.`,
+      bars: [['Last 3 months, yearly pace', inf.value, inf.value + '%'], ['Past year', inf.yoy, inf.yoy + '%'], ['Fed target', 2, '2%']],
+      why: 'Inflation, not jobs, is what drags the grade down. If prices stay hot, the Fed can’t cut rates to cushion a downturn.',
+      watch: `The tripwire trips when both rates are above ${inf.trip}%. The yearly rate is ${inf.yoy}% now.` });
+  }
+  const cp = d.cushions && d.cushions.cushions && d.cushions.cushions.signal && (d.cushions.cushions.signal.parts || []).find(x => x.name === 'Cash flow');
+  const cashThin = cp && (cp.tone === 'serious' || cp.tone === 'critical');
+  if (k && k.pay) {
+    const g = [['Bottom 10%', k.pay.p10], ['Middle', k.pay.median], ['Top 10%', k.pay.p90]], w = g.reduce((a, b) => b[1] < a[1] ? b : a);
+    if (w[1] < 0) S.push({ id: 'pay', icon: 'kshape', kick: 'Paychecks', short: 'Pay', big: pctS(w[1]), tone: 'serious', go: 'kshape', sig: w[1],
+      hl: `After inflation, the ${w[0].toLowerCase()} of earners took the biggest pay cut: ${pctS(w[1])}.`,
+      bars: g.map(([n, v]) => [n, Math.abs(v), pctS(v)]), lead: g.indexOf(w),
+      why: 'Real pay is the fuel for spending. When it shrinks, people borrow or dip into savings to keep going.',
+      watch: cashThin ? 'Savings. Household cash flow is already thin, so the cushion is small.' : 'Savings, the cushion people fall back on.' });
+  }
+  if (rf && rf.companies) {
+    const c = [...rf.companies].sort((a, b) => b.score - a.score)[0];
+    if (c.score >= 60) S.push({ id: 'layoff', icon: 'company', kick: 'Layoff watch', short: 'Layoffs', big: String(c.score), tone: c.tone, go: 'company', sig: c.score,
+      hl: `A large ${c.label.toLowerCase()} shows the most layoff pressure of the three we track.`,
+      bars: rf.companies.map(x => [x.label, x.score, x.score + '/100']),
+      why: 'When even big, established companies face pressure to cut, the pressure is usually widespread.',
+      watch: 'A state layoff notice from it sends a phone alert.' });
+  }
+  const pri = ['clock', 'prices', 'stocks', 'layoff', 'mood', 'pay', 'slump'];
+  const wl = S.filter(x => x.watch).sort((a, b) => pri.indexOf(a.id) - pri.indexOf(b.id)).slice(0, 3);
+  if (wl.length) S.push({ id: 'watch', icon: 'eye', kick: 'What to watch', short: 'Watch', big: String(wl.length), tone: 'neutral', go: null,
+    sig: wl.map(x => x.sig).join('|'), hl: `${wl.length} things that would change the story.`, list: wl.map(x => [x.kick, x.watch]),
+    why: '', watch: '' });
+  return S;
+}
 function storyRail() {
-  const seen = store.get('econ-story', {});
+  const seen = store.get('econ-story2', {});
   const rail = document.getElementById('rail');
   rail.innerHTML = '';
-  POSTS.forEach((p, i) => {
-    const b = $(`<button class="st-ava ${seen[p.id] === p.sig ? '' : 'unseen'}" data-id="${p.id}" aria-label="Story: ${esc(p.title)}">
-      <span class="ring"><span class="in">${icon(p.icon)}<b class="bg-${p.tone || 'neutral'}">${esc(p.big)}</b></span></span>
-      <span class="lbl">${esc(p.short || p.title)}</span></button>`);
+  STORIES.forEach((p, i) => {
+    const b = $(`<button class="st-ava ${seen[p.id] === String(p.sig) ? '' : 'unseen'}" data-id="${p.id}" aria-label="Story: ${esc(p.kick)}">
+      <span class="ring"><span class="in">${icon(p.icon)}${p.tone !== 'neutral' ? `<b class="bg-${p.tone}">${esc(p.big)}</b>` : ''}</span></span>
+      <span class="lbl">${esc(p.short)}</span></button>`);
     b.addEventListener('click', () => openStory(i));
     rail.append(b);
   });
@@ -741,34 +831,49 @@ function openStory(i) {
   showStory(i);
 }
 function closeStory() { const dlg = document.getElementById('story'); if (dlg.open) dlg.close(); }
+async function shareStory(p) {
+  const url = location.origin + location.pathname + (p.go ? '#' + p.go : '');
+  const text = p.list ? `${p.hl} ${p.list.map(([k, w]) => `${k}: ${w}`).join(' ')}` : `${p.hl} ${p.why}`;
+  try {
+    if (navigator.share) await navigator.share({ title: p.kick, text, url });
+    else { await navigator.clipboard.writeText(`${text} ${url}`); toast('Copied to share'); }
+  } catch (e) { /* cancelled */ }
+}
 function showStory(i) {
   if (i < 0) i = 0;
-  if (i >= POSTS.length) return closeStory();
+  if (i >= STORIES.length) return closeStory();
   SI = i;
-  const p = POSTS[i], dlg = document.getElementById('story'), w = dlg.querySelector('.st-wrap');
+  const p = STORIES[i], dlg = document.getElementById('story'), w = dlg.querySelector('.st-wrap');
   w.style.setProperty('--st', p.tone === 'good' ? '#6FA87C' : p.tone && p.tone !== 'neutral' ? `var(--${p.tone})` : '#F5F5F7');
+  w.style.setProperty('--dur', p.list ? '12s' : '10s');
   w.classList.remove('paused');
+  const max = p.bars ? Math.max(...p.bars.map(b => b[1]), 1) : 1;
   w.innerHTML = `
-    <div class="st-bars">${POSTS.map((_, k) => `<span class="${k < i ? 'done' : k === i ? 'cur' : ''}"><i></i></span>`).join('')}</div>
-    <div class="st-head"><span class="ava">${icon(p.icon)}</span><b>${esc(p.title)}</b><span>${p.when}</span>
+    <div class="st-bars">${STORIES.map((_, k) => `<span class="${k < i ? 'done' : k === i ? 'cur' : ''}"><i></i></span>`).join('')}</div>
+    <div class="st-head"><span class="ava">${icon(p.icon)}</span><b>This week</b><span>${i + 1} of ${STORIES.length}</span>
       <button class="st-x" aria-label="Close">✕</button></div>
     <div class="st-body">
-      ${p.tag ? `<span class="st-tag bg-${p.tone || 'neutral'}">${esc(p.tag)}</span>` : ''}
-      <div class="st-big">${esc(p.big)}</div>
+      <span class="st-kick">${esc(p.kick)}</span>
+      ${p.list ? '' : `<div class="st-big">${esc(p.big)}</div>`}
       <p class="st-hl">${esc(p.hl)}</p>
-      <p class="st-sub">${esc(cap(p.story_sub || p.sub))}</p>
+      ${p.bars ? `<div class="st-cmp">${p.bars.map((b, k) => `<div><span>${esc(b[0])}</span><i style="width:${Math.max(1.5, b[1] / max * 100)}%" class="${k === (p.lead || 0) ? 'lead' : ''}"></i><b>${esc(b[2])}</b></div>`).join('')}</div>` : ''}
+      ${p.list ? `<ol class="st-list">${p.list.map(([k, t]) => `<li><b>${esc(k)}</b><span>${esc(t)}</span></li>`).join('')}</ol>` : ''}
+      ${p.why ? `<p class="st-why">${esc(p.why)}</p>` : ''}
+      ${p.watch ? `<p class="st-watch"><b>Watch</b>${esc(p.watch)}</p>` : ''}
     </div>
-    <button class="st-go">See the details</button>
+    <div class="st-acts"><button class="st-share">${icon('share', 'e')}Share</button>${p.go ? '<button class="st-go">See the data</button>' : ''}</div>
     <div class="st-hint">Tap for next · hold to pause · swipe down to close</div>`;
-  markSeen(p);
+  const seen = store.get('econ-story2', {}); seen[p.id] = String(p.sig); store.set('econ-story2', seen);
+  const a = document.querySelector(`.st-ava[data-id="${p.id}"]`); if (a) a.classList.remove('unseen');
   w.querySelector('.st-bars .cur i').addEventListener('animationend', () => showStory(SI + 1));
   w.querySelector('.st-x').addEventListener('click', (e) => { e.stopPropagation(); closeStory(); });
-  w.querySelector('.st-go').addEventListener('click', (e) => {
+  w.querySelector('.st-share').addEventListener('click', (e) => { e.stopPropagation(); w.classList.add('paused'); shareStory(p); });
+  const go = w.querySelector('.st-go');
+  if (go) go.addEventListener('click', (e) => {
     e.stopPropagation(); closeStory();
     FILTER = 'all'; document.querySelectorAll('.feed-bar .chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.f === 'all')); applyFilter();
-    const el = document.getElementById('sec-' + p.id);
+    const el = document.getElementById('sec-' + p.go);
     if (el) { el._set(true); el.classList.add('in'); el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
-    else scrollTo({ top: 0, behavior: 'smooth' });
   });
 }
 function storyGestures() {
@@ -996,6 +1101,7 @@ async function main() {
   // first visit: remember what's here so "NEW" only marks real changes from now on
   const sigs = store.get('econ-sig', null);
   if (!sigs) store.set('econ-sig', Object.fromEntries(POSTS.map(p => [p.id, p.sig])));
+  STORIES = buildStories(d, o, rf);
   storyRail();
   app.querySelectorAll('.sec').forEach(reveal);
 
