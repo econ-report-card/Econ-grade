@@ -172,3 +172,49 @@ window.INFO = {
     why: "When debt payments eat a big share of income, households have less room to keep spending through a downturn."
   },
 };
+
+// Guides for the K-shape panel (not single FRED series).
+window.KINFO = {
+  miss: {
+    title: "Expected chance of missing a debt payment",
+    what: "Each month the New York Fed asks about 1,300 households how likely they think it is that they'll miss a minimum debt payment in the next 3 months. Shown by household income, averaged over 3 months.",
+    read: ["Under-$50k households usually say about 15–20%; above 20% is high", "Over-$100k households usually say 6–9%", "A widening gap between the two lines is the K-shape in action", "A rise in the lower line often comes before actual delinquencies rise"],
+    why: "It's a forward-looking, by-income view of household strain that the hard data (which isn't split by income) can't give.",
+    src: "Source: Survey of Consumer Expectations, New York Fed. Series starts in 2013."
+  },
+  expect: {
+    title: "Expected income and spending growth by income",
+    what: "How much households in each income group expect their household income and their household spending to grow over the next 12 months (median answer, 3-month average).",
+    read: ["Spending growth expected above income growth means people expect to stretch: often prices, not extra buying", "The gap is usually widest for lower-income households", "Falling expected spending in one group is an early sign that group is pulling back"],
+    why: "Shows whether each arm of the K expects to keep spending, and whether it expects its income to keep up.",
+    src: "Source: Survey of Consumer Expectations, New York Fed."
+  },
+  pay: {
+    title: "Real pay growth by pay level",
+    what: "Usual weekly earnings of full-time workers at the 10th percentile, the median and the 90th percentile, adjusted for consumer prices. Quarterly, averaged over a year and compared with the year before to smooth out noise.",
+    read: ["Above 0: pay is outpacing prices", "Below 0: pay is losing ground to inflation", "Lower-paid falling while higher-paid rises = a wage K", "Everyone moving together = no wage K"],
+    why: "Paychecks are the main cushion for the lower arm, which holds little wealth. Falling real pay at the bottom means spending there depends on borrowing.",
+    src: "Source: BLS Current Population Survey via FRED (LEU0252911200Q, LEU0252881500Q, LEU0252911500Q), deflated with CPI."
+  },
+  mood: {
+    title: "Mood vs. spending",
+    what: "Compares the University of Michigan consumer sentiment index with real (inflation-adjusted) consumer spending growth over the past year, each ranked against every month since 1990.",
+    read: ["Both low: a real slowdown", "Sentiment far below spending: people feel worse than they act, often because higher earners keep spending while others feel squeezed", "This gap is at or near its widest on record when sentiment is in the bottom 5% and spending is average"],
+    why: "A large gap is a sign the aggregate numbers are being carried by one group. It can close either way: mood recovers, or spending falls to meet it.",
+    src: "Source: University of Michigan via FRED (UMCSENT); BEA via FRED (PCEC96)."
+  },
+  cards: {
+    title: "Credit card delinquency rate",
+    what: "The share of credit card balances at US banks that are 30 or more days past due. Quarterly, from the Federal Reserve.",
+    read: ["Below 3%: few households falling behind", "3–4%: normal", "4–5%: stress building", "Above 5%: widespread strain (peaked near 6.8% in 2009)"],
+    why: "The hard-data check on the survey: are people actually falling behind, not just worried about it?",
+    src: "Source: Federal Reserve via FRED (DRCCLACBS)."
+  },
+  stocks: {
+    title: "Who owns the stock market",
+    what: "The share of all corporate equities and mutual fund shares held by the top 1% and the bottom 50% of households by wealth. Quarterly.",
+    read: ["The top 1% hold about half of all stocks; the bottom half hold under 1%", "Rising top share = market gains flow mostly to the top", "This is the clearest K in the data"],
+    why: "When stocks rise, spending by the wealthy rises with them (the wealth effect), propping up overall consumer spending. A market drop would remove that support fast.",
+    src: "Source: Federal Reserve Distributional Financial Accounts via FRED (WFRBST01122, WFRBSB50203)."
+  }
+};

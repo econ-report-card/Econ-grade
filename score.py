@@ -345,6 +345,11 @@ if __name__ == "__main__":
     out, overall, areas = run(refresh)
     from forecast import build
     out["forecast"] = build(out, overall, areas, refresh)
+    try:
+        import kshape
+        out["kshape"] = kshape.build(refresh)
+    except Exception as e:  # context panel only: never block the grade
+        print("K-shape panel skipped:", type(e).__name__, e)
     import track
     track.update(out, overall)
     (ROOT / "docs").mkdir(exist_ok=True)

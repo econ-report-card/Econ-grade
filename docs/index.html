@@ -432,6 +432,14 @@ async function main() {
       do or don’t turn into a recession, but in testing they didn’t help predict one.</p>`));
   }
 
+  if (d.kshape && d.kshape.signal) {
+    app.append($(`<h2>K-shape · is the economy splitting?</h2>`));
+    app.append(kshapeCard(d.kshape));
+    app.append($(`<p class="note">Context only: not part of the grade or the forecasts. How to use it: the lower arm
+      (under-$50k households) is the early tell. Worry when expected missed payments, actual card delinquencies and
+      weak pay at the bottom all rise together. The upper arm’s spending rides on stock prices, so a market drop is its risk.</p>`));
+  }
+
   const ol = outlookSection(d);
   if (ol) {
     app.append($(`<h2>Outlook · next 13 weeks</h2>`));
@@ -453,7 +461,9 @@ async function main() {
     <p><b>Indicator types.</b> ↗ Leading indicators tend to turn before the economy (claims, yield curve, permits);
     → coincident ones move with it (jobs, production, sales); ↘ lagging ones confirm after the fact
     (unemployment, inflation).</p>
-    <p>Data: <a href="https://fred.stlouisfed.org">FRED, Federal Reserve Bank of St. Louis</a>. Updated ${fmtDate(d.generated)}.</p>
+    <p>Data: <a href="https://fred.stlouisfed.org">FRED, Federal Reserve Bank of St. Louis</a>${d.kshape && d.kshape.sce ? ` and the
+    <a href="https://www.newyorkfed.org/microeconomics/sce">Survey of Consumer Expectations, New York Fed</a>` : ''}. Updated ${fmtDate(d.generated)}.</p>
+    ${d.kshape && d.kshape.attribution ? `<p class="small">${esc(d.kshape.attribution)}</p>` : ''}
   </footer>`));
 }
 
@@ -642,6 +652,7 @@ function openInfo(ind) {
 }
 document.addEventListener('click', (ev) => {
   const b = ev.target.closest('.info-btn');
+  if (b && b.dataset.k) { ev.stopPropagation(); openKInfo(b.dataset.k); return; }
   if (b) { ev.stopPropagation(); openInfo(IND[b.dataset.ind]); return; }
   const dlg = document.getElementById('info');
   if (ev.target === dlg) dlg.close();          // tap on the dimmed backdrop closes it
@@ -677,6 +688,79 @@ document.addEventListener('click', (ev) => {
   if (b) hardRefresh(b);
 });
 
+/* ---------- K-shape card ---------- */
+function kshapeCard(k) {
+  const sg = k.signal, sce = k.sce, pay = k.pay, cc = k.card_delinquency, mg = k.mood_gap, st = k.stocks;
+  const ib = (key, label) => `<button class="info-btn" data-k="${key}" aria-label="About ${esc(label)}">i</button>`;
+  const pct = v => `${v.toFixed(1)}%`;
+  const sgn = v => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(1) + '%';
+  const missRows = sce ? `
+    <div class="ol-sub">Expected chance of missing a debt payment ${ib('miss', 'missed-payment expectations')}</div>
+    <table class="ol-table">
+      <tr><td>Income under $50k</td><td><b>${pct(sce.miss_payment.under50k)}</b><span class="sub">average ${pct(sce.miss_payment_low_avg)}</span></td></tr>
+      <tr><td>$50k–100k</td><td><b>${pct(sce.miss_payment['50to100k'])}</b></td></tr>
+      <tr><td>Over $100k</td><td><b>${pct(sce.miss_payment.over100k)}</b></td></tr>
+    </table>
+    <div class="chart" id="kchart" style="margin-top:8px"></div>
+    <div class="legend"><span><i style="background:var(--line);height:2px;vertical-align:3px"></i>Under $50k</span>
+      <span><i style="background:var(--line2);height:2px;vertical-align:3px"></i>Over $100k</span></div>
+    <p class="small muted" style="margin:4px 0 0">3-month average, next 3 months. Source: Survey of Consumer Expectations, New York Fed.</p>
+    <div class="ol-sub">Expected next 12 months, by income ${ib('expect', 'income and spending expectations')}</div>
+    <table class="ol-table">
+      <tr><td></td><td class="small muted">Income</td><td class="small muted">Spending</td></tr>
+      <tr><td>Under $50k</td><td>${sgn(sce.income_growth.under50k)}</td><td>${sgn(sce.spending_growth.under50k)}</td></tr>
+      <tr><td>$50k–100k</td><td>${sgn(sce.income_growth['50to100k'])}</td><td>${sgn(sce.spending_growth['50to100k'])}</td></tr>
+      <tr><td>Over $100k</td><td>${sgn(sce.income_growth.over100k)}</td><td>${sgn(sce.spending_growth.over100k)}</td></tr>
+    </table>` : `<p class="small muted">NY Fed survey data unavailable this refresh.</p>`;
+  const el = $(`<section class="card">
+    <table class="ol-table" style="margin-top:0">
+      <tr><td style="border-top:0">Lower-income strain<span class="sub">missed-payment odds, delinquencies, pay at the bottom</span></td>
+        <td style="border-top:0"><span class="pill sm ${sg.stress_tone}">${esc(sg.stress_level)}</span></td></tr>
+      <tr><td>Gap between groups<span class="sub">vs. history</span></td>
+        <td><span class="pill sm ${sg.split_tone}">${esc(sg.split_level)}</span></td></tr>
+    </table>
+    <p class="ew-text" style="margin-top:12px">${esc(sg.text)}</p>
+    ${missRows}
+    <div class="ol-sub">Real pay growth, past year ${ib('pay', 'real pay by pay level')}</div>
+    <table class="ol-table">
+      <tr><td>Lower-paid (bottom 10%)</td><td><b>${sgn(pay.p10)}</b></td></tr>
+      <tr><td>Middle (median)</td><td><b>${sgn(pay.median)}</b></td></tr>
+      <tr><td>Higher-paid (top 10%)</td><td><b>${sgn(pay.p90)}</b><span class="sub">as of ${fmtDate(pay.as_of)}</span></td></tr>
+    </table>
+    <div class="ol-sub">Mood vs. spending ${ib('mood', 'mood vs. spending')}</div>
+    <table class="ol-table">
+      <tr><td>Consumer sentiment<span class="sub">higher than ${mg.sentiment_pct}% of months since 1990</span></td><td><b>${mg.sentiment}</b></td></tr>
+      <tr><td>Real spending growth<span class="sub">higher than ${mg.spending_pct}% of months</span></td><td><b>${sgn(mg.spending_yoy)}</b></td></tr>
+    </table>
+    <div class="ol-sub">Hard data and ownership</div>
+    <table class="ol-table">
+      <tr><td>Card delinquency rate ${ib('cards', 'card delinquency')}<span class="sub">typical ${cc.median.toFixed(1)}%</span></td><td><b>${cc.value.toFixed(2)}%</b></td></tr>
+      <tr><td>Stocks owned by top 1% ${ib('stocks', 'stock ownership')}<span class="sub">${st.top1_1990}% in 1990</span></td><td><b>${st.top1}%</b></td></tr>
+      <tr><td>Stocks owned by bottom 50%<span class="sub">${st.bottom50_1990}% in 1990</span></td><td><b>${st.bottom50}%</b></td></tr>
+    </table>
+  </section>`);
+  if (sce && sce.history) requestAnimationFrame(() => {
+    const h = sce.history;
+    lineChart(el.querySelector('#kchart'), h.map(r => [r[0], r[1]]), { height: 150, series2: h.map(r => [r[0], r[2]]),
+      yMin: 0, label: 'Expected chance of missing a payment by income', fmt: v => v.toFixed(1) + '%', tickFmt: t => t + '%' });
+  });
+  return el;
+}
+function openKInfo(key) {
+  const info = (window.KINFO || {})[key]; if (!info) return;
+  const dlg = document.getElementById('info');
+  dlg.querySelector('.sheet-inner').innerHTML = `
+    <div class="sheet-grab" aria-hidden="true"></div>
+    <button class="close" aria-label="Close">✕</button>
+    <h3 id="info-title">${esc(info.title)}</h3>
+    <h4>What it is</h4><p>${esc(info.what)}</p>
+    <h4>How to read it</h4><ul>${info.read.map(r => `<li>${esc(r)}</li>`).join('')}</ul>
+    <h4>Why it matters</h4><p>${esc(info.why)}</p>
+    <p class="src">${esc(info.src)}</p>`;
+  dlg.querySelector('.close').addEventListener('click', () => dlg.close());
+  dlg.showModal();
+  dlg.querySelector('.sheet-inner').scrollTop = 0;
+}
 /* ---------- cushions card ---------- */
 function cushionCard(c) {
   const sg = c.signal, pw = sg.paper_wealth;
