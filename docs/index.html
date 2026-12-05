@@ -825,8 +825,6 @@ async function main() {
     <div class="eyebrow">Week of ${fmtDate(d.week_of)}</div>
     <h1 class="hero-hl">${esc(heroHL(o))}</h1>
     <p class="summary">${esc(d.summary)}</p>
-    <div class="hero-cta"><button class="btn primary" id="play">Watch the recap</button>
-      <a class="btn ghost" href="brew.html">Read the Morning brew ›</a></div>
     <div class="grade-xl" style="--g:var(--${tone(o.score)})" role="img" aria-label="Grade ${o.grade}">${o.grade}</div>
     <div class="specs">
       <div><b>${Math.round(o.score)}</b><span>Score out of 100</span></div>
@@ -997,11 +995,6 @@ async function main() {
   const sigs = store.get('econ-sig', null);
   if (!sigs) store.set('econ-sig', Object.fromEntries(POSTS.map(p => [p.id, p.sig])));
   storyRail();
-  hero.querySelector('#play').addEventListener('click', () => {
-    const seen = store.get('econ-story', {});
-    const i = POSTS.findIndex(p => seen[p.id] !== p.sig);
-    openStory(i < 0 ? 0 : i);
-  });
   app.querySelectorAll('.sec').forEach(reveal);
 
   const tg = app.querySelector('#toggle-all');
