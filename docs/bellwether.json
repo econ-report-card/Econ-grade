@@ -1,10 +1,409 @@
 {
- "score": 70,
- "level": "Caution",
- "tone": "serious",
- "text": "Caution: several pressures lining up. Biggest drivers: owner in cost-cutting mode and housing market.",
- "base": 69.8,
- "bumps": 0,
+ "companies": [
+  {
+   "key": "housing",
+   "label": "Housing & mortgage company",
+   "short": "Housing",
+   "icon": "🏠",
+   "why": "Home sales and mortgages: the most interest-rate-sensitive corner of the economy.",
+   "warn_floor": true,
+   "score": 68,
+   "level": "Caution",
+   "tone": "serious",
+   "text": "Caution. Biggest pressures: owner in cost-cutting mode and housing market.",
+   "base": 67.8,
+   "bumps": 0,
+   "change": 0,
+   "factors": [
+    {
+     "key": "parent",
+     "name": "Owner in cost-cutting mode",
+     "weight": 20,
+     "score": 80,
+     "updated": "2026-12-05",
+     "evidence": "The owner cut staff after its acquisition, says it has already captured all the planned savings from the deal, offered voluntary buyouts in March 2026, found savings beyond its target and guided next-quarter expenses well below this quarter.",
+     "sources": []
+    },
+    {
+     "key": "ceo",
+     "name": "New CEO",
+     "weight": 15,
+     "score": 70,
+     "updated": "2026-12-05",
+     "evidence": "An outside CEO with a data and AI background took over in late August 2026. New leaders often reshape teams 6–12 months in, a window that opens around Q1 2027.",
+     "sources": []
+    },
+    {
+     "key": "market",
+     "name": "Housing market",
+     "weight": 20,
+     "score": 75,
+     "auto": "housing",
+     "updated": "2026-12-05",
+     "evidence": "Revenue depends on home-sales volume. Scored live from mortgage rates and existing-home sales.",
+     "sources": [],
+     "reading": "30-year mortgage rate 7.21%; existing-home sales 3.75M a year, -8.8% vs a year ago"
+    },
+    {
+     "key": "ai",
+     "name": "AI strategy",
+     "weight": 15,
+     "score": 75,
+     "updated": "2026-12-05",
+     "evidence": "The owner says AI has fundamentally changed its cost structure: AI now handles a large share of routine loan and customer-service work before a person is involved. Support, operations and coordination roles are most exposed.",
+     "sources": []
+    },
+    {
+     "key": "overlap",
+     "name": "Overlap after the merger",
+     "weight": 10,
+     "score": 55,
+     "updated": "2026-12-05",
+     "evidence": "The company no longer reports as its own business line, and folding into one platform tends to merge shared functions (marketing, finance, HR, engineering). The first obvious duplicates were likely cut in 2025.",
+     "sources": []
+    },
+    {
+     "key": "peers",
+     "name": "Competitors cutting",
+     "weight": 10,
+     "score": 65,
+     "updated": "2026-12-05",
+     "evidence": "Several direct competitors cut jobs in 2026, citing a flat housing market or moving to smaller AI-focused teams.",
+     "sources": []
+    },
+    {
+     "key": "strength",
+     "name": "Financial strength (lowers pressure)",
+     "weight": 10,
+     "score": 30,
+     "auto": "stock",
+     "updated": "2026-12-05",
+     "evidence": "The owner is highly profitable, at its best margins in about five years, so it isn't cutting out of distress. Adjusted live: a big fall in its stock raises pressure.",
+     "sources": []
+    }
+   ],
+   "signals": [
+    {
+     "key": "warn",
+     "name": "State layoff notice (WARN) filed by the company, its owner or a sister company",
+     "auto": true,
+     "status": "no",
+     "note": "None in the last 120 days. Last: A sister of the housing company: 8 jobs, layoff, CA (dated 2026-01-15)."
+    },
+    {
+     "key": "earnings",
+     "name": "Owner's Q4 results (late Feb): new savings targets, restructuring or severance charges",
+     "status": "pending",
+     "note": "Expected late February 2027."
+    },
+    {
+     "key": "leaders",
+     "name": "New CEO replacing long-time leaders",
+     "status": "no",
+     "note": ""
+    },
+    {
+     "key": "postings",
+     "name": "Sharp drop in job postings or a hiring freeze",
+     "status": "no",
+     "note": ""
+    },
+    {
+     "key": "buyouts",
+     "name": "Another voluntary buyout round",
+     "status": "no",
+     "note": "Last round: March 2026."
+    },
+    {
+     "key": "staff",
+     "name": "Changes to how front-line staff are employed or paid, or functions moved under the owner's brand",
+     "status": "no",
+     "note": ""
+    }
+   ],
+   "live": {
+    "warn": {
+     "recent": [],
+     "last": "A sister of the housing company: 8 jobs, layoff, CA (dated 2026-01-15)."
+    }
+   },
+   "judgment_updated": "2026-12-05",
+   "stale": false,
+   "history": [
+    [
+     "2026-12-05",
+     68
+    ]
+   ]
+  },
+  {
+   "key": "retail",
+   "label": "Retail company",
+   "short": "Retail",
+   "icon": "🛒",
+   "why": "A big-box retailer: how middle-income shoppers are doing, and consumer spending is about two-thirds of the economy.",
+   "warn_floor": false,
+   "score": 49,
+   "level": "Watch",
+   "tone": "warning",
+   "text": "Watch. Biggest pressures: consumer demand and cost-cutting mode.",
+   "base": 49.2,
+   "bumps": 0,
+   "change": 0,
+   "factors": [
+    {
+     "key": "cuts",
+     "name": "Cost-cutting mode",
+     "weight": 20,
+     "score": 55,
+     "updated": "2026-12-05",
+     "evidence": "Cut about 1,800 corporate roles (about 8% of headquarters staff) in October 2025 and about 500 more at distribution centers and regional offices in February 2026, while putting more money into store staffing. The big corporate cut looks done; the focus has shifted to stores.",
+     "sources": []
+    },
+    {
+     "key": "ceo",
+     "name": "New CEO",
+     "weight": 15,
+     "score": 45,
+     "updated": "2026-12-05",
+     "evidence": "A longtime insider became CEO in February 2026 and moved quickly: the second round of cuts came within weeks. A new leader who has already reshaped the company is less likely to do it again soon.",
+     "sources": []
+    },
+    {
+     "key": "market",
+     "name": "Consumer demand",
+     "weight": 20,
+     "score": 62,
+     "auto": "retail",
+     "updated": "2026-12-05",
+     "evidence": "Sales depend on everyday household spending. Scored live from inflation-adjusted retail sales and consumer sentiment.",
+     "sources": [],
+     "reading": "Retail sales after inflation +2.6% vs a year ago; consumer sentiment 48, the lowest since at least 1990"
+    },
+    {
+     "key": "ai",
+     "name": "AI strategy",
+     "weight": 15,
+     "score": 55,
+     "updated": "2026-12-05",
+     "evidence": "Hired its first chief AI officer in August 2026 and gave an AI assistant to about 18,000 employees. It says AI isn't replacing its tech workers and is being used to free store staff from backroom tasks, but headquarters roles are the most exposed.",
+     "sources": []
+    },
+    {
+     "key": "results",
+     "name": "How the business is doing",
+     "weight": 10,
+     "score": 25,
+     "updated": "2026-12-05",
+     "evidence": "Third-quarter 2026 comparable sales rose 5.6%, its best sales growth in about five years, with more customer visits, and it raised its full-year outlook. Strong results reduce the pressure to cut.",
+     "sources": []
+    },
+    {
+     "key": "industry",
+     "name": "Jobs across retail",
+     "weight": 10,
+     "score": 48,
+     "auto": "jobs:USTRADE",
+     "updated": "2026-12-05",
+     "evidence": "Scored live from the number of retail jobs nationwide compared with a year ago.",
+     "sources": [],
+     "reading": "15.48 million jobs nationwide, +0.2% vs a year ago"
+    },
+    {
+     "key": "strength",
+     "name": "Financial strength (lowers pressure)",
+     "weight": 10,
+     "score": 35,
+     "auto": "stock",
+     "updated": "2026-12-05",
+     "evidence": "Profitable and raising its earnings outlook, after a difficult 2024–25. Adjusted live: a big fall in its stock raises pressure.",
+     "sources": []
+    }
+   ],
+   "signals": [
+    {
+     "key": "warn",
+     "name": "State layoff notice (WARN) filed by the company (store and warehouse closures are routine, so this adds 5 rather than jumping to Warning)",
+     "auto": true,
+     "status": "no",
+     "note": "None in the last 120 days. Last: Retail company: 44 jobs, layoff, Washington D.C., DC (dated 2025-08-27)."
+    },
+    {
+     "key": "earnings",
+     "name": "Q4 results (early March): sales turning negative or a cut to the outlook",
+     "status": "pending",
+     "note": "Expected early March 2027."
+    },
+    {
+     "key": "corporate",
+     "name": "Another round of corporate job cuts",
+     "status": "no",
+     "note": "Last rounds: October 2025 and February 2026."
+    },
+    {
+     "key": "closures",
+     "name": "Wave of store or distribution-center closures",
+     "status": "no",
+     "note": ""
+    },
+    {
+     "key": "hiring",
+     "name": "Smaller seasonal hiring or a hiring freeze",
+     "status": "no",
+     "note": ""
+    }
+   ],
+   "live": {
+    "warn": {
+     "recent": [],
+     "last": "Retail company: 44 jobs, layoff, Washington D.C., DC (dated 2025-08-27)."
+    }
+   },
+   "judgment_updated": "2026-12-05",
+   "stale": false,
+   "history": [
+    [
+     "2026-12-05",
+     49
+    ]
+   ]
+  },
+  {
+   "key": "shipping",
+   "label": "Shipping company",
+   "short": "Shipping",
+   "icon": "📦",
+   "why": "A package-delivery giant: how much physical stuff is moving, an early read on the goods economy and trade.",
+   "warn_floor": false,
+   "score": 51,
+   "level": "Watch",
+   "tone": "warning",
+   "text": "Watch. Biggest pressures: cost-cutting mode and automation and network consolidation.",
+   "base": 51.0,
+   "bumps": 0,
+   "change": 0,
+   "factors": [
+    {
+     "key": "cuts",
+     "name": "Cost-cutting mode",
+     "weight": 20,
+     "score": 80,
+     "updated": "2026-12-05",
+     "evidence": "Eliminated about 48,000 jobs in 2025 (34,000 operational, 14,000 management) and planned up to 30,000 more operational cuts in 2026 through attrition and a driver buyout, while shrinking low-profit volume from its largest customer.",
+     "sources": []
+    },
+    {
+     "key": "leaders",
+     "name": "Leadership change",
+     "weight": 15,
+     "score": 35,
+     "updated": "2026-12-05",
+     "evidence": "The same CEO has led since 2020 and set the current plan, so there's no new-leader reshuffle risk; the cuts come from a plan already under way.",
+     "sources": []
+    },
+    {
+     "key": "market",
+     "name": "Freight and goods volume",
+     "weight": 20,
+     "score": 42,
+     "auto": "freight",
+     "updated": "2026-12-05",
+     "evidence": "Revenue depends on how many packages and goods move. Scored live from national freight shipments and goods spending.",
+     "sources": [],
+     "reading": "Freight shipments +5.9% vs a year ago; spending on goods after inflation +3.0%"
+    },
+    {
+     "key": "automation",
+     "name": "Automation and network consolidation",
+     "weight": 15,
+     "score": 80,
+     "updated": "2026-12-05",
+     "evidence": "Spending about $9 billion to automate sorting, aiming for 400 automated buildings and about $3 billion a year in savings by 2028, and closing up to 200 older facilities (22 in 2026). Automation replaces sorting and handling jobs directly.",
+     "sources": []
+    },
+    {
+     "key": "results",
+     "name": "How the business is doing",
+     "weight": 10,
+     "score": 45,
+     "updated": "2026-12-05",
+     "evidence": "Third-quarter 2026 revenue rose 6.7% and it raised its full-year outlook, but domestic daily package volume is still falling as it sheds low-profit work.",
+     "sources": []
+    },
+    {
+     "key": "industry",
+     "name": "Jobs across delivery",
+     "weight": 10,
+     "score": 13,
+     "auto": "jobs:CES4349200001",
+     "updated": "2026-12-05",
+     "evidence": "Scored live from the number of courier and messenger jobs nationwide compared with a year ago.",
+     "sources": [],
+     "reading": "1.08 million jobs nationwide, +3.7% vs a year ago"
+    },
+    {
+     "key": "strength",
+     "name": "Financial strength (lowers pressure)",
+     "weight": 10,
+     "score": 35,
+     "auto": "stock",
+     "updated": "2026-12-05",
+     "evidence": "Profitable, generating about $6 billion of free cash flow this year, and raising guidance. Adjusted live: a big fall in its stock raises pressure.",
+     "sources": []
+    }
+   ],
+   "signals": [
+    {
+     "key": "warn",
+     "name": "State layoff notice (WARN) filed by the company (facility closures are under way, so this adds 5 rather than jumping to Warning)",
+     "auto": true,
+     "status": "no",
+     "note": "None in the last 120 days. Last: Shipping company: 172 jobs, layoff, 5700 Morrison Road, New Orleans, LA 70126, LA (dated 2026-07-30)."
+    },
+    {
+     "key": "earnings",
+     "name": "Q4 results (late January): a new job-cut target or another buyout round",
+     "status": "pending",
+     "note": "Expected late January 2027."
+    },
+    {
+     "key": "closures",
+     "name": "More facility closures announced beyond the 2026 list",
+     "status": "no",
+     "note": ""
+    },
+    {
+     "key": "guidance",
+     "name": "Outlook cut or a drop in package volume beyond the planned wind-down",
+     "status": "no",
+     "note": ""
+    },
+    {
+     "key": "labor",
+     "name": "Labor dispute or contract fight over automation",
+     "status": "no",
+     "note": ""
+    }
+   ],
+   "live": {
+    "warn": {
+     "recent": [],
+     "last": "Shipping company: 172 jobs, layoff, 5700 Morrison Road, New Orleans, LA 70126, LA (dated 2026-07-30)."
+    }
+   },
+   "judgment_updated": "2026-12-05",
+   "stale": false,
+   "history": [
+    [
+     "2026-12-05",
+     51
+    ]
+   ]
+  }
+ ],
+ "average": 56,
+ "average_level": "Watch",
+ "average_tone": "warning",
  "bands": [
   {
    "min": 0,
@@ -37,142 +436,10 @@
    "tone": "critical"
   }
  ],
- "change": 2,
- "factors": [
-  {
-   "key": "parent",
-   "name": "Owner in cost-cutting mode",
-   "weight": 20,
-   "score": 80,
-   "updated": "2026-12-05",
-   "evidence": "The owner cut staff after its acquisition, says it has already captured all the planned savings from the deal, offered voluntary buyouts in March 2026, found savings beyond its target and guided next-quarter expenses well below this quarter.",
-   "sources": []
-  },
-  {
-   "key": "ceo",
-   "name": "New CEO",
-   "weight": 15,
-   "score": 70,
-   "updated": "2026-12-05",
-   "evidence": "An outside CEO with a data and AI background took over in late August 2026. New leaders often reshape teams 6–12 months in, a window that opens around Q1 2027.",
-   "sources": []
-  },
-  {
-   "key": "housing",
-   "name": "Housing market",
-   "weight": 20,
-   "score": 75,
-   "auto": true,
-   "updated": "2026-12-05",
-   "evidence": "Revenue depends on home-sales volume. Scored live from mortgage rates and existing-home sales; the owner expects conditions to stay tough through 2027.",
-   "sources": [],
-   "reading": "30-year mortgage rate 7.21%; existing-home sales 3.75M a year, -8.8% vs a year ago"
-  },
-  {
-   "key": "ai",
-   "name": "AI strategy",
-   "weight": 15,
-   "score": 75,
-   "updated": "2026-12-05",
-   "evidence": "The owner says AI has fundamentally changed its cost structure: AI now handles a large share of routine loan and customer-service work before a person is involved. Support, operations and coordination roles are most exposed.",
-   "sources": []
-  },
-  {
-   "key": "overlap",
-   "name": "Overlap after the merger",
-   "weight": 10,
-   "score": 55,
-   "updated": "2026-12-05",
-   "evidence": "Example Co. no longer reports as its own business line, and folding into one platform tends to merge shared functions (marketing, finance, HR, engineering). The first obvious duplicates were likely cut in 2025.",
-   "sources": []
-  },
-  {
-   "key": "peers",
-   "name": "Competitors cutting",
-   "weight": 10,
-   "score": 65,
-   "updated": "2026-12-05",
-   "evidence": "Several direct competitors cut jobs in 2026, citing a flat housing market or moving to smaller AI-focused teams.",
-   "sources": []
-  },
-  {
-   "key": "strength",
-   "name": "Owner's financial strength (lowers pressure)",
-   "weight": 10,
-   "score": 50,
-   "auto": true,
-   "updated": "2026-12-05",
-   "evidence": "The owner is highly profitable, at its best margins in about five years, so it isn't cutting out of distress. Adjusted live: a big fall in its stock raises pressure.",
-   "sources": [],
-   "reading": "Owner's stock -35.1% from its 52-week high, +8.3% in 3 months"
-  }
- ],
- "signals": [
-  {
-   "key": "warn",
-   "name": "State layoff notice (WARN) filed by Example Co., its owner or a sister company",
-   "auto": true,
-   "status": "no",
-   "note": "None in the last 120 days. Last: A sister company: 8 jobs, layoff, CA (dated 2026-01-15)."
-  },
-  {
-   "key": "earnings",
-   "name": "Owner's Q4 earnings (late Feb): new savings targets, restructuring or severance charges",
-   "status": "pending",
-   "note": "Expected late February 2027."
-  },
-  {
-   "key": "leaders",
-   "name": "New CEO replacing long-time leaders",
-   "status": "no",
-   "note": ""
-  },
-  {
-   "key": "postings",
-   "name": "Sharp drop in Example Co.'s job postings or a hiring freeze",
-   "status": "no",
-   "note": ""
-  },
-  {
-   "key": "buyouts",
-   "name": "Another voluntary buyout round",
-   "status": "no",
-   "note": "Last round: March 2026."
-  },
-  {
-   "key": "agents",
-   "name": "Changes to how front-line staff are employed or paid, or functions moved under the owner's brand",
-   "status": "no",
-   "note": ""
-  }
- ],
- "live": {
-  "housing": {
-   "score": 75,
-   "mortgage_rate": 7.21,
-   "rate_as_of": "2026-12-03",
-   "home_sales_m": 3.75,
-   "home_sales_yoy": -8.8,
-   "sales_as_of": "2026-10-01"
-  },
-  "stock": {
-   "from_high": -35.1,
-   "chg_3m": 8.3,
-   "as_of": "2026-12-04"
-  },
-  "warn": {
-   "recent": [],
-   "last": "A sister company: 8 jobs, layoff, CA (dated 2026-01-15)."
-  }
- },
- "notes": [],
- "judgment_updated": "2026-12-05",
- "stale": false,
- "history": [
-  [
-   "2026-12-05",
-   70
-  ]
+ "notes": [
+  "Housing stock unavailable this run (URLError); showing the last reading",
+  "Retail stock unavailable this run (URLError); showing the last reading",
+  "Shipping stock unavailable this run (URLError); showing the last reading"
  ],
  "generated": "2026-12-05"
 }

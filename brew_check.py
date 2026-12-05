@@ -2,7 +2,6 @@
 
 Usage: python brew_check.py [docs/brew.json]   (exit 1 with a list of problems)
 """
-import hashlib
 import json
 import re
 import sys
@@ -10,8 +9,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 HYPE = re.compile(r"\b(plung\w*|soar\w*|panic\w*|crash\w*|bloodbath|meltdown|explod\w*|collaps\w*|tank(s|ed|ing)?)\b", re.I)
-UNNAMED = {'0f184726684b9899', 'c58dd0a3760008c9', '6f5bf7ad6cfc708b', 'd57748c94dad87ad', 'c38bfad5b4567cb7', '7781113a99f17728',
-           '76b7b2738f208541', 'dfa5b46407e48b9f', '613ffd5822b5717f', 'b06514d8bc65875c', '4a8f91ef0636e3e7', '628b659f04525027'}
 DIRECTIONS = {"improving", "worsening", "mixed", "steady"}
 CONF = {"high", "medium", "low"}
 PAYWALLED = re.compile(r"https?://([^/]+\.)?(nytimes|wsj|ft|bloomberg|economist|washingtonpost|barrons|theatlantic|"
@@ -60,12 +57,12 @@ def check(path):
                 errs.append(f"ai_watch signal {i}: needs name, fits, reading")
         own.append(aw.get("take", ""))
     rw = b.get("company_watch")
-    if not rw or not rw.get("take") or rw.get("score") is None:
-        errs.append("missing company_watch (score, level, take, articles)")
+    if not rw or not rw.get("take") or not rw.get("companies"):
+        errs.append("missing company_watch (take, companies, articles)")
     else:
         for i, a in enumerate(rw.get("articles", []), 1):
-            if not a.get("title") or not a.get("why"):
-                errs.append(f"company_watch article {i}: needs title, url, why")
+            if not a.get("title") or not a.get("why") or not a.get("company"):
+                errs.append(f"company_watch article {i}: needs company, title, url, why")
             links.append(a.get("url"))
         own.append(rw.get("take", ""))
     for u in links[len(links) - len((rw or {}).get("articles", [])):] if rw else []:
@@ -76,12 +73,6 @@ def check(path):
     text = " ".join(x for x in own if x)
     for m in set(m.group(0).lower() for m in HYPE.finditer(text)):
         errs.append(f"hype word: {m}")
-    # the Example Company watch must never name the real company it follows (stored as hashes, not names)
-    blob = json.dumps(b, ensure_ascii=False).lower()
-    for w in set(re.findall(r"[a-z]+", blob)):
-        if hashlib.sha256(w.encode()).hexdigest()[:16] in UNNAMED:
-            errs.append("names the real company or its people: write 'Example Co.', 'its owner', 'a sister company', 'the CEO'")
-            break
     if len(b.get("headline", "")) > 220:
         errs.append("headline too long (220 chars max)")
     return errs

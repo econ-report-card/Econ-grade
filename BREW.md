@@ -37,9 +37,9 @@ It is an analysis of directional themes across sources, not a news roundup.
   then news headlines.
 - **One thought-provoking question** that the evidence leaves open, with 2–3 links for further reading
   (free, substantive pieces only).
-- **AI & work watch** (every edition): the reader worries that companies will use AI to do more with
-  fewer people, until a downturn turns quiet non-backfilling into mass layoffs that hit the middle
-  class. `ai_watch` in the inputs scores 8 signals of what companies *do* (output vs hours, labor share,
+- **AI & work watch** (every edition): the question is whether companies are using AI to do more with
+  fewer people, and whether a downturn could turn quiet non-backfilling into mass layoffs that hit the
+  middle class. `ai_watch` in the inputs scores 8 signals of what companies *do* (output vs hours, labor share,
   profits vs pay, exposed-field jobs and postings, young graduates, software investment, hiring vs
   layoffs). Copy its readings into `ai_watch` (below) and write a 1–2 sentence `take`: what changed,
   which signal had new data this week (compare `as_of` with yesterday's brew), and whether the
@@ -47,24 +47,25 @@ It is an analysis of directional themes across sources, not a news roundup.
   unreliable, never as evidence. Say plainly that "fits" means consistent with, not proof of, AI as the
   cause. If an AI-and-work story appears in the sources, it can be a theme; tie it to these signals.
   On Sundays, give the whole scorecard a short paragraph of interpretation.
-- **Example Company watch** (every edition): one large US company is followed as a bellwether, a proxy for
-  US company health. `company_watch` in the inputs has its layoff-pressure gauge (score, level, factors,
-  warning signals) and `news`: the past week's news about Example Co., its owner and a sister company, the
-  company's own posts, the owner's press releases, and real-estate and mortgage layoffs. **Never use the real
-  names of Example Co., its owner, the sister company or their executives, anywhere** (this site is public): the inputs
-  already mask them as [Example Co.], [Example Co.'s owner], [a sister company] and [an executive]; write "Example
-  Co.", "its owner", "a sister company", "the CEO". `brew_check.py` rejects the names. Pick the 0–4 items
-  that bear on the gauge's factors or signals (cost cutting, the new CEO's moves, AI and automation, housing
-  volume, competitors' cuts, buyouts, earnings, job postings), use the masked title as given, and say in one
-  line each why it matters. Items with `link_withheld` have no public link: mention them in the `take`
-  instead. Skip listings, home-price PR and passing mentions. Write a 1–2 sentence `take`: the score and
-  level, what moved it, what it suggests about US company health more broadly, and the next date to watch.
-  It's fine to say nothing new happened. If reporting clearly changes a judgment factor or warning signal
-  (a buyout round, restructuring charges, a peer cutting jobs), update `bellwether_factors.json` (that
-  factor's `score`, `evidence` and `updated`, or the signal's `status` to `yes` and `note`; and the top-level
-  `updated`) in the same unnamed wording, leaving `sources` empty if a link would name the real company. Then run
+- **Company watch** (every edition): three large US companies in different industries (a housing &
+  mortgage company, a retail company and a shipping company) give a real-life look at how US companies are
+  doing. `company_watch` in the inputs has each one's layoff-pressure gauge (score, level, factors, warning
+  signals) and `news`: the past week's news for each (`company` says which), plus layoffs across their
+  industries. **Refer to them only by industry** ("the housing & mortgage company", "the retailer", "the
+  shipping company", "its owner", "the CEO"): never by name, brand, ticker, home city or executives' names,
+  anywhere (this site is public). The inputs already show names as labels like [retail company]; use those
+  titles as given. Pick the 0–5 items that bear on a gauge's factors or signals (cost cutting, leadership,
+  AI and automation, demand, results, closures, buyouts) and say in one line each why it matters. Items with
+  `link_withheld` have no public link: mention them in the `take` instead. Skip passing mentions, deals and
+  promotions. Write a 2–3 sentence `take`: the three scores, what moved, and what the three together suggest
+  about US companies (e.g. pressure concentrated in rate-sensitive housing while consumer and goods
+  companies hold up). It's fine to say nothing new happened. If reporting clearly changes a judgment factor
+  or warning signal, update that company in `bellwether_factors.json` (the factor's `score`, `evidence` and
+  `updated`, or the signal's `status` to `yes` and `note`; and the company's and top-level `updated`) in the
+  same unnamed wording, leaving `sources` empty if a link would name the company. Then run
   `python3 bellwether.py --offline` and commit `bellwether_factors.json` and `docs/bellwether.json` with the
-  brew. Move a score only on reported facts, by 5–10 points at a time, never on rumor.
+  brew. Move a score only on reported facts, by 5–10 points at a time, never on rumor. As a backstop, a
+  GitHub Action replaces any real name that slips into the published brew with its label.
 - **Calendar**: releases and Fed events today (and on Sunday, the week ahead), with why each matters for
   the dashboard. Times in ET.
 - Never invent a link, number or quote. Every link must come from the inputs or a page you opened.
@@ -99,9 +100,10 @@ It is an analysis of directional themes across sources, not a news roundup.
     "signals": [{"name": "", "fits": true, "reading": "", "as_of": "YYYY-MM-DD", "new": false}]
   },
   "company_watch": {
-    "score": 68, "level": "Caution",
-    "take": "1–2 sentences: where the gauge stands, what (if anything) moved it, what to watch next.",
-    "articles": [{"source": "Publisher", "title": "Headline", "url": "https://...", "why": "One line: which factor or signal it bears on"}]
+    "take": "2–3 sentences: the three scores, what moved, what they suggest about US companies.",
+    "companies": [{"key": "housing", "label": "Housing & mortgage company", "short": "Housing", "score": 70, "level": "Caution"}],
+    "articles": [{"company": "housing | retail | shipping | all", "source": "Publisher", "title": "Masked headline",
+                  "url": "https://...", "why": "One line: which factor or signal it bears on"}]
   },
   "sources_used": ["Publication names actually drawn on"]
 }

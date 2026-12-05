@@ -211,6 +211,8 @@ footer a { color: inherit; }
 .sec-body > .card:first-child { border-radius: 0 0 var(--radius) var(--radius); border-top: 1px solid var(--grid); }
 .sec-body > .card + .card { margin-top: 8px; }
 .badge.mini { width: 26px; height: 26px; font-size: 11px; }
+.cw-mk { display: inline-flex; align-items: center; gap: 2px; font-size: 14px; }
+.cw-detail { padding: 4px 0 12px; }
 .mk-num { font-weight: 700; font-size: 15px; font-variant-numeric: tabular-nums; }
 
 </style>
@@ -426,13 +428,14 @@ async function main() {
     () => [areaRows(d.areas, A5, 'a'), note('Tap an area to see what drives its grade.')]));
 
   const rf = await companyData;
-  if (rf) app.append(sec('company', 'Example Company watch', 'layoff pressure · a proxy for US company health',
-    `<span class="mk-num">${rf.score}</span><span class="pill sm ${rf.tone}">${esc(rf.level)}</span>`,
-    () => [companyCard(rf), note(`One large US company, followed as a proxy for the health of US companies: when a
-      profitable, well-funded company still faces pressure to cut, that pressure is likely widespread. A judgment gauge
-      built from public reporting, not a tested model: there’s no track record to score it against, and it can’t see
-      decisions that haven’t been announced. Housing and the owner’s stock update daily; the other factors are updated
-      when news changes them. A state layoff notice sends a phone alert.`)]));
+  if (rf && rf.companies) app.append(sec('company', 'Company watch', 'layoff pressure, 3 companies',
+    rf.companies.map(c => `<span class="cw-mk" title="${esc(c.label)}">${c.icon}<span class="badge mini ${c.tone}">${c.score}</span></span>`).join(''),
+    () => [companyRows(rf), note(`Three large US companies in different industries (housing and mortgages, retail, and
+      shipping), shown by industry only: a real-life look at how US companies are doing. When even profitable companies
+      face pressure to cut, that pressure is likely widespread. Judgment gauges built from public reporting, not tested
+      models: there’s no track record to score them against, and they can’t see decisions that haven’t been announced.
+      Market data and stock prices update daily; the other factors are updated when news changes them. A new state
+      layoff notice from any of them sends a phone alert.`)]));
 
   if (d.early && d.early.early.signal) {
     const e = d.early.early;
@@ -565,7 +568,26 @@ function sec(id, title, sub, marker, build) {
   return el;
 }
 
-/* ---------- Example Company watch (one real company, unnamed) ---------- */
+/* ---------- Company watch: three companies, shown by industry only ---------- */
+function companyRows(rf) {
+  const wrap = $(`<div class="card rows"></div>`);
+  rf.companies.forEach(c => {
+    const row = $(`<button class="row" aria-expanded="false">
+      <span class="badge ${c.tone}">${c.score}</span>
+      <span class="name"><b>${c.icon} ${esc(c.label)}</b><span>${esc(c.level)}${c.change ? ` · ${c.change > 0 ? '▲' : '▼'} ${Math.abs(c.change)}` : ''} · ${esc(c.why)}</span></span>
+      <span class="chev" aria-hidden="true">▶</span></button>`);
+    const det = $(`<div class="detail"></div>`);
+    let built = false;
+    row.addEventListener('click', () => {
+      const open = row.getAttribute('aria-expanded') !== 'true';
+      if (open && !built) { det.append(companyCard({ ...c, bands: rf.bands, generated: rf.generated })); built = true; }
+      row.setAttribute('aria-expanded', open); det.classList.toggle('open', open);
+    });
+    wrap.append(row, det);
+  });
+  return wrap;
+}
+
 function companyCard(r) {
   const bands = r.bands;                                          // Calm (left) -> Warning (right)
   const seg = bands.map(b => `<i class="${b.tone}" style="flex:${b.max - b.min + 1}"></i>`).join('');
@@ -582,7 +604,7 @@ function companyCard(r) {
       <div class="w-main">${esc(x.name)}${x.note ? `<span>${esc(x.note)}</span>` : ''}</div>
       <div class="w-val"><span>${w}</span></div></div>`; }).join('');
   const ch = r.change ? ` · ${r.change > 0 ? '▲' : '▼'} ${Math.abs(r.change)} since last update` : '';
-  return $(`<section class="card">
+  return $(`<section class="cw-detail">
     <div class="ew-level"><span class="pill ${r.tone}">${esc(r.level)}</span>
       <span class="small muted">${r.score} / 100${ch}</span></div>
     <div class="gauge" role="img" aria-label="Layoff pressure ${r.score} of 100, level ${esc(r.level)}">
@@ -594,7 +616,7 @@ function companyCard(r) {
     <div class="ol-sub">Signs that would move it to Warning</div>
     ${sig}
     <p class="small muted" style="margin:10px 0 0">Scale: 0–19 Calm · 20–39 Normal · 40–59 Watch · 60–79 Caution (cuts likely within
-      6–12 months) · 80+ Warning (cuts signaled or under way). Each “yes” adds 5; a layoff notice sets it to at least 80.
+      6–12 months) · 80+ Warning (cuts signaled or under way). Each “yes” adds 5${r.warn_floor ? '; a layoff notice sets it to at least 80' : ''}.
       Factors last reviewed ${fmtDate(r.judgment_updated)}${r.stale ? ' (due for a review)' : ''}; live data ${fmtDate(r.generated)}.
       Layoff notices: <a href="https://github.com/biglocalnews/warn-github-flow" target="_blank" rel="noopener">Big Local News</a>.</p>
   </section>`);

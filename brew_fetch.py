@@ -47,14 +47,14 @@ SOURCES = [
     ("marketplace", "Marketplace", "news", "Plain-language economic news",
      ["https://www.marketplace.org/feed/", "https://www.marketplace.org/feed/podcast/marketplace/"], 2),
 ]
-# Example Company watch: news bearing on Example Co.'s layoff-pressure gauge (bellwether.py).
-# Its own feeds come from the private watch config (watchcfg.py); every title and excerpt is masked so the
-# public inputs never name it. Google News search feeds are free headline aggregators; items from
-# paywalled publishers are dropped.
+# Company watch: news bearing on the three companies' layoff-pressure gauges (bellwether.py).
+# Their own feeds come from the private watch config (watchcfg.py); every title and excerpt is masked so the
+# public inputs show industry labels only. Google News search feeds are free headline aggregators; items
+# from paywalled publishers are dropped.
 GN = "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q="
 INDUSTRY_SOURCES = [
-    ("cw_industry", "News: real-estate and mortgage layoffs", "news", "What competitors are doing",
-     [GN + "layoffs+(Zillow+OR+Compass+OR+Opendoor+OR+%22real+estate%22+OR+mortgage+OR+brokerage)+when:7d"], 7),
+    ("cw_industry", "News: layoffs in real estate, mortgage, retail and delivery", "news", "What each industry is doing",
+     [GN + "layoffs+(%22real+estate%22+OR+mortgage+OR+retailer+OR+retail+OR+%22parcel+delivery%22+OR+logistics)+when:7d"], 7),
 ]
 # Pages to read for live numbers and the day's schedule (opened by the writer, not parsed here)
 PAGES = [
@@ -215,24 +215,31 @@ def main(out_path):
         result["ai_watch"] = aiwatch.build(refresh=True)
     except Exception as e:
         print("AI watch unavailable:", type(e).__name__, e)
-    try:   # Example Company watch: layoff pressure, a proxy for US company health (real names kept private)
+    try:   # Company watch: layoff pressure at three companies, shown by industry only
         import bellwether
         g = bellwether.build(refresh=True)
         bellwether.OUT.write_text(json.dumps(g, indent=1, ensure_ascii=False))
-        cw = {k: g[k] for k in ("score", "level", "text", "change", "signals", "live", "judgment_updated", "stale")}
-        cw["factors"] = [{k: f.get(k) for k in ("key", "name", "weight", "score", "reading", "updated")} for f in g["factors"]]
+        cw = {"companies": [{k: c[k] for k in ("key", "label", "score", "level", "text", "change", "signals", "live",
+                                              "judgment_updated", "stale")}
+                            | {"factors": [{k: f.get(k) for k in ("key", "name", "weight", "score", "reading", "updated")}
+                                           for f in c["factors"]]} for c in g["companies"]],
+              "average": g["average"]}
     except Exception as e:
-        print("Example Company watch unavailable:", type(e).__name__, e)
+        print("Company watch unavailable:", type(e).__name__, e)
         cw = {}
     cfg = watchcfg.load()
-    cw["news"] = [source(now, *x) for x in [tuple(f) for f in (cfg or {}).get("feeds", [])] + INDUSTRY_SOURCES]
-    for src in cw["news"]:
+    cw["news"] = []
+    for key, feed, extra in watchcfg.feeds(cfg) + [("all", x, None) for x in (INDUSTRY_SOURCES if cfg else [])]:
+        src = source(now, *feed)
+        src["company"] = key
+        fmask = watchcfg.masker(cfg, extra)
         src.pop("feed", None)                 # feed addresses can name the real company
         src.pop("error", None)
         for it in src["items"]:
-            it["title"], it["excerpt"] = mask(it["title"]), mask(it["excerpt"])
-            if it.get("url") and mask(it["url"]) != it["url"]:   # an address that names the real company
+            it["title"], it["excerpt"] = fmask(it["title"]), fmask(it["excerpt"])
+            if it.get("url") and fmask(it["url"]) != it["url"]:   # an address that names the real company
                 it["url"], it["link_withheld"] = None, True
+        cw["news"].append(src)
     result["company_watch"] = cw
     Path(out_path).write_text(json.dumps(result, indent=1, ensure_ascii=False))
 
