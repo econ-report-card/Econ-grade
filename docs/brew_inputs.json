@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-05T17:39:45+00:00",
+ "fetched": "2026-12-05T17:40:12+00:00",
  "sources": [
   {
    "id": "fed_press",
@@ -108,10 +108,8 @@
    "kind": "analysis",
    "role": "Data releases, housing, recession calls",
    "items": [],
-   "status": "ok",
-   "feed": "https://www.calculatedriskblog.com/feeds/posts/default?alt=rss",
-   "feed_items": 25,
-   "latest": "2026-01-12T08:21-05:00"
+   "status": "failed",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "id": "hiringlab",
