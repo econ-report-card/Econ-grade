@@ -1,6 +1,6 @@
 # Economy Report Card
 
-**Live:** https://johnsmcadam.github.io/Econ-grade/
+**Live:** https://econ-report-card.github.io/Econ-grade/
 
 A mobile-friendly weekly grade (A–F) for the US economy, built from public [FRED](https://fred.stlouisfed.org) data.
 

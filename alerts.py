@@ -13,7 +13,7 @@ import os
 import sys
 import urllib.request
 
-DASH = os.environ.get("DASH_URL", "https://johnsmcadam.github.io/Econ-grade/")
+DASH = os.environ.get("DASH_URL", "https://econ-report-card.github.io/Econ-grade/")
 BANDS = "FDCBA"
 
 
