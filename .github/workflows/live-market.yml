@@ -12,7 +12,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - name: Restore recent prices
+      - name: Restore alert state
         uses: actions/cache/restore@v4
         with:
           path: live_state.json
@@ -20,12 +20,11 @@ jobs:
           restore-keys: live-state-
       - name: Check for a 5% drop in 24 hours
         env:
-          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python3 live_watch.py live_state.json
-      - name: Save recent prices
+      - name: Save alert state
         if: ${{ hashFiles('live_state.json') != '' }}
         uses: actions/cache/save@v4
         with:

@@ -1,14 +1,14 @@
 """24-hour market-drop alert (rolling window, built for round-the-clock trading).
 
-Every run (about every 15 minutes) it records the latest price of QQQ (tracks the Nasdaq-100) and SPY
-(tracks the S&P 500), keeps the last 24 hours of prices, and alerts when the price is 5% or more below
-its highest point in that window. After an alert it stays quiet until the drop recovers to under 3%,
-so a slide doesn't ping you every 15 minutes.
+Every run (about every 15 minutes) it pulls the last two days of 15-minute prices for QQQ (tracks the
+Nasdaq-100) and SPY (tracks the S&P 500), including pre- and after-market trading, and alerts when the
+latest price is 5% or more below its highest point in the past 24 hours. After an alert it stays quiet
+until the drop recovers to under 3%, so a slide doesn't ping you every 15 minutes.
 
-Prices come from Finnhub's quote API (free key from finnhub.io, saved as the FINNHUB_API_KEY GitHub
-secret). Without a key the script does nothing. The daily-close alert (market_watch.py) is the backup.
+Prices come from Yahoo Finance's public chart feed: no account or key needed. It is unofficial and could
+change; if it fails, the run logs it and the daily-close alert (market_watch.py, FRED) is the backup.
 
-Usage: python live_watch.py STATE.json   (state is kept in the Actions cache)
+Usage: python live_watch.py STATE.json   (remembers which drops were already alerted; kept in the Actions cache)
 """
 import json
 import os
@@ -24,11 +24,17 @@ WINDOW = 24 * 3600
 MIN_COVERAGE = 6 * 3600        # need at least 6 hours of history before judging a drop
 
 
-def quote(sym, key):
-    req = urllib.request.Request(f"https://finnhub.io/api/v1/quote?symbol={sym}",
-                                 headers={"X-Finnhub-Token": key, "User-Agent": "econ-grade/1.0"})
-    q = json.load(urllib.request.urlopen(req, timeout=20))
-    return (int(q["t"]), float(q["c"])) if q.get("c") and q.get("t") else None
+def history(sym):
+    """[(unix_ts, price)] at 15-minute steps over the last 2 days, pre/after-market included."""
+    url = (f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}"
+           "?interval=15m&range=2d&includePrePost=true")
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    r = json.load(urllib.request.urlopen(req, timeout=20))["chart"]["result"][0]
+    pts = [(t, c) for t, c in zip(r["timestamp"], r["indicators"]["quote"][0]["close"]) if c]
+    live = r["meta"].get("regularMarketPrice"), r["meta"].get("regularMarketTime")
+    if live[0] and live[1] and live[1] > pts[-1][0]:
+        pts.append((live[1], live[0]))
+    return pts
 
 
 def step(state, sym, ts, price, now):
@@ -50,34 +56,35 @@ def step(state, sym, ts, price, now):
     return drop, fire, peak
 
 
-def run(state, key, now=None):
+def run(state, now=None):
     now = now or int(time.time())
+    fired = []
     for sym, name in SYMBOLS.items():
         try:
-            q = quote(sym, key)
+            pts = history(sym)
         except Exception as e:
-            print(sym, "quote failed:", type(e).__name__)
+            print(sym, "price feed failed:", type(e).__name__, e)
             continue
-        if not q:
-            continue
-        ts, price = q
-        drop, fire, peak = step(state, sym, ts, price, now)
-        print(f"{sym} {price:.2f}" + (f", {drop:+.1f}% from 24h high {peak:.2f}" if drop is not None else ", building history"))
+        st = state.setdefault(sym, {"prices": [], "alerted": False})
+        st["prices"] = [list(p) for p in pts[:-1]]          # the feed already holds the window
+        drop, fire, peak = step(state, sym, pts[-1][0], pts[-1][1], now)
+        st["prices"] = []                                    # only the alert flag needs keeping
+        ts = time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime(pts[-1][0]))
+        print(f"{sym} {pts[-1][1]:.2f} at {ts}" + (f", {drop:+.1f}% vs 24h high {peak:.2f}" if drop is not None else ""))
         if fire:
-            send(f"Stock market down {abs(drop):.1f}% in 24 hours",
-                 f"{name} is at {price:,.2f}, {abs(drop):.1f}% below its high of {peak:,.2f} in the last 24 hours. "
-                 "A fall this fast is rare. Check the stress test on the dashboard.", "rotating_light", 5)
+            fired.append((drop, f"{name} is at {pts[-1][1]:,.2f}, {abs(drop):.1f}% below its 24-hour high of {peak:,.2f}."))
+    if fired:   # one notification even if both indexes trip together
+        worst = min(d for d, _ in fired)
+        send(f"Stock market down {abs(worst):.1f}% in 24 hours",
+             " ".join(t for _, t in fired) + " A fall this fast is rare. Check the stress test on the dashboard.",
+             "rotating_light", 5)
     return state
 
 
 if __name__ == "__main__":
-    key = os.environ.get("FINNHUB_API_KEY", "").strip()
-    if not key:
-        print("FINNHUB_API_KEY not set; skipping the 24-hour market check.")
-        sys.exit(0)
     path = sys.argv[1]
     try:
         state = json.load(open(path))
     except (OSError, ValueError):
         state = {}
-    json.dump(run(state, key), open(path, "w"))
+    json.dump(run(state), open(path, "w"))
