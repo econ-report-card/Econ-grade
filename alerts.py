@@ -29,6 +29,12 @@ def changes(prev, new):
         alerts.append(("Grade " + ("up" if up else "down") + f": {po['grade']} → {no['grade']}",
                        f"Overall score {po['score']:.0f} → {no['score']:.0f}. {new.get('summary', '')}",
                        "chart_with_upwards_trend" if up else "chart_with_downwards_trend", 4))
+    pe, ne = prev.get("early", {}).get("early", {}), new.get("early", {}).get("early", {})
+    if pe.get("grade") and ne.get("grade") and band(pe["grade"]) != band(ne["grade"]):
+        up = band(ne["grade"]) > band(pe["grade"])
+        alerts.append((f"Early warning {'improving' if up else 'worsening'}: {pe['grade']} → {ne['grade']}",
+                       f"Leading indicators score {pe['score']:.0f} → {ne['score']:.0f}.",
+                       "eyes", 4 if not up else 3))
     pw = {w["label"]: w["status"] for w in prev.get("forecast", {}).get("watch", [])}
     for w in new.get("forecast", {}).get("watch", []):
         before = pw.get(w["label"])
@@ -53,6 +59,8 @@ def digest(new):
     f = new.get("forecast", {})
     fo = f.get("grade", {}).get("overall", {})
     areas = " · ".join(f"{a['name'].split()[0]} {a['grade']}" for a in new["areas"].values())
+    if new.get("early", {}).get("early"):
+        areas += f"\nEarly warning (leading indicators): {new['early']['early']['grade']}"
     body = (f"{o['grade']} ({o['score']:.0f}/100, {o['change_1w']:+.0f} vs last week). {new.get('summary', '')}\n"
             f"{areas}\n")
     if fo:

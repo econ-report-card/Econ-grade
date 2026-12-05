@@ -127,6 +127,12 @@ details.method summary { cursor: pointer; color: var(--ink); font-weight: 600; }
 details.method table { width: 100%; border-collapse: collapse; margin: 8px 0; font-variant-numeric: tabular-nums; }
 details.method td, details.method th { padding: 4px 0; text-align: right; font-weight: normal; border-top: 1px solid var(--grid); }
 details.method td:first-child, details.method th:first-child { text-align: left; }
+.type { display: inline-block; font-size: 11px; line-height: 1; padding: 3px 6px; border-radius: 10px;
+        border: 1px solid var(--grid); color: var(--ink-2); margin-left: 6px; vertical-align: 1px; }
+.type.leading::before { content: "↗ "; } .type.coincident::before { content: "→ "; } .type.lagging::before { content: "↘ "; }
+.ew { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 14px;
+      padding-top: 14px; border-top: 1px solid var(--grid); font-size: 14px; }
+.ew .badge { width: 30px; height: 30px; font-size: 13px; }
 .note { font-size: 13px; color: var(--ink-2); margin: 8px 4px 0; }
 footer { font-size: 13px; color: var(--ink-2); margin: 36px 4px 0; }
 footer p { margin: 0 0 10px; }
@@ -256,11 +262,11 @@ function indicatorHTML(ind, idx) {
                : `best near ${ind.direction.split(' ')[1]}${ind.unit === '%' ? '%' : ''}`;
   return `<div class="ind">
     <div class="ind-head"><b>${esc(ind.label)}</b><span class="ind-val">${fmtVal(ind.value, ind.unit)}</span></div>
-    <div class="ind-sub"><span>${dirTxt}</span><span>latest ${fmtDate(ind.as_of)}</span></div>
+    <div class="ind-sub"><span>${dirTxt}<span class="type ${ind.type}">${ind.type[0].toUpperCase() + ind.type.slice(1)}</span></span><span>latest ${fmtDate(ind.as_of)}</span></div>
     <div class="meter" role="img" aria-label="Better than ${Math.round(lvl)}% of readings since 1990">
       <i style="width:${Math.max(lvl, 2)}%;background:var(--${t})"></i></div>
     <div class="meter-lbl"><span>Better than <b>${Math.round(lvl)}%</b> of readings since 1990</span>
-      <span>score ${Math.round(ind.score)}${ind.weight !== undefined && ind.weight !== 20 && ind.weight !== 25 && ind.weight !== 33 ? ` · ${ind.weight}% of area` : ''}</span></div>
+      <span>score ${Math.round(ind.score)}${ind.weight !== undefined ? ` · ${ind.weight}% of area` : ''}</span></div>
     <div class="chart ind-chart" data-idx="${idx}" style="margin-top:18px"></div>
   </div>`;
 }
@@ -321,11 +327,24 @@ async function main() {
     <div class="score">${Math.round(o.score)} / 100</div>
     <div class="deltas"><span>${deltaHTML(o.change_1w, 'vs last week')}</span><span>${deltaHTML(o.change_13w, '13 weeks')}</span></div>
     <p class="summary">${esc(d.summary)}</p>
+    ${d.early ? `<div class="ew"><span class="muted">Early warning</span>
+      <span class="badge ${tone(d.early.early.score)}">${d.early.early.grade}</span>
+      <span>${Math.round(d.early.early.score)}/100 · ${deltaHTML(d.early.early.change_13w, '13 wk')}</span></div>` : ''}
   </section>`));
 
   app.append($(`<h2>The five areas</h2>`));
   app.append(areaRows(d.areas, ['labor', 'growth', 'inflation', 'financial', 'consumer'], 'a'));
   app.append($(`<p class="note">Tap an area to see what drives its grade.</p>`));
+
+  if (d.early) {
+    const st = d.early.early.stats;
+    app.append($(`<h2>Early warning · leading indicators</h2>`));
+    app.append(areaRows(d.early, ['early'], 'e'));
+    app.append($(`<p class="note">Built only from indicators that tend to turn before the economy does. Not part of the
+      grade above. When it has fallen below ${st.threshold}, a recession followed within a year
+      ${st.recession_within_12m_when_low}% of the time, versus ${st.recession_within_12m_base}% normally. That's a useful
+      “be alert” signal, but it has also given false alarms (1998, 2011, 2016, 2022).</p>`));
+  }
 
   app.append($(`<h2>Grade history</h2>`));
   const hist = $(`<section class="card"><div class="chart-head"><span class="small muted">Overall score, monthly</span>
@@ -370,6 +389,9 @@ async function main() {
     an area (in Labor, job growth counts for 40%), the five areas average into the overall score, and each score is ranked against its own
     history: 80 means better than 80% of weeks since 1990.</p>
     <p>A ≥ 80 · B ≥ 65 · C ≥ 45 · D ≥ 30 · F below. Inflation scores best near 2%.</p>
+    <p><b>Indicator types.</b> ↗ Leading indicators tend to turn before the economy (claims, yield curve, permits);
+    → coincident ones move with it (jobs, production, sales); ↘ lagging ones confirm after the fact
+    (unemployment, inflation).</p>
     <p>Data: <a href="https://fred.stlouisfed.org">FRED, Federal Reserve Bank of St. Louis</a>. Updated ${fmtDate(d.generated)}.</p>
   </footer>`));
 }

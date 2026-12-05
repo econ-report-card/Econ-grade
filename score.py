@@ -60,6 +60,32 @@ CONTEXT = {
     ]),
 }
 
+# Early warning: leading indicators only. Shown beside the grade, not part of it.
+EARLY = {
+    "early": ("Early warning", [
+        ("ICSA", "Jobless claims trend (6-mo change)", "chg26", "down", "%"),
+        ("T10Y3M", "Yield curve (10y-3m)", "level", "up", "%"),
+        ("BAA10Y", "Corporate credit spread (Baa-10y)", "level", "down", "%"),
+        ("NFCI", "Chicago Fed financial conditions", "level", "down", "idx"),
+        ("PERMIT", "Building permits (YoY)", "yoy", "up", "%"),
+        ("AWHMAN", "Factory workweek (avg hours)", "level", "up", "hrs"),
+        ("UMCSENT", "Consumer sentiment (UMich)", "level", "up", "idx"),
+        ("NASDAQCOM", "Stock market, Nasdaq (YoY)", "yoy", "up", "%"),
+    ]),
+}
+
+# Leading = tends to turn before the economy; coincident = moves with it; lagging = after it.
+TYPE = {
+    "ICSA": "leading", "T10Y3M": "leading", "T10Y2Y": "leading", "BAA10Y": "leading", "NFCI": "leading",
+    "PERMIT": "leading", "AWHMAN": "leading", "UMCSENT": "leading", "NASDAQCOM": "leading",
+    "SP500": "leading", "VIXCLS": "leading", "T5YIFR": "leading", "HOUST": "leading",
+    "MORTGAGE30US": "leading", "GASREGW": "leading",
+    "PAYEMS": "coincident", "JTSHIR": "coincident", "INDPRO": "coincident", "WEI": "coincident",
+    "RRSFS": "coincident", "DSPIC96": "coincident", "GDPC1": "coincident",
+    "UNRATE": "lagging", "SAHMREALTIME": "lagging", "CPIAUCSL": "lagging", "PCEPILFE": "lagging",
+    "CSUSHPISA": "lagging", "MSACSR": "lagging",
+}
+
 
 def fetch(sid, refresh):
     path = RAW / f"{sid}.csv"
@@ -79,6 +105,8 @@ def transform(s, how):
         return s
     if how == "ma4":
         return s.rolling(4).mean() / 1000
+    if how == "chg26":   # 6-month % change in the 4-week average (weekly data)
+        return np.log(s.rolling(4).mean()).diff(26) * 100
     if how == "chg3_avg":
         return s.diff(3) / 3
     if how == "yoy":
@@ -143,7 +171,8 @@ def run(refresh=False):
     grid = pd.date_range("1985-01-04", pd.Timestamp.today(), freq="W-FRI")
     out = {"areas": {}, "context": {}}
     area_scores = {}
-    for group, key in [(AREAS, "areas"), (CONTEXT, "context")]:
+    out["early"] = {}
+    for group, key in [(AREAS, "areas"), (CONTEXT, "context"), (EARLY, "early")]:
         for aid, (aname, inds) in group.items():
             ind_scores, ind_out, weights = [], [], []
             for sid, label, how, direction, unit, *w in inds:
@@ -153,7 +182,7 @@ def run(refresh=False):
                 hist = weekly[weekly.index >= "2000-01-01"].resample("ME").last().dropna()
                 base = weekly[weekly.index >= BASELINE_START].dropna()
                 ind_out.append({
-                    "id": sid, "label": label, "unit": unit,
+                    "id": sid, "label": label, "unit": unit, "type": TYPE.get(sid, "coincident"),
                     "value": round(float(weekly.dropna().iloc[-1]), 2),
                     "as_of": raw.index[-1].strftime("%Y-%m-%d"),
                     "score": round(float(score.dropna().iloc[-1]), 1),
@@ -171,8 +200,9 @@ def run(refresh=False):
             W = S.notna().mul(weights, axis=1)
             a = (S.fillna(0) * W).sum(axis=1) / W.sum(axis=1).replace(0, np.nan)
             wsum = sum(weights)
-            for i, wt in zip(ind_out, weights):
-                i["weight"] = round(wt / wsum * 100)
+            if len(set(weights)) > 1:   # only label weights where they differ
+                for i, wt in zip(ind_out, weights):
+                    i["weight"] = round(wt / wsum * 100)
             area_scores[aid] = a
             out[key][aid] = {"name": aname, "indicators": ind_out}
     overall = pd.concat([area_scores[a] for a in AREAS], axis=1).mean(axis=1)
@@ -190,7 +220,7 @@ def run(refresh=False):
                 "history": [[d.strftime("%Y-%m-%d"), round(float(v), 1)]
                             for d, v in s[s.index >= "1990-01-01"].resample("ME").last().items()]}
 
-    for key, group in [("areas", AREAS), ("context", CONTEXT)]:
+    for key, group in [("areas", AREAS), ("context", CONTEXT), ("early", EARLY)]:
         for aid in group:
             out[key][aid].update(summarize(area_scores[aid]))
     out["overall"] = summarize(overall)
@@ -212,6 +242,18 @@ def run(refresh=False):
         if v == 0 and start is not None:
             spans.append([start.strftime("%Y-%m-%d"), d.strftime("%Y-%m-%d")]); start = None
     out["recessions"] = spans
+    # how informative has a low early-warning score been? (weeks below 20 with no recession yet)
+    e = area_scores["early"]
+    e = e[e.index >= BASELINE_START]
+    r = rec.reindex(e.index, method="ffill")
+    ahead = pd.concat([r.shift(-k) for k in range(53)], axis=1).max(axis=1)
+    ok = (e.index <= rec.index[-1] - pd.DateOffset(months=12)) & (r == 0)
+    low = (e < 20) & ok
+    out["early"]["early"]["stats"] = {
+        "threshold": 20,
+        "recession_within_12m_when_low": round(float(ahead[low].mean()) * 100),
+        "recession_within_12m_base": round(float(ahead[ok].mean()) * 100),
+    }
     out["generated"] = pd.Timestamp.today().strftime("%Y-%m-%d")
     out["week_of"] = grid[-1].strftime("%Y-%m-%d")
     return out, overall, area_scores
