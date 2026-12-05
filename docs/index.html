@@ -7,8 +7,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Econ Grade">
-<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F0EFE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141511" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon.svg">
 <link rel="icon" href="icon.svg">
@@ -16,24 +16,25 @@
 <style>
 :root {
   color-scheme: light;
-  /* Brand palette: the five values to swap for your own colors. */
-  --brand: #0071e3; --brand-2: #8e5cf7; --brand-3: #ff5f6d; --brand-ink: #ffffff; --brand-soft: #e8f1fd;
-  --page: #f5f5f7; --surface: #ffffff; --surface-2: #fafafc; --ink: #1d1d1f; --ink-2: #6e6e73;
-  --grid: #e5e5ea; --line: #257de0; --line2: #f47230; --rec: rgba(0,0,0,.06);
-  --good: #0aac23; --warning: #fbb315; --serious: #f18a59; --critical: #dc3c3d;
-  --good-text: #006c10; --bad-text: #c42c2d;
-  --radius: 22px; --glass: rgba(245,245,247,.74);
-  --shadow: 0 1px 2px rgba(0,0,0,.04), 0 8px 28px rgba(0,0,0,.06);
+  /* Palette: Colours Cafe. Amaranth #E0214D, Chinese Orange #F66B3D, cream #F0EFE6, Yellow Orange #FFB331, Hunter Green #3F6948.
+     The warm-to-green colors double as the status scale (critical, serious, warning, good); Hunter Green is the brand. */
+  --brand: #3F6948; --brand-2: #F66B3D; --brand-3: #E0214D; --brand-4: #FFB331; --brand-ink: #ffffff; --cream: #F0EFE6;
+  --page: #F0EFE6; --surface: #FFFFFF; --surface-2: #F7F6F0; --ink: #1E2620; --ink-2: #5F665E;
+  --grid: #E2E0D5; --line: #2E7A45; --line2: #E8692E; --rec: rgba(30,38,32,.07);
+  --good: #3F6948; --warning: #FFB331; --serious: #F66B3D; --critical: #E0214D;
+  --good-text: #2F5A38; --bad-text: #B8193D;
+  --radius: 22px; --glass: rgba(240,239,230,.8);
+  --shadow: 0 1px 2px rgba(30,38,32,.05), 0 8px 28px rgba(30,38,32,.07);
   --ease: cubic-bezier(.22,.8,.24,1);
 }
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
-    --brand: #2997ff; --brand-2: #a582ff; --brand-3: #ff6f7d; --brand-soft: #0f2742;
-    --page: #000000; --surface: #1c1c1e; --surface-2: #232326; --ink: #f5f5f7; --ink-2: #a1a1a6;
-    --grid: #38383a; --line: #338ced; --line2: #e76624; --rec: rgba(255,255,255,.07);
-    --good-text: #3fcf55; --bad-text: #eb6263; --glass: rgba(0,0,0,.62);
-    --shadow: 0 0 0 1px rgba(255,255,255,.06);
+    --brand: #6FA87C; --brand-ink: #141511;
+    --page: #141511; --surface: #1D1F1A; --surface-2: #262822; --ink: #F0EFE6; --ink-2: #A9A99C;
+    --grid: #34362F; --line: #46A066; --line2: #F26A3A; --rec: rgba(240,239,230,.07);
+    --good-text: #7DBA89; --bad-text: #FF6B7E; --glass: rgba(20,21,17,.72);
+    --shadow: 0 0 0 1px rgba(240,239,230,.06);
   }
 }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -57,7 +58,7 @@ button { font-family: inherit; }
           -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
           border-bottom: .5px solid var(--grid); }
 .topbar .wm { flex: 1; font-weight: 700; font-size: 19px; letter-spacing: -.02em; }
-.topbar .wm i { font-style: normal; background: linear-gradient(90deg, var(--brand), var(--brand-2), var(--brand-3));
+.topbar .wm i { font-style: normal; background: linear-gradient(90deg, var(--brand-3), var(--brand-2));
                 -webkit-background-clip: text; background-clip: text; color: transparent; }
 .streak { font-size: 13px; font-weight: 600; padding: 5px 10px; border-radius: 99px; background: var(--surface);
           box-shadow: var(--shadow); white-space: nowrap; }
@@ -74,7 +75,7 @@ button { font-family: inherit; }
           background: none; color: var(--ink); cursor: pointer; padding: 0; scroll-snap-align: start; }
 .st-ava .ring { width: 68px; height: 68px; border-radius: 50%; padding: 3px; background: var(--grid);
                 transition: transform .2s var(--ease); }
-.st-ava.unseen .ring { background: conic-gradient(from 200deg, var(--brand), var(--brand-2), var(--brand-3), var(--brand)); }
+.st-ava.unseen .ring { background: conic-gradient(from 200deg, var(--brand-3), var(--brand-2), var(--brand-4), var(--brand), var(--brand-3)); }
 .st-ava:active .ring { transform: scale(.92); }
 .st-ava .in { width: 100%; height: 100%; border-radius: 50%; display: flex; align-items: center; justify-content: center;
               background: var(--surface); border: 3px solid var(--page); font-size: 26px; position: relative; }
@@ -89,7 +90,7 @@ button { font-family: inherit; }
 .hero-hl { font-size: clamp(34px, 9.5vw, 52px); line-height: 1.06; letter-spacing: -.035em; font-weight: 700;
            margin: 12px auto 0; max-width: 520px; text-wrap: balance; }
 .grade-xl { font-size: clamp(130px, 44vw, 200px); line-height: .95; font-weight: 800; letter-spacing: -.06em;
-            margin: 18px 0 6px; background: linear-gradient(160deg, var(--brand) 10%, var(--brand-2) 55%, var(--brand-3));
+            margin: 18px 0 6px; background: linear-gradient(160deg, var(--g, var(--brand)) 30%, color-mix(in oklab, var(--g, var(--brand)) 72%, #000));
             -webkit-background-clip: text; background-clip: text; color: transparent; }
 .hero-stat { display: flex; justify-content: center; align-items: center; gap: 14px; flex-wrap: wrap; font-size: 14px; }
 .hero .summary { margin: 16px auto 0; max-width: 420px; font-size: 17px; color: var(--ink-2); text-wrap: pretty; }
@@ -106,23 +107,24 @@ button { font-family: inherit; }
 /* badges and pills (status: always color plus text) */
 .badge { display: inline-flex; align-items: center; justify-content: center; border-radius: 50%;
          font-weight: 700; color: #fff; flex: none; }
-.badge.warning { color: #0b0b0b; }
+.badge.warning, .badge.serious { color: #1E2620; }
 .badge.good { background: var(--good); } .badge.warning { background: var(--warning); }
 .badge.serious { background: var(--serious); } .badge.neutral { background: var(--grid); color: var(--ink); } .badge.critical { background: var(--critical); }
 .badge.mini { width: 26px; height: 26px; font-size: 11px; }
 .pill { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 99px;
         font-weight: 700; font-size: 17px; color: #fff; }
-.pill.good { background: var(--good); } .pill.warning { background: var(--warning); color: #0b0b0b; }
-.pill.serious { background: var(--serious); } .pill.critical { background: var(--critical); }
+.pill.good { background: var(--good); } .pill.warning { background: var(--warning); color: #1E2620; }
+.pill.serious { background: var(--serious); color: #1E2620; } .pill.critical { background: var(--critical); }
 .pill.sm { font-size: 12.5px; padding: 3px 10px; }
 .bg-good { background: var(--good); } .bg-warning { background: var(--warning); color: #0b0b0b !important; }
-.bg-serious { background: var(--serious); } .bg-critical { background: var(--critical); } .bg-neutral { background: var(--ink-2); }
+.bg-serious { background: var(--serious); color: #1E2620 !important; } .bg-critical { background: var(--critical); } .bg-neutral { background: var(--ink-2); }
 
 /* morning brew: featured post */
-.brew-link { display: flex; flex-direction: column; gap: 6px; color: var(--brand-ink); text-decoration: none; margin-top: 6px;
-             padding: 22px; border-radius: var(--radius);
-             background: linear-gradient(135deg, var(--brand), var(--brand-2) 70%, var(--brand-3)); }
+.brew-link { display: flex; flex-direction: column; gap: 6px; color: var(--cream); text-decoration: none; margin-top: 6px;
+             padding: 22px; border-radius: var(--radius); position: relative; overflow: hidden;
+             background: radial-gradient(60% 90% at 100% 0%, rgba(255,179,49,.35), transparent 70%), #3F6948; }
 .brew-link .small, .brew-link .muted { color: inherit; opacity: .85; }
+.brew-link .bl-eye { color: var(--brand-4); opacity: 1; font-weight: 700; letter-spacing: .04em; }
 .brew-link b { font-size: 22px; line-height: 1.2; font-weight: 700; letter-spacing: -.02em; }
 
 /* feed toolbar */
@@ -166,10 +168,10 @@ button { font-family: inherit; }
 @keyframes pop { 40% { transform: scale(1.35); } }
 .ic-svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; vertical-align: -.2em; }
 .act .ic-svg { width: 21px; height: 21px; }
-.act.react.on { color: var(--brand-3); } .act.react.on .ic-svg { fill: currentColor; }
+.act.react.on { color: var(--critical); } .act.react.on .ic-svg { fill: currentColor; }
 .act.save.on { color: var(--brand); } .act.save.on .ic-svg { fill: currentColor; }
 .chip .ic-svg, .streak .ic-svg, .btn .ic-svg, .bl-eye .ic-svg { margin-right: 5px; }
-.streak .ic-svg { color: var(--brand-3); }
+.streak .ic-svg { color: var(--brand-2); }
 .btn .ic-svg { fill: currentColor; stroke-width: 0; }
 .st-ava .in .ic-svg { width: 28px; height: 28px; color: var(--ink); }
 .ava .ic-svg { width: 20px; height: 20px; color: var(--ink); }
@@ -318,7 +320,7 @@ dialog.story::backdrop { background: #000; }
 .st-wrap { position: relative; height: 100%; max-width: 520px; margin: 0 auto; display: flex; flex-direction: column;
            padding: calc(env(safe-area-inset-top) + 10px) 18px calc(env(safe-area-inset-bottom) + 18px);
            background: radial-gradient(120% 80% at 20% 0%, var(--st, var(--brand)) 0%, transparent 60%),
-                       radial-gradient(100% 70% at 100% 100%, var(--brand-2) 0%, transparent 65%), #0a0a0c;
+                       radial-gradient(100% 70% at 100% 100%, #3F6948 0%, transparent 65%), #10120E;
            user-select: none; -webkit-user-select: none; touch-action: none; transition: transform .2s var(--ease); }
 .st-bars { display: flex; gap: 4px; }
 .st-bars span { flex: 1; height: 3px; border-radius: 2px; background: rgba(255,255,255,.3); overflow: hidden; }
@@ -442,7 +444,7 @@ function lineChart(el, series, o) {
   const d = series.map((p, i) => (i ? 'L' : 'M') + X(xs[i]).toFixed(1) + ' ' + Y(ys[i]).toFixed(1)).join('');
   if (ys2) {
     const d2 = ys2.map((v, i) => (i ? 'L' : 'M') + X(xs[i]).toFixed(1) + ' ' + Y(v).toFixed(1)).join('');
-    g += `<path d="${d2}" fill="none" stroke="var(--line2)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+    g += `<path d="${d2}" fill="none" stroke="var(--line2)" stroke-width="2" stroke-dasharray="5 3" stroke-linejoin="round" stroke-linecap="round"/>`;
   }
   g += `<path d="${d}" fill="none" stroke="var(--line)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
   const lx = X(xs[xs.length - 1]), ly = Y(ys[ys.length - 1]);
@@ -743,7 +745,7 @@ function showStory(i) {
   if (i >= POSTS.length) return closeStory();
   SI = i;
   const p = POSTS[i], dlg = document.getElementById('story'), w = dlg.querySelector('.st-wrap');
-  w.style.setProperty('--st', `var(--${p.tone === 'good' ? 'brand' : p.tone || 'brand'})`);
+  w.style.setProperty('--st', `var(--${p.tone === 'good' ? 'brand-4' : p.tone || 'brand-2'})`);
   w.classList.remove('paused');
   w.innerHTML = `
     <div class="st-bars">${POSTS.map((_, k) => `<span class="${k < i ? 'done' : k === i ? 'cur' : ''}"><i></i></span>`).join('')}</div>
@@ -814,7 +816,7 @@ async function main() {
   const hero = $(`<section class="hero">
     <div class="eyebrow">US economy · week of ${fmtDate(d.week_of)}</div>
     <h1 class="hero-hl">${esc(heroHL(o))}</h1>
-    <div class="grade-xl" role="img" aria-label="Grade ${o.grade}">${o.grade}</div>
+    <div class="grade-xl" style="--g:var(--${tone(o.score)})" role="img" aria-label="Grade ${o.grade}">${o.grade}</div>
     <div class="hero-stat"><span class="pill sm ${tone(o.score)}">${Math.round(o.score)} / 100</span>
       <span>${deltaHTML(o.change_1w, 'this week')}</span><span>${deltaHTML(o.change_13w, '13 weeks')}</span></div>
     <p class="summary">${esc(d.summary)}</p>
@@ -1189,7 +1191,7 @@ function trackSection(d) {
     <div class="ol-sub">Forecast vs. what happened (back-test)</div>
     <div class="chart" id="btchart" style="margin-top:8px"></div>
     <div class="legend"><span><i style="background:var(--line);height:2px;vertical-align:3px"></i>Actual score</span>
-      <span><i style="background:var(--line2);height:2px;vertical-align:3px"></i>Forecast made 13 weeks earlier</span></div>
+      <span><i style="background:repeating-linear-gradient(90deg,var(--line2) 0 5px,transparent 5px 8px);height:2px;vertical-align:3px"></i>Forecast made 13 weeks earlier</span></div>
     <div class="ol-sub">Live forecasts</div>
     <table class="ol-table"><tr><td class="muted small">Made</td><td class="muted small">Forecast</td><td class="muted small">Actual</td></tr>${liveRows}</table>
     ${numRows ? `<div class="ol-sub">Latest key-number calls</div>
@@ -1410,7 +1412,7 @@ function kshapeCard(k) {
     </table>
     <div class="chart" id="kchart" style="margin-top:8px"></div>
     <div class="legend"><span><i style="background:var(--line);height:2px;vertical-align:3px"></i>Under $50k</span>
-      <span><i style="background:var(--line2);height:2px;vertical-align:3px"></i>Over $100k</span></div>
+      <span><i style="background:repeating-linear-gradient(90deg,var(--line2) 0 5px,transparent 5px 8px);height:2px;vertical-align:3px"></i>Over $100k</span></div>
     <p class="small muted" style="margin:4px 0 0">3-month average, next 3 months. Source: Survey of Consumer Expectations, New York Fed.</p>
     <div class="ol-sub">Expected next 12 months, by income ${ib('expect', 'income and spending expectations')}</div>
     <table class="ol-table">
