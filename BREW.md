@@ -71,6 +71,27 @@ It is an analysis of directional themes across sources, not a news roundup.
 - Never invent a link, number or quote. Every link must come from the inputs or a page you opened.
 - **Sunday edition**: themes cover the past week; calendar covers the week ahead.
 
+## Recap cards (`recap`)
+
+The dashboard opens with a swipeable recap of the day, like stories on a phone. Write **2 to 4 cards**
+about what happened in the economy since yesterday: the news worth knowing, not a repeat of the
+dashboard. Good cards are the ones a reader would want to share: a surprising number, a contrast, a
+turn. Each card:
+
+- `kick`: a 2–4 word label ("Jobs report", "The Fed this week", "Oil jumps").
+- `big`: one number that carries the story ("4.0%", "−6,000", "+4.8%"), exactly as reported. Omit if none.
+- `tone`: good, warning, serious or critical when the news is clearly good or bad for the economy;
+  neutral otherwise.
+- `hl`: one plain sentence, 15 words or fewer, saying what happened. No questions, no wordplay.
+- `why`: 1–2 sentences on why it matters to an ordinary person or to the dashboard.
+- `watch`: one line on what would change the picture next (optional).
+- `sources`: 1–2 free articles to read more (same no-paywall rule).
+
+The cards can be livelier than the brief itself, but the same rules hold: every number real and from a
+source or the snapshot, no hype words. Use `markets` in the inputs (daily and weekly moves for the S&P
+500, Nasdaq, 10-year yield, oil and the dollar) when a market move is part of the story; the dashboard
+already shows a markets card of its own, so don't write one just to list moves.
+
 ## docs/brew.json schema
 
 ```json
@@ -93,6 +114,8 @@ It is an analysis of directional themes across sources, not a news roundup.
   "calendar": [{"when": "8:30 am ET", "what": "Release or event", "why": "What it means for the dashboard"}],
   "question": {"text": "An open question worth thinking about", "reading": [{"name": "", "title": "", "url": ""}]},
   "headlines": [{"source": "Publication", "title": "Headline", "url": "https://..."}],
+  "recap": [{"kick": "Jobs report", "big": "4.0%", "tone": "good", "hl": "One plain sentence", "why": "Why it matters",
+             "watch": "What to watch next", "sources": [{"name": "Publication", "title": "Article title", "url": "https://..."}]}],
   "ai_watch": {
     "summary": "N of 8 signals are consistent with AI-driven restructuring.",
     "take": "1–2 sentences: what changed and what it means.",

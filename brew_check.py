@@ -40,6 +40,19 @@ def check(path):
     q = b.get("question") or {}
     links += [r.get("url") for r in q.get("reading", [])]
     links += [h.get("url") for h in b.get("headlines", [])]
+    TONES = {"good", "warning", "serious", "critical", "neutral"}
+    rc = b.get("recap") or []
+    if len(rc) > 5:
+        errs.append(f"{len(rc)} recap cards (want 2-5)")
+    for i, c in enumerate(rc, 1):
+        for k in ("kick", "hl", "why"):
+            if not c.get(k):
+                errs.append(f"recap card {i}: missing {k}")
+        if c.get("tone", "neutral") not in TONES:
+            errs.append(f"recap card {i}: tone must be one of {sorted(TONES)}")
+        if len(c.get("hl", "")) > 120:
+            errs.append(f"recap card {i}: hl too long (120 chars max)")
+        links += [s.get("url") for s in c.get("sources", [])]
     for u in links:
         if not u or not re.match(r"https?://", u):
             errs.append(f"bad link: {u!r}")
@@ -48,6 +61,7 @@ def check(path):
     # our own words only: quoted article titles may use whatever words their publishers chose
     own = [b.get("headline"), b.get("summary"), (b.get("question") or {}).get("text")]
     own += [t.get(k) for t in th for k in ("title", "body", "dashboard")]
+    own += [c.get(k) for c in rc for k in ("kick", "hl", "why", "watch")]
     aw = b.get("ai_watch")
     if not aw or not aw.get("take") or not aw.get("signals"):
         errs.append("missing ai_watch (summary, take, signals)")

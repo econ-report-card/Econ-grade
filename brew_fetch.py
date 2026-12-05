@@ -172,6 +172,31 @@ def dashboard():
     return snap
 
 
+MARKETS = [("SP500", "S&P 500", "index"), ("NASDAQCOM", "Nasdaq", "index"), ("DGS10", "10-year Treasury yield", "rate"),
+           ("DCOILWTICO", "Oil (WTI)", "price"), ("DTWEXBGS", "US dollar (broad index)", "index")]
+
+
+def markets():
+    """Latest daily moves from FRED (keyless): last close, change on the day and over a week."""
+    out = []
+    for sid, name, kind in MARKETS:
+        try:
+            start = (datetime.now(timezone.utc) - timedelta(days=30)).strftime("%Y-%m-%d")
+            req = urllib.request.Request(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd={start}",
+                                         headers={"User-Agent": UA})   # an RSS Accept header makes FRED hang
+            raw = urllib.request.urlopen(req, timeout=20).read()
+            rows = [r.split(",") for r in raw.decode().strip().splitlines()[1:]]
+            pts = [(d, float(v)) for d, v in rows if v not in ("", ".")][-8:]
+            (d0, v0), (d1, v1) = pts[-2], pts[-1]
+            wk = next((v for d, v in reversed(pts) if (datetime.fromisoformat(d1) - datetime.fromisoformat(d)).days >= 7), pts[0][1])
+            chg = (lambda a, b: round(b - a, 2)) if kind == "rate" else (lambda a, b: round((b / a - 1) * 100, 2))
+            out.append({"id": sid, "name": name, "kind": kind, "date": d1, "value": v1,
+                        "day": chg(v0, v1), "week": chg(wk, v1), "unit": "pts" if kind == "rate" else "%"})
+        except Exception as e:
+            print(f"{name}: unavailable ({type(e).__name__})")
+    return out
+
+
 def source(now, sid, name, kind, role, urls, days):
     entry = {"id": sid, "name": name, "kind": kind, "role": role, "items": [], "status": "failed"}
     for url in urls:
@@ -210,6 +235,9 @@ def main(out_path):
         for it in src["items"]:
             it["title"], it["excerpt"] = mask(it["title"]), mask(it["excerpt"])
     result["dashboard"] = dashboard()
+    result["markets"] = markets()
+    if result["markets"]:   # small public file the dashboard reads for its daily recap
+        (ROOT / "docs" / "markets.json").write_text(json.dumps({"fetched": result["fetched"], "markets": result["markets"]}, indent=1))
     try:   # AI and the middle class: what companies do, not what they say (see aiwatch.py)
         import aiwatch
         result["ai_watch"] = aiwatch.build(refresh=True)

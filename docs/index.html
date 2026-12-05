@@ -371,6 +371,15 @@ dialog.story::backdrop { background: #000; }
 .st-list li { counter-increment: n; display: grid; grid-template-columns: 30px 1fr; gap: 2px 8px; font-size: 15px; line-height: 1.4; color: #D1D1D6; }
 .st-list li::before { content: counter(n); grid-row: span 2; font-size: 22px; font-weight: 700; color: #F5F5F7; }
 .st-list b { color: #F5F5F7; font-weight: 600; }
+.st-mkt { width: 100%; border-collapse: collapse; margin: 18px 0 0; font-size: 15px; font-variant-numeric: tabular-nums; }
+.st-mkt th { font-size: 12px; font-weight: 500; color: #A1A1A6; text-align: right; padding: 0 0 6px; }
+.st-mkt td { padding: 8px 0; border-top: 1px solid #2C2C2E; text-align: right; color: #D1D1D6; }
+.st-mkt td.d { color: #8E8E93; font-size: 12px; }
+.st-mkt td:first-child { text-align: left; color: #F5F5F7; } .st-mkt td + td { padding-left: 10px; }
+.st-src { display: grid; gap: 8px; margin: 14px 0 0; position: relative; z-index: 2; }
+.st-src b { font-size: 12px; font-weight: 600; color: #A1A1A6; }
+.st-src a { color: #F5F5F7; font-size: 14px; line-height: 1.35; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: #636366; }
+a.st-go { text-decoration: none; display: inline-flex; align-items: center; }
 .st-acts { position: relative; z-index: 2; display: flex; gap: 10px; justify-content: center; }
 .st-share { border: 1px solid #48484A; background: none; color: #F5F5F7; border-radius: 99px; padding: 11px 20px; font-size: 17px;
             display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
@@ -809,11 +818,42 @@ function buildStories(d, o, rf) {
       why: 'When even big, established companies face pressure to cut, the pressure is usually widespread.',
       watch: 'A state layoff notice from it sends a phone alert.' });
   }
-  const pri = ['clock', 'prices', 'stocks', 'layoff', 'mood', 'pay', 'slump'];
-  const wl = S.filter(x => x.watch).sort((a, b) => pri.indexOf(a.id) - pri.indexOf(b.id)).slice(0, 3);
-  if (wl.length) S.push({ id: 'watch', icon: 'eye', kick: 'What to watch', short: 'Watch', big: String(wl.length), tone: 'neutral', go: null,
-    sig: wl.map(x => x.sig).join('|'), hl: `${wl.length} things that would change the story.`, list: wl.map(x => [x.kick, x.watch]),
-    why: '', watch: '' });
+  const pri = ['clock', 'mood', 'stocks', 'prices', 'layoff', 'pay', 'slump'];
+  return S.sort((a, b) => pri.indexOf(a.id) - pri.indexOf(b.id)).slice(0, 4);
+}
+/* The daily recap: today's news from the morning brew, market moves, then the strongest takeaways, then what's coming up. */
+function dailyStories(brew, mk, takeaways) {
+  const S = [], day = brew ? brew.date : '';
+  const sentences = (t, n) => t.split(/(?<=[.!?])\s+(?=[A-Z"“‘'])/).slice(0, n).join(' ').trim();   // not at decimals like 4.03%
+  if (brew) {
+    S.push({ id: 'today', icon: 'cup', kick: 'Today’s brew', short: 'Today', big: '', tone: 'neutral', sig: day, hl: brew.headline,
+      why: '', link: ['Read the brew', 'brew.html'] });
+    const tone = { improving: 'good', worsening: 'serious', mixed: 'warning', steady: 'neutral' };
+    const cards = (brew.recap && brew.recap.length ? brew.recap : brew.themes.slice(0, 3).map(t => ({
+      kick: t.area, hl: t.title, why: sentences(t.body, 1), tone: tone[t.direction] || 'neutral', sources: t.sources })));
+    cards.slice(0, 4).forEach((c, k) => S.push({ id: 'news' + k, icon: 'broader', kick: c.kick, short: c.kick, big: c.big || '', tone: c.tone || 'neutral',
+      sig: day + k, hl: c.hl, why: c.why, watch: c.watch || '', sources: (c.sources || []).slice(0, 2) }));
+  }
+  if (mk && mk.markets && mk.markets.length) {
+    const newest = mk.markets.reduce((a, m) => m.date > a ? m.date : a, '');
+    const fresh = m => (new Date(newest) - new Date(m.date)) / 864e5 <= 2;      // FRED posts some series days late
+    const pc = mk.markets.filter(m => m.unit === '%' && fresh(m));
+    const top = pc.reduce((a, b) => Math.abs(b.day) > Math.abs(a.day) ? b : a, pc[0]);
+    const wk = pc.filter(m => m !== top).reduce((a, b) => Math.abs(b.week) > Math.abs(a.week) ? b : a, pc.find(m => m !== top) || top);
+    const wd = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', { weekday: 'long' });
+    const sg = (m, v) => m.unit === '%' ? pctS(v) : (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(2);
+    S.push({ id: 'markets', icon: 'track', kick: 'Markets', short: 'Markets', big: pctS(top.day), tone: 'neutral', sig: mk.markets.map(m => m.date + m.value).join(),
+      hl: `${top.name} ${top.day >= 0 ? 'rose' : 'fell'} ${Math.abs(top.day).toFixed(1)}% on ${wd(top.date)}. ${wk.name} is ${wk.week >= 0 ? 'up' : 'down'} ${Math.abs(wk.week).toFixed(1)}% on the week.`,
+      table: mk.markets.map(m => [m.name.replace(' (broad index)', '').replace('10-year Treasury yield', '10-yr yield'), m.kind === 'rate' ? m.value.toFixed(2) + '%' : m.value.toLocaleString('en-US', { maximumFractionDigits: m.value > 1000 ? 0 : 2 }),
+        sg(m, m.day), sg(m, m.week), new Date(m.date + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' })]),
+      why: 'Latest closes from FRED, which posts some markets a few days late. The yield change is in percentage points.' });
+  }
+  S.push(...takeaways);
+  if (brew && brew.calendar && brew.calendar.length) {
+    const cal = brew.calendar.filter(c => !/^today$/i.test(c.when) || !/no major/i.test(c.what)).slice(0, 3);
+    if (cal.length) S.push({ id: 'coming', icon: 'eye', kick: 'Coming up', short: 'Coming up', big: '', tone: 'neutral', sig: day + 'cal',
+      hl: 'What to watch next.', list: cal.map(c => [`${c.when}: ${c.what}`, c.why]), why: '' });
+  }
   return S;
 }
 function storyRail() {
@@ -835,8 +875,8 @@ function openStory(i) {
 }
 function closeStory() { const dlg = document.getElementById('story'); if (dlg.open) dlg.close(); }
 async function shareStory(p) {
-  const url = location.origin + location.pathname + (p.go ? '#' + p.go : '');
-  const text = p.list ? `${p.hl} ${p.list.map(([k, w]) => `${k}: ${w}`).join(' ')}` : `${p.hl} ${p.why}`;
+  const url = p.sources && p.sources[0] ? p.sources[0].url : location.origin + location.pathname + (p.go ? '#' + p.go : '');
+  const text = p.list ? `${p.hl} ${p.list.map(([k, w]) => `${k}: ${w}`).join(' ')}` : `${p.hl}${p.why && !p.table ? ' ' + p.why : ''}`;
   try {
     if (navigator.share) await navigator.share({ title: p.kick, text, url });
     else { await navigator.clipboard.writeText(`${text} ${url}`); toast('Copied to share'); }
@@ -853,18 +893,20 @@ function showStory(i) {
   const max = p.bars ? Math.max(...p.bars.map(b => b[1]), 1) : 1;
   w.innerHTML = `
     <div class="st-bars">${STORIES.map((_, k) => `<span class="${k < i ? 'done' : k === i ? 'cur' : ''}"><i></i></span>`).join('')}</div>
-    <div class="st-head"><span class="ava">${icon(p.icon)}</span><b>This week</b><span>${i + 1} of ${STORIES.length}</span>
+    <div class="st-head"><span class="ava">${icon(p.icon)}</span><b>Today</b><span>${i + 1} of ${STORIES.length}</span>
       <button class="st-x" aria-label="Close">✕</button></div>
     <div class="st-body">
       <span class="st-kick">${esc(p.kick)}</span>
-      ${p.list ? '' : `<div class="st-big">${esc(p.big)}</div>`}
+      ${p.list || !p.big ? '' : `<div class="st-big">${esc(p.big)}</div>`}
       <p class="st-hl">${esc(p.hl)}</p>
       ${p.bars ? `<div class="st-cmp">${p.bars.map((b, k) => `<div><span>${esc(b[0])}</span><i style="width:${Math.max(1.5, b[1] / max * 100)}%" class="${k === (p.lead || 0) ? 'lead' : ''}"></i><b>${esc(b[2])}</b></div>`).join('')}</div>` : ''}
       ${p.list ? `<ol class="st-list">${p.list.map(([k, t]) => `<li><b>${esc(k)}</b><span>${esc(t)}</span></li>`).join('')}</ol>` : ''}
+      ${p.table ? `<table class="st-mkt"><tr><th></th><th></th><th>Day</th><th>Week</th><th>As of</th></tr>${p.table.map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td class="d">${esc(r[4])}</td></tr>`).join('')}</table>` : ''}
       ${p.why ? `<p class="st-why">${esc(p.why)}</p>` : ''}
       ${p.watch ? `<p class="st-watch"><b>Watch</b>${esc(p.watch)}</p>` : ''}
+      ${p.sources && p.sources.length ? `<div class="st-src"><b>Read more</b>${p.sources.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}: ${esc(x.title)}</a>`).join('')}</div>` : ''}
     </div>
-    <div class="st-acts"><button class="st-share">${icon('share', 'e')}Share</button>${p.go ? '<button class="st-go">See the data</button>' : ''}</div>
+    <div class="st-acts"><button class="st-share">${icon('share', 'e')}Share</button>${p.go ? '<button class="st-go">See the data</button>' : ''}${p.link ? `<a class="st-go" href="${p.link[1]}">${esc(p.link[0])}</a>` : ''}</div>
     <div class="st-hint">Tap for next · hold to pause · swipe down to close</div>`;
   const seen = store.get('econ-story2', {}); seen[p.id] = String(p.sig); store.set('econ-story2', seen);
   const a = document.querySelector(`.st-ava[data-id="${p.id}"]`); if (a) a.classList.remove('unseen');
@@ -883,7 +925,7 @@ function storyGestures() {
   const dlg = document.getElementById('story'), w = dlg.querySelector('.st-wrap');
   let x0, y0, t0, holdT;
   w.addEventListener('pointerdown', (e) => {
-    if (e.target.closest('button')) return;
+    if (e.target.closest('button, a')) return;
     x0 = e.clientX; y0 = e.clientY; t0 = Date.now();
     holdT = setTimeout(() => w.classList.add('paused'), 180);
   });
@@ -913,6 +955,8 @@ function storyGestures() {
 async function main() {
   const app = document.getElementById('app');
   const companyData = fetch('bellwether.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null);
+  const brewData = fetch('brew.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null);
+  const marketData = fetch('markets.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null);
   let d;
   try { d = await (await fetch('grade.json', { cache: 'no-cache' })).json(); }
   catch (e) { app.innerHTML = '<div class="err">Couldn’t load the latest grades. Pull to refresh.</div>'; return; }
@@ -1104,7 +1148,7 @@ async function main() {
   // first visit: remember what's here so "NEW" only marks real changes from now on
   const sigs = store.get('econ-sig', null);
   if (!sigs) store.set('econ-sig', Object.fromEntries(POSTS.map(p => [p.id, p.sig])));
-  STORIES = buildStories(d, o, rf);
+  STORIES = dailyStories(await brewData, await marketData, buildStories(d, o, rf));
   storyRail();
   app.querySelectorAll('.sec').forEach(reveal);
 
