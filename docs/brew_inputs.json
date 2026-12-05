@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-05T20:50:39+00:00",
+ "fetched": "2026-12-05T20:54:50+00:00",
  "sources": [
   {
    "id": "fed_press",
@@ -675,7 +675,7 @@
     "score": 70,
     "level": "Caution",
     "text": "Caution. Biggest pressures: owner in cost-cutting mode and housing market.",
-    "change": 2,
+    "change": 0,
     "signals": [
      {
       "key": "warn",
@@ -1084,6 +1084,13 @@
       "excerpt": "Publisher: Investing News Network (https://investingnews.com)"
      },
      {
+      "title": "[housing company] predicts no mortgage rate relief in 2027",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeFAyOG9QOXA5ay1jT2xVZURvMHY2SUEwM283aU1vNGljcGhad3hUODZBb0JMd2NuVWVOVnBycnJ5QjZzdjEyRnQ3Y0IyclNpMThvVEVwTHNSTUZsbXdtQmZYSnRaZExhemw3YWptMGpQREZYdGpZUmF0bG9kcG4xcGJHUUlTelBwbFFDeUl5R1lFdWY2Q1J4cEs5Qm1aRU5fMkszREI0cGNRSWhUWlhheEJjV2htYjN6ZzFoS21JaFk0MzU2MVE?oc=5",
+      "date": "2026-12-04T00:20+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: KING5.com (https://www.king5.com)"
+     },
+     {
       "title": "[housing company's owner] Stock Looks Fully Valued Even With Excess Returns",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0twMEJ2NlJQdFgzeXhrVHVINVFEZDRsVEZRUnZJZmg4a3pPZERhTGlXRWVpNWE0VW1wRFBEVXhTZWJsZW9VVXdZTVNYczNfSHBQeW5raUhKN0VQdTJlcjMtWl9RaGp6UUE3Y2FJZW5NU251d1ZpbURuUHlMUl8zQms2cFZncVNYX2ZQaU80NjQ3aUhEU1lyVEZYbjNJdw?oc=5",
       "date": "2026-12-02T04:27+00:00",
@@ -1096,13 +1103,6 @@
       "date": "2026-12-01T20:03+00:00",
       "new_24h": false,
       "excerpt": "Publisher: Mortgage Professional America (https://www.mpamag.com)"
-     },
-     {
-      "title": "[housing company's owner] Inc [housing company's owner] Stock Price, Quote, News & History",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1aa2o3M2V1azNGbTFXYkRKY3l5ZGJQcDdIM29PSGlOaFFLYk9sU3pHcU1EVnZZVDdSNjh1NThtRHh2VkFfdnFIU013?oc=5",
-      "date": "2026-12-03T23:53+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Benzinga (https://www.benzinga.com)"
      }
     ],
     "status": "ok",
@@ -1159,8 +1159,27 @@
     "name": "Housing & mortgage company: owner's press releases",
     "kind": "official",
     "role": "Company announcements",
-    "items": [],
-    "status": "failed",
+    "items": [
+     {
+      "title": "[housing company's owner] and [housing company] Become First Homeownership Partners of FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2026",
+      "url": null,
+      "date": "2026-11-16T11:16-05:00",
+      "new_24h": false,
+      "excerpt": null,
+      "link_withheld": true
+     },
+     {
+      "title": "[housing company's owner] Appoints Datadog COO Adam Blitzer to Board of Directors",
+      "url": null,
+      "date": "2026-11-12T09:00-05:00",
+      "new_24h": false,
+      "excerpt": null,
+      "link_withheld": true
+     }
+    ],
+    "status": "ok",
+    "feed_items": 10,
+    "latest": "2026-11-16T11:16-05:00",
     "company": "housing"
    },
    {
@@ -1336,18 +1355,18 @@
       "excerpt": "Publisher: FOX 2 Detroit (https://www.fox2detroit.com)"
      },
      {
-      "title": "[shipping company] CDR (CAD HEDGED) ([shipping company].NE) Q2 FY2026 earnings call transcript",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX05hWW5nZ0plTTBBR084UG5NVGdDUFdXc1c5SmpPcmFMZm01TUV6a0l1TEdqRUptNVJKQlc2UVRQMU1oTnc4T19KZTk5Q0E2RHpJR1QyVGFta2F5VzhZc0FrRHJSM2lyTHRHSjZ2Z1FDakREZHA3RGdKNDRMbnA4bXRrWlVpSUxTcHJsRHI1bHQ3dw?oc=5",
-      "date": "2026-12-02T15:22+00:00",
+      "title": "RJF Ups Dividend, Renews Buyback: Can It Sustain Shareholder Returns?",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlc4QU9vUkJEeEJIallHM1hlR2ZMTVF6b2U5LWlvSUtNRmtEd2ZFdlV2Nms4U1lCQ3ljQVZCVnlSbDdiY1ViNGZxRmtSZTl0ZEV2MFl2bGVMLW5YblBCclRSb00yRmREaXVSdE5JN1dLdXY2RVotcnpmbFMxdW1rbE9FSXpyWDNZSkFIenNnMVNLRjc1NndfZW85S0tlUHBSdmR2TUhZaHhYYjhVZEw2STIwRk9fSFdxcHRXUlI4UQ?oc=5",
+      "date": "2026-12-03T13:52+00:00",
       "new_24h": false,
-      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+      "excerpt": "Publisher: TradingView (https://www.tradingview.com)"
      },
      {
-      "title": "Did [shipping company] Go Quiet On Its Old Business?",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQjY0U2wybUNRRDBHTHQ3TE5YQllZWGo2V3JsZXhhYVhvdjB4RmdtYnhMUUpMNVplZ1NsMEQ0NzhGM3Z1R0x0QXBDZGZpejdERTZJZ3NwOXFkMzdUM0tZT2dZMDZyOXBYQ2hDNE43YWNfeU1jQ2xCR0pOcnFXYnNqU2tCRWQwSlE4eGV0aUlNZkFiaFI0RDZIWnNtQ3I?oc=5",
-      "date": "2026-11-30T12:34+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Trefis (https://www.trefis.com)"
+      "title": "[shipping company] CDR (CAD HEDGED) ([shipping company].NE) Q2 FY2026 earnings call transcript",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX05hWW5nZ0plTTBBR084UG5NVGdDUFdXc1c5SmpPcmFMZm01TUV6a0l1TEdqRUptNVJKQlc2UVRQMU1oTnc4T19KZTk5Q0E2RHpJR1QyVGFta2F5VzhZc0FrRHJSM2lyTHRHSjZ2Z1FDakREZHA3RGdKNDRMbnA4bXRrWlVpSUxTcHJsRHI1bHQ3dw?oc=5",
+      "date": "2026-12-05T06:41+00:00",
+      "new_24h": true,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
      }
     ],
     "status": "ok",
@@ -1432,16 +1451,16 @@
       "excerpt": "Publisher: MyNorthwest.com (https://mynorthwest.com)"
      },
      {
-      "title": "Security firm Securitas plans 106 layoffs in Parsippany",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2dWpHOHhaYjFBRjlfa1JjSEJhZEVKdVJ0dlpjTjJNdi1aS2pSUkh2Q3hhRmpJMnFwSTdBNFRESmtGV0RONWdJNkJMcUV5V3lvZW5OVTVXMHZyaFVodlFN?oc=5",
-      "date": "2026-12-03T18:46+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: NJBIZ (https://njbiz.com)"
-     },
-     {
       "title": "US manufacturers post over 4,500 layoffs in November",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQakV5aGpnSjVFT2ZoUmQwQUdYQmxKbkpYaWdfOGRYS3JmdDRhM054UjEzVXNuWnJIN19lTWNfdEp0RHhYUjB0UEhMc3NMN1JQdlgxMzFNS1Z0aVdhMm8zTklZR2U4Z3p5eDZxRTBuR2ktd1JUd2o0bVBJc2huMnp0R1BjSjB1SnN3V0RYbzdGRQ?oc=5",
       "date": "2026-12-03T17:36+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     },
+     {
+      "title": "Mass layoff wave hits nearly 1,300 Texans in November job exodus",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVFDQzg0SVo1UGlOWDBlTDI0YkI3VFFSNUhScjhkOGFBd0dEWDRMRWV3OFVMUS1oZkdtRXFMbHEwbHRBUURNVGdNYU1hM1d6MmFRZFRZMGk3OHZHM2xPOXZjdFp2V0ZoeVktWXJVa3gtb1J1ejlzV1h5ak9UNnF0QS1RZzZCU1ZGLTdsdURWWQ?oc=5",
+      "date": "2026-12-01T12:05+00:00",
       "new_24h": false,
       "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
      }
