@@ -613,32 +613,34 @@ const an = (g) => (/^[AEF]/.test(g) ? 'an ' : 'a ') + g;
 const pts = (x) => `${Math.abs(Math.round(x))} point${Math.abs(Math.round(x)) === 1 ? '' : 's'}`;
 function heroHL(o) {
   const c = o.change_13w, g = o.grade;
-  if (c <= -8) return `Freefall: the economy just lost ${pts(c)}.`;
-  if (c <= -3) return `The economy is slipping. Down ${pts(c)} in 13 weeks.`;
-  if (c >= 8) return `Comeback mode: up ${pts(c)} in 13 weeks.`;
-  if (c >= 3) return `The economy is clawing back. Up ${pts(c)}.`;
-  if (o.score < 45) return `Stuck at ${an(g)}. Barely budging.`;
-  if (o.score < 65) return `Stuck at ${an(g)}. Nobody’s celebrating.`;
-  return `${an(g)[0].toUpperCase() + an(g).slice(1)}. The economy refuses to crack.`;
+  if (c <= -8) return `Sharp drop: down ${pts(c)} in 13 weeks.`;
+  if (c <= -3) return `The economy is slipping: down ${pts(c)} in 13 weeks.`;
+  if (c >= 8) return `Big rebound: up ${pts(c)} in 13 weeks.`;
+  if (c >= 3) return `The economy is improving: up ${pts(c)} in 13 weeks.`;
+  if (o.score < 45) return `Stuck at ${an(g)}.`;
+  if (o.score < 65) return `Holding at ${an(g)}.`;
+  return `The economy is strong: ${an(g)}.`;
 }
 function areaHL(areas, ids) {
   const xs = ids.map(k => areas[k]).sort((a, b) => a.score - b.score);
   const w = xs[0], b = xs[xs.length - 1];
-  if (w.score >= 65) return `All five areas are holding a B or better. Can it last?`;
-  return `${w.name} is dragging everything down: ${an(w.grade)}. ${b.name} is carrying the team.`;
+  if (w.score >= 65) return `All five areas are at a B or better.`;
+  return `${w.name} is the weakest area, at ${an(w.grade)}.`;
 }
 function companyHL(rf) {
   const c = [...rf.companies].sort((a, b) => b.score - a.score)[0];
   const who = `the ${c.label.toLowerCase()}`;
   if (c.score >= 80) return `Layoff alarm at ${who}: ${c.score}/100.`;
   if (c.score >= 60) return `Layoff pressure is building at ${who}: ${c.score}/100.`;
-  if (c.score >= 40) return `Layoff watch: ${who} leads the pack at ${c.score}/100.`;
-  return `Layoff pressure is low everywhere. ${c.score}/100 is the high.`;
+  if (c.score >= 40) return `Layoff pressure is moderate. Highest: ${who}, ${c.score}/100.`;
+  return `Layoff pressure is low at all three companies.`;
 }
 function stressHL(st) {
   const n = st.straws.filter(x => x.status !== 'ok').length;
-  if (!n) return `All ${st.straws.length} tripwires are holding. For now.`;
-  return `${n} of ${st.straws.length} tripwires are flashing. Stage: ${st.stage}.`;
+  const t = st.straws.filter(x => x.status === 'tripped').length;
+  if (!n) return `All ${st.straws.length} tripwires are holding.`;
+  if (t) return `${t} of ${st.straws.length} tripwires have tripped.`;
+  return `${n} of ${st.straws.length} tripwires are on watch.`;
 }
 
 /* ---------- posts (collapsible sections) and stories share one registry ---------- */
@@ -954,7 +956,7 @@ async function main() {
 
   const h = d.context.housing, m = d.context.markets;
   add({ id: 'broader', icon: 'broader', title: 'Broader economy', short: 'Homes & stocks', sub: 'housing and stocks · not graded',
-    hl: `Main Street vs. Wall Street: housing gets ${an(h.grade)}, stocks ${an(m.grade)}.`, big: `${h.grade}·${m.grade}`,
+    hl: `Housing gets ${an(h.grade)}. Stocks get ${an(m.grade)}.`, big: `${h.grade}·${m.grade}`,
     tone: tone(Math.min(h.score, m.score)), sig: h.grade + m.grade,
     marker: ['housing', 'markets'].map(k => mini(tone(d.context[k].score), d.context[k].grade)).join(''),
     build: () => [areaRows(d.context, ['housing', 'markets'], 'c'),
@@ -963,7 +965,7 @@ async function main() {
   if (d.kshape && d.kshape.signal) {
     const k = d.kshape.signal;
     add({ id: 'kshape', icon: 'kshape', title: 'K-shape', short: 'K-shape', sub: 'strain on lower-income households',
-      hl: `The K is splitting. Strain on lower-income households: ${k.stress_level}.`, big: 'K', tone: k.stress_tone,
+      hl: `Strain on lower-income households is ${k.stress_level.toLowerCase()}.`, big: 'K', tone: k.stress_tone,
       tag: k.stress_level, sig: k.stress_level + k.split_level,
       marker: `<span class="pill sm ${k.stress_tone}">${esc(k.stress_level)}</span>`,
       build: () => [kshapeCard(d.kshape), note(`Context only: not part of the grade or the forecasts. How to use it: the lower arm
@@ -974,7 +976,7 @@ async function main() {
   if (d.cushions && d.cushions.cushions && d.cushions.cushions.signal) {
     const c = d.cushions.cushions;
     add({ id: 'cushions', icon: 'cushions', title: 'Cushions', short: 'Cushions', sub: 'could households absorb a shock?',
-      hl: `Could households survive a shock? Cushions: ${c.signal.level}.`, big: String(Math.round(c.score)), tone: c.signal.tone,
+      hl: `Household cushions are ${c.signal.level.toLowerCase()}.`, big: String(Math.round(c.score)), tone: c.signal.tone,
       tag: c.signal.level, sig: c.signal.level,
       marker: `<span class="pill sm ${c.signal.tone}">${esc(c.signal.level)}</span>`,
       build: () => [cushionCard(c), areaRows({ cushions: { ...c, name: `See the ${c.indicators.length} measures`,
@@ -986,7 +988,7 @@ async function main() {
   if (d.fun) {
     const v = d.fun.stayin.value;
     add({ id: 'fun', icon: 'fun', title: 'Splurge index', short: 'Splurge', sub: 'Are people still treating themselves?',
-      hl: `Stay-In Index hits ${v}. Are Americans hiding at home?`, big: String(v),
+      hl: splurgeHL(v, d.fun.convenience.value), big: String(v),
       tone: v >= 80 ? 'critical' : v >= 60 ? 'warning' : 'good', tag: d.fun.stayin.word, sig: v + '/' + d.fun.convenience.value,
       marker: (() => { const c = d.fun.convenience, t = x => x >= 80 ? 'critical' : x >= 60 ? 'warning' : 'good';
         const cell = (k, tn, w) => `<div><span>${k}</span><b class="pill sm ${tn}">${esc(w)}</b></div>`;
@@ -998,7 +1000,7 @@ async function main() {
   if (d.forecast && d.forecast.backtest) {
     const b = d.forecast.backtest;
     add({ id: 'track', icon: 'track', title: 'Forecast track record', short: 'Track record', sub: 'how often it was right',
-      hl: `Did the model call it? ${b.in_range_pct}% of forecasts landed in range.`, big: `${b.in_range_pct}%`,
+      hl: `The forecast landed in range ${b.in_range_pct}% of the time.`, big: `${b.in_range_pct}%`,
       tone: b.in_range_pct >= 75 ? 'good' : 'warning', sig: String(b.in_range_pct),
       marker: `<span class="small muted">${b.in_range_pct}% in range</span>`, build: () => [trackSection(d)] });
   }
@@ -1098,6 +1100,14 @@ function companyCard(r) {
   </section>`);
 }
 
+function splurgeHL(stay, conv) {
+  if (stay >= 80) return 'Americans are hunkering down at home.';
+  if (stay >= 60) return 'Americans are staying in more.';
+  if (conv <= 20) return 'Americans are still going out, but cutting back hard.';
+  if (conv <= 40) return 'Americans are still going out, but spending less.';
+  if (conv >= 60) return 'Americans are going out and spending freely.';
+  return 'Americans are still going out.';
+}
 /* ---------- grade history ---------- */
 function histModel(o) {
   const h = o.history, vals = h.map(p => p[1]), now = o.score;
@@ -1144,10 +1154,10 @@ function histRead(M, o) {
 /* ---------- outlook (forecast models) ---------- */
 function gradeOutlookHL(g, mon) {
   const to = an(g.grade_forecast);
-  if (g.change >= 3) return `Better days ahead? The grade climbs to ${to} by ${mon}.`;
-  if (g.change <= -3) return `Brace for it: the grade slips to ${to} by ${mon}.`;
-  if (g.forecast < 45) return `No rebound in sight: the grade holds at ${to} through ${mon}.`;
-  return `Steady as she goes: ${to} through ${mon}.`;
+  if (g.change >= 3) return `The grade is forecast to rise to ${to} by ${mon}.`;
+  if (g.change <= -3) return `The grade is forecast to fall to ${to} by ${mon}.`;
+  if (g.forecast < 45) return `No rebound expected: still ${to} in ${mon}.`;
+  return `The grade holds at ${to} through ${mon}.`;
 }
 /* One view of recession risk: near term (model), next year (early indicators), and the tell (jobs and credit). */
 function riskModel(d) {
@@ -1161,11 +1171,11 @@ function riskModel(d) {
   tell.items = st;
   const nearLow = near && near.p < 15, farHigh = far && far.p > far.base * 1.4;
   let hl;
-  if (worst === 'tripped') hl = 'Jobs or credit are cracking. This is how recessions start.';
-  else if (nearLow && farHigh) hl = 'Safe for now. But the early warning signs are piling up.';
-  else if (nearLow) hl = 'No recession in sight, near or far.';
-  else if (farHigh) hl = 'Recession risk is rising on both fronts.';
-  else hl = `Recession odds are ${near.level.toLowerCase()}, and the early signs are mixed.`;
+  if (worst === 'tripped') hl = 'Warning: jobs or credit are cracking.';
+  else if (nearLow && farHigh) hl = 'Low risk now. Rising risk next year.';
+  else if (nearLow) hl = 'Recession risk is low.';
+  else if (farHigh) hl = 'Recession risk is rising.';
+  else hl = `Recession risk is ${near.level.toLowerCase()}.`;
   return { near, far, tell, hl };
 }
 const timesWord = (m) => m >= 1.8 ? `${Math.round(m)}× the usual` : m >= 1.15 ? `${m.toFixed(1)}× the usual` : m <= .85 ? 'below the usual' : 'about the usual';
