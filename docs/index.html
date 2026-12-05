@@ -983,10 +983,13 @@ async function main() {
 
   if (d.forecast && d.forecast.backtest) {
     const b = d.forecast.backtest;
-    add({ id: 'track', icon: 'track', title: 'Forecast track record', short: 'Track record', sub: 'how often it was right',
-      means: MEANS.track(b), hl: `The forecast landed in range ${b.in_range_pct}% of the time.`, big: `${b.in_range_pct}%`,
-      tone: b.in_range_pct >= 75 ? 'good' : 'warning', sig: String(b.in_range_pct),
-      marker: `<span class="small muted">${b.in_range_pct}% in range</span>`, build: () => [trackSection(d)] });
+    const ex = b.letter_exact_pct, w1 = b.letter_within_one_pct;
+    add({ id: 'track', icon: 'track', title: 'Forecast track record', short: 'Track record', sub: 'how often the Outlook was right',
+      means: MEANS.track(b), hl: `Close ${w1}% of the time. Exact ${ex}%.`, big: `${w1}%`,
+      tone: trackTone(w1, 75, 50), tag: 'Within one letter grade', sig: ex + '/' + w1,
+      marker: `<div class="hz">${[['Close', trackTone(w1, 75, 50), w1 + '%'], ['Exact', trackTone(ex, 60, 35), ex + '%'],
+        ['Live check', 'neutral', trackLive(d).pill]].map(([k, t, v]) => `<div><span>${k}</span><b class="pill sm ${t}">${v}</b></div>`).join('')}</div>`,
+      build: () => [trackRead(d), trackSection(d)] });
   }
   app.append($(`<p class="empty" id="feed-empty" hidden></p>`));
 
@@ -1022,8 +1025,7 @@ async function main() {
     <p><b>Indicator types.</b> ↗ Leading indicators tend to turn before the economy (claims, yield curve, permits);
     → coincident ones move with it (jobs, production, sales); ↘ lagging ones confirm after the fact
     (unemployment, inflation).</p>
-    <p><b>About the headlines.</b> Headlines are written to grab you; every number in them is real, and the details under each post are the plain facts.
-    Reactions, saves and your streak stay on this phone.</p>
+    <p><b>About the headlines.</b> Headlines state what’s happening, and every number in them is real. Your watch list and streak stay on this phone.</p>
     <p>Data: <a href="https://fred.stlouisfed.org">FRED, Federal Reserve Bank of St. Louis</a>${d.kshape && d.kshape.sce ? ` and the
     <a href="https://www.newyorkfed.org/microeconomics/sce">Survey of Consumer Expectations, New York Fed</a>` : ''}. Updated ${fmtDate(d.generated)}.</p>
     ${d.kshape && d.kshape.attribution ? `<p class="small">${esc(d.kshape.attribution)}</p>` : ''}
@@ -1149,7 +1151,8 @@ const MEANS = {
     return 'People are still spending on going out at a normal pace, so consumers haven’t pulled back yet.';
   },
   track(b) {
-    return `The forecast was right ${b.in_range_pct}% of the time, so treat it as ${b.in_range_pct >= 70 ? 'a good guide' : 'a rough guide'}, not a guarantee.`;
+    return b.letter_within_one_pct >= 75 ? 'Trust the forecast for direction, not for the exact grade.'
+                                         : 'Treat the forecast as a rough guide; it often misses by more than a letter.';
   },
 };
 function splurgeHL(stay, conv) {
@@ -1348,41 +1351,52 @@ function outlookSection(d) {
 }
 
 /* ---------- forecast track record ---------- */
+const trackTone = (x, good, warn) => x >= good ? 'good' : x >= warn ? 'warning' : 'serious';
+const timesIn = x => x % 20 === 0 ? `${x / 20} times in 5` : `${x}% of the time`;
+function trackLive(d) {
+  const t = d.track, f = d.forecast, md = s => fmtDate(s);
+  if (t && t.in_range_pct !== null && t.scored && t.scored.length)
+    return { pill: `${t.in_range_pct}%`, text: `${t.scored.length} forecast${t.scored.length > 1 ? 's' : ''} checked so far; ${t.in_range_pct}% landed in range.` };
+  const first = t && t.pending && t.pending.length ? t.pending[t.pending.length - 1].target_date : f.target_date;
+  return { pill: new Date(first + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' }),
+           text: `Live scoring started ${md(t ? t.started : f.as_of)}. The first forecast gets checked ${md(first)}.` };
+}
+function trackRead(d) {
+  const b = d.forecast.backtest, g = d.forecast.grade.overall, mon = new Date(d.forecast.target_date + 'T12:00:00').toLocaleDateString('en-US', { month: 'long' });
+  const row = (k, pill, v, text) => `<div class="rr"><div class="rr-h"><b>${k}</b>${v ? `<span class="pill sm ${pill}">${v}</span>` : ''}</div><p>${text}</p></div>`;
+  const L = trackLive(d);
+  return $(`<section class="card risk">
+    ${row('What it checks', '', '', 'Every week the model forecasts the grade 13 weeks ahead. This checks those calls against what actually happened.')}
+    ${row('Close', trackTone(b.letter_within_one_pct, 75, 50), b.letter_within_one_pct + '%', `Tested on past data, it was within one letter, like a D instead of a C, ${timesIn(b.letter_within_one_pct)}.`)}
+    ${row('Exact', trackTone(b.letter_exact_pct, 60, 35), b.letter_exact_pct + '%', `It named the exact letter (A, B, C, D or F) ${timesIn(b.letter_exact_pct)}.`)}
+    ${row('Today’s forecast', tone(g.forecast), g.grade_forecast, `${an(g.grade_forecast)[0].toUpperCase() + an(g.grade_forecast).slice(1)} by ${mon}, but it could land anywhere from ${an(letter(g.lo))} to ${an(letter(g.hi))}.`)}
+    ${row('Live results', 'neutral', L.pill, L.text)}
+  </section>`);
+}
 function trackSection(d) {
   const f = d.forecast, t = d.track; if (!f || !f.backtest) return null;
   const b = f.backtest;
   const wrap = $(`<section class="card"></section>`);
-  const live = t ? [...(t.pending || []).map(r => ({...r, pend: true})), ...(t.scored || [])] : [];
-  const liveRows = live.map(r => {
-    const res = r.pend ? `<span class="muted">pending</span>`
-      : `${r.grade_actual} (${Math.round(r.actual)}) <span class="${r.in_range ? 'up' : 'down'}">${r.in_range ? '✓ in range' : '✕ outside'}</span>`;
-    return `<tr><td>${fmtDate(r.made)}<span class="sub">for ${fmtDate(r.target_date)}</span></td>
-      <td>${r.grade_forecast} (${Math.round(r.forecast)})<span class="sub">${Math.round(r.lo)}–${Math.round(r.hi)}</span></td>
-      <td>${res}</td></tr>`;
-  }).join('');
+  const scored = (t && t.scored) || [];
+  const liveRows = scored.map(r => `<tr><td>${fmtDate(r.made)}<span class="sub">for ${fmtDate(r.target_date)}</span></td>
+      <td>${r.grade_forecast}</td><td>${r.grade_actual} <span class="${r.in_range ? 'up' : 'down'}">${r.in_range ? 'in range' : 'missed'}</span></td></tr>`).join('');
   const nums = (t && t.latest_numbers) || [];
   const numRows = nums.filter(n => n.actual !== null).map(n => `<tr><td>${esc(n.label)}<span class="sub">${fmtDate(n.month)}</span></td>
-      <td>${numFmt(n, n.forecast)}</td><td>${numFmt(n, n.actual)} <span class="${n.in_range ? 'up' : 'down'}">${n.in_range ? '✓' : '✕'}</span></td></tr>`).join('');
-  const liveStat = t && t.in_range_pct !== null
-    ? `Live: ${t.in_range_pct}% of scored forecasts landed in range.`
-    : `Live log started ${fmtDate(t ? t.started : f.as_of)}; the first forecast gets scored ${fmtDate(live.length ? live[live.length - 1].target_date : f.target_date)}.`;
+      <td>${numFmt(n, n.forecast)}</td><td>${numFmt(n, n.actual)} <span class="${n.in_range ? 'up' : 'down'}">${n.in_range ? 'in range' : 'missed'}</span></td></tr>`).join('');
   wrap.innerHTML = `
-    <p class="ol-summary">In back-testing, the actual score landed inside the forecast’s 80% range
-      <b>${b.in_range_pct}%</b> of the time, and the letter grade was within one step <b>${b.letter_within_one_pct}%</b>
-      of the time (exact letter ${b.letter_exact_pct}%). ${liveStat}</p>
-    <div class="ol-sub">Forecast vs. what happened (back-test)</div>
+    <div class="ol-sub" style="margin-top:0">What the model said vs what happened</div>
     <div class="chart" id="btchart" style="margin-top:8px"></div>
-    <div class="legend"><span><i style="background:var(--line);height:2px;vertical-align:3px"></i>Actual score</span>
+    <div class="legend"><span><i style="background:var(--line);height:2px;vertical-align:3px"></i>What happened</span>
       <span><i style="background:none;border-top:2px dashed var(--line2);height:0;width:14px;vertical-align:3px;border-radius:0"></i>Forecast made 13 weeks earlier</span></div>
-    <div class="ol-sub">Live forecasts</div>
-    <table class="ol-table"><tr><td class="muted small">Made</td><td class="muted small">Forecast</td><td class="muted small">Actual</td></tr>${liveRows}</table>
-    ${numRows ? `<div class="ol-sub">Latest key-number calls</div>
-      <table class="ol-table"><tr><td class="muted small">Number</td><td class="muted small">Forecast</td><td class="muted small">Actual</td></tr>${numRows}</table>` : ''}`;
+    ${liveRows ? `<div class="ol-sub">Live forecasts</div>
+      <table class="ol-table"><tr><td class="muted small">Made</td><td class="muted small">Said</td><td class="muted small">Got</td></tr>${liveRows}</table>` : ''}
+    ${numRows ? `<div class="ol-sub">Key-number calls</div>
+      <table class="ol-table"><tr><td class="muted small">Number</td><td class="muted small">Said</td><td class="muted small">Got</td></tr>${numRows}</table>` : ''}`;
   requestAnimationFrame(() => {
     lineChart(wrap.querySelector('#btchart'), b.series.map(p => [p[0], p[2]]), {
-      series2: b.series.map(p => [p[0], p[1]]), names: ['actual', 'forecast'],
-      height: 150, yMin: 0, yMax: 100, yTicks: [0, 30, 45, 65, 100], recessions: d.recessions,
-      label: 'Back-tested forecast vs actual score', fmt: v => Math.round(v) });
+      series2: b.series.map(p => [p[0], p[1]]), names: ['happened', 'forecast'],
+      height: 160, yMin: 0, yMax: 100, yTicks: [0, 30, 45, 65, 80], tickFmt: v => ({ 0: 'F', 30: 'D', 45: 'C', 65: 'B', 80: 'A' })[v],
+      recessions: d.recessions, label: 'Forecast vs what happened', fmt: v => `${letter(v)} (${Math.round(v)})` });
   });
   return wrap;
 }
