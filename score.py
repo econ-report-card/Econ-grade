@@ -1,0 +1,208 @@
+"""Economy grade: fetch FRED series (no API key), score vs history, write JSON.
+
+Score per indicator = 70% level percentile + 30% momentum percentile (13-week change),
+both oriented so 100 = best. Area score = mean of its indicators. Overall = mean of 5 areas.
+Housing and Markets are scored for context but are NOT part of the overall grade.
+"""
+import io, json, sys, urllib.request
+from pathlib import Path
+import numpy as np
+import pandas as pd
+
+ROOT = Path(__file__).parent
+RAW = ROOT / "data" / "raw"
+BASELINE_START = "1990-01-01"
+LEVEL_W, MOM_W, MOM_WEEKS = 0.7, 0.3, 13
+
+# id, label, transform, direction ('up' higher better, 'down' lower better, ('target', x)), unit
+AREAS = {
+    "labor": ("Labor", [
+        ("UNRATE", "Unemployment rate", "level", "down", "%"),
+        ("PAYEMS", "Payroll growth (3-mo avg, k/mo)", "chg3_avg", "up", "k"),
+        ("ICSA", "Initial jobless claims (4-wk avg)", "ma4", "down", "k"),
+        ("SAHMREALTIME", "Sahm recession indicator", "level", "down", "pts"),
+    ]),
+    "growth": ("Growth", [
+        ("GDPC1", "Real GDP growth (YoY)", "yoy", "up", "%"),
+        ("INDPRO", "Industrial production (YoY)", "yoy", "up", "%"),
+        ("WEI", "NY Fed Weekly Economic Index", "level", "up", "%"),
+    ]),
+    "inflation": ("Inflation", [
+        ("PCEPILFE", "Core PCE inflation (YoY)", "yoy", ("target", 2.0), "%"),
+        ("CPIAUCSL", "CPI inflation (YoY)", "yoy", ("target", 2.0), "%"),
+        ("T5YIFR", "5y5y inflation expectations", "level", ("target", 2.2), "%"),
+        ("GASREGW", "Gas prices (YoY change)", "yoy", "down", "%"),
+    ]),
+    "financial": ("Financial conditions", [
+        ("NFCI", "Chicago Fed financial conditions", "level", "down", "idx"),
+        ("T10Y2Y", "Yield curve (10y-2y)", "level", "up", "%"),
+        ("BAA10Y", "Corporate credit spread (Baa-10y)", "level", "down", "%"),
+    ]),
+    "consumer": ("Consumer", [
+        ("RRSFS", "Real retail sales (YoY)", "yoy", "up", "%"),
+        ("UMCSENT", "Consumer sentiment (UMich)", "level", "up", "idx"),
+        ("DSPIC96", "Real disposable income (YoY)", "yoy", "up", "%"),
+    ]),
+}
+CONTEXT = {
+    "housing": ("Housing", [
+        ("HOUST", "Housing starts (k, annualized)", "level", "up", "k"),
+        ("MORTGAGE30US", "30-yr mortgage rate", "level", "down", "%"),
+        ("CSUSHPISA", "Home prices, Case-Shiller (YoY)", "yoy", ("target", 4.0), "%"),
+        ("MSACSR", "New-home months of supply", "level", ("target", 6.0), "mo"),
+    ]),
+    "markets": ("Stock market", [
+        ("NASDAQCOM", "Nasdaq Composite (YoY)", "yoy", "up", "%"),
+        ("SP500", "S&P 500 (YoY)", "yoy", "up", "%"),
+        ("VIXCLS", "VIX volatility", "level", "down", "idx"),
+    ]),
+}
+
+
+def fetch(sid, refresh):
+    path = RAW / f"{sid}.csv"
+    if refresh or not path.exists():
+        url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}"
+        req = urllib.request.Request(url, headers={"User-Agent": "econ-grade/1.0"})
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(urllib.request.urlopen(req, timeout=60).read())
+    df = pd.read_csv(path)
+    s = pd.to_numeric(df.iloc[:, 1], errors="coerce")
+    s.index = pd.to_datetime(df.iloc[:, 0])
+    return s.dropna()
+
+
+def transform(s, how):
+    if how == "level":
+        return s
+    if how == "ma4":
+        return s.rolling(4).mean() / 1000
+    if how == "chg3_avg":
+        return s.diff(3) / 3
+    if how == "yoy":
+        # pick periods-per-year from the series' native frequency
+        per_year = round(365 / np.median(np.diff(s.index.values).astype("timedelta64[D]").astype(int)))
+        if per_year > 60:  # daily: resample to weekly first
+            s = s.resample("W-FRI").last().dropna()
+            per_year = 52
+        return (s / s.shift(per_year) - 1) * 100
+    raise ValueError(how)
+
+
+def orient(x, direction):
+    """Return a series where higher = better."""
+    if direction == "up":
+        return x
+    if direction == "down":
+        return -x
+    return -(x - direction[1]).abs()
+
+
+def pct_rank(series, baseline):
+    """Percentile (0-100) of each value vs the baseline distribution."""
+    b = np.sort(baseline.dropna().values)
+    return pd.Series(np.searchsorted(b, series.values, side="right") / len(b) * 100, index=series.index)
+
+
+def score_indicator(sid, how, direction, refresh, grid):
+    raw = fetch(sid, refresh)
+    val = transform(raw, how).dropna()
+    weekly = val.reindex(val.index.union(grid)).ffill().reindex(grid)
+    good = orient(weekly, direction)
+    base = good[good.index >= BASELINE_START]
+    level = pct_rank(good, base)
+    mom_raw = good.diff(MOM_WEEKS)
+    mom = pct_rank(mom_raw, mom_raw[mom_raw.index >= BASELINE_START])
+    mom[mom_raw.isna()] = np.nan
+    score = LEVEL_W * level + MOM_W * mom.fillna(50)
+    score[weekly.isna()] = np.nan
+    return raw, weekly, score, level, mom
+
+
+def letter(x):
+    if x is None or np.isnan(x):
+        return "–"
+    x = round(x)  # grade follows the score as displayed
+    for cut, g in [(93, "A+"), (85, "A"), (80, "A-"), (75, "B+"), (70, "B"), (65, "B-"),
+                   (58, "C+"), (52, "C"), (45, "C-"), (40, "D+"), (35, "D"), (30, "D-")]:
+        if x >= cut:
+            return g
+    return "F"
+
+
+def run(refresh=False):
+    grid = pd.date_range("1985-01-04", pd.Timestamp.today(), freq="W-FRI")
+    out = {"areas": {}, "context": {}}
+    area_scores = {}
+    for group, key in [(AREAS, "areas"), (CONTEXT, "context")]:
+        for aid, (aname, inds) in group.items():
+            ind_scores, ind_out = [], []
+            for sid, label, how, direction, unit in inds:
+                raw, weekly, score, level, mom = score_indicator(sid, how, direction, refresh, grid)
+                ind_scores.append(score.rename(sid))
+                hist = weekly[weekly.index >= "2000-01-01"].resample("ME").last().dropna()
+                base = weekly[weekly.index >= BASELINE_START].dropna()
+                ind_out.append({
+                    "id": sid, "label": label, "unit": unit,
+                    "value": round(float(weekly.dropna().iloc[-1]), 2),
+                    "as_of": raw.index[-1].strftime("%Y-%m-%d"),
+                    "score": round(float(score.dropna().iloc[-1]), 1),
+                    "level_pct": round(float(level.dropna().iloc[-1]), 1),
+                    "momentum_pct": round(float(mom.dropna().iloc[-1]), 1),
+                    "baseline_median": round(float(base.median()), 2),
+                    "baseline_p10": round(float(base.quantile(.1)), 2),
+                    "baseline_p90": round(float(base.quantile(.9)), 2),
+                    "direction": direction if isinstance(direction, str) else f"target {direction[1]}",
+                    "history": [[d.strftime("%Y-%m"), round(float(v), 2)] for d, v in hist.items()],
+                })
+            a = pd.concat(ind_scores, axis=1).mean(axis=1, skipna=True)
+            area_scores[aid] = a
+            out[key][aid] = {"name": aname, "indicators": ind_out}
+    overall = pd.concat([area_scores[a] for a in AREAS], axis=1).mean(axis=1)
+    # Averaging percentiles compresses toward 50; re-rank each composite vs its own
+    # history so 90 means "better than 90% of weeks since 1990".
+    calib = lambda s: pct_rank(s, s[s.index >= BASELINE_START]).where(s.notna())
+    area_scores = {k: calib(v) for k, v in area_scores.items()}
+    overall = calib(overall)
+
+    def summarize(s):
+        s = s.dropna()
+        return {"score": round(float(s.iloc[-1]), 1), "grade": letter(s.iloc[-1]),
+                "change_1w": round(float(s.iloc[-1] - s.iloc[-2]), 1),
+                "change_13w": round(float(s.iloc[-1] - s.iloc[-14]), 1),
+                "history": [[d.strftime("%Y-%m-%d"), round(float(v), 1)]
+                            for d, v in s[s.index >= "1990-01-01"].resample("ME").last().items()]}
+
+    for key, group in [("areas", AREAS), ("context", CONTEXT)]:
+        for aid in group:
+            out[key][aid].update(summarize(area_scores[aid]))
+    out["overall"] = summarize(overall)
+    # plain-English one-liner: strongest and weakest graded areas
+    ranked = sorted(AREAS, key=lambda a: out["areas"][a]["score"], reverse=True)
+    nm = lambda a: out["areas"][a]["name"].split()[0].lower()
+    hi = [a for a in ranked if out["areas"][a]["score"] >= 65]
+    lo = [a for a in ranked[::-1] if out["areas"][a]["score"] < 40]
+    parts = []
+    if hi: parts.append(" and ".join(nm(a) for a in hi[:2]).capitalize() + (" solid" if len(hi[:2]) > 1 else " is solid"))
+    if lo: parts.append(" and ".join(nm(a) for a in lo[:2]) + (" are a drag" if len(lo[:2]) > 1 else " is a drag"))
+    out["summary"] = ("; ".join(parts) + ".") if parts else "Mixed picture, no area far from normal."
+    out["summary"] = out["summary"][0].upper() + out["summary"][1:]
+    rec = fetch("USREC", refresh)
+    rec = rec[rec.index >= "1990-01-01"]
+    spans, start = [], None
+    for d, v in rec.items():
+        if v == 1 and start is None: start = d
+        if v == 0 and start is not None:
+            spans.append([start.strftime("%Y-%m-%d"), d.strftime("%Y-%m-%d")]); start = None
+    out["recessions"] = spans
+    out["generated"] = pd.Timestamp.today().strftime("%Y-%m-%d")
+    out["week_of"] = grid[-1].strftime("%Y-%m-%d")
+    return out, overall, area_scores
+
+
+if __name__ == "__main__":
+    refresh = "--refresh" in sys.argv
+    out, overall, areas = run(refresh)
+    (ROOT / "docs").mkdir(exist_ok=True)
+    (ROOT / "docs" / "grade.json").write_text(json.dumps(out, separators=(",", ":")))
+    print("Overall:", out["overall"]["grade"], out["overall"]["score"])
