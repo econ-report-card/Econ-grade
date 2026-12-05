@@ -1,7 +1,10 @@
 """Push notifications via ntfy (https://ntfy.sh) when something meaningful changes.
 
 Usage: python alerts.py PREVIOUS_grade.json NEW_grade.json
-Env:   NTFY_TOPIC  - your private topic name (GitHub secret). Without it, prints instead of sending.
+Env:   NTFY_TOPIC  - your private ntfy topic name (GitHub secret).
+       TELEGRAM_BOT_TOKEN - token from @BotFather (GitHub secret). Message your bot once first.
+       TELEGRAM_CHAT_ID   - optional; found automatically from the first person who messaged the bot.
+       With neither channel set, prints instead of sending.
        DIGEST=1    - also send the weekly summary.
        DASH_URL    - link opened when you tap the notification.
 """
@@ -58,17 +61,44 @@ def digest(new):
     return (f"Economy this week: {o['grade']}", body, "bar_chart", 3)
 
 
+def telegram_chat(token):
+    chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if chat:
+        return chat
+    with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/getUpdates", timeout=20) as r:
+        updates = json.load(r).get("result", [])
+    for u in updates:
+        c = (u.get("message") or {}).get("chat", {})
+        if c.get("type") == "private":
+            print("Telegram chat id:", c["id"], "- save it as the TELEGRAM_CHAT_ID secret to pin it")
+            return str(c["id"])
+    print("Telegram: no chat found. Open your bot in Telegram and send it any message, then re-run.")
+    return None
+
+
 def send(title, body, tag, priority):
     topic = os.environ.get("NTFY_TOPIC", "").strip()
-    if not topic:
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    if not topic and not token:
         print(f"[dry run] {title}\n  {body}")
         return
-    msg = {"topic": topic, "title": title, "message": body, "tags": [tag],
-           "priority": priority, "click": DASH}
-    req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(msg).encode(), method="POST",
-                                 headers={"Content-Type": "application/json"})
-    urllib.request.urlopen(req, timeout=20)
-    print("sent:", title)
+    if topic:
+        msg = {"topic": topic, "title": title, "message": body, "tags": [tag],
+               "priority": priority, "click": DASH}
+        req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(msg).encode(), method="POST",
+                                     headers={"Content-Type": "application/json"})
+        urllib.request.urlopen(req, timeout=20)
+        print("sent (ntfy):", title)
+    if token:
+        chat = telegram_chat(token)
+        if chat:
+            text = f"{title}\n\n{body}\n\n{DASH}"
+            data = json.dumps({"chat_id": chat, "text": text, "disable_web_page_preview": True,
+                               "disable_notification": priority < 3}).encode()
+            req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=data,
+                                         method="POST", headers={"Content-Type": "application/json"})
+            urllib.request.urlopen(req, timeout=20)
+            print("sent (telegram):", title)
 
 
 if __name__ == "__main__":

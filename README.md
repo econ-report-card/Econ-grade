@@ -28,4 +28,4 @@ Each model is back-tested out-of-sample year by year since 2003 against a "no ch
 
 ## Phone alerts
 
-`alerts.py` sends push notifications through [ntfy](https://ntfy.sh) when the overall letter grade changes, a recession warning sign trips or clears, or recession odds cross 25% / 50%. The Friday run also sends a weekly summary. Set the repo secret `NTFY_TOPIC` to your private topic name and subscribe to it in the ntfy app; without the secret, alerts are skipped.
+`alerts.py` sends push notifications through [ntfy](https://ntfy.sh) when the overall letter grade changes, a recession warning sign trips or clears, or recession odds cross 25% / 50%. The Friday run also sends a weekly summary. Set the repo secret `NTFY_TOPIC` to your private topic name and subscribe to it in the ntfy app. Alternatively (more reliable on iPhone), create a Telegram bot with @BotFather, send it any message, and set the secret `TELEGRAM_BOT_TOKEN`. Without either secret, alerts are skipped.

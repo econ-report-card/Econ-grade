@@ -33,5 +33,7 @@ jobs:
       - name: Phone alerts
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           DIGEST: ${{ (github.event.schedule == '17 14 * * 5' || inputs.digest) && '1' || '0' }}
         run: python alerts.py "$RUNNER_TEMP/prev.json" docs/grade.json
