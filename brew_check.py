@@ -40,7 +40,10 @@ def check(path):
     for u in links:
         if not u or not re.match(r"https?://", u):
             errs.append(f"bad link: {u!r}")
-    text = json.dumps({k: b.get(k) for k in ("headline", "summary", "themes", "question")})
+    # our own words only: quoted article titles may use whatever words their publishers chose
+    own = [b.get("headline"), b.get("summary"), (b.get("question") or {}).get("text")]
+    own += [t.get(k) for t in th for k in ("title", "body", "dashboard")]
+    text = " ".join(x for x in own if x)
     for m in set(m.group(0).lower() for m in HYPE.finditer(text)):
         errs.append(f"hype word: {m}")
     if len(b.get("headline", "")) > 220:

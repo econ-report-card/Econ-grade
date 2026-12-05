@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-05",
+  "edition": "daily",
+  "headline": "Fewer layoffs, not more hiring, is why unemployment keeps falling, and the Fed meets Tuesday with inflation, not jobs, in focus.",
+  "summary": "Friday's jobs report confirmed an economy that is barely firing and barely hiring: payrolls dipped but unemployment fell to 4.0%. With core inflation running near 3.6% over the last three months, the Fed's projections on Wednesday matter more than the jobs number. Meanwhile tech-led stock weakness keeps the market tripwire on watch.",
+  "themes": [
+    {
+      "title": "The labor market is getting even more 'low-fire', while job seekers stay stuck",
+      "direction": "mixed",
+      "area": "Labor",
+      "dashboard": "Labor C (53): payrolls +47k/mo (3-mo avg), unemployment 4.0%, claims 194k; stress-test layoffs tripwire Clear (Sahm −0.03)",
+      "body": "Payrolls fell by 6,000 in November with downward revisions, but the 3-month average is still +47,000 and unemployment slipped to 4.03%. Employ America argues the falling unemployment rate is the more important signal: with population growth near zero, the job gains needed to keep unemployment steady are low, and the drop comes mainly from people losing jobs at an unusually slow rate. Indeed Hiring Lab's read, 'stable for workers, stuck for seekers', and Marketplace's reporting agree on the other side of it: people already out of work are finding it hard to get back in. The view would change if weekly claims start rising, because with hiring at 3.4% there is little to absorb new layoffs.",
+      "confidence": "high",
+      "sources": [
+        {"name": "Employ America", "title": "November 2026 Labor Market Recap", "url": "https://www.employamerica.org/jobs-day/november-2026-labor-market-recap/"},
+        {"name": "Indeed Hiring Lab", "title": "November 2026 Jobs Report: Stable for Workers, Stuck for Seekers", "url": "https://hiringlab.indeed.com/2026/12/04/november-2026-jobs-report/"},
+        {"name": "Indeed Hiring Lab", "title": "October 2026 JOLTS Report: A Kettle on Low Heat", "url": "https://hiringlab.indeed.com/2026/12/01/october-2026-jolts-report/"},
+        {"name": "Marketplace", "title": "Job seekers are iced out of a frozen labor market", "url": "https://www.marketplace.org/episode/2026/12/03/job-seekers-are-iced-out-of-a-frozen-labor-market"}
+      ]
+    },
+    {
+      "title": "Inflation, not jobs, is setting the Fed's direction into the December 8–9 meeting",
+      "direction": "worsening",
+      "area": "Policy",
+      "dashboard": "Inflation F (17): core PCE 3.3% YoY, CPI 4.0%; stress-test 'inflation stuck high' on Watch (core PCE 3-month pace 3.6%)",
+      "body": "The Fed meets Tuesday and Wednesday and will publish new projections. Employ America's preview expects the median official to pencil in two rate hikes in 2027, and coverage of the jobs report (NYT, WSJ) frames the Fed as focused on inflation despite soft payrolls. That matches our data: core inflation over the last three months is running faster than over the last year, which is the wrong direction. If the projections do lean toward hikes, the usual cushion for a slowdown, lower rates, would be off the table for now. Treat the hike call as one analyst's forecast until Wednesday.",
+      "confidence": "medium",
+      "sources": [
+        {"name": "Employ America", "title": "December 2026 FOMC Preview (summary public; full text for subscribers)", "url": "https://www.employamerica.org/fomc-meetings/december-2026-fomc-preview/"},
+        {"name": "New York Times (headline)", "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation", "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html"},
+        {"name": "Federal Reserve", "title": "FOMC meeting calendar", "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"}
+      ]
+    },
+    {
+      "title": "Tech-led selling keeps the market tripwire on watch",
+      "direction": "worsening",
+      "area": "Markets",
+      "dashboard": "Stress test: Nasdaq 11.6% below its 1-year high (watch at 10%, trips at 20%); VIX 20 (calm); K-shape: top 1% own 51% of stocks",
+      "body": "Stocks fell again Friday on worries about the tech sector, and the Nasdaq-100 fell 2.6% on the day. That follows two one-day drops of more than 5% in November. The market is in a correction, not a bear market, and the fear gauge is still calm, so this is a watch item rather than a shock. It matters more than usual because spending by higher-income households, who own most stocks, is doing much of the work in this economy. A move toward a 20% decline would start to test that support.",
+      "confidence": "medium",
+      "sources": [
+        {"name": "New York Times (headline)", "title": "Stock Market Today: Stocks Drop on Tech Sector Worries", "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html"},
+        {"name": "Financial Times (headline)", "title": "FirstFT: Crypto crash", "url": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e"}
+      ]
+    },
+    {
+      "title": "Global growth forecasts are firming, and economies now move more in step",
+      "direction": "improving",
+      "area": "Global",
+      "dashboard": "Growth C+ (63): real GDP +2.3% YoY, NY Fed weekly index 3.75",
+      "body": "The OECD expects global growth to pick up next year as AI investment broadens beyond the US (per WSJ's report). A St. Louis Fed FRED Blog post shows that since 2000, growth rates around the world have increasingly risen and fallen together. Taken together, that's encouraging for demand, but a reminder that a shock in one large economy now travels faster. Growth is the steadiest of our five areas, so this supports the 'holding' view rather than changing it.",
+      "confidence": "low",
+      "sources": [
+        {"name": "St. Louis Fed FRED Blog", "title": "Is the world economy moving in sync?", "url": "https://fred.stlouisfed.org/blog/2026/12/is-the-world-economy-moving-in-sync"},
+        {"name": "Wall Street Journal (headline)", "title": "Global Economy to Accelerate Next Year as AI Boom Broadens, Says OECD", "url": "https://www.wsj.com/economy/global/global-economy-to-accelerate-next-year-as-ai-boom-broadens-says-oecd-63c5285e"}
+      ]
+    }
+  ],
+  "calendar": [
+    {"when": "Today", "what": "No major US releases (Saturday)", "why": "A good day to read the jobs-report analysis above."},
+    {"when": "Mon 8:30 am ET", "what": "US trade balance, October (BEA)", "why": "Feeds into fourth-quarter GDP estimates (Growth area)."},
+    {"when": "Tue–Wed", "what": "Fed policy meeting; decision and projections Wed 2:00 pm ET", "why": "The rate path in the projections sets whether the Fed can cushion a slowdown (Inflation, Financial conditions)."},
+    {"when": "Thu 8:30 am ET", "what": "Weekly jobless claims", "why": "The stress-test layoffs tripwire: watch for a rise from the 1-year low."}
+  ],
+  "question": {
+    "text": "If almost no one is being laid off but people who are out of work can't get hired, who carries the cost of this slowdown, and is AI part of why entry-level hiring is frozen?",
+    "reading": [
+      {"name": "The Economist (may be paywalled)", "title": "Is AI to blame for the graduate recession?", "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession"},
+      {"name": "Indeed Hiring Lab", "title": "Employers Are Offering More Training, but Not for Those Who May Need It Most", "url": "https://hiringlab.indeed.com/2026/12/02/world-economic-forum-future-of-jobs/"},
+      {"name": "Marketplace", "title": "In a disappointing jobs report, one bright spot", "url": "https://www.marketplace.org/episode/2026/12/04/in-a-disappointing-jobs-report-one-bright-spot"}
+    ]
+  },
+  "headlines": [
+    {"source": "Bloomberg", "title": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s", "url": "https://www.bloomberg.com/news/articles/2026-12-04/us-leisure-jobs-set-for-first-non-recession-drop-since-1940s"},
+    {"source": "New York Times", "title": "How a Falling Unemployment Rate Squares With a Drop in Hiring", "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html"},
+    {"source": "New York Times", "title": "More Jobs and Fewer Immigrants Are Reshaping the Labor Market", "url": "https://www.nytimes.com/2026/12/02/business/economy/jobs-immigrants-us.html"},
+    {"source": "Wall Street Journal", "title": "U.S. Consumer Mood Continuing to Climb in December", "url": "https://www.wsj.com/economy/consumers/u-s-consumer-mood-continuing-to-climb-in-december-83de50dc"},
+    {"source": "The Economist", "title": "Is OPEC about to implode?", "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode"},
+    {"source": "Financial Times", "title": "AI-led attacks pose 'significant' threat to economies, OECD warns", "url": "https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab"}
+  ],
+  "sources_used": ["Employ America", "Indeed Hiring Lab", "Marketplace", "St. Louis Fed FRED Blog", "Federal Reserve", "BEA", "New York Times", "Wall Street Journal", "Financial Times", "Bloomberg", "The Economist"]
+}
