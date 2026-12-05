@@ -16,7 +16,7 @@
 :root {
   color-scheme: light;
   --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink-2: #666666;
-  --grid: #e7e7e7; --line: #257de0; --rec: rgba(0,0,0,.06);
+  --grid: #e7e7e7; --line: #257de0; --line2: #f47230; --rec: rgba(0,0,0,.06);
   --good: #0aac23; --warning: #fbb315; --serious: #f18a59; --critical: #dc3c3d;
   --good-text: #006c10; --bad-text: #c42c2d;
   --radius: 14px;
@@ -25,7 +25,7 @@
   :root {
     color-scheme: dark;
     --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
-    --grid: #303030; --line: #338ced; --rec: rgba(255,255,255,.07);
+    --grid: #303030; --line: #338ced; --line2: #e76624; --rec: rgba(255,255,255,.07);
     --good-text: #3fcf55; --bad-text: #eb6263;
   }
 }
@@ -182,8 +182,10 @@ function lineChart(el, series, o) {
   const H = o.height || 180, padL = 30, padR = 8, padT = 10, padB = 20;
   const W = el.clientWidth || 340;
   const xs = series.map(p => new Date(p[0]).getTime()), ys = series.map(p => p[1]);
+  const ys2 = o.series2 ? o.series2.map(p => p[1]) : null;   // second line on the same dates
   const x0 = xs[0], x1 = xs[xs.length - 1];
-  let yMin = o.yMin ?? Math.min(...ys), yMax = o.yMax ?? Math.max(...ys);
+  const allY = ys2 ? ys.concat(ys2) : ys;
+  let yMin = o.yMin ?? Math.min(...allY), yMax = o.yMax ?? Math.max(...allY);
   if (o.yMin === undefined) { const pad = (yMax - yMin) * .08 || 1; yMin -= pad; yMax += pad; }
   const X = t => padL + (t - x0) / (x1 - x0 || 1) * (W - padL - padR);
   const Y = v => padT + (1 - (v - yMin) / (yMax - yMin)) * (H - padT - padB);
@@ -208,6 +210,10 @@ function lineChart(el, series, o) {
     g += `<text x="${X(t)}" y="${H - 4}" text-anchor="middle">${y}</text>`;
   }
   const d = series.map((p, i) => (i ? 'L' : 'M') + X(xs[i]).toFixed(1) + ' ' + Y(ys[i]).toFixed(1)).join('');
+  if (ys2) {
+    const d2 = ys2.map((v, i) => (i ? 'L' : 'M') + X(xs[i]).toFixed(1) + ' ' + Y(v).toFixed(1)).join('');
+    g += `<path d="${d2}" fill="none" stroke="var(--line2)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+  }
   g += `<path d="${d}" fill="none" stroke="var(--line)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
   const lx = X(xs[xs.length - 1]), ly = Y(ys[ys.length - 1]);
   g += `<circle cx="${lx}" cy="${ly}" r="4" fill="var(--line)" stroke="var(--surface)" stroke-width="2"/>`;
@@ -224,7 +230,9 @@ function lineChart(el, series, o) {
     hov.style.display = ''; hov.querySelector('line').setAttribute('x1', cx); hov.querySelector('line').setAttribute('x2', cx);
     hov.querySelector('circle').setAttribute('cx', cx); hov.querySelector('circle').setAttribute('cy', cy);
     tip.style.display = 'block';
-    tip.textContent = `${fmtDate(series[i][0])} · ${o.fmt ? o.fmt(ys[i]) : ys[i]}`;
+    const fv = (v) => o.fmt ? o.fmt(v) : v;
+    tip.textContent = ys2 ? `${fmtDate(series[i][0])} · ${o.names[0]} ${fv(ys[i])} · ${o.names[1]} ${fv(ys2[i])}`
+                          : `${fmtDate(series[i][0])} · ${fv(ys[i])}`;
     const px2 = cx / W * r.width, half = tip.offsetWidth / 2;
     tip.style.left = Math.min(Math.max(px2, half), r.width - half) + 'px';
     tip.style.top = (-26) + 'px';
@@ -343,6 +351,11 @@ async function main() {
     app.append(ol);
     app.append($(`<p class="note">Model-based forecast, recalculated every time the data refreshes.</p>`));
   }
+  const tr = trackSection(d);
+  if (tr) {
+    app.append($(`<h2>Forecast track record</h2>`));
+    app.append(tr);
+  }
 
   app.append($(`<footer>
     <p><b>How the grade works.</b> Each indicator is compared with every week since 1990. 70% of its score is
@@ -355,6 +368,11 @@ async function main() {
 }
 
 /* ---------- outlook (forecast models) ---------- */
+function numFmt(n, v, bare) {
+  if (v === null || v === undefined) return '–';
+  if (n.unit === 'k/mo') return (v < 0 ? '−' : '') + Math.abs(Math.round(v)) + (bare ? 'k' : 'k/mo');
+  return v.toFixed(n.label.includes('mortgage') ? 2 : 1) + (bare ? '' : '%');
+}
 function outlookSection(d) {
   const f = d.forecast; if (!f) return null;
   const g = f.grade, o = g.overall;
@@ -368,8 +386,9 @@ function outlookSection(d) {
       <td><span class="badge ${tone(x.now)}">${x.grade_now}</span> → <span class="badge ${tone(x.forecast)}">${x.grade_forecast}</span></td>
       <td style="width:62px">${chg(x.change)}</td></tr>`;
   }).join('');
-  const numRows = f.numbers.map(n => `<tr><td>${esc(n.label)}<span class="sub">now ${n.now.toFixed(1)}% (${mLabel(n.now_month)})</span></td>
-      <td><b>${n.forecast.toFixed(1)}%</b><span class="sub">${n.lo.toFixed(1)}–${n.hi.toFixed(1)}% · ${mLabel(n.month)}</span></td></tr>`).join('');
+  const numRows = f.numbers.map(n => `<tr><td>${esc(n.label)}<span class="sub">now ${numFmt(n, n.now)} (${mLabel(n.now_month)})</span>
+      ${n.model_edge ? '' : '<span class="sub">no tested edge: assumes no change</span>'}</td>
+      <td><b>${numFmt(n, n.forecast)}</b><span class="sub">${numFmt(n, n.lo, true)}–${numFmt(n, n.hi)} · ${mLabel(n.month)}</span></td></tr>`).join('');
   const watchRows = f.watch.map(w => {
     const v = w.unit === 'k' ? Math.round(w.value) + 'k' : w.value.toFixed(2) + (w.unit === '%' ? '%' : '');
     const t = w.unit === 'k' ? w.threshold + 'k' : w.threshold + (w.unit === '%' ? '%' : '');
@@ -381,7 +400,7 @@ function outlookSection(d) {
   const sk = f.skill.grade;
   const skillRows = ['overall', 'labor', 'growth', 'inflation', 'financial', 'consumer'].map(k =>
     `<tr><td>${k === 'overall' ? 'Overall' : esc(d.areas[k].name)}</td><td>${sk[k].rmse_model}</td><td>${sk[k].rmse_naive}</td><td>${sk[k].direction_hit_big_moves}%</td></tr>`).join('');
-  const nRows = f.numbers.map(n => `<tr><td>${esc(n.label)}</td><td>${n.skill.rmse_model}</td><td>${n.skill.rmse_naive}</td><td></td></tr>`).join('');
+  const nRows = f.numbers.map(n => `<tr><td>${esc(n.label)}</td><td>${n.skill.rmse_model}</td><td>${n.skill.rmse_naive}</td><td>${n.model_edge ? '' : 'no edge'}</td></tr>`).join('');
   const caught = r.skill.caught.map(([m, p]) => `${fmtDate(m)}: ${p}%`).join(', ');
 
   wrap.innerHTML = `
@@ -417,7 +436,9 @@ function outlookSection(d) {
       larger than 10 points. Grade forecasts mostly capture drift back toward normal plus signals from leading indicators;
       the 80% range is wide for a reason.</p>
       <table><tr><th>Key numbers</th><th>Model error</th><th>Naive error</th><th></th></tr>${nRows}</table>
-      <p>Errors are in percentage points. Inflation forecasts combine known year-ago comparisons with the recent run-rate
+      <p>Errors are in percentage points (thousands of jobs for job growth). Where the model can’t beat
+      “no change” in testing, as with mortgage rates, which bond markets already price, the dashboard shows no change.
+      Inflation forecasts combine known year-ago comparisons with the recent run-rate
       and gas prices. Recession model: Brier score ${r.skill.brier_model} vs ${r.skill.brier_base_rate} for always
       guessing the historical average (lower is better). Peak odds in the 6 months before each recession: ${caught}.</p>
       <p>This is a statistical model, not a crystal ball. It doesn't read the news, and data revisions or surprises
@@ -428,6 +449,46 @@ function outlookSection(d) {
     lineChart(wrap.querySelector('#recchart'), r.history.filter(p => new Date(p[0]) >= cut), {
       height: 140, yMin: 0, yMax: 100, yTicks: [0, 25, 50, 75, 100], tickFmt: v => v + '%',
       label: 'Recession odds history', recessions: d.recessions, fmt: v => Math.round(v) + '%' });
+  });
+  return wrap;
+}
+
+/* ---------- forecast track record ---------- */
+function trackSection(d) {
+  const f = d.forecast, t = d.track; if (!f || !f.backtest) return null;
+  const b = f.backtest;
+  const wrap = $(`<section class="card"></section>`);
+  const live = t ? [...(t.pending || []).map(r => ({...r, pend: true})), ...(t.scored || [])] : [];
+  const liveRows = live.map(r => {
+    const res = r.pend ? `<span class="muted">pending</span>`
+      : `${r.grade_actual} (${Math.round(r.actual)}) <span class="${r.in_range ? 'up' : 'down'}">${r.in_range ? '✓ in range' : '✕ outside'}</span>`;
+    return `<tr><td>${fmtDate(r.made)}<span class="sub">for ${fmtDate(r.target_date)}</span></td>
+      <td>${r.grade_forecast} (${Math.round(r.forecast)})<span class="sub">${Math.round(r.lo)}–${Math.round(r.hi)}</span></td>
+      <td>${res}</td></tr>`;
+  }).join('');
+  const nums = (t && t.latest_numbers) || [];
+  const numRows = nums.filter(n => n.actual !== null).map(n => `<tr><td>${esc(n.label)}<span class="sub">${fmtDate(n.month)}</span></td>
+      <td>${numFmt(n, n.forecast)}</td><td>${numFmt(n, n.actual)} <span class="${n.in_range ? 'up' : 'down'}">${n.in_range ? '✓' : '✕'}</span></td></tr>`).join('');
+  const liveStat = t && t.in_range_pct !== null
+    ? `Live: ${t.in_range_pct}% of scored forecasts landed in range.`
+    : `Live log started ${fmtDate(t ? t.started : f.as_of)}; the first forecast gets scored ${fmtDate(live.length ? live[live.length - 1].target_date : f.target_date)}.`;
+  wrap.innerHTML = `
+    <p class="ol-summary">In back-testing, the actual score landed inside the forecast’s 80% range
+      <b>${b.in_range_pct}%</b> of the time, and the letter grade was within one step <b>${b.letter_within_one_pct}%</b>
+      of the time (exact letter ${b.letter_exact_pct}%). ${liveStat}</p>
+    <div class="ol-sub">Forecast vs. what happened (back-test)</div>
+    <div class="chart" id="btchart" style="margin-top:8px"></div>
+    <div class="legend"><span><i style="background:var(--line);height:2px;vertical-align:3px"></i>Actual score</span>
+      <span><i style="background:var(--line2);height:2px;vertical-align:3px"></i>Forecast made 13 weeks earlier</span></div>
+    <div class="ol-sub">Live forecasts</div>
+    <table class="ol-table"><tr><td class="muted small">Made</td><td class="muted small">Forecast</td><td class="muted small">Actual</td></tr>${liveRows}</table>
+    ${numRows ? `<div class="ol-sub">Latest key-number calls</div>
+      <table class="ol-table"><tr><td class="muted small">Number</td><td class="muted small">Forecast</td><td class="muted small">Actual</td></tr>${numRows}</table>` : ''}`;
+  requestAnimationFrame(() => {
+    lineChart(wrap.querySelector('#btchart'), b.series.map(p => [p[0], p[2]]), {
+      series2: b.series.map(p => [p[0], p[1]]), names: ['actual', 'forecast'],
+      height: 150, yMin: 0, yMax: 100, yTicks: [0, 30, 45, 65, 100], recessions: d.recessions,
+      label: 'Back-tested forecast vs actual score', fmt: v => Math.round(v) });
   });
   return wrap;
 }

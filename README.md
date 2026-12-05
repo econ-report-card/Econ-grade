@@ -18,6 +18,14 @@ Run locally: `pip install pandas numpy && python score.py --refresh && python -m
 
 1. **Grade forecast** — overall and area scores 13 weeks ahead (ridge regression on each score's level and momentum plus yield curve, financial conditions, jobless-claims trend, credit spreads and stocks).
 2. **Recession odds** — probability of a recession within 6 months (logistic regression on the 10y–3m curve, NFCI, claims trend, Sahm rule).
-3. **Key numbers** — unemployment rate (3 months ahead) and CPI / core PCE inflation (known year-ago base effects + run-rate + gas-price model).
+3. **Key numbers** — unemployment rate and job growth (3 months ahead), 30-yr mortgage rate (13 weeks), CPI / core PCE inflation (known year-ago base effects + run-rate + gas-price model).
 
 Each model is back-tested out-of-sample year by year since 2003 against a "no change" benchmark; any forecast without a tested edge falls back to "no change". 80% ranges come from the models' own historical misses. The 2020 pandemic window is excluded from training and scoring.
+
+## Track record
+
+`track.py` appends each run's forecast to `docs/forecast_log.json` (one entry per week) and scores entries once their target date passes. The dashboard also shows back-tested forecasts vs. actual scores.
+
+## Phone alerts
+
+`alerts.py` sends push notifications through [ntfy](https://ntfy.sh) when the overall letter grade changes, a recession warning sign trips or clears, or recession odds cross 25% / 50%. The Friday run also sends a weekly summary. Set the repo secret `NTFY_TOPIC` to your private topic name and subscribe to it in the ntfy app; without the secret, alerts are skipped.

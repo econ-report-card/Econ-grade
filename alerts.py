@@ -1,0 +1,87 @@
+"""Push notifications via ntfy (https://ntfy.sh) when something meaningful changes.
+
+Usage: python alerts.py PREVIOUS_grade.json NEW_grade.json
+Env:   NTFY_TOPIC  - your private topic name (GitHub secret). Without it, prints instead of sending.
+       DIGEST=1    - also send the weekly summary.
+       DASH_URL    - link opened when you tap the notification.
+"""
+import json
+import os
+import sys
+import urllib.request
+
+DASH = os.environ.get("DASH_URL", "https://johnsmcadam.github.io/Econ-grade/")
+BANDS = "FDCBA"
+
+
+def band(g):
+    return BANDS.index(g[0]) if g and g[0] in BANDS else None
+
+
+def changes(prev, new):
+    alerts = []
+    po, no = prev.get("overall", {}), new["overall"]
+    if prev and band(po.get("grade")) is not None and band(no["grade"]) != band(po["grade"]):
+        up = band(no["grade"]) > band(po["grade"])
+        alerts.append(("Grade " + ("up" if up else "down") + f": {po['grade']} → {no['grade']}",
+                       f"Overall score {po['score']:.0f} → {no['score']:.0f}. {new.get('summary', '')}",
+                       "chart_with_upwards_trend" if up else "chart_with_downwards_trend", 4))
+    pw = {w["label"]: w["status"] for w in prev.get("forecast", {}).get("watch", [])}
+    for w in new.get("forecast", {}).get("watch", []):
+        before = pw.get(w["label"])
+        if w["status"] == "tripped" and before != "tripped":
+            alerts.append((f"Warning sign tripped: {w['label']}",
+                           f"Now {w['value']}{w['unit']} (alert {w['side']} {w['threshold']}{w['unit']}). {w['why']}.",
+                           "rotating_light", 5))
+        elif before == "tripped" and w["status"] != "tripped":
+            alerts.append((f"Warning sign cleared: {w['label']}", f"Now {w['value']}{w['unit']}.", "white_check_mark", 3))
+    p_old = prev.get("forecast", {}).get("recession", {}).get("prob")
+    p_new = new.get("forecast", {}).get("recession", {}).get("prob")
+    if p_old is not None and p_new is not None:
+        for lvl in (25, 50):
+            if (p_old < lvl) != (p_new < lvl):
+                alerts.append((f"Recession odds {'above' if p_new >= lvl else 'back below'} {lvl}%",
+                               f"Next-6-month odds {p_old:.0f}% → {p_new:.0f}%.", "warning", 4))
+    return alerts
+
+
+def digest(new):
+    o = new["overall"]
+    f = new.get("forecast", {})
+    fo = f.get("grade", {}).get("overall", {})
+    areas = " · ".join(f"{a['name'].split()[0]} {a['grade']}" for a in new["areas"].values())
+    body = (f"{o['grade']} ({o['score']:.0f}/100, {o['change_1w']:+.0f} vs last week). {new.get('summary', '')}\n"
+            f"{areas}\n")
+    if fo:
+        body += (f"Outlook: {fo['grade_forecast']} ({fo['forecast']:.0f}) in 13 wks; "
+                 f"recession odds {f['recession']['prob']:.0f}%.")
+    return (f"Economy this week: {o['grade']}", body, "bar_chart", 3)
+
+
+def send(title, body, tag, priority):
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if not topic:
+        print(f"[dry run] {title}\n  {body}")
+        return
+    msg = {"topic": topic, "title": title, "message": body, "tags": [tag],
+           "priority": priority, "click": DASH}
+    req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(msg).encode(), method="POST",
+                                 headers={"Content-Type": "application/json"})
+    urllib.request.urlopen(req, timeout=20)
+    print("sent:", title)
+
+
+if __name__ == "__main__":
+    prev_path, new_path = sys.argv[1], sys.argv[2]
+    try:
+        prev = json.load(open(prev_path))
+    except (OSError, ValueError):
+        prev = {}
+    new = json.load(open(new_path))
+    msgs = changes(prev, new)
+    if os.environ.get("DIGEST") == "1":
+        msgs.insert(0, digest(new))
+    for m in msgs:
+        send(*m)
+    if not msgs:
+        print("no alerts")

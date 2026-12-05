@@ -1,0 +1,66 @@
+[
+ {
+  "made": "2026-12-04",
+  "target_date": "2027-03-05",
+  "overall": {
+   "now": 42.3,
+   "forecast": 36.9,
+   "lo": 8.8,
+   "hi": 64.3,
+   "grade_forecast": "D"
+  },
+  "recession_prob": 6.9,
+  "numbers": [
+   {
+    "label": "Unemployment rate",
+    "unit": "%",
+    "now": 4.0,
+    "forecast": 4.1,
+    "lo": 3.8,
+    "hi": 4.3,
+    "month": "2027-02",
+    "model_edge": true
+   },
+   {
+    "label": "Job growth (3-mo avg)",
+    "unit": "k/mo",
+    "now": 47.0,
+    "forecast": 58.0,
+    "lo": -63.0,
+    "hi": 149.0,
+    "month": "2027-02",
+    "model_edge": true
+   },
+   {
+    "label": "30-yr mortgage rate",
+    "unit": "%",
+    "now": 7.21,
+    "forecast": 7.21,
+    "lo": 6.8,
+    "hi": 7.8,
+    "month": "2027-03-05",
+    "model_edge": false
+   },
+   {
+    "label": "CPI inflation",
+    "unit": "%",
+    "now": 3.9,
+    "forecast": 3.2,
+    "lo": 2.6,
+    "hi": 3.8,
+    "month": "2027-01",
+    "model_edge": true
+   },
+   {
+    "label": "Core PCE inflation",
+    "unit": "%",
+    "now": 3.3,
+    "forecast": 3.1,
+    "lo": 2.9,
+    "hi": 3.3,
+    "month": "2027-01",
+    "model_edge": true
+   }
+  ]
+ }
+]

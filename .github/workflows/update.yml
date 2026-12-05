@@ -1,11 +1,17 @@
 name: Weekly grade update
 on:
   schedule:
-    - cron: "17 14 * * 5"   # Fridays ~10am ET, after Thursday's jobless claims
-    - cron: "17 14 * * 1"   # Mondays, catches late-week releases
+    - cron: "17 14 * * 5"   # Fridays ~10am ET, after Thursday's jobless claims (sends weekly digest)
+    - cron: "17 14 * * 1"   # Mondays, catches late-week releases (alerts only)
   workflow_dispatch:
+    inputs:
+      digest:
+        description: "Send the weekly summary notification too"
+        type: boolean
+        default: false
 permissions:
   contents: write
+concurrency: grade-update
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -14,11 +20,18 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install pandas numpy
+      - name: Keep last week's grades for comparison
+        run: cp docs/grade.json "$RUNNER_TEMP/prev.json" || true
       - run: python score.py --refresh
-      - name: Commit new grades
+      - name: Commit new grades and forecast log
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
-          git add docs/grade.json
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/grade.json docs/forecast_log.json
           git diff --cached --quiet || git commit -m "Update grades $(date -u +%F)"
           git push
+      - name: Phone alerts
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          DIGEST: ${{ (github.event.schedule == '17 14 * * 5' || inputs.digest) && '1' || '0' }}
+        run: python alerts.py "$RUNNER_TEMP/prev.json" docs/grade.json

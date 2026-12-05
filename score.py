@@ -212,6 +212,8 @@ if __name__ == "__main__":
     out, overall, areas = run(refresh)
     from forecast import build
     out["forecast"] = build(out, overall, areas, refresh)
+    import track
+    track.update(out, overall)
     (ROOT / "docs").mkdir(exist_ok=True)
     (ROOT / "docs" / "grade.json").write_text(json.dumps(out, separators=(",", ":")))
     print("Overall:", out["overall"]["grade"], out["overall"]["score"])
