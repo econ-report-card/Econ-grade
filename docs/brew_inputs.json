@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-05T20:38:34+00:00",
+ "fetched": "2026-12-05T20:50:39+00:00",
  "sources": [
   {
    "id": "fed_press",
@@ -36,15 +36,7 @@
    "name": "Federal Reserve: FEDS Notes",
    "kind": "official",
    "role": "Staff research on current questions",
-   "items": [
-    {
-     "title": "FEDS Note: The Surprising Stability of Hedge Fund Repo Haircuts",
-     "url": "https://www.federalreserve.gov/econres/notes/feds-notes/the-surprising-stability-of-hedge-fund-repo-haircuts-20261125.html",
-     "date": "2026-11-25T20:45+00:00",
-     "new_24h": false,
-     "excerpt": "Samuel J. Hempel , R. Jay Kahn , Mia R. Kurta, and Ioana Neamtu Haircuts are a primary way cash lenders in the $12 trillion U.S. repo market protect themselves against losses if a borrower defaults. Haircuts in the Treasury repo market have drawn growing attention from policymakers and researchers since March 2020, particularly in the dealer-to-customer segment, such as dealers lending to hedge funds, where zero haircuts are common (Hempel et al. (2023))."
-    }
-   ],
+   "items": [],
    "status": "ok",
    "feed": "https://www.federalreserve.gov/feeds/feds_notes.xml",
    "feed_items": 15,
@@ -595,15 +587,95 @@
    }
   }
  },
+ "ai_watch": {
+  "fits": 7,
+  "total": 8,
+  "trigger": false,
+  "signals": [
+   {
+    "key": "output_hours",
+    "name": "Output rising without more work hours",
+    "fits": true,
+    "reading": "Output per hour +2.1% in a year (2010s average +1.3%); hours worked +0.2%",
+    "note": "Businesses producing more without adding labor is the core signature.",
+    "as_of": "2026-07-01",
+    "trigger": false
+   },
+   {
+    "key": "labor_share",
+    "name": "Workers' share of business income falling",
+    "fits": true,
+    "reading": "Labor share index 93.7: -1.5 in a year, -7.0 in five years",
+    "note": "If gains go to owners rather than pay, this keeps falling.",
+    "as_of": "2026-07-01",
+    "trigger": false
+   },
+   {
+    "key": "profits_pay",
+    "name": "Profits growing much faster than pay",
+    "fits": true,
+    "reading": "After-tax profits +18.3% in a year; total wages and salaries +4.1%",
+    "note": "A wide, lasting gap means productivity gains aren't reaching paychecks.",
+    "as_of": "2026-07-01",
+    "trigger": false
+   },
+   {
+    "key": "exposed_jobs",
+    "name": "Jobs in exposed white-collar fields shrinking",
+    "fits": true,
+    "reading": "Information + computer-design jobs -2.7% in a year vs all jobs +0.5%",
+    "note": "Fields most exposed to AI losing ground while total jobs grow.",
+    "as_of": "2026-11-01",
+    "trigger": false
+   },
+   {
+    "key": "postings",
+    "name": "Fewer job postings for AI-exposed roles",
+    "fits": true,
+    "reading": "Indeed postings for exposed roles at 83% of pre-pandemic vs 118% for other roles; +3% vs +9% in a year",
+    "note": "Software, design/media, marketing, data, accounting, admin and customer-service postings. Companies not posting seats is the non-backfill pattern.",
+    "as_of": "2026-11-13",
+    "trigger": false
+   },
+   {
+    "key": "young_grads",
+    "name": "Young college graduates struggling more than everyone else",
+    "fits": true,
+    "reading": "Unemployment for college grads aged 20–24 7.0% vs 4.0% overall (gap +2.6 pts, typical +0.4)",
+    "note": "Entry-level work is what AI does best, and non-backfilling hits new grads first.",
+    "as_of": "2026-11-01",
+    "trigger": false
+   },
+   {
+    "key": "software_capex",
+    "name": "Money shifting from people to software",
+    "fits": false,
+    "reading": "Business software investment +9.6% in a year vs all business investment +12.5% and wages +4.1%",
+    "note": "Budgets moving to tools faster than to payroll.",
+    "as_of": "2026-07-01",
+    "trigger": false
+   },
+   {
+    "key": "hire_fire",
+    "name": "Low hiring, low layoffs",
+    "fits": true,
+    "reading": "Hiring rate 3.4% (2015–19 average 3.8%); jobless claims +0% above their 1-year low",
+    "note": "Companies not replacing people. The danger sign is layoffs rising while hiring stays this low.",
+    "as_of": "2026-10-01",
+    "trigger": false
+   }
+  ],
+  "summary": "7 of 8 signals are consistent with AI-driven restructuring."
+ },
  "company_watch": {
   "companies": [
    {
     "key": "housing",
     "label": "Housing & mortgage company",
-    "score": 68,
+    "score": 70,
     "level": "Caution",
     "text": "Caution. Biggest pressures: owner in cost-cutting mode and housing market.",
-    "change": 0,
+    "change": 2,
     "signals": [
      {
       "key": "warn",
@@ -647,6 +719,11 @@
      "warn": {
       "recent": [],
       "last": "A sister of the housing company: 8 jobs, layoff, CA (dated 2026-01-15)."
+     },
+     "stock": {
+      "from_high": -35.1,
+      "chg_3m": 8.3,
+      "as_of": "2026-12-04"
      }
     },
     "judgment_updated": "2026-12-05",
@@ -704,8 +781,8 @@
       "key": "strength",
       "name": "Financial strength (lowers pressure)",
       "weight": 10,
-      "score": 30,
-      "reading": null,
+      "score": 50,
+      "reading": "Stock -35.1% from its 52-week high, +8.3% in 3 months",
       "updated": "2026-12-05"
      }
     ]
@@ -754,6 +831,11 @@
      "warn": {
       "recent": [],
       "last": "Retail company: 44 jobs, layoff, Washington D.C., DC (dated 2025-08-27)."
+     },
+     "stock": {
+      "from_high": 0.0,
+      "chg_3m": 7.5,
+      "as_of": "2026-12-04"
      }
     },
     "judgment_updated": "2026-12-05",
@@ -812,7 +894,7 @@
       "name": "Financial strength (lowers pressure)",
       "weight": 10,
       "score": 35,
-      "reading": null,
+      "reading": "Stock +0.0% from its 52-week high, +7.5% in 3 months",
       "updated": "2026-12-05"
      }
     ]
@@ -861,6 +943,11 @@
      "warn": {
       "recent": [],
       "last": "Shipping company: 172 jobs, layoff, 5700 Morrison Road, New Orleans, LA 70126, LA (dated 2026-07-30)."
+     },
+     "stock": {
+      "from_high": -0.8,
+      "chg_3m": 16.4,
+      "as_of": "2026-12-04"
      }
     },
     "judgment_updated": "2026-12-05",
@@ -919,13 +1006,451 @@
       "name": "Financial strength (lowers pressure)",
       "weight": 10,
       "score": 35,
-      "reading": null,
+      "reading": "Stock -0.8% from its 52-week high, +16.4% in 3 months",
       "updated": "2026-12-05"
      }
     ]
    }
   ],
-  "average": 56,
-  "news": []
+  "average": 57,
+  "news": [
+   {
+    "id": "cw_housing_0",
+    "name": "News: housing & mortgage company",
+    "kind": "news",
+    "role": "Company news",
+    "items": [
+     {
+      "title": "[housing company's owner] Following S&P 500 Inclusion Still Looks Fully Valued",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZGxpTFpzUFpWbmh5c240YzdmcTl4MmpYQWZ1Q042eHBEbWtKN1UwZzhXVldKNmxDUXFXVmduUno4blJBcUx5cDdSbG9LNUhrVFl1eTI5MlBFMnltaF9ZblpVMEhYYkE1YzN1ejdPZ190SEd1ZVJMVXhZRGdBQnpUdHdwUWNETloxWlFzVDlNa3psU1FVTjRCb2RKRmJFZw?oc=5",
+      "date": "2026-12-02T03:10+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     },
+     {
+      "title": "Sellers Outnumber Buyers by Half a Million, Per [housing company]: How Buyers Can Use the Leverage",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQblZUX09YQ1plQmtHWW5mOXBiMUhROElfRVRMbUN1ZGlwLWIwVzFYdDlualZWbndqdU4wMDlNVXJUVlBaSlZoeklEV3FFTjg5eW5xczhOT2wyd3hsNVdNdm5oOWYwU1VLWWw3Z1FXRlpRSGZtVzVfdjhXaUZSdkVwU0ZyRE4zWHZnakVV?oc=5",
+      "date": "2026-12-03T23:05+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: The Mortgage Reports (https://themortgagereports.com)"
+     },
+     {
+      "title": "Mortgage rates to average 7.1% in 2027, [housing company] forecasts",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjBORzI0U2RUalNtazFRTUxzRHFxcWpieXVER0l1LUJiMkFLRDY0NzhxMV9KN1FvUXB6VUpfUTJYLWRyZGYwSHFWSHBDNndOVk90emJqbzdiNm5qazlYWVd2andoenEtNE5zVktDUkZSc3FfazJ6WGttQmk2dWVnMzhTWC1XMDlxNHByU1dSbGV4UHpyMGp5cWNqSF9PVktHU2s0TXlGb2szRzl0c2dPcnVhZE9VMTFOVF9J?oc=5",
+      "date": "2026-12-03T16:56+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Mortgage Professional America (https://www.mpamag.com)"
+     },
+     {
+      "title": "Mortgage rates, home prices, and more: Here’s what Zillow and [housing company] economists predict for 2027",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQlE4RjFmSklQNlFVdE52Mk15blNrSUpmbGJwRnpQcW5iYmdYaWd2aUhPNThXOUJaNlhzYVY3VDk3YmdRRHVlX3ItVFNsNUhCV1lLUUoxMVpZSmdmQS0yTXJFVVZUb3d0VVQ5eEU0QTRVOFRtX0ZhQnFLVHV4OUh1MDBfdHB1ZkNkb1ZHdlJCazJJVlBucW1feEtFNlc2TWQweVY2TnBzUExyRHhJM3UyV2dNbGE2QQ?oc=5",
+      "date": "2026-12-04T19:37+00:00",
+      "new_24h": true,
+      "excerpt": "Publisher: Inquirer.com (https://www.inquirer.com)"
+     },
+     {
+      "title": "[housing company's owner] Joins the S&P 500 on Dec. 4. Should You Buy Before Index Funds Do?",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVlEWGgzZ096VGJHdnhUMFBNd3RQcjdITC1vajIzc1VMa0xxSVlCSmRSUU5CMmM1UHplOWFrU0dqMDBoYUlpSWRkWEhzR1BCQ3BPZmVjSXNvRTdEOUwwUElaSEQtWFB4UGd3czZ4R3JYQWxpOXc3ODJNRlIyZ29WWlpaRlFvdFUydURnWHNIOG9ZeFQ1RkMwQjJlc01IaWlmaTFVNkR2dzhsQWcwUkt3RXRmQWVDUGtVOUJOekhlN2EyU2pxLWc?oc=5",
+      "date": "2026-12-02T01:47+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: The Motley Fool (https://www.fool.com)"
+     },
+     {
+      "title": "Why Is [housing company's owner] Stock Soaring Wednesday?",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQWliZ0JHZVd1cGQ5SW9fdk9PNVpoM3NYSUd5RWhoTUgxa1N3RkpOSm9kYXJFR29JNVRDckVOYktUTHprdExEcVo4Rlh6ZlhKa2tGSmN1UTZkRTh6TnUwUUotd0ZscUx4VkVacm9mTzg1YjU2cUo3SzhfVmxESFRYSVJUbHVVZXZlOC1WNjc3QThjOERFTTN5R05zRk5NQ2JZbTZTODVDMDh6Q2hT?oc=5",
+      "date": "2026-12-02T10:44+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Benzinga (https://www.benzinga.com)"
+     },
+     {
+      "title": "Top financial stocks in November: Fiserv, [housing company's owner], Flywire",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUVCMF9kc2lwc04ybWZkTEV2ei00SUoyNTgxWFd2b2NUWDQ3YU9HX2VIUnFSLWVWNDNLLTQySkR2U1dmZWJpakpQUDI0ZmRaaDBfR3FoNkt2blByd2xGQk5oRFFZNGdERGp6WXdoSU9TUFdkd0I1eHJPSGMxMUgzOWRRMkxlZ2tia2s0V0lNeVgtQjBUQi0zamhwRW1LWWZwQUl5M0Z5TzFGUGwzMTZnekNUektucEVaOUN2MFp4Zk51T2ZYTVE?oc=5",
+      "date": "2026-11-30T11:45+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: TradingView (https://www.tradingview.com)"
+     },
+     {
+      "title": "A [housing company's owner] Insider Dumped 40 Million Shares at $15 for \"Portfolio Diversification\"",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQckNpdUtrdUJ0ekNNb1N3M1QzLUpRdFQwYVh2eDRNRVNGdXNXSlFTOUdIbk8yZE1HVGZhUm1vUWg2cnBHN3FoemxGWUxYaTJtbGRGc09ZR1pidG4yNlBvR0VERzZVZzlvTFFiR0l2OEk0SmlLVFYzdGZGdUlMUzl6S29LNTRWYlRmdFl5TEFzUDAySUY3U3RQOWw5MnR3TXU5aHItbHJMaHRESndJbGU3WDY1Y3lUQVF6WVV3MWRHYTZyZU1HRDdna0Ftcw?oc=5",
+      "date": "2026-12-05T13:53+00:00",
+      "new_24h": true,
+      "excerpt": "Publisher: 24/7 Wall St. (https://247wallst.com)"
+     },
+     {
+      "title": "[housing company's owner] Set to Join S&P 500",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wMUVYbEdxY1N1UVRmc3h4VWV5NERHdm9PZzRjdW5ibUNVcjViRzA4aDcwdnJSVDRHa040NklZWEVfZ2x3dkxqS19FVUxVZ3NmTUwtcFhyRDJkOTNiN3dwM0xoN19JTUNYSnVNZU9zVQ?oc=5",
+      "date": "2026-12-02T01:34+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Investing News Network (https://investingnews.com)"
+     },
+     {
+      "title": "[housing company's owner] Stock Looks Fully Valued Even With Excess Returns",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0twMEJ2NlJQdFgzeXhrVHVINVFEZDRsVEZRUnZJZmg4a3pPZERhTGlXRWVpNWE0VW1wRFBEVXhTZWJsZW9VVXdZTVNYczNfSHBQeW5raUhKN0VQdTJlcjMtWl9RaGp6UUE3Y2FJZW5NU251d1ZpbURuUHlMUl8zQms2cFZncVNYX2ZQaU80NjQ3aUhEU1lyVEZYbjNJdw?oc=5",
+      "date": "2026-12-02T04:27+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     },
+     {
+      "title": "Homeowner sues [a sister company] over two ignored loan modifications",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTG9zSHRJV1JlU0VjVWJNdVVzcDRHTk9ORU00WENhZUpmTVlIbTN2NjBDbnF1dUFGeEEwXzhSekkyOHZ6YnhDTTVLQjhyTHBrdC1WMlBuYjVEWEs4OGhhQjVzbDZiVkhOVnhMb1BQTDI0LVpCd2JJX2w0ZFhJcWxuOENaZjlXRk43UlE4ak9EeEg2MlVoS05ieVAwaHRuTkJnaTBvM3NYUXExNEdWNFdtY2s0d3BIMjZ6aFZHNzBkWlhBbGNx?oc=5",
+      "date": "2026-12-01T20:03+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Mortgage Professional America (https://www.mpamag.com)"
+     },
+     {
+      "title": "[housing company's owner] Inc [housing company's owner] Stock Price, Quote, News & History",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1aa2o3M2V1azNGbTFXYkRKY3l5ZGJQcDdIM29PSGlOaFFLYk9sU3pHcU1EVnZZVDdSNjh1NThtRHh2VkFfdnFIU013?oc=5",
+      "date": "2026-12-03T23:53+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Benzinga (https://www.benzinga.com)"
+     }
+    ],
+    "status": "ok",
+    "feed_items": 77,
+    "latest": "2026-12-05T17:38+00:00",
+    "company": "housing"
+   },
+   {
+    "id": "cw_housing_1",
+    "name": "Housing & mortgage company: its own news and data",
+    "kind": "official",
+    "role": "Company announcements",
+    "items": [
+     {
+      "title": "[housing company]’s 2027 Predictions: No Rate Relief, But Flat Home Prices and Leverage for Buyers",
+      "url": null,
+      "date": "2026-12-03T13:05+00:00",
+      "new_24h": false,
+      "excerpt": "There won’t be a housing crash in 2027—but there won’t be a boom, either. Don’t count on lower mortgage rates, but homebuyers will get some relief from growing wages and strong negotiating power. The world is changing fast, and nobody knows exactly how it will play out for American households. But housing is one of […] The post [housing company]’s 2027 Predictions: No Rate Relief, But Flat Home Prices and Leverage for Buyers appeared first on [housing company] Real Estate News .",
+      "link_withheld": true
+     },
+     {
+      "title": "Weak Jobs Report Could Mean a Bit of Rate Relief",
+      "url": null,
+      "date": "2026-12-03T12:55+00:00",
+      "new_24h": false,
+      "excerpt": "Takeaway: A surprisingly weak jobs report could bring a bit of rate relief if it is not a one-off and leads the Fed to curb expectations for 2027 hikes after next week’s 25 bps hike. The economy lost 6,000 jobs in November, and 78,000 fewer jobs were created in the prior two months than previously […] The post Weak Jobs Report Could Mean a Bit of Rate Relief appeared first on [housing company] Real Estate News .",
+      "link_withheld": true
+     },
+     {
+      "title": "Home-Sale Prices Tick Down for Fourth Straight Week",
+      "url": null,
+      "date": "2026-12-03T12:45+00:00",
+      "new_24h": false,
+      "excerpt": "Demand remains below year-ago levels, which is one reason homebuyers continue to have significant bargaining power. What to know about the U.S. housing market for the four weeks ending November 29: Home-sale prices ticked down for the fourth week in a row. The median home-sale price was $384,613, down 0.7% year over year. Sellers’ asking […] The post Home-Sale Prices Tick Down for Fourth Straight Week appeared first on [housing company] Real Estate News .",
+      "link_withheld": true
+     },
+     {
+      "title": "Mortgage Rates Remain Volatile Amid Shifting Views on AI and Economic Growth",
+      "url": null,
+      "date": "2026-11-30T20:44+00:00",
+      "new_24h": false,
+      "excerpt": "In A Nutshell: Rates will continue to move as views on AI-fueled economic growth fluctuate, and any surprising labor market news this week could add to the volatility. Last Week’s Highlights The last couple of weeks have demonstrated how much of a role AI plays in determining rates. As the AI trade faltered, money […] The post Mortgage Rates Remain Volatile Amid Shifting Views on AI and Economic Growth appeared first on [housing company] Real Estate News .",
+      "link_withheld": true
+     }
+    ],
+    "status": "ok",
+    "feed_items": 6,
+    "latest": "2026-12-03T13:05+00:00",
+    "company": "housing"
+   },
+   {
+    "id": "cw_housing_2",
+    "name": "Housing & mortgage company: owner's press releases",
+    "kind": "official",
+    "role": "Company announcements",
+    "items": [],
+    "status": "failed",
+    "company": "housing"
+   },
+   {
+    "id": "cw_retail_0",
+    "name": "News: retail company",
+    "kind": "news",
+    "role": "Company news",
+    "items": [
+     {
+      "title": "[retail company] paying millions to New York state over plastic bag use",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUm5PYnZ5cnlDdDM2eEhpeFB0YU5vZ3dyZDd6SmhJc3dLZ3Z6b2F5YTU5TkswQVB3RExuMFJTejF6YWtnd3dKbUZSeWR4b0x4aWlUQ3N6QktGVGJ6Wk1WR0lYR0VPeG9NY2FzR0p0Y3lXWWZBYVEzUHdxQk5qMlBJLQ?oc=5",
+      "date": "2026-12-01T21:41+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Plastics News (https://www.plasticsnews.com)"
+     },
+     {
+      "title": "Justin Bieber officially launches SKYLRK Audio to be available in [retail company] stores nationwide",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0ZPRUVkM3EzRU5kY2ZUTzBQTjVWRkJRTjVLV2JOMWlSTWNXX2U4SUlXVzRoQjJHdnRzWUlIU0NOYXRmMkdGclM2ZEZ6QmRFSnFEeHp6dXlSM1FlWnMwTGFFV1kzeW1JdmNKY3ZDMEU1VXFRdWh2ekFIQll6QzdYdDFnM3I1WHJkcWhGOE0wcWpoeHJLd2Q5ZkJETVI0UmRLeFYyN05oelhyc0Qzb0xBZ1A3ZDJuWjJU?oc=5",
+      "date": "2026-12-02T17:00+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo (https://www.yahoo.com)"
+     },
+     {
+      "title": "Teen's ice cream board game, invented at age 8, is headed to [retail company] stores nationwide",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOa3pEd2x2aVhTOWpUY0x3Mjdaak5jeU5kWFY1NEpDbm9qNmtHNThVMDNfdE1QRTJ3b0FmcFlxODhwWWkwSXo5MTloN1ZpUF9fa0k5R0I0ZkUyVnVRWDFEZmp4WFZDNk5pbjJGTWdiT29XcGIwdHZ5a0Z3WDN4anUzMWh1amJ1WHI5Tm1lSk5kX3NNd3pOcGtPVnc4Rzdrb3FFZG1RZXFCT2V4TklSTm1haGU4Nl9BSDIwYnRBZXZhakhCcDlQMEJkTUtWeHd3RDIwVVJ5eFg5RktlYktsdHpYa0s1WEY?oc=5",
+      "date": "2026-12-05T05:50+00:00",
+      "new_24h": true,
+      "excerpt": "Publisher: WKRC (https://local12.com)"
+     },
+     {
+      "title": "Snacks sold in CA recalled for risk of 'life‑threatening allergic reactions’",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jUXJVNDdaLXhzYlBaMFJrN1A3dEdTdVVMMXJha0VtaTVjX1VUZm9oekhOb3ZzZUFETzhvMEt0TlVldFctWG9VWGpfUVIydDlWNGZQNUgwYUFZTHg1czBkMWJqUzFNbHhTQUJWag?oc=5",
+      "date": "2026-12-01T23:13+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Sacramento Bee (https://www.sacbee.com)"
+     },
+     {
+      "title": "Indiana Entrepreneur Brings Nimbu Pani-Inspired Drinks To [retail company] Stores",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS3JGV2ZDVUx1UVg1UFdhMkNmT1VHS2JDY3MySXFIdTJBVndlWU9jWE5yNlhyZS1HLUVXLWxlXzA5R3Y4OEVlbUhsR0g1M2theUJpdW9hNlBTSFhPemJEZmRRYTJ2M1dtYktVRGt1Y0lNb0s2WExEUVE0RDcyQ3lad0VhbzlxQVJGNVJWVXdhVXl0Uk9RZ1EzQVlR?oc=5",
+      "date": "2026-12-04T17:42+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: IndiaWest (https://indiawest.com)"
+     },
+     {
+      "title": "[retail company] reaches $13.25 million settlement over NY plastic bag violations",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeVdCNzdQeUY1X3BjYmNEaEdhM1BJUW51SmdvSzhFLWNqZUJyOWt2R2JpVkt5X0l6WU16VnhLd1A1bzQtU3F1UU1yeUdZaUdBaXFjX2V5RGtDVGtvcGxlUjVzd3JsMUo0T3FkR1g0MjMxX0VkVEVUOFoxQWdVcG04VVBlYlY4d3NESFQ4aFhoYjRQMDdUVnpCZzhTVjl6eWVnRjByMjBjcw?oc=5",
+      "date": "2026-12-05T15:58+00:00",
+      "new_24h": true,
+      "excerpt": "Publisher: The Journal News | lohud.com (https://www.lohud.com)"
+     },
+     {
+      "title": "PopSips doubles its Spiked Soda lineup at [retail company] and H-E-B",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSjZiOGRKb2E5TFBlUUpDdlJEeWtIV1V2aEtZMzlvaV9JM3dIcDFRSmh2ODAybFRFN3lGcTNpTzFJRVhqRXdrSW9QU1dXTUNkUTJhS0FOS0JuSU1QMXA5a1cxZ3p1NVIxWVVZeXdRWGdrZlAtNHdQTTRZb3g0RlFySlYzTmc4RF8wTjJBa0E5eVRKdU1acVE?oc=5",
+      "date": "2026-12-03T16:36+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Mass Market Retailers (https://massmarketretailers.com)"
+     },
+     {
+      "title": "[retail company] to pay New York more than $13 million after plastic bag ban violations",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVVhnZkZVcVNqbWlmalpqSk40WXFlMjUybDRoNGFWRDlRZFZGbkFnVFUyRFlBR3FiLUdieGdDSUJaQWM2Q1I5YWV0ZlpCdlAxWi1zT2tSZ0tmNGxnN2Q1Sy00TXU4MjdRRldETldTcEVsYWxQOVFqZFd4aldHaXZBSXRXbXU5RUFnTU5yckI5dC1KdnNZck9tTHVmWF8wWVl0bnBJeG9wUTVhbG8?oc=5",
+      "date": "2026-12-02T17:47+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: WHEC.com (https://www.whec.com)"
+     },
+     {
+      "title": "NJ [retail company] stores to slash prices 20% on apparel, 15% on home goods",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE13RDh1MWt4VkxUQXM2Q1Z3NTBZTDV2SGgzWVNJX3BLSXVfbHFHX2VTbmtDbE9mX2czb0luMzVTbjhjenRTbkFuTHo0blE1eUg4Ulp0cERXTG4wa2RIVUtiWWtR?oc=5",
+      "date": "2026-12-04T02:15+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Bergen Record (https://www.northjersey.com)"
+     },
+     {
+      "title": "Justin Bieber's SKYLRK Audio to Retail at [retail company] After Global Pop-Ups",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONFdBVWtNQ2tfMm8zb19vclBxRmVmU2dVQ0I0b2F2SFQ2SFdrMFRPcVh5VEJQNHFFclpfUUxFSG9TU2V3QlFweXFqaXpxeF9xRm9MOFVIeXhGOWcweGp2Sm1pbmlIVTlHTTE1RVJmRUtxdm41WFJnYldqN2VhQ2x0Z3pvV25wcVVfUWRBb09BeW1fV2JaTXVOOXV3?oc=5",
+      "date": "2026-12-02T23:38+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Complex (https://www.complex.com)"
+     },
+     {
+      "title": "SKYLRK Brings USB C Earbuds to [retail company] Stores Nationwide",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92cVYyd3FhQW9wazVMNE5VdW9DTElGcDJISkx6UWpwSTVERXNJTUk1NnlDWVFKQ2Q4NWxYZEhCTWdhRnRJNzdDU2dJcTl3NUNGMmUwYXpPQVBxOW05UExrWHlSQklvejlGWFpTWk9B?oc=5",
+      "date": "2026-12-03T07:41+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Limapagi (https://www.limapagi.id)"
+     },
+     {
+      "title": "From Scottsdale kitchen to [retail company] shelves: Midi Bites expands nationwide",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNazRPbGxvQU80WGhBYjQtNzVKSktXejlRLUh4UUtwZnUyWTRla0U1UEhzWGdwbm1wRWIxdTF4MkQ0QmhJVE1lUXhQWmhIT3hMeWxSM1o4Y2xTOUZwWmZELWtTOW54SVR6TnVpVnFCWjYtVW1MZUVjejVSLVhTSHRBclNRaF8wdEo5UjItX1FWMnVRZWdINTMxaVk3dGc3LW51MWZmRVd4TQ?oc=5",
+      "date": "2026-11-30T07:11+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: AZ Big Media (https://azbigmedia.com)"
+     }
+    ],
+    "status": "ok",
+    "feed_items": 51,
+    "latest": "2026-12-05T17:17+00:00",
+    "company": "retail"
+   },
+   {
+    "id": "cw_shipping_0",
+    "name": "News: shipping company",
+    "kind": "news",
+    "role": "Company news",
+    "items": [
+     {
+      "title": "[shipping company] Following Earnings Revisions Is It A Bargain Or Fully Valued",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ1lDUmJ4WHowTUhkTEpiSEdIbTZTU3ZleVFwaDBxZlJRWHA4a3ZfMDdmSmRrX29SMTlMNTZEeHhmS2JnTUdSQ0FQMndRcl80eVdrdms1d2hOYU9SY1MwOHBnQm1EUV8tUWp2LU5ySjV4MTBlRGZPWDlWc0ZZVU9xVHFhUzdUd0FleUtZZ1NvT0F0MjBkOU9GRF9yNG52NnFDZlY0?oc=5",
+      "date": "2026-12-03T18:10+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     },
+     {
+      "title": "A Surprisingly Weak November Jobs Report Follows A Surprisingly Strong One Last Month",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ySzVVQ015a1RqVW9DUV9QMm1KY2h0ajlnVGl3cWVqUThfZU1sZjZabzdFZmo4Y0htUEJoTE12MmJiUVR0eU9tcGFucmRTVEwtZG1fN2hDMUtaUklQUWNDNjQ2b1lqNHc2UWFtLV95bzdqRzBr?oc=5",
+      "date": "2026-12-04T14:52+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Jared Bernstein | Substack (https://econjared.substack.com)"
+     },
+     {
+      "title": "What Is [shipping company] No Longer Telling Investors?",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXJNR3NHS19LZHpoNWdSZ1FyV3Z6amJ1cUVSU0ljbG1zZTB4c1hzdEZGdFNGRzZHWDYyV1FVQWxUQnBMN2dLQi1YWHJoRWwyUV9fUmplY05EZll3YldEVHZBTGd1OThQdGowVHNFd3BrZVF3YUl3dE9fdV9HX3BIbjFEeTJfS1FGSDFxeTkxVXgwZS13eG5jbmZvWnVMRTFl?oc=5",
+      "date": "2026-12-01T17:34+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Trefis (https://www.trefis.com)"
+     },
+     {
+      "title": "MongoDB reports strong Q3, ups outlook on Atlas demand",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObEN4VHcweUVWN0RMN3ltcjF6dmxMRk5OeGNhVlNFV08zZHF5cW4xY3JXanJvWWpVVXpBaGdvR2dBR0pIQzlTVUNLY2NjR3otWXNCSHhfTjBQamRNSWp4SEtneWxJaFppMnhYaDE5Y0ZpSW5yRVdJbGM5NjFoTVNTQ2RZUTJDTjJqUWZpOHZucFFrWUs5Z2prdWxCTQ?oc=5",
+      "date": "2026-12-02T00:34+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Constellation Research (https://www.constellationr.com)"
+     },
+     {
+      "title": "[shipping company] (NYSE:[shipping company]): A High-Yield Dividend Stock With Strong Quality Ratings, But Sustainability Questions",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZ0ZKdGl1LVRPQ1hfdmVwWWZVVGwxYUZ5RkVtRGdGd3J0cG1iVndRRjFiZG03MU9zaEljMWpNdnlnMnJiUEN6eG5aUUFfWXRnM1A4QkhFVlNyZDBrVWdDc0t0eGNmdTg1ZFhKVWF6aTEyZFFhc3NCc1ktb3JHeHZ3NWFaOUk4OUFNc01VYWNBdlJzMTh1ZWJYTVBOZmxoSEw2VXQ4NlM5NmQxUmV0RTVoZ2ZINzdVZ0dwbHZMbThmV01helo3RWM2OGhPSXBPZ0c5YkM0VnhPQUpZd0E5aXREQnJVaGo5cTAzRXRIZnNnZkQ5UElibGhCOQ?oc=5",
+      "date": "2026-12-05T10:20+00:00",
+      "new_24h": true,
+      "excerpt": "Publisher: ChartMill (https://www.chartmill.com)"
+     },
+     {
+      "title": "SentinelOne Q3 Earnings, Revenue Rise; Ups Outlook",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMk1DOWZrMUg4SWl4MjFMTmwzUldEWXhqMHB5X3dDT1RZUGRNcVAzdkdvcFdZTDRFXzdwa29BUFFaTUp6Y29kYkZkNzZvX2tvSlBHNHFzTk9ubkVOUXBwV2pqZFVfTm4zS3FYYk13UFowMmFraUF3ZkhGWW81M1JyN0FFWS0wUlY0SkFkUVl1SnEyZ1Z6SWRPLTJPUVdMbXByWXln?oc=5",
+      "date": "2026-12-03T21:34+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: marketscreener.com (https://www.marketscreener.com)"
+     },
+     {
+      "title": "Jobs roundup: December 2026 | Twin Harbour Interactive appoints Philip Brook as CEO",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPazJLVFUyNlR1RDhzaDBrYUpGdlVpYkJfM1duYlB5VDJrM0M5ZWNiNWg2bTFGcTVITU1UemVaSGhVRXlyUk5IUmZmN3A4Z0NHc1RUc0pyTXU2eGR1dFMzaE9od0hrejBBZUVibUxEcnFHRG1maXR0cmVGSW5EN3d3b0wxSUcwT0pmXzZmZ1B4R05FbTFoMzAycmpablRrQ3ByT2JQUm9XSjdFc1M1V1ZB?oc=5",
+      "date": "2026-12-04T08:51+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: GamesIndustry.biz (https://www.gamesindustry.biz)"
+     },
+     {
+      "title": "Watch Trailer For 'Union Town,' Doc From Oscar Winner Barbara Kopple",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4UmdScF9VbkFfM1FKTHNjb0hDdnNnTjhaSGtidkdLeXFPN0xGcjNXMVFXcHRCZHUza0tEUzJabVZ3LTB6SFZwOUNQaHJYc0NROUc1NHhLb2Q2bi1rbi0zNzZ3X3puSHVBZXJBSW1hU2NDZHlXMXFPYg?oc=5",
+      "date": "2026-12-05T18:07+00:00",
+      "new_24h": true,
+      "excerpt": "Publisher: Deadline (https://deadline.com)"
+     },
+     {
+      "title": "[shipping company] Pays More Than 3 Times FedEx’s Dividend Yield, but There’s a Trade-Off",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNzJ4dUlnVVM1T0ljNHpoWVJIeUxQWjdTVm5lUzhycE4wbkJ1THBYcm9HV1dXN0ZpLWdGOXVlZ1ZtRlpyU1RYTnpESmpGQVVtOHVUODAzSU9DdTNlZDhVSHVCUm5UaWwxYTFHZUZiRXNYYTJLQVpDSHBublZyTmQxaHRsWnNDLWFVenRTNXo3ZXBpMnZFWGJCTF9vVmVmeHo2bWZDdFRxUko3R3ZpV3Q2Z1RQdTlZQQ?oc=5",
+      "date": "2026-12-04T12:47+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: 24/7 Wall St. (https://247wallst.com)"
+     },
+     {
+      "title": "[shipping company] employee accused of stealing $48K worth of Pokémon cards in Florida",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV3FzYzdJTFY3VGY4VV9kREl4UFMtckpyUEV0eHdwTlVCSjJycjg5bnFXZUJYcEZyZmp2MGtfcllDY01VS1hld1pDdXVSVnVUcjNROEVpZVZHZU5lSzNzUk9hOWhyX2o4UEFXZUNNZGNWQXYzT3FCTUI1azNtLXJpazhwMnh6cW45T2ppVg?oc=5",
+      "date": "2026-11-30T19:29+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: FOX 2 Detroit (https://www.fox2detroit.com)"
+     },
+     {
+      "title": "[shipping company] CDR (CAD HEDGED) ([shipping company].NE) Q2 FY2026 earnings call transcript",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX05hWW5nZ0plTTBBR084UG5NVGdDUFdXc1c5SmpPcmFMZm01TUV6a0l1TEdqRUptNVJKQlc2UVRQMU1oTnc4T19KZTk5Q0E2RHpJR1QyVGFta2F5VzhZc0FrRHJSM2lyTHRHSjZ2Z1FDakREZHA3RGdKNDRMbnA4bXRrWlVpSUxTcHJsRHI1bHQ3dw?oc=5",
+      "date": "2026-12-02T15:22+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     },
+     {
+      "title": "Did [shipping company] Go Quiet On Its Old Business?",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQjY0U2wybUNRRDBHTHQ3TE5YQllZWGo2V3JsZXhhYVhvdjB4RmdtYnhMUUpMNVplZ1NsMEQ0NzhGM3Z1R0x0QXBDZGZpejdERTZJZ3NwOXFkMzdUM0tZT2dZMDZyOXBYQ2hDNE43YWNfeU1jQ2xCR0pOcnFXYnNqU2tCRWQwSlE4eGV0aUlNZkFiaFI0RDZIWnNtQ3I?oc=5",
+      "date": "2026-11-30T12:34+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Trefis (https://www.trefis.com)"
+     }
+    ],
+    "status": "ok",
+    "feed_items": 61,
+    "latest": "2026-12-05T18:07+00:00",
+    "company": "shipping"
+   },
+   {
+    "id": "cw_industry",
+    "name": "News: layoffs in real estate, mortgage, retail and delivery",
+    "kind": "news",
+    "role": "What each industry is doing",
+    "items": [
+     {
+      "title": "Amazon cuts hundreds more corporate jobs in HR and retail",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS01MbWlyZEQ2X2tnVWNVb09SaHNrWDBKSVFCT3A5aXZHSlFkWFVRV2xSS2kwTmJzdnV0ZEstc1VkMGJCbXc4YWgtb3hhd1JIN3RzeFdiSVNOTGFuRXZNc2swdkRLYmdXcXVBR2F2TEtJaXEtVkF4bnNXekJyeHJzTkZTSEx0N3ktUGNUR1hXOWItZw?oc=5",
+      "date": "2026-12-01T23:25+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: GeekWire (https://www.geekwire.com)"
+     },
+     {
+      "title": "Amazon cuts white-collar jobs across units as company hosts flashy AWS show",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb0VpVjhiN0F2Q1pfTVdPdjFpanRXUDkyUnhqX1dpaTdDTk5idlBUVXhoSjZzeml5SkhTWnMzSXBIeDNUbWMydmEtTXJiSDhCTGZ6MFdRNDBsN3dRS2xhZ1VmV1FwUzlRTW53OFVhUUd2RGktNF9PZmoxQk1HYXpIX2t1Wm1FMUxzd29rN2I3NFMybTFGUnBxM0Jobm0wWkZtaFgxZjdJOHI0VUtmUHI0Z0RwaDNCYzNrOHc0QmZhUU96WkE?oc=5",
+      "date": "2026-12-01T20:29+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Reuters (https://www.reuters.com)"
+     },
+     {
+      "title": "Amazon lays off hundreds in human resources, retail",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVHBGZVljM0N3bW9zaTRleTllUGNULV9Za0RkVjRHTzVaSWNFaFRwam5VazNTSmlZQlZnMlJzb013TllGaGFHTU5wekp3bWdJSXhwM2xhaFN3MnpSSEhfYUtjdFVFM2hoSEhnSzZDekpVMS1PSWY0Zkt4eW5VM2NlQjZpV2NvaGZGZUp4amprLWNQcUhEZEs1TFpmTmVVUFE?oc=5",
+      "date": "2026-12-01T20:26+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: KUOW (https://www.kuow.org)"
+     },
+     {
+      "title": "Freight distress hits Texas as bankruptcies, layoffs mount",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOajN4OUJRUV9JbzI2T2lybW1KWEdPTDNSa29hYkpudEFiVWhaSklHdHExVkNfWlF3aVdmdnVDQllGcWRldk1OV2lKejNETTEzNkFnc2N0R2ZWVjFqWmJFNG1ISTBfeUV0aElUZ2FybXktUENjamlzalNxVmk0WjFQWXRLdno4X2RWazlTWXp5cmFVOTZodXc?oc=5",
+      "date": "2026-12-01T17:10+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: FreightWaves (https://www.freightwaves.com)"
+     },
+     {
+      "title": "Amazon cuts hundreds more corporate jobs",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTUJwTkFpY0tkSlRWVE1Ub1FKU1FUazB4TDZMd3BacExBRkZMcGpiUk52ZFk1UzIzXzBZS0w2VDlVUmtaWGpHYi02cEpRZXpwM0ZoQkVJdUF0RTRRRHRBMlBsU3l2LTRFcGxZZVMyTUtxZHBaY25hVGE0Q3lucXdiMDh6eGJ3NUR5MkdzbDVwWmNjenJxaFdLWA?oc=5",
+      "date": "2026-12-02T10:54+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Axios (https://www.axios.com)"
+     },
+     {
+      "title": "Companies announced more job cuts in November, but layoffs are still down from a year ago",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUFJVY2tadXlCYVFOc01ubDg5aHREVjNsOFdlQVN5R3F2a3BtejQ4VFE3a2oyalk4a0gxMlNqMVlwd0xKWTJMMnJ4czRwMmJ3NE1xUl9qekpWYVRSRnRKQkl5NU5qa3RDOTFOUGt4cDFBcW93OVAtTDNIdDNMSmxTNTBqU3lFUFZOelljWU04NlZVMDZEd1VEcWpkLVJxeWk0QUsyWl94dFhhY19XOEZrYWVRTzgxdGhMX3ZlTDFPanBvNXJYX3FrX2hraG0xS2hTdGRmZ3F2czBqcE5yVkE?oc=5",
+      "date": "2026-12-03T10:30+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     },
+     {
+      "title": "Over 300 North Texas workers receive layoff notices from 3 companies",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNejVvWjl0Q1JEczIxXzBGNGEwdUdTSE84dUtVcW93SzZOYTlubDkzZEMzNy1tNzVYMWFDN2xlUmRzMlhuWEZnbXY3QTJtc3pWMnM1WkdlSzRNdTczMkdDMjRXaXJwUlVVOVJSN204VkZHLVBBQzlwTUxraC1hMHhxREJuN2NFOVBkbkRKOFFiNFlCczhGZW5LTWJXd083ZFhGVmx5d25ocGdabzR4TU5ZMVc5dHZsOWR6TVlldkl6aUlvZFZQZVY2SkJBdEFuYlFqWFJPRDlzS0VsVzhqclZ3RWoyREx0dnZoUHFkVE92cFBqVlRVMG5r?oc=5",
+      "date": "2026-12-01T17:23+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: WFAA (https://www.wfaa.com)"
+     },
+     {
+      "title": "Amazon is cutting hundreds of jobs in its HR and retail divisions",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWc2NBdEw1R2dERjdPMzRqdHdkajNMT3ZjV0hRbkdfbTYyQ0l1VkoybkNsQnVrbGlqWi0tcWptenNsa0ItT0Vxb2JQdWhpa1V4XzFxRXZ5c0tad21jRVRabS0wWTZjQzNOQnVnZQ?oc=5",
+      "date": "2026-12-02T12:14+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Quartz (https://qz.com)"
+     },
+     {
+      "title": "Layoffs hit over 300 D-FW workers at three firms",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVEtvQTc5bXd0eVRvZS1NS0xkZ3FDeHo1WGhTVGV0ZlE3WVBQclptdzFMZGZBdWdoazBua1BLaUQtTlVuLXVsYmlNVGhUbDBWNHBxZ2RiWGNLTE11dldjMURFQnBuZUk4X3FrNkFmaFZvcFhHR0kxVFNGVkVhbVlYWi11anc1bks1S01PaURjUUJYb0oweHJKdUo3ekZQWV84Q3U0UGE1Zjk?oc=5",
+      "date": "2026-11-30T18:16+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Dallas News (https://www.dallasnews.com)"
+     },
+     {
+      "title": "Amazon lays off hundreds of corporate employees",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uYUI0WUJkZmFuWjBkeGxXM0NlYUYwOWZEYmdrMllDS3kxYnJ5NWNmNWRtaV9PWkpWNGJNY05JN2tvYXh1Sl9ITmJvdUZhYVN3WjJkWE5Ud1BSM3Y0S3NKTWFCX1hIbTRNTGxxaWVlbG5nejlyWk5YZUZhTQ?oc=5",
+      "date": "2026-12-02T03:39+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: MyNorthwest.com (https://mynorthwest.com)"
+     },
+     {
+      "title": "Security firm Securitas plans 106 layoffs in Parsippany",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2dWpHOHhaYjFBRjlfa1JjSEJhZEVKdVJ0dlpjTjJNdi1aS2pSUkh2Q3hhRmpJMnFwSTdBNFRESmtGV0RONWdJNkJMcUV5V3lvZW5OVTVXMHZyaFVodlFN?oc=5",
+      "date": "2026-12-03T18:46+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: NJBIZ (https://njbiz.com)"
+     },
+     {
+      "title": "US manufacturers post over 4,500 layoffs in November",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQakV5aGpnSjVFT2ZoUmQwQUdYQmxKbkpYaWdfOGRYS3JmdDRhM054UjEzVXNuWnJIN19lTWNfdEp0RHhYUjB0UEhMc3NMN1JQdlgxMzFNS1Z0aVdhMm8zTklZR2U4Z3p5eDZxRTBuR2ktd1JUd2o0bVBJc2huMnp0R1BjSjB1SnN3V0RYbzdGRQ?oc=5",
+      "date": "2026-12-03T17:36+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     }
+    ],
+    "status": "ok",
+    "feed_items": 44,
+    "latest": "2026-12-04T23:44+00:00",
+    "company": "all"
+   }
+  ]
  }
 }
