@@ -245,7 +245,7 @@ def run(refresh=False):
     parts = []
     if hi: parts.append(" and ".join(nm(a) for a in hi[:2]).capitalize() + (" solid" if len(hi[:2]) > 1 else " is solid"))
     if lo: parts.append(" and ".join(nm(a) for a in lo[:2]) + (" are a drag" if len(lo[:2]) > 1 else " is a drag"))
-    out["summary"] = ("; ".join(parts) + ".") if parts else "Mixed picture, no area far from normal."
+    out["summary"] = "; ".join(parts) if parts else "Mixed picture, no area far from normal"
     out["summary"] = out["summary"][0].upper() + out["summary"][1:]
     rec = fetch("USREC", refresh)
     rec = rec[rec.index >= "1990-01-01"]

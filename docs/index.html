@@ -650,13 +650,13 @@ const an = (g) => (/^[AEF]/.test(g) ? 'an ' : 'a ') + g;
 const pts = (x) => `${Math.abs(Math.round(x))} point${Math.abs(Math.round(x)) === 1 ? '' : 's'}`;
 function heroHL(o) {
   const c = o.change_13w, g = o.grade;
-  if (c <= -8) return `Sharp drop: down ${pts(c)} in 13 weeks.`;
-  if (c <= -3) return `The economy is slipping: down ${pts(c)} in 13 weeks.`;
-  if (c >= 8) return `Big rebound: up ${pts(c)} in 13 weeks.`;
-  if (c >= 3) return `The economy is improving: up ${pts(c)} in 13 weeks.`;
-  if (o.score < 45) return `Stuck at ${an(g)}.`;
-  if (o.score < 65) return `Holding at ${an(g)}.`;
-  return `The economy is strong: ${an(g)}.`;
+  if (c <= -8) return `Sharp drop: down ${pts(c)} in 13 weeks`;
+  if (c <= -3) return `The economy is slipping: down ${pts(c)} in 13 weeks`;
+  if (c >= 8) return `Big rebound: up ${pts(c)} in 13 weeks`;
+  if (c >= 3) return `The economy is improving: up ${pts(c)} in 13 weeks`;
+  if (o.score < 45) return `Stuck at ${an(g)}`;
+  if (o.score < 65) return `Holding at ${an(g)}`;
+  return `The economy is strong: ${an(g)}`;
 }
 function areaHL(areas, ids) {
   const xs = ids.map(k => areas[k]).sort((a, b) => a.score - b.score);
