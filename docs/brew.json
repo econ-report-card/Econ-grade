@@ -1,15 +1,15 @@
 {
- "date": "2026-12-05",
- "edition": "daily",
- "headline": "Fewer layoffs, not more hiring, is why unemployment keeps falling, and the Fed meets Tuesday with inflation, not jobs, in focus.",
- "summary": "Friday's jobs report confirmed an economy that is barely firing and barely hiring: payrolls dipped but unemployment fell to 4.0%. With core inflation running near 3.6% over the last three months, the Fed's projections on Wednesday matter more than the jobs number. Tech-led stock weakness keeps the market tripwire on watch.",
+ "date": "2026-12-06",
+ "edition": "sunday",
+ "headline": "Layoffs stayed rare this week and unemployment fell to 4.0%, so the Fed meets Tuesday focused on inflation running near 3.6%.",
+ "summary": "The week's data described an economy that is barely hiring but barely firing: payrolls slipped by 6,000 in November while unemployment fell to 4.0%. Inflation is the weak spot, with core prices rising at a 3.6% pace over three months and oil up 5.5% in a week, which is why analysts expect the Fed to lean away from cuts on Wednesday. Growth estimates remain solid, while tech stocks keep the market tripwire on watch.",
  "themes": [
   {
-   "title": "The labor market is getting even more 'low-fire', while job seekers stay stuck",
+   "title": "Fewer layoffs, not more hiring, keeps pushing unemployment down",
    "direction": "mixed",
    "area": "Labor",
-   "dashboard": "Labor C (53): payrolls +47k/mo (3-mo avg), unemployment 4.0%, claims 194k; stress-test layoffs tripwire Clear (Sahm −0.03)",
-   "body": "Payrolls fell by 6,000 in November with downward revisions, but the 3-month average is still +47,000 and unemployment slipped to 4.03%. Employ America argues the falling unemployment rate is the more important signal: with population growth near zero, the job gains needed to keep unemployment steady are low, and the drop comes mainly from people losing jobs at an unusually slow rate. Indeed Hiring Lab's read, 'stable for workers, stuck for seekers', and Marketplace's reporting agree on the other side of it: people already out of work are finding it hard to get back in. The view would change if weekly claims start rising, because with hiring at 3.4% there is little to absorb new layoffs.",
+   "dashboard": "Labor C (53): unemployment 4.0%, payrolls +47k/mo (3-month average), jobless claims 194k (4-week average); stress-test 'layoffs start' tripwire OK (Sahm −0.03)",
+   "body": "November payrolls fell by 6,000 with downward revisions to the two prior months, yet unemployment fell 0.11 points to 4.03%, back to its January 2025 level. Employ America attributes the drop mainly to people losing jobs at a slower rate: short-term unemployment is down about 20% from earlier this year. Indeed Hiring Lab and Marketplace agree on the other side of that coin: people already out of work are finding it hard to get hired, with the hiring rate at 3.4% against a 2015–19 average of 3.8%. A three-month average of +47,000 jobs is low, but Employ America notes it fits slower population growth. A rise in jobless claims from their 1-year low would change this view quickly.",
    "confidence": "high",
    "sources": [
     {
@@ -23,11 +23,6 @@
      "url": "https://hiringlab.indeed.com/2026/12/04/november-2026-jobs-report/"
     },
     {
-     "name": "Indeed Hiring Lab",
-     "title": "October 2026 JOLTS Report: A Kettle on Low Heat",
-     "url": "https://hiringlab.indeed.com/2026/12/01/october-2026-jolts-report/"
-    },
-    {
      "name": "Marketplace",
      "title": "Job seekers are iced out of a frozen labor market",
      "url": "https://www.marketplace.org/episode/2026/12/03/job-seekers-are-iced-out-of-a-frozen-labor-market"
@@ -35,100 +30,115 @@
    ]
   },
   {
-   "title": "Inflation, not jobs, is setting the Fed's direction into the December 8–9 meeting",
+   "title": "The Fed is leaning from cuts toward possible hikes",
    "direction": "worsening",
    "area": "Policy",
-   "dashboard": "Inflation F (17): core PCE 3.3% YoY, CPI 4.0%; stress-test 'inflation stuck high' on Watch (core PCE 3-month pace 3.6%)",
-   "body": "The Fed meets Tuesday and Wednesday and will publish new projections for rates, inflation and unemployment. Our data explain why inflation, not the soft payroll number, is likely to set the tone: core inflation over the last three months (3.6% annualized) is running faster than over the last year (3.3%), the wrong direction, and unemployment has fallen back to 4.0%. With jobs holding up and inflation sticky, the case for further rate cuts is weak, which means the usual cushion for a slowdown, lower rates, may not be available soon. Wednesday's projections will show how the committee itself sees it.",
+   "dashboard": "Inflation F (17): core PCE 3.3% from a year ago, CPI 3.9%; stress-test 'inflation stuck high' on watch (core PCE 3-month pace 3.6%)",
+   "body": "The Fed's December 8–9 meeting ends Wednesday with new projections. Employ America argues that with unemployment back down and inflation about half a point higher than when the Fed made its late-2025 'insurance' cuts, the committee will gravitate toward more hiking, and that one soft payroll number won't deter it. The dashboard agrees that inflation, not jobs, is the weaker side of the Fed's mandate: inflation grades an F while labor grades a C. Confidence is medium because the projections themselves are the evidence, and they arrive Wednesday.",
    "confidence": "medium",
    "sources": [
-    {
-     "name": "Federal Reserve",
-     "title": "FOMC meeting calendar (Dec 8–9, with projections)",
-     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-    },
     {
      "name": "Employ America",
      "title": "November 2026 Labor Market Recap",
      "url": "https://www.employamerica.org/jobs-day/november-2026-labor-market-recap/"
     },
     {
-     "name": "Econ Grade dashboard",
-     "title": "Inflation area and stress test",
-     "url": "https://econ-report-card.github.io/Econ-grade/"
+     "name": "Federal Reserve",
+     "title": "Meeting calendars and information",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     }
    ]
   },
   {
-   "title": "Tech-led selling keeps the market tripwire on watch",
+   "title": "Energy is pushing inflation the wrong way again",
    "direction": "worsening",
-   "area": "Markets",
-   "dashboard": "Stress test: Nasdaq 11.6% below its 1-year high (watch at 10%, trips at 20%); VIX 20 (calm); K-shape: top 1% own 51% of stocks",
-   "body": "Tech-led selling continued Friday: the Nasdaq-100 fell 2.6% on the day, following two one-day drops of more than 5% in November. The market is in a correction (11.6% below its 1-year high), not a bear market, and the fear gauge is still calm, so this is a watch item rather than a shock. It matters more than usual because spending by higher-income households, who own most stocks, is doing much of the work in this economy. A move toward a 20% decline would start to test that support.",
+   "area": "Inflation",
+   "dashboard": "Gas prices +17.4% from a year ago; CPI 3.9%; K-shape: pay after inflation −1.1% for lower-paid workers",
+   "body": "Oil (WTI) rose 5.5% in the week to December 1, to $86.72 a barrel, after a 4.8% one-day gain. Gas prices are 17.4% higher than a year ago, and fuel takes a bigger share of lower-income budgets, where pay after inflation is already down 1.1%. Longer-run inflation expectations remain anchored at 2.1% (5-year, 5-year forward), which is the main reason this reads as a cost squeeze rather than a lasting inflation problem. A further rise in oil would make the Fed's job harder this week.",
    "confidence": "medium",
    "sources": [
     {
-     "name": "Econ Grade dashboard",
-     "title": "Stress test and K-shape panels",
+     "name": "FRED (St. Louis Fed)",
+     "title": "Crude Oil Prices: West Texas Intermediate",
+     "url": "https://fred.stlouisfed.org/series/DCOILWTICO"
+    },
+    {
+     "name": "Economy Report Card",
+     "title": "Dashboard",
      "url": "https://econ-report-card.github.io/Econ-grade/"
     }
    ]
   },
   {
-   "title": "Economies now rise and fall together more than they used to",
-   "direction": "steady",
-   "area": "Global",
-   "dashboard": "Growth C+ (63): real GDP +2.3% YoY, NY Fed weekly index 3.75",
-   "body": "A St. Louis Fed FRED Blog post shows that since 2000, growth rates around the world have increasingly moved in step. That cuts both ways: shared global demand supports US growth when others are expanding, but a shock in one large economy now travels faster. Growth is the steadiest of our five areas (GDP up 2.3% over the year, the weekly activity index firm), so this is context for the 'holding' view rather than a change to it.",
-   "confidence": "low",
+   "title": "Growth estimates stay solid while tech stocks keep wobbling",
+   "direction": "mixed",
+   "area": "Growth",
+   "dashboard": "Growth C+ (63): NY Fed weekly index 3.75; stress test: Nasdaq 11.6% below its 1-year high (watch at 10%, trips at 20%)",
+   "body": "The Atlanta Fed's GDPNow model estimated fourth-quarter growth at 3.1% annualized on December 1, and the NY Fed's weekly economic index stands at 3.75, both consistent with steady expansion. Markets are less settled: the Nasdaq fell 2.4% on Friday and sits 11.6% below its 1-year high, while the S&P 500 gained 3.1% in the week to Thursday. The 10-year Treasury yield is 5.08%, up 0.23 points in a week, which keeps the 30-year mortgage rate at 7.21%. GDPNow updates Tuesday with the October trade data.",
+   "confidence": "medium",
    "sources": [
     {
-     "name": "St. Louis Fed FRED Blog",
-     "title": "Is the world economy moving in sync?",
-     "url": "https://fred.stlouisfed.org/blog/2026/12/is-the-world-economy-moving-in-sync"
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    },
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "NASDAQ Composite Index",
+     "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+    },
+    {
+     "name": "Economy Report Card",
+     "title": "Dashboard",
+     "url": "https://econ-report-card.github.io/Econ-grade/"
     }
    ]
   }
  ],
  "calendar": [
   {
-   "when": "Today",
-   "what": "No major US releases (Saturday)",
-   "why": "A good day to read the jobs-report analysis above."
+   "when": "Mon",
+   "what": "No major US releases",
+   "why": "A quiet start ahead of the Fed meeting."
   },
   {
-   "when": "Mon 8:30 am ET",
-   "what": "US trade balance, October (BEA)",
-   "why": "Feeds into fourth-quarter GDP estimates (Growth area)."
+   "when": "Tue 8:30 am ET",
+   "what": "US trade in goods and services, October (BEA)",
+   "why": "Feeds fourth-quarter GDP estimates (Growth area); GDPNow updates the same day."
   },
   {
    "when": "Tue–Wed",
    "what": "Fed policy meeting; decision and projections Wed 2:00 pm ET",
-   "why": "The rate path in the projections sets whether the Fed can cushion a slowdown (Inflation, Financial conditions)."
+   "why": "Whether the projections point to hikes sets the path for mortgage rates and the Financial conditions area."
   },
   {
    "when": "Thu 8:30 am ET",
    "what": "Weekly jobless claims",
    "why": "The stress-test layoffs tripwire: watch for a rise from the 1-year low."
+  },
+  {
+   "when": "Thu 8:30 am ET",
+   "what": "Real consumer spending and income by state, 2025 (BEA)",
+   "why": "Shows where household budgets were strongest and weakest last year (Consumer area)."
   }
  ],
  "question": {
-  "text": "If almost no one is being laid off but people who are out of work can't get hired, who carries the cost of this slowdown, and why are employers training current staff instead of hiring?",
+  "text": "If unemployment keeps falling mainly because almost nobody is being laid off, how long can that last with hiring this slow and the Fed considering hikes?",
   "reading": [
    {
-    "name": "Indeed Hiring Lab",
-    "title": "Employers Are Offering More Training, but Not for Those Who May Need It Most",
-    "url": "https://hiringlab.indeed.com/2026/12/02/world-economic-forum-future-of-jobs/"
-   },
-   {
-    "name": "Marketplace",
-    "title": "In a disappointing jobs report, one bright spot",
-    "url": "https://www.marketplace.org/episode/2026/12/04/in-a-disappointing-jobs-report-one-bright-spot"
+    "name": "Employ America",
+    "title": "November 2026 Labor Market Recap",
+    "url": "https://www.employamerica.org/jobs-day/november-2026-labor-market-recap/"
    },
    {
     "name": "Indeed Hiring Lab",
     "title": "October 2026 JOLTS Report: A Kettle on Low Heat",
     "url": "https://hiringlab.indeed.com/2026/12/01/october-2026-jolts-report/"
+   },
+   {
+    "name": "Indeed Hiring Lab",
+    "title": "Employers Are Offering More Training, but Not for Those Who May Need It Most",
+    "url": "https://hiringlab.indeed.com/2026/12/02/world-economic-forum-future-of-jobs/"
    }
   ]
  },
@@ -140,21 +150,88 @@
   },
   {
    "source": "Marketplace",
+   "title": "Job seekers are iced out of a frozen labor market",
+   "url": "https://www.marketplace.org/episode/2026/12/03/job-seekers-are-iced-out-of-a-frozen-labor-market"
+  },
+  {
+   "source": "Marketplace",
    "title": "Could prediction markets be the new insurance?",
    "url": "https://www.marketplace.org/episode/2026/12/05/could-prediction-markets-be-the-new-insurance"
   }
  ],
- "sources_used": [
-  "Employ America",
-  "Indeed Hiring Lab",
-  "Marketplace",
-  "St. Louis Fed FRED Blog",
-  "Federal Reserve",
-  "BEA"
+ "recap": [
+  {
+   "kick": "Jobs report",
+   "big": "4.0%",
+   "tone": "good",
+   "hl": "Unemployment fell to 4.0% even as payrolls slipped by 6,000.",
+   "why": "Fewer people are losing jobs, so unemployment is back to its January 2025 level. The catch: those out of work are finding it hard to get hired.",
+   "watch": "Thursday's jobless claims: a rise from the 1-year low would be the first crack.",
+   "sources": [
+    {
+     "name": "Employ America",
+     "title": "November 2026 Labor Market Recap",
+     "url": "https://www.employamerica.org/jobs-day/november-2026-labor-market-recap/"
+    },
+    {
+     "name": "Indeed Hiring Lab",
+     "title": "November 2026 Jobs Report: Stable for Workers, Stuck for Seekers",
+     "url": "https://hiringlab.indeed.com/2026/12/04/november-2026-jobs-report/"
+    }
+   ]
+  },
+  {
+   "kick": "The Fed this week",
+   "big": "3.6%",
+   "tone": "warning",
+   "hl": "The Fed meets Tuesday with core inflation running at a 3.6% pace.",
+   "why": "With unemployment back down, analysts expect the Fed to lean toward hikes, which would keep mortgage rates near 7.2%.",
+   "watch": "Wednesday 2:00 pm ET: the decision and rate projections.",
+   "sources": [
+    {
+     "name": "Employ America",
+     "title": "November 2026 Labor Market Recap",
+     "url": "https://www.employamerica.org/jobs-day/november-2026-labor-market-recap/"
+    },
+    {
+     "name": "Federal Reserve",
+     "title": "Meeting calendars and information",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+   ]
+  },
+  {
+   "kick": "Oil climbs",
+   "big": "+5.5%",
+   "tone": "warning",
+   "hl": "Oil rose 5.5% in a week, to $86.72 a barrel.",
+   "why": "Gas is already 17.4% pricier than a year ago, and fuel costs hit lower-income budgets hardest.",
+   "sources": [
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "Crude Oil Prices: West Texas Intermediate",
+     "url": "https://fred.stlouisfed.org/series/DCOILWTICO"
+    }
+   ]
+  },
+  {
+   "kick": "Tech stocks slip",
+   "big": "−2.4%",
+   "tone": "warning",
+   "hl": "The Nasdaq fell 2.4% Friday and sits 11.6% below its high.",
+   "why": "A 20% drop from the high would trip the dashboard's stock-market tripwire. The top 1% own about half of all stocks, so the hit is concentrated.",
+   "sources": [
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "NASDAQ Composite Index",
+     "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+    }
+   ]
+  }
  ],
  "ai_watch": {
   "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
-  "take": "Seven of eight markers fit the picture of companies producing more without adding people: output per hour is up 2.1% with hours flat, profits (+18%) are far outpacing wages (+4%), postings for AI-exposed roles sit at 83% of pre-pandemic levels versus 118% for other roles, and recent college graduates face 7.0% unemployment against 4.0% overall. The layoff trigger has not tripped: claims are at their 1-year low. These fit the pattern; they don't prove AI is the cause.",
+  "take": "Sunday scorecard: 7 of 8 signals still fit the picture of companies doing more with the same number of people. Output per hour is up 2.1% with hours flat, profits (+18.3%) are far outpacing wages (+4.1%), postings for AI-exposed roles sit at 83% of pre-pandemic levels versus 118% for other roles, and college graduates aged 20–24 face 7.0% unemployment against 4.0% overall. The one signal that doesn't fit is spending: software investment (+9.6%) is growing more slowly than business investment overall (+12.5%), so budgets are not visibly moving from people to tools. No signal had new data this week, and the layoff trigger is not closer: jobless claims are at their 1-year low. These readings are consistent with AI-driven restructuring; they don't prove AI is the cause.",
   "trigger": false,
   "signals": [
    {
@@ -214,5 +291,40 @@
     "new": false
    }
   ]
- }
+ },
+ "company_watch": {
+  "take": "Scores are unchanged this week: the housing & mortgage company 70 (Caution), the shipping company 51 (Watch) and the retailer 49 (Watch). No new reporting moved a factor or warning signal, and no state layoff notices were filed in the last 120 days. Together they still point to pressure concentrated in rate-sensitive housing, with a 7.21% mortgage rate, while consumer and goods companies hold up.",
+  "companies": [
+   {
+    "key": "housing",
+    "label": "Housing & mortgage company",
+    "short": "Housing",
+    "score": 70,
+    "level": "Caution"
+   },
+   {
+    "key": "retail",
+    "label": "Retail company",
+    "short": "Retail",
+    "score": 49,
+    "level": "Watch"
+   },
+   {
+    "key": "shipping",
+    "label": "Shipping company",
+    "short": "Shipping",
+    "score": 51,
+    "level": "Watch"
+   }
+  ],
+  "articles": []
+ },
+ "sources_used": [
+  "Employ America",
+  "Indeed Hiring Lab",
+  "Marketplace",
+  "Federal Reserve",
+  "Atlanta Fed",
+  "FRED (St. Louis Fed)"
+ ]
 }
