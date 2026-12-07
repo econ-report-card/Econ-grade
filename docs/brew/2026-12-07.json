@@ -1,0 +1,282 @@
+{
+ "date": "2026-12-07",
+ "edition": "daily",
+ "headline": "A quiet Monday before the Fed's decision Wednesday, where inflation near 3.6%, not jobs, is the deciding factor.",
+ "summary": "There is no major US data today and no new reading moved the dashboard overnight, which stays at a D- (32.5). The week turns on the Fed: with unemployment back down to 4.0% and core inflation running at a 3.6% pace, analysts expect it to lean away from cuts. Tuesday's trade data and GDPNow update and Thursday's jobless claims are the readings that could shift that view.",
+ "themes": [
+  {
+   "title": "The Fed meets with inflation, not jobs, as the binding problem",
+   "direction": "worsening",
+   "area": "Policy",
+   "dashboard": "Inflation F (17): core PCE 3.3% from a year ago, CPI 3.9%; stress-test 'inflation stuck high' on watch (core PCE 3-month pace 3.6%)",
+   "body": "Nothing new arrived over the weekend to change the setup from Friday. Employ America expects the committee to gravitate toward hikes because unemployment has more than reversed its 2025 rise while inflation is about half a point higher than when the Fed cut in late 2025. Labor grades a C on the dashboard while inflation grades an F, which points the same way. What would change the view: projections that still show cuts next year, or a sharp rise in Thursday's jobless claims.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "Employ America",
+     "title": "November 2026 Labor Market Recap",
+     "url": "https://www.employamerica.org/jobs-day/november-2026-labor-market-recap/"
+    },
+    {
+     "name": "Federal Reserve",
+     "title": "Meeting calendars and information",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+   ]
+  },
+  {
+   "title": "Hiring is still the weak link in a low-layoff labor market",
+   "direction": "steady",
+   "area": "Labor",
+   "dashboard": "Labor C (53): unemployment 4.0%, payrolls +47k/mo (3-month average), hiring rate 3.4% (2015–19 average 3.8%), jobless claims 194k",
+   "body": "No new labor data today; the picture from Friday stands. Unemployment fell to 4.0% mainly because fewer people are losing jobs, while the hiring rate of 3.4% leaves people who are out of work stuck, as Indeed Hiring Lab describes. That combination is stable as long as layoffs stay low, so Thursday's jobless claims, now at their 1-year low, are the reading to watch.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "Employ America",
+     "title": "November 2026 Labor Market Recap",
+     "url": "https://www.employamerica.org/jobs-day/november-2026-labor-market-recap/"
+    },
+    {
+     "name": "Indeed Hiring Lab",
+     "title": "November 2026 Jobs Report: Stable for Workers, Stuck for Seekers",
+     "url": "https://hiringlab.indeed.com/2026/12/04/november-2026-jobs-report/"
+    },
+    {
+     "name": "Indeed Hiring Lab",
+     "title": "October 2026 JOLTS Report: A Kettle on Low Heat",
+     "url": "https://hiringlab.indeed.com/2026/12/01/october-2026-jolts-report/"
+    }
+   ]
+  },
+  {
+   "title": "Markets head into the meeting with tech under pressure",
+   "direction": "mixed",
+   "area": "Markets",
+   "dashboard": "Stress test: Nasdaq 11.6% below its 1-year high (watch at 10%, trips at 20%); VIX 20 (calm); 10-year yield 5.08%",
+   "body": "The Nasdaq fell 2.4% on Friday, leaving it 11.6% below its 1-year high, while the 10-year Treasury yield stands at 5.08%, up 0.23 points in a week. On Saturday, Axios reported a $200 billion drop in crypto markets on AI-related encryption fears, a reminder of how quickly AI headlines are moving prices. A hike-leaning Fed would put more pressure on long-duration tech shares; the tripwire trips only at a 20% drop.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "NASDAQ Composite Index",
+     "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+    },
+    {
+     "name": "Axios",
+     "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
+     "url": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic"
+    },
+    {
+     "name": "Economy Report Card",
+     "title": "Dashboard",
+     "url": "https://econ-report-card.github.io/Econ-grade/"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Today",
+   "what": "No major US releases",
+   "why": "Readings on the dashboard won't move today."
+  },
+  {
+   "when": "Tue 8:30 am ET",
+   "what": "US trade in goods and services, October (BEA)",
+   "why": "Feeds fourth-quarter GDP estimates (Growth area); the Atlanta Fed's GDPNow, last at 3.1%, updates the same day."
+  },
+  {
+   "when": "Tue–Wed",
+   "what": "Fed policy meeting; decision and projections Wed 2:00 pm ET",
+   "why": "Whether the projections point to hikes sets the path for mortgage rates and the Financial conditions area."
+  },
+  {
+   "when": "Thu 8:30 am ET",
+   "what": "Weekly jobless claims",
+   "why": "The stress-test layoffs tripwire: watch for a rise from the 1-year low."
+  }
+ ],
+ "question": {
+  "text": "If the Fed raises rates to fight inflation while hiring is already this slow, does the burden fall on people looking for work rather than on people who have jobs?",
+  "reading": [
+   {
+    "name": "Employ America",
+    "title": "November 2026 Labor Market Recap",
+    "url": "https://www.employamerica.org/jobs-day/november-2026-labor-market-recap/"
+   },
+   {
+    "name": "Indeed Hiring Lab",
+    "title": "October 2026 JOLTS Report: A Kettle on Low Heat",
+    "url": "https://hiringlab.indeed.com/2026/12/01/october-2026-jolts-report/"
+   },
+   {
+    "name": "Indeed Hiring Lab",
+    "title": "November 2026 Jobs Report: Stable for Workers, Stuck for Seekers",
+    "url": "https://hiringlab.indeed.com/2026/12/04/november-2026-jobs-report/"
+   }
+  ]
+ },
+ "headlines": [
+  {
+   "source": "Axios",
+   "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
+   "url": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic"
+  },
+  {
+   "source": "Axios",
+   "title": "Scoop: White House warns Venezuela's Machado not to interfere with oil deals",
+   "url": "https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil"
+  },
+  {
+   "source": "Axios",
+   "title": "Advent calendar craze takes over social media, holiday shopping",
+   "url": "https://www.axios.com/2026/12/06/advent-calendar-viral-videos-beauty"
+  }
+ ],
+ "recap": [
+  {
+   "kick": "Fed week",
+   "big": "3.6%",
+   "tone": "warning",
+   "hl": "The Fed decides Wednesday with core inflation running at a 3.6% pace.",
+   "why": "Analysts expect a lean toward hikes, which would keep mortgage rates near 7.2%.",
+   "watch": "Wednesday 2:00 pm ET: the decision and rate projections.",
+   "sources": [
+    {
+     "name": "Employ America",
+     "title": "November 2026 Labor Market Recap",
+     "url": "https://www.employamerica.org/jobs-day/november-2026-labor-market-recap/"
+    }
+   ]
+  },
+  {
+   "kick": "Crypto drop",
+   "big": "$200B",
+   "tone": "neutral",
+   "hl": "Axios reports a $200 billion crypto drop on AI encryption fears.",
+   "why": "Crypto is a small slice of household wealth, but it shows how fast AI headlines now move prices.",
+   "sources": [
+    {
+     "name": "Axios",
+     "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
+     "url": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic"
+    }
+   ]
+  },
+  {
+   "kick": "Growth estimate",
+   "big": "3.1%",
+   "tone": "good",
+   "hl": "The Atlanta Fed estimates fourth-quarter growth at 3.1%.",
+   "why": "Steady growth gives the Fed room to focus on inflation.",
+   "watch": "Tuesday's update, after the October trade data.",
+   "sources": [
+    {
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    }
+   ]
+  }
+ ],
+ "ai_watch": {
+  "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
+  "take": "No AI & work signal had new data since yesterday, so the scorecard holds at 7 of 8. The layoff trigger is no closer: jobless claims sit at their 1-year low, and Thursday's report is the next check. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "trigger": false,
+  "signals": [
+   {
+    "name": "Output rising without more work hours",
+    "fits": true,
+    "reading": "Output per hour +2.1% in a year (2010s average +1.3%); hours worked +0.2%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Workers' share of business income falling",
+    "fits": true,
+    "reading": "Labor share index 93.7: -1.5 in a year, -7.0 in five years",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Profits growing much faster than pay",
+    "fits": true,
+    "reading": "After-tax profits +18.3% in a year; total wages and salaries +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Jobs in exposed white-collar fields shrinking",
+    "fits": true,
+    "reading": "Information + computer-design jobs -2.7% in a year vs all jobs +0.5%",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Fewer job postings for AI-exposed roles",
+    "fits": true,
+    "reading": "Indeed postings for exposed roles at 83% of pre-pandemic vs 118% for other roles; +3% vs +9% in a year",
+    "as_of": "2026-11-13",
+    "new": false
+   },
+   {
+    "name": "Young college graduates struggling more than everyone else",
+    "fits": true,
+    "reading": "Unemployment for college grads aged 20–24 7.0% vs 4.0% overall (gap +2.6 pts, typical +0.4)",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Money shifting from people to software",
+    "fits": false,
+    "reading": "Business software investment +9.6% in a year vs all business investment +12.5% and wages +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Low hiring, low layoffs",
+    "fits": true,
+    "reading": "Hiring rate 3.4% (2015–19 average 3.8%); jobless claims +0% above their 1-year low",
+    "as_of": "2026-10-01",
+    "new": false
+   }
+  ]
+ },
+ "company_watch": {
+  "take": "No change today: the housing & mortgage company 70 (Caution), the shipping company 51 (Watch) and the retailer 49 (Watch). There was no new reporting on any of the three and no new state layoff notices. Pressure stays concentrated in rate-sensitive housing, which a hike-leaning Fed this week would not ease.",
+  "companies": [
+   {
+    "key": "housing",
+    "label": "Housing & mortgage company",
+    "short": "Housing",
+    "score": 70,
+    "level": "Caution"
+   },
+   {
+    "key": "retail",
+    "label": "Retail company",
+    "short": "Retail",
+    "score": 49,
+    "level": "Watch"
+   },
+   {
+    "key": "shipping",
+    "label": "Shipping company",
+    "short": "Shipping",
+    "score": 51,
+    "level": "Watch"
+   }
+  ],
+  "articles": []
+ },
+ "sources_used": [
+  "Employ America",
+  "Indeed Hiring Lab",
+  "Federal Reserve",
+  "Atlanta Fed",
+  "FRED (St. Louis Fed)",
+  "Axios",
+  "BEA"
+ ]
+}
