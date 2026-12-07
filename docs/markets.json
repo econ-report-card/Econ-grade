@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-06T17:14:33+00:00",
+ "fetched": "2026-12-07T21:57:33+00:00",
  "markets": [
   {
    "id": "SP500",
@@ -25,10 +25,10 @@
    "id": "DGS10",
    "name": "10-year Treasury yield",
    "kind": "rate",
-   "date": "2026-12-03",
-   "value": 5.08,
-   "day": 0.01,
-   "week": 0.23,
+   "date": "2026-12-04",
+   "value": 5.01,
+   "day": -0.07,
+   "week": 0.07,
    "unit": "pts"
   },
   {
@@ -45,10 +45,10 @@
    "id": "DTWEXBGS",
    "name": "US dollar (broad index)",
    "kind": "index",
-   "date": "2026-11-27",
-   "value": 123.9881,
-   "day": -0.09,
-   "week": 0.32,
+   "date": "2026-12-04",
+   "value": 124.5892,
+   "day": -0.02,
+   "week": 0.48,
    "unit": "%"
   }
  ]
