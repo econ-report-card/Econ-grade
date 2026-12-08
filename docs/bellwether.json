@@ -79,7 +79,7 @@
      "updated": "2026-12-05",
      "evidence": "The owner is highly profitable, at its best margins in about five years, so it isn't cutting out of distress. Adjusted live: a big fall in its stock raises pressure.",
      "sources": [],
-     "reading": "Stock -35.5% from its 52-week high, +9.6% in 3 months"
+     "reading": "Stock -35.0% from its 52-week high, +13.5% in 3 months"
     }
    ],
    "signals": [
@@ -127,9 +127,9 @@
      "last": "A sister of the housing company: 8 jobs, layoff, CA (dated 2026-01-15)."
     },
     "stock": {
-     "from_high": -35.5,
-     "chg_3m": 9.6,
-     "as_of": "2026-12-07"
+     "from_high": -35.0,
+     "chg_3m": 13.5,
+     "as_of": "2026-12-08"
     }
    },
    "judgment_updated": "2026-12-05",
@@ -145,6 +145,10 @@
     ],
     [
      "2026-12-07",
+     70
+    ],
+    [
+     "2026-12-08",
      70
     ]
    ]
@@ -230,7 +234,7 @@
      "updated": "2026-12-05",
      "evidence": "Profitable and raising its earnings outlook, after a difficult 2024–25. Adjusted live: a big fall in its stock raises pressure.",
      "sources": [],
-     "reading": "Stock +0.0% from its 52-week high, +9.8% in 3 months"
+     "reading": "Stock -2.5% from its 52-week high, +10.6% in 3 months"
     }
    ],
    "signals": [
@@ -272,9 +276,9 @@
      "last": "Retail company: 44 jobs, layoff, Washington D.C., DC (dated 2025-08-27)."
     },
     "stock": {
-     "from_high": 0.0,
-     "chg_3m": 9.8,
-     "as_of": "2026-12-07"
+     "from_high": -2.5,
+     "chg_3m": 10.6,
+     "as_of": "2026-12-08"
     }
    },
    "judgment_updated": "2026-12-05",
@@ -290,6 +294,10 @@
     ],
     [
      "2026-12-07",
+     49
+    ],
+    [
+     "2026-12-08",
      49
     ]
    ]
@@ -375,7 +383,7 @@
      "updated": "2026-12-05",
      "evidence": "Profitable, generating about $6 billion of free cash flow this year, and raising guidance. Adjusted live: a big fall in its stock raises pressure.",
      "sources": [],
-     "reading": "Stock -3.3% from its 52-week high, +15.5% in 3 months"
+     "reading": "Stock -4.6% from its 52-week high, +15.4% in 3 months"
     }
    ],
    "signals": [
@@ -417,9 +425,9 @@
      "last": "Shipping company: 172 jobs, layoff, 5700 Morrison Road, New Orleans, LA 70126, LA (dated 2026-07-30)."
     },
     "stock": {
-     "from_high": -3.3,
-     "chg_3m": 15.5,
-     "as_of": "2026-12-07"
+     "from_high": -4.6,
+     "chg_3m": 15.4,
+     "as_of": "2026-12-08"
     }
    },
    "judgment_updated": "2026-12-05",
@@ -435,6 +443,10 @@
     ],
     [
      "2026-12-07",
+     51
+    ],
+    [
+     "2026-12-08",
      51
     ]
    ]
@@ -476,5 +488,5 @@
   }
  ],
  "notes": [],
- "generated": "2026-12-07"
+ "generated": "2026-12-08"
 }
