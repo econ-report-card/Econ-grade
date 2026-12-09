@@ -1,22 +1,62 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "edition": "daily",
- "headline": "Stocks fell Monday as the Fed heads into its two-day meeting, leaving the Nasdaq about 13% below its high.",
- "summary": "The S&P 500 fell 1.0% and the Nasdaq 1.5% on Monday, extending last week's tech-led slide into the Fed meeting that starts today. With core inflation at a 3.6% pace and unemployment back to 4.0%, Wednesday's projections are expected to lean away from cuts. Separately, the Peterson Institute argues that faster AI-driven growth could help the federal budget, but would need to be large and lasting to fix it.",
+ "headline": "The Atlanta Fed's growth estimate fell from 3.1% to 1.6% after a wider trade gap, hours before the Fed's decision.",
+ "summary": "October's trade deficit widened to $120.3 billion as imports rose much faster than exports, and the Atlanta Fed's live estimate of fourth-quarter growth dropped to 1.6% from 3.1%. The Fed decides at 2:00 pm ET today with core inflation running at a 3.6% pace, so a softer growth estimate complicates, but probably doesn't change, its lean away from cuts. Tech stocks bounced Tuesday but remain down for the week.",
  "themes": [
   {
-   "title": "Stocks are sliding into the Fed decision",
+   "title": "The fourth-quarter growth estimate was cut in half by a jump in imports",
    "direction": "worsening",
-   "area": "Markets",
-   "dashboard": "Stress test: Nasdaq drop from its 1-year high on watch (watch at 10%, trips at 20%); VIX 21.7; S&P 500 +6.2% from a year ago",
-   "body": "The S&P 500 fell 1.0% on Monday to 7,222.54 and the Nasdaq fell 1.5%, leaving the Nasdaq down 2.7% over the past week and about 13% below its 1-year high (it was 11.6% below after Friday's close). Selling has been concentrated in tech, and the 10-year Treasury yield stands at 5.01%. The tripwire would trip at a 20% drop, so this is a watch, not an alarm. A Fed that signals hikes on Wednesday would add pressure; projections that keep cuts in view would ease it.",
+   "area": "Growth",
+   "dashboard": "Growth C+ (63): real GDP +2.3% from a year ago; NY Fed weekly index 3.75",
+   "body": "The US trade deficit widened to $120.3 billion in October from $104.5 billion in September, BEA reported Tuesday: imports rose $24.8 billion to $451.6 billion while exports rose $9.1 billion to $331.4 billion. Because imports subtract from GDP, the Atlanta Fed's GDPNow model lowered its fourth-quarter estimate to 1.6% annualized from 3.1% on December 1. Trade figures swing a lot month to month and an import surge can reverse, so this is a lower estimate rather than a clear slowdown; the NY Fed's weekly index, at 3.75, still shows solid activity. GDPNow updates again today.",
    "confidence": "medium",
    "sources": [
     {
-     "name": "FRED (St. Louis Fed)",
-     "title": "S&P 500",
-     "url": "https://fred.stlouisfed.org/series/SP500"
+     "name": "BEA",
+     "title": "U.S. International Trade in Goods and Services, October 2026",
+     "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
     },
+    {
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    }
+   ]
+  },
+  {
+   "title": "The Fed decides today, with inflation still the deciding factor",
+   "direction": "worsening",
+   "area": "Policy",
+   "dashboard": "Inflation F (17): core PCE 3.3% from a year ago, CPI 3.9%; stress-test 'inflation stuck high' on watch (core PCE 3-month pace 3.6%)",
+   "body": "The decision and new projections come at 2:00 pm ET. Employ America expects the committee to lean toward hikes because unemployment has reversed its 2025 rise while inflation is about half a point higher than when the Fed cut in late 2025. The lower growth estimate gives the Fed a reason for caution, but one month of trade data is unlikely to outweigh inflation running well above its 2% goal. The projections for next year's rate path will matter more than today's decision for mortgage rates, now 7.21%.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "Employ America",
+     "title": "November 2026 Labor Market Recap",
+     "url": "https://www.employamerica.org/jobs-day/november-2026-labor-market-recap/"
+    },
+    {
+     "name": "Federal Reserve",
+     "title": "Meeting calendars and information",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+     "name": "Axios",
+     "title": "What to expect from this week's Fed meeting",
+     "url": "https://www.axios.com/2026/12/08/fed-rate-hike-policy-preview"
+    }
+   ]
+  },
+  {
+   "title": "Tech stocks bounced but remain down for the week",
+   "direction": "mixed",
+   "area": "Markets",
+   "dashboard": "Stress test: Nasdaq drop from its 1-year high on watch (watch at 10%, trips at 20%); VIX 21.7",
+   "body": "The Nasdaq rose 0.8% on Tuesday to 24,026, after falling 1.5% on Monday, and is down 3.1% over the past week. By our estimate it sits about 12% below its 1-year high, inside the watch zone but well short of the 20% tripwire. The Fed's projections this afternoon are the next test.",
+   "confidence": "medium",
+   "sources": [
     {
      "name": "FRED (St. Louis Fed)",
      "title": "NASDAQ Composite Index",
@@ -28,14 +68,114 @@
      "url": "https://econ-report-card.github.io/Econ-grade/"
     }
    ]
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Today",
+   "what": "Atlanta Fed GDPNow update (now 1.6%)",
+   "why": "Shows whether the trade-driven cut holds."
   },
   {
-   "title": "The Fed's two-day meeting starts with inflation as the focus",
-   "direction": "worsening",
-   "area": "Policy",
-   "dashboard": "Inflation F (17): core PCE 3.3% from a year ago, CPI 3.9%; stress-test 'inflation stuck high' on watch (core PCE 3-month pace 3.6%)",
-   "body": "The meeting begins today and ends Wednesday with a decision and new projections at 2:00 pm ET. Employ America expects the committee to lean toward hikes: unemployment has reversed its 2025 rise while inflation is about half a point higher than when the Fed cut in late 2025. The dashboard points the same way, with inflation graded F and labor graded C. Nothing new has arrived since Friday to change that view.",
-   "confidence": "medium",
+   "when": "2:00 pm ET",
+   "what": "Fed decision and projections; press conference follows",
+   "why": "Whether projections point to hikes sets the path for mortgage rates and the Financial conditions area."
+  },
+  {
+   "when": "Thu 8:30 am ET",
+   "what": "Weekly jobless claims",
+   "why": "The stress-test layoffs tripwire: watch for a rise from the 1-year low."
+  },
+  {
+   "when": "Thu 8:30 am ET",
+   "what": "Real consumer spending and income by state, 2025 (BEA)",
+   "why": "Shows where household budgets were strongest and weakest last year (Consumer area)."
+  }
+ ],
+ "question": {
+  "text": "If growth is slowing but inflation is stuck near 3.6%, which should the Fed fear more, and who pays if it picks wrong?",
+  "reading": [
+   {
+    "name": "Employ America",
+    "title": "November 2026 Labor Market Recap",
+    "url": "https://www.employamerica.org/jobs-day/november-2026-labor-market-recap/"
+   },
+   {
+    "name": "Atlanta Fed",
+    "title": "GDPNow",
+    "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+   },
+   {
+    "name": "Indeed Hiring Lab",
+    "title": "October 2026 JOLTS Report: A Kettle on Low Heat",
+    "url": "https://hiringlab.indeed.com/2026/12/01/october-2026-jolts-report/"
+   }
+  ]
+ },
+ "headlines": [
+  {
+   "source": "Axios",
+   "title": "What to expect from this week's Fed meeting",
+   "url": "https://www.axios.com/2026/12/08/fed-rate-hike-policy-preview"
+  },
+  {
+   "source": "Marketplace",
+   "title": "What's cooling record diesel prices?",
+   "url": "https://www.marketplace.org/episode/2026/12/07/whats-cooling-record-diesel-prices"
+  },
+  {
+   "source": "Axios",
+   "title": "Where power lies after the permitting fight",
+   "url": "https://www.axios.com/2026/12/08/power-after-permitting-fight"
+  },
+  {
+   "source": "Axios",
+   "title": "Nvidia's secret deal with China",
+   "url": "https://www.axios.com/2026/12/08/nvidia-china-mellanox-deepseek-jensen"
+  }
+ ],
+ "recap": [
+  {
+   "kick": "Growth estimate",
+   "big": "1.6%",
+   "tone": "warning",
+   "hl": "The Atlanta Fed cut its fourth-quarter growth estimate to 1.6% from 3.1%.",
+   "why": "A jump in imports drove the cut. Trade data swings a lot, so this can bounce back.",
+   "watch": "Today's GDPNow update.",
+   "sources": [
+    {
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    },
+    {
+     "name": "BEA",
+     "title": "U.S. International Trade in Goods and Services, October 2026",
+     "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+    }
+   ]
+  },
+  {
+   "kick": "Trade gap",
+   "big": "$120.3B",
+   "tone": "warning",
+   "hl": "The trade deficit widened to $120.3 billion in October.",
+   "why": "Imports rose $24.8 billion while exports rose $9.1 billion, which subtracts from GDP.",
+   "sources": [
+    {
+     "name": "BEA",
+     "title": "U.S. International Trade in Goods and Services, October 2026",
+     "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+    }
+   ]
+  },
+  {
+   "kick": "Fed day",
+   "big": "3.6%",
+   "tone": "warning",
+   "hl": "The Fed decides at 2:00 pm ET with core inflation at a 3.6% pace.",
+   "why": "A lean toward hikes would keep mortgage rates near 7.2%; softer growth argues for caution.",
+   "watch": "The rate projections for 2027.",
    "sources": [
     {
      "name": "Employ America",
@@ -48,146 +188,11 @@
      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     }
    ]
-  },
-  {
-   "title": "AI could ease the federal debt, but only if the growth boost is big and lasting",
-   "direction": "mixed",
-   "area": "Growth",
-   "dashboard": "AI & work watch: output per hour +2.1% in a year (2010s average +1.3%); Growth C+ (63)",
-   "body": "In two posts, the Peterson Institute notes that official forecasters have largely ignored AI: in 13 of 16 advanced economies they now project slower productivity growth than in 2019, and none has raised its forecast. Its estimate is that the US would need about 1.6 percentage points of extra GDP growth a year, sustained over decades (0.8 in a good case, 1.8 in a bad one), to put the debt on a sustainable path. Faster growth helps through two channels: GDP grows faster than the debt, and deficits shrink because some spending is tied to prices rather than wages. Published estimates of AI's boost range from 0.1 to 1.5 points a year, so it would help the budget, but is unlikely to fix it alone.",
-   "confidence": "medium",
-   "sources": [
-    {
-     "name": "Peterson Institute (PIIE)",
-     "title": "AI Will Help Budgets, Unlikely to Save Them",
-     "url": "https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them"
-    },
-    {
-     "name": "Peterson Institute (PIIE)",
-     "title": "Growth Helps the Budget Twice",
-     "url": "https://www.piie.com/blogs/realtime-economics/2026/growth-helps-budget-twice"
-    }
-   ]
-  }
- ],
- "calendar": [
-  {
-   "when": "8:30 am ET",
-   "what": "US trade in goods and services, October (BEA)",
-   "why": "Feeds fourth-quarter GDP estimates (Growth area)."
-  },
-  {
-   "when": "Today",
-   "what": "Atlanta Fed GDPNow update (last: 3.1% on Dec 1)",
-   "why": "The live growth estimate after the trade data."
-  },
-  {
-   "when": "Today–Wed",
-   "what": "Fed policy meeting; decision and projections Wed 2:00 pm ET",
-   "why": "Whether projections point to hikes sets the path for mortgage rates and the Financial conditions area."
-  },
-  {
-   "when": "Thu 8:30 am ET",
-   "what": "Weekly jobless claims",
-   "why": "The stress-test layoffs tripwire: watch for a rise from the 1-year low."
-  }
- ],
- "question": {
-  "text": "If AI raises output per worker but forecasters and budgets don't count on it, who captures the gains: workers, shareholders or the Treasury?",
-  "reading": [
-   {
-    "name": "Peterson Institute (PIIE)",
-    "title": "AI Will Help Budgets, Unlikely to Save Them",
-    "url": "https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them"
-   },
-   {
-    "name": "Peterson Institute (PIIE)",
-    "title": "Growth Helps the Budget Twice",
-    "url": "https://www.piie.com/blogs/realtime-economics/2026/growth-helps-budget-twice"
-   },
-   {
-    "name": "Indeed Hiring Lab",
-    "title": "October 2026 JOLTS Report: A Kettle on Low Heat",
-    "url": "https://hiringlab.indeed.com/2026/12/01/october-2026-jolts-report/"
-   }
-  ]
- },
- "headlines": [
-  {
-   "source": "Axios",
-   "title": "Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise.",
-   "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline"
-  },
-  {
-   "source": "Axios",
-   "title": "Tesla, SpaceX won't merge after failing to agree to terms",
-   "url": "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger"
-  },
-  {
-   "source": "Axios",
-   "title": "Post-Comprehensible AI: So much knowledge, so fast, that almost no one can understand it",
-   "url": "https://www.axios.com/2026/12/07/post-comprehensible-ai-quantum-encryption"
-  }
- ],
- "recap": [
-  {
-   "kick": "Stocks slip",
-   "big": "−1.0%",
-   "tone": "warning",
-   "hl": "The S&P 500 fell 1.0% Monday; the Nasdaq fell 1.5%.",
-   "why": "Tech has led the selling for a week, and the Nasdaq is now about 13% below its high.",
-   "watch": "A 20% drop would trip the dashboard's stock-market tripwire.",
-   "sources": [
-    {
-     "name": "FRED (St. Louis Fed)",
-     "title": "S&P 500",
-     "url": "https://fred.stlouisfed.org/series/SP500"
-    },
-    {
-     "name": "FRED (St. Louis Fed)",
-     "title": "NASDAQ Composite Index",
-     "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
-    }
-   ]
-  },
-  {
-   "kick": "Fed week",
-   "big": "3.6%",
-   "tone": "warning",
-   "hl": "The Fed's meeting starts today with core inflation at a 3.6% pace.",
-   "why": "Analysts expect a lean toward hikes, which would keep mortgage rates near 7.2%.",
-   "watch": "Wednesday 2:00 pm ET: the decision and rate projections.",
-   "sources": [
-    {
-     "name": "Employ America",
-     "title": "November 2026 Labor Market Recap",
-     "url": "https://www.employamerica.org/jobs-day/november-2026-labor-market-recap/"
-    }
-   ]
-  },
-  {
-   "kick": "AI and the debt",
-   "big": "1.6 pts",
-   "tone": "neutral",
-   "hl": "Fixing US debt would take 1.6 points of extra growth a year, a Peterson economist estimates.",
-   "why": "AI's boost is estimated at 0.1 to 1.5 points a year, so it helps but likely won't solve it alone.",
-   "sources": [
-    {
-     "name": "Peterson Institute (PIIE)",
-     "title": "AI Will Help Budgets, Unlikely to Save Them",
-     "url": "https://www.piie.com/blogs/realtime-economics/2026/ai-will-help-budgets-unlikely-save-them"
-    },
-    {
-     "name": "Peterson Institute (PIIE)",
-     "title": "Growth Helps the Budget Twice",
-     "url": "https://www.piie.com/blogs/realtime-economics/2026/growth-helps-budget-twice"
-    }
-   ]
   }
  ],
  "ai_watch": {
   "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
-  "take": "No signal had new data since yesterday, so the scorecard holds at 7 of 8 and the layoff trigger is no closer (claims at their 1-year low). New context from the Peterson Institute: official forecasters in 13 of 16 advanced economies expect slower productivity growth than they did in 2019, while US output per hour is already running at +2.1% a year against a 1.3% 2010s average. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "take": "No signal had new data since yesterday, so the scorecard holds at 7 of 8 and the layoff trigger is no closer: jobless claims are at their 1-year low, with the next report Thursday. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
   "trigger": false,
   "signals": [
    {
@@ -249,7 +254,7 @@
   ]
  },
  "company_watch": {
-  "take": "No change today: the housing & mortgage company 70 (Caution), the shipping company 51 (Watch) and the retailer 49 (Watch). There was no new reporting on any of the three and no new state layoff notices. Pressure stays concentrated in rate-sensitive housing, with the mortgage rate at 7.21%.",
+  "take": "No change today: the housing & mortgage company 70 (Caution), the shipping company 51 (Watch) and the retailer 49 (Watch). There was no new reporting on any of the three and no new state layoff notices. A wider trade gap driven by imports doesn't change the shipping company's picture on its own; today's Fed decision matters more for housing.",
   "companies": [
    {
     "key": "housing",
@@ -276,13 +281,13 @@
   "articles": []
  },
  "sources_used": [
-  "Peterson Institute (PIIE)",
-  "Employ America",
-  "Indeed Hiring Lab",
-  "Federal Reserve",
+  "BEA",
   "Atlanta Fed",
+  "Employ America",
+  "Federal Reserve",
   "FRED (St. Louis Fed)",
   "Axios",
-  "BEA"
+  "Marketplace",
+  "Indeed Hiring Lab"
  ]
 }
