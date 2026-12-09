@@ -1,44 +1,44 @@
 {
- "fetched": "2026-12-08T20:32:31+00:00",
+ "fetched": "2026-12-09T23:30:27+00:00",
  "markets": [
   {
    "id": "SP500",
    "name": "S&P 500",
    "kind": "index",
-   "date": "2026-12-07",
-   "value": 7222.54,
-   "day": -1.02,
-   "week": -1.66,
+   "date": "2026-12-08",
+   "value": 7257.08,
+   "day": 0.48,
+   "week": -1.99,
    "unit": "%"
   },
   {
    "id": "NASDAQCOM",
    "name": "Nasdaq",
    "kind": "index",
-   "date": "2026-12-07",
-   "value": 23826.04,
-   "day": -1.49,
-   "week": -2.67,
+   "date": "2026-12-08",
+   "value": 24026.1,
+   "day": 0.84,
+   "week": -3.12,
    "unit": "%"
   },
   {
    "id": "DGS10",
    "name": "10-year Treasury yield",
    "kind": "rate",
-   "date": "2026-12-04",
+   "date": "2026-12-08",
    "value": 5.01,
-   "day": -0.07,
-   "week": 0.07,
+   "day": 0.0,
+   "week": -0.05,
    "unit": "pts"
   },
   {
    "id": "DCOILWTICO",
    "name": "Oil (WTI)",
    "kind": "price",
-   "date": "2026-12-01",
-   "value": 86.72,
-   "day": 4.77,
-   "week": 5.45,
+   "date": "2026-12-08",
+   "value": 84.21,
+   "day": 0.75,
+   "week": -2.89,
    "unit": "%"
   },
   {
