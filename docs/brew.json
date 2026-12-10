@@ -1,21 +1,51 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "edition": "daily",
- "headline": "The Atlanta Fed's growth estimate fell from 3.1% to 1.6% after a wider trade gap, hours before the Fed's decision.",
- "summary": "October's trade deficit widened to $120.3 billion as imports rose much faster than exports, and the Atlanta Fed's live estimate of fourth-quarter growth dropped to 1.6% from 3.1%. The Fed decides at 2:00 pm ET today with core inflation running at a 3.6% pace, so a softer growth estimate complicates, but probably doesn't change, its lean away from cuts. Tech stocks bounced Tuesday but remain down for the week.",
+ "headline": "The Fed raised rates a quarter point to 4–4.25% and projects about half a point more in 2027.",
+ "summary": "The Fed voted 12–0 to raise its rate to 4–4.25%, saying inflation remains elevated while the economy expands at a strong pace. Its projections now put the rate at 4.6% by the end of 2027, up from 4.1% in September, and core inflation at 2.7% next year instead of 2.5%. Mortgage rates near 7.2% are unlikely to ease soon; today's jobless claims are the first test of whether the labor market can absorb tighter policy.",
  "themes": [
   {
-   "title": "The fourth-quarter growth estimate was cut in half by a jump in imports",
+   "title": "The Fed has turned from cutting to hiking",
    "direction": "worsening",
+   "area": "Policy",
+   "dashboard": "Inflation F (17): core PCE 3.3% from a year ago; stress-test 'inflation stuck high' on watch (core PCE 3-month pace 3.6%); Financial conditions D- (33)",
+   "body": "The committee raised the federal funds range by a quarter point to 4–4.25% in a unanimous 12–0 vote, saying the move supports a timely return to 2% inflation and that it 'will deliver price stability.' The median projection puts the rate at 4.6% at the end of 2027, about two more quarter-point hikes, versus 4.1% in September. Officials raised their core inflation projection for 2027 to 2.7% from 2.5%, so they see the return to 2% taking longer; Indeed Hiring Lab's reaction is titled 'A Long Road Back to Price Stability.' This confirms what Employ America anticipated after the jobs report.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "title": "Federal Reserve issues FOMC statement",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+     "name": "Federal Reserve",
+     "title": "Summary of Economic Projections, December 8–9, 2026",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+    },
+    {
+     "name": "Indeed Hiring Lab",
+     "title": "December 2026 FOMC Reaction: A Long Road Back to Price Stability",
+     "url": "https://hiringlab.indeed.com/2026/12/09/december-2026-fomc-reaction/"
+    }
+   ]
+  },
+  {
+   "title": "The Fed sees strong growth even as the live estimate slows",
+   "direction": "mixed",
    "area": "Growth",
    "dashboard": "Growth C+ (63): real GDP +2.3% from a year ago; NY Fed weekly index 3.75",
-   "body": "The US trade deficit widened to $120.3 billion in October from $104.5 billion in September, BEA reported Tuesday: imports rose $24.8 billion to $451.6 billion while exports rose $9.1 billion to $331.4 billion. Because imports subtract from GDP, the Atlanta Fed's GDPNow model lowered its fourth-quarter estimate to 1.6% annualized from 3.1% on December 1. Trade figures swing a lot month to month and an import surge can reverse, so this is a lower estimate rather than a clear slowdown; the NY Fed's weekly index, at 3.75, still shows solid activity. GDPNow updates again today.",
+   "body": "The Fed's statement describes activity as expanding 'at a strong pace,' with strong productivity growth and robust capital investment, and officials raised their 2026 growth projection to 2.9% from 2.3%. The Atlanta Fed's GDPNow, which updated after the trade data, now estimates fourth-quarter growth at 1.5% annualized, down from 3.1% on December 1. The gap reflects an import surge that can reverse; the next GDPNow update is December 16. Officials see unemployment edging up to 4.2% next year, from 4.1% at the end of this year.",
    "confidence": "medium",
    "sources": [
     {
-     "name": "BEA",
-     "title": "U.S. International Trade in Goods and Services, October 2026",
-     "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+     "name": "Federal Reserve",
+     "title": "Federal Reserve issues FOMC statement",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+     "name": "Federal Reserve",
+     "title": "Summary of Economic Projections, December 8–9, 2026",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
     },
     {
      "name": "Atlanta Fed",
@@ -25,42 +55,22 @@
    ]
   },
   {
-   "title": "The Fed decides today, with inflation still the deciding factor",
-   "direction": "worsening",
-   "area": "Policy",
-   "dashboard": "Inflation F (17): core PCE 3.3% from a year ago, CPI 3.9%; stress-test 'inflation stuck high' on watch (core PCE 3-month pace 3.6%)",
-   "body": "The decision and new projections come at 2:00 pm ET. Employ America expects the committee to lean toward hikes because unemployment has reversed its 2025 rise while inflation is about half a point higher than when the Fed cut in late 2025. The lower growth estimate gives the Fed a reason for caution, but one month of trade data is unlikely to outweigh inflation running well above its 2% goal. The projections for next year's rate path will matter more than today's decision for mortgage rates, now 7.21%.",
-   "confidence": "medium",
-   "sources": [
-    {
-     "name": "Employ America",
-     "title": "November 2026 Labor Market Recap",
-     "url": "https://www.employamerica.org/jobs-day/november-2026-labor-market-recap/"
-    },
-    {
-     "name": "Federal Reserve",
-     "title": "Meeting calendars and information",
-     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-    },
-    {
-     "name": "Axios",
-     "title": "What to expect from this week's Fed meeting",
-     "url": "https://www.axios.com/2026/12/08/fed-rate-hike-policy-preview"
-    }
-   ]
-  },
-  {
-   "title": "Tech stocks bounced but remain down for the week",
-   "direction": "mixed",
+   "title": "Markets took the hike calmly and oil eased",
+   "direction": "steady",
    "area": "Markets",
-   "dashboard": "Stress test: Nasdaq drop from its 1-year high on watch (watch at 10%, trips at 20%); VIX 21.7",
-   "body": "The Nasdaq rose 0.8% on Tuesday to 24,026, after falling 1.5% on Monday, and is down 3.1% over the past week. By our estimate it sits about 12% below its 1-year high, inside the watch zone but well short of the 20% tripwire. The Fed's projections this afternoon are the next test.",
+   "dashboard": "Stress test: Nasdaq drop from its 1-year high on watch (watch at 10%, trips at 20%); gas prices +17.4% from a year ago",
+   "body": "The Nasdaq rose 0.2% on decision day to 24,063 after a 0.8% gain on Tuesday, though it is still down 2.5% over the past week. Oil (WTI) fell 2.9% over the week to $84.21 a barrel as of Tuesday, easing some of the energy pressure on inflation. The 10-year Treasury yield held at 5.01% on Tuesday. A muted reaction suggests the hike was expected; the 2027 projections are what keep long rates and mortgage rates high.",
    "confidence": "medium",
    "sources": [
     {
      "name": "FRED (St. Louis Fed)",
      "title": "NASDAQ Composite Index",
      "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+    },
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "Crude Oil Prices: West Texas Intermediate",
+     "url": "https://fred.stlouisfed.org/series/DCOILWTICO"
     },
     {
      "name": "Economy Report Card",
@@ -72,127 +82,126 @@
  ],
  "calendar": [
   {
-   "when": "Today",
-   "what": "Atlanta Fed GDPNow update (now 1.6%)",
-   "why": "Shows whether the trade-driven cut holds."
-  },
-  {
-   "when": "2:00 pm ET",
-   "what": "Fed decision and projections; press conference follows",
-   "why": "Whether projections point to hikes sets the path for mortgage rates and the Financial conditions area."
-  },
-  {
-   "when": "Thu 8:30 am ET",
+   "when": "8:30 am ET",
    "what": "Weekly jobless claims",
-   "why": "The stress-test layoffs tripwire: watch for a rise from the 1-year low."
+   "why": "The stress-test layoffs tripwire: the first claims report since the hike; watch for a rise from the 1-year low."
   },
   {
-   "when": "Thu 8:30 am ET",
+   "when": "8:30 am ET",
    "what": "Real consumer spending and income by state, 2025 (BEA)",
    "why": "Shows where household budgets were strongest and weakest last year (Consumer area)."
+  },
+  {
+   "when": "Dec 16",
+   "what": "Atlanta Fed GDPNow update (now 1.5%)",
+   "why": "Whether the fourth-quarter estimate recovers from the trade-driven cut."
   }
  ],
  "question": {
-  "text": "If growth is slowing but inflation is stuck near 3.6%, which should the Fed fear more, and who pays if it picks wrong?",
+  "text": "The Fed is raising rates while productivity is strong and pay lags it. If higher rates slow hiring further, do workers lose twice: on pay now and on jobs later?",
   "reading": [
+   {
+    "name": "Indeed Hiring Lab",
+    "title": "December 2026 FOMC Reaction: A Long Road Back to Price Stability",
+    "url": "https://hiringlab.indeed.com/2026/12/09/december-2026-fomc-reaction/"
+   },
+   {
+    "name": "Marketplace",
+    "title": "Worker compensation lags behind productivity",
+    "url": "https://www.marketplace.org/episode/2026/12/08/worker-compensation-lags-behind-productivity"
+   },
    {
     "name": "Employ America",
     "title": "November 2026 Labor Market Recap",
     "url": "https://www.employamerica.org/jobs-day/november-2026-labor-market-recap/"
-   },
-   {
-    "name": "Atlanta Fed",
-    "title": "GDPNow",
-    "url": "https://www.atlantafed.org/cqer/research/gdpnow"
-   },
-   {
-    "name": "Indeed Hiring Lab",
-    "title": "October 2026 JOLTS Report: A Kettle on Low Heat",
-    "url": "https://hiringlab.indeed.com/2026/12/01/october-2026-jolts-report/"
    }
   ]
  },
  "headlines": [
   {
    "source": "Axios",
-   "title": "What to expect from this week's Fed meeting",
-   "url": "https://www.axios.com/2026/12/08/fed-rate-hike-policy-preview"
+   "title": "Fed raises rates, sees more to come in '27",
+   "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump"
+  },
+  {
+   "source": "Axios",
+   "title": "House passes bill to avert government shutdown",
+   "url": "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill"
+  },
+  {
+   "source": "Axios",
+   "title": "How Trump has failed to reshape the Federal Reserve",
+   "url": "https://www.axios.com/2026/12/09/trump-fed-warsh-warren-democrats-senate"
   },
   {
    "source": "Marketplace",
-   "title": "What's cooling record diesel prices?",
-   "url": "https://www.marketplace.org/episode/2026/12/07/whats-cooling-record-diesel-prices"
+   "title": "Worker compensation lags behind productivity",
+   "url": "https://www.marketplace.org/episode/2026/12/08/worker-compensation-lags-behind-productivity"
   },
   {
    "source": "Axios",
-   "title": "Where power lies after the permitting fight",
-   "url": "https://www.axios.com/2026/12/08/power-after-permitting-fight"
-  },
-  {
-   "source": "Axios",
-   "title": "Nvidia's secret deal with China",
-   "url": "https://www.axios.com/2026/12/08/nvidia-china-mellanox-deepseek-jensen"
+   "title": "Inside San Francisco's twin feelings of AI awe and dread as a city living years in the future",
+   "url": "https://www.axios.com/2026/12/09/san-francisco-ai-boom-awe-dread"
   }
  ],
  "recap": [
   {
-   "kick": "Growth estimate",
-   "big": "1.6%",
-   "tone": "warning",
-   "hl": "The Atlanta Fed cut its fourth-quarter growth estimate to 1.6% from 3.1%.",
-   "why": "A jump in imports drove the cut. Trade data swings a lot, so this can bounce back.",
-   "watch": "Today's GDPNow update.",
+   "kick": "Fed hikes",
+   "big": "4–4.25%",
+   "tone": "serious",
+   "hl": "The Fed raised rates a quarter point, to 4–4.25%, in a 12–0 vote.",
+   "why": "Borrowing costs for cards, car loans and mortgages stay high, and officials project more hikes in 2027.",
+   "watch": "Next meeting's projections, and whether inflation's 3.6% pace cools.",
    "sources": [
-    {
-     "name": "Atlanta Fed",
-     "title": "GDPNow",
-     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
-    },
-    {
-     "name": "BEA",
-     "title": "U.S. International Trade in Goods and Services, October 2026",
-     "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
-    }
-   ]
-  },
-  {
-   "kick": "Trade gap",
-   "big": "$120.3B",
-   "tone": "warning",
-   "hl": "The trade deficit widened to $120.3 billion in October.",
-   "why": "Imports rose $24.8 billion while exports rose $9.1 billion, which subtracts from GDP.",
-   "sources": [
-    {
-     "name": "BEA",
-     "title": "U.S. International Trade in Goods and Services, October 2026",
-     "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
-    }
-   ]
-  },
-  {
-   "kick": "Fed day",
-   "big": "3.6%",
-   "tone": "warning",
-   "hl": "The Fed decides at 2:00 pm ET with core inflation at a 3.6% pace.",
-   "why": "A lean toward hikes would keep mortgage rates near 7.2%; softer growth argues for caution.",
-   "watch": "The rate projections for 2027.",
-   "sources": [
-    {
-     "name": "Employ America",
-     "title": "November 2026 Labor Market Recap",
-     "url": "https://www.employamerica.org/jobs-day/november-2026-labor-market-recap/"
-    },
     {
      "name": "Federal Reserve",
-     "title": "Meeting calendars and information",
-     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+     "title": "Federal Reserve issues FOMC statement",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+     "name": "Axios",
+     "title": "Fed raises rates, sees more to come in '27",
+     "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump"
+    }
+   ]
+  },
+  {
+   "kick": "More to come",
+   "big": "4.6%",
+   "tone": "warning",
+   "hl": "Officials now see rates at 4.6% by the end of 2027, up from 4.1%.",
+   "why": "That's about two more quarter-point hikes, because they expect inflation to take longer to fall.",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "title": "Summary of Economic Projections, December 8–9, 2026",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+    },
+    {
+     "name": "Indeed Hiring Lab",
+     "title": "December 2026 FOMC Reaction: A Long Road Back to Price Stability",
+     "url": "https://hiringlab.indeed.com/2026/12/09/december-2026-fomc-reaction/"
+    }
+   ]
+  },
+  {
+   "kick": "Oil eases",
+   "big": "−2.9%",
+   "tone": "good",
+   "hl": "Oil fell 2.9% over the past week, to $84.21 a barrel.",
+   "why": "Cheaper oil takes some pressure off gas prices, which are 17.4% higher than a year ago.",
+   "sources": [
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "Crude Oil Prices: West Texas Intermediate",
+     "url": "https://fred.stlouisfed.org/series/DCOILWTICO"
     }
    ]
   }
  ],
  "ai_watch": {
   "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
-  "take": "No signal had new data since yesterday, so the scorecard holds at 7 of 8 and the layoff trigger is no closer: jobless claims are at their 1-year low, with the next report Thursday. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "take": "No signal had new data, so the scorecard holds at 7 of 8. The Fed's statement now says productivity growth is strong, which matches the first signal (output per hour +2.1% with hours flat). Today's jobless claims are the next check on the layoff trigger. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
   "trigger": false,
   "signals": [
    {
@@ -254,13 +263,13 @@
   ]
  },
  "company_watch": {
-  "take": "No change today: the housing & mortgage company 70 (Caution), the shipping company 51 (Watch) and the retailer 49 (Watch). There was no new reporting on any of the three and no new state layoff notices. A wider trade gap driven by imports doesn't change the shipping company's picture on its own; today's Fed decision matters more for housing.",
+  "take": "The housing & mortgage company edged up to 71 (Caution) from 70; the shipping company holds at 51 and the retailer at 49 (both Watch). There was no new reporting on any of the three and no new state layoff notices. Yesterday's hike, with more projected for 2027, adds to pressure on rate-sensitive housing while leaving consumer and goods companies less exposed.",
   "companies": [
    {
     "key": "housing",
     "label": "Housing & mortgage company",
     "short": "Housing",
-    "score": 70,
+    "score": 71,
     "level": "Caution"
    },
    {
@@ -281,13 +290,13 @@
   "articles": []
  },
  "sources_used": [
-  "BEA",
+  "Federal Reserve",
+  "Indeed Hiring Lab",
   "Atlanta Fed",
   "Employ America",
-  "Federal Reserve",
   "FRED (St. Louis Fed)",
   "Axios",
   "Marketplace",
-  "Indeed Hiring Lab"
+  "BEA"
  ]
 }
