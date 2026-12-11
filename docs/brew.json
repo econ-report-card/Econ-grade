@@ -1,65 +1,45 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "edition": "daily",
- "headline": "The Fed raised rates a quarter point to 4–4.25% and projects about half a point more in 2027.",
- "summary": "The Fed voted 12–0 to raise its rate to 4–4.25%, saying inflation remains elevated while the economy expands at a strong pace. Its projections now put the rate at 4.6% by the end of 2027, up from 4.1% in September, and core inflation at 2.7% next year instead of 2.5%. Mortgage rates near 7.2% are unlikely to ease soon; today's jobless claims are the first test of whether the labor market can absorb tighter policy.",
+ "headline": "Prices fell 0.1% in November as gasoline dropped 8.6%, but core inflation is still running near 3.6%.",
+ "summary": "Consumer prices dipped 0.1% in November, bringing yearly inflation down to 3.7% from 3.9%, almost entirely because gasoline fell 8.6%. Core prices rose 0.2% and are up 3.6% at an annual pace over three months, so the relief the day after the Fed's hike is real for budgets but not yet for the Fed. The Nasdaq fell 3.0% Thursday and is now 15.5% below its October high, as Employ America warns the AI investment boom has become the economy's biggest cyclical risk.",
  "themes": [
   {
-   "title": "The Fed has turned from cutting to hiking",
-   "direction": "worsening",
-   "area": "Policy",
-   "dashboard": "Inflation F (17): core PCE 3.3% from a year ago; stress-test 'inflation stuck high' on watch (core PCE 3-month pace 3.6%); Financial conditions D- (33)",
-   "body": "The committee raised the federal funds range by a quarter point to 4–4.25% in a unanimous 12–0 vote, saying the move supports a timely return to 2% inflation and that it 'will deliver price stability.' The median projection puts the rate at 4.6% at the end of 2027, about two more quarter-point hikes, versus 4.1% in September. Officials raised their core inflation projection for 2027 to 2.7% from 2.5%, so they see the return to 2% taking longer; Indeed Hiring Lab's reaction is titled 'A Long Road Back to Price Stability.' This confirms what Employ America anticipated after the jobs report.",
+   "title": "Gasoline pulled inflation down, but the core is still running hot",
+   "direction": "improving",
+   "area": "Inflation",
+   "dashboard": "Inflation F (17): CPI now 3.7% from a year ago (was 3.9%); gas prices +17.4% from a year ago before this report; stress-test 'inflation stuck high' on watch",
+   "body": "The consumer price index fell 0.1% in November after rising 0.35% in October, and yearly inflation eased to 3.7% from 3.9%. Gasoline did most of the work, falling 8.6% in the month, though it is still 22% higher than a year ago. Core prices, which exclude food and energy, rose 0.24% and are up 2.9% from a year ago, but their three-month pace is 3.6% annualized, which is why Axios calls it relief 'with a catch.' One month of cheaper gas doesn't change the Fed's view; a second month of core near 0.2% would.",
    "confidence": "high",
    "sources": [
     {
-     "name": "Federal Reserve",
-     "title": "Federal Reserve issues FOMC statement",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+     "name": "FRED (St. Louis Fed)",
+     "title": "Consumer Price Index for All Urban Consumers",
+     "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
     },
     {
-     "name": "Federal Reserve",
-     "title": "Summary of Economic Projections, December 8–9, 2026",
-     "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+     "name": "FRED (St. Louis Fed)",
+     "title": "CPI less food and energy",
+     "url": "https://fred.stlouisfed.org/series/CPILFESL"
     },
     {
-     "name": "Indeed Hiring Lab",
-     "title": "December 2026 FOMC Reaction: A Long Road Back to Price Stability",
-     "url": "https://hiringlab.indeed.com/2026/12/09/december-2026-fomc-reaction/"
+     "name": "FRED (St. Louis Fed)",
+     "title": "CPI: Gasoline (all types)",
+     "url": "https://fred.stlouisfed.org/series/CUSR0000SETB01"
+    },
+    {
+     "name": "Axios",
+     "title": "Americans get inflation relief — with a catch",
+     "url": "https://www.axios.com/2026/12/10/inflation-consumer-price-index-november-2026"
     }
    ]
   },
   {
-   "title": "The Fed sees strong growth even as the live estimate slows",
-   "direction": "mixed",
-   "area": "Growth",
-   "dashboard": "Growth C+ (63): real GDP +2.3% from a year ago; NY Fed weekly index 3.75",
-   "body": "The Fed's statement describes activity as expanding 'at a strong pace,' with strong productivity growth and robust capital investment, and officials raised their 2026 growth projection to 2.9% from 2.3%. The Atlanta Fed's GDPNow, which updated after the trade data, now estimates fourth-quarter growth at 1.5% annualized, down from 3.1% on December 1. The gap reflects an import surge that can reverse; the next GDPNow update is December 16. Officials see unemployment edging up to 4.2% next year, from 4.1% at the end of this year.",
-   "confidence": "medium",
-   "sources": [
-    {
-     "name": "Federal Reserve",
-     "title": "Federal Reserve issues FOMC statement",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-    },
-    {
-     "name": "Federal Reserve",
-     "title": "Summary of Economic Projections, December 8–9, 2026",
-     "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
-    },
-    {
-     "name": "Atlanta Fed",
-     "title": "GDPNow",
-     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
-    }
-   ]
-  },
-  {
-   "title": "Markets took the hike calmly and oil eased",
-   "direction": "steady",
+   "title": "Tech stocks fell sharply as a warning on the AI buildout landed",
+   "direction": "worsening",
    "area": "Markets",
-   "dashboard": "Stress test: Nasdaq drop from its 1-year high on watch (watch at 10%, trips at 20%); gas prices +17.4% from a year ago",
-   "body": "The Nasdaq rose 0.2% on decision day to 24,063 after a 0.8% gain on Tuesday, though it is still down 2.5% over the past week. Oil (WTI) fell 2.9% over the week to $84.21 a barrel as of Tuesday, easing some of the energy pressure on inflation. The 10-year Treasury yield held at 5.01% on Tuesday. A muted reaction suggests the hike was expected; the 2027 projections are what keep long rates and mortgage rates high.",
+   "dashboard": "Stress test: Nasdaq drop from its 1-year high on watch (trips at 20%); K-shape: top 1% own 51% of stocks",
+   "body": "The Nasdaq fell 3.0% on Thursday to 23,334, down 5.8% over the past week and 15.5% below its October 6 high, based on FRED daily closes. Employ America estimates that AI-exposed spending has risen to 7.8% of GDP, above the 6.2% peak of the late-1990s telecom boom and the 6.7% peak of the 2000s housing boom, and that AI-correlated stocks make up more than half of the S&P 500. Its view is that a reversal of that spending carries material recession risk over the next 18 months, even if the boom is concentrated in a few sectors. The dashboard's stock tripwire would trip at a 20% drop; it is on watch now.",
    "confidence": "medium",
    "sources": [
     {
@@ -68,9 +48,29 @@
      "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
     },
     {
+     "name": "Employ America",
+     "title": "Fixed Investment Booms and Volatility: How We View the Macro Risks of the AI Buildout",
+     "url": "https://www.employamerica.org/macro-suite-commentary/fixed-investment-booms-and-volatility-how-we-view-the-macro-risks-of-the-ai-buildout/"
+    },
+    {
+     "name": "Economy Report Card",
+     "title": "Dashboard",
+     "url": "https://econ-report-card.github.io/Econ-grade/"
+    }
+   ]
+  },
+  {
+   "title": "Jobless claims rose from their low but remain low",
+   "direction": "steady",
+   "area": "Labor",
+   "dashboard": "Labor C (53): jobless claims 4-week average now 192k; stress-test 'layoffs start' tripwire OK",
+   "body": "Initial jobless claims rose to 193,000 in the week to December 5 from 181,000, the lowest reading in a year. The four-week average edged down to 191,750 because an older, higher week dropped out. One week's rise is not a trend, and claims around 190,000 are still consistent with very few layoffs. The tripwire watches for a sustained rise from the low, so the next two reports matter more than this one.",
+   "confidence": "high",
+   "sources": [
+    {
      "name": "FRED (St. Louis Fed)",
-     "title": "Crude Oil Prices: West Texas Intermediate",
-     "url": "https://fred.stlouisfed.org/series/DCOILWTICO"
+     "title": "Initial Claims",
+     "url": "https://fred.stlouisfed.org/series/ICSA"
     },
     {
      "name": "Economy Report Card",
@@ -82,126 +82,141 @@
  ],
  "calendar": [
   {
-   "when": "8:30 am ET",
-   "what": "Weekly jobless claims",
-   "why": "The stress-test layoffs tripwire: the first claims report since the hike; watch for a rise from the 1-year low."
-  },
-  {
-   "when": "8:30 am ET",
-   "what": "Real consumer spending and income by state, 2025 (BEA)",
-   "why": "Shows where household budgets were strongest and weakest last year (Consumer area)."
-  },
-  {
-   "when": "Dec 16",
+   "when": "Wed Dec 16",
    "what": "Atlanta Fed GDPNow update (now 1.5%)",
-   "why": "Whether the fourth-quarter estimate recovers from the trade-driven cut."
+   "why": "Whether the fourth-quarter estimate recovers from the trade-driven cut (Growth area)."
+  },
+  {
+   "when": "Thu Dec 17 8:30 am ET",
+   "what": "Weekly jobless claims",
+   "why": "The stress-test layoffs tripwire: a second weekly rise would start to matter."
   }
  ],
  "question": {
-  "text": "The Fed is raising rates while productivity is strong and pay lags it. If higher rates slow hiring further, do workers lose twice: on pay now and on jobs later?",
+  "text": "If the AI investment boom is now a larger share of the economy than the telecom and housing booms were at their peaks, what happens to jobs that don't look AI-related when it cools?",
   "reading": [
    {
-    "name": "Indeed Hiring Lab",
-    "title": "December 2026 FOMC Reaction: A Long Road Back to Price Stability",
-    "url": "https://hiringlab.indeed.com/2026/12/09/december-2026-fomc-reaction/"
+    "name": "Employ America",
+    "title": "Fixed Investment Booms and Volatility: How We View the Macro Risks of the AI Buildout",
+    "url": "https://www.employamerica.org/macro-suite-commentary/fixed-investment-booms-and-volatility-how-we-view-the-macro-risks-of-the-ai-buildout/"
    },
    {
     "name": "Marketplace",
-    "title": "Worker compensation lags behind productivity",
-    "url": "https://www.marketplace.org/episode/2026/12/08/worker-compensation-lags-behind-productivity"
+    "title": "What'll it take to un-stick inflation?",
+    "url": "https://www.marketplace.org/episode/2026/12/10/whatll-it-take-to-unstick-inflation"
    },
    {
-    "name": "Employ America",
-    "title": "November 2026 Labor Market Recap",
-    "url": "https://www.employamerica.org/jobs-day/november-2026-labor-market-recap/"
+    "name": "Federal Reserve",
+    "title": "Federal Reserve issues FOMC statement",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
    }
   ]
  },
  "headlines": [
   {
    "source": "Axios",
-   "title": "Fed raises rates, sees more to come in '27",
-   "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump"
+   "title": "U.S. inflation cools sharply as gasoline prices drop",
+   "url": "https://www.axios.com/2026/12/10/cpi-inflation-november-fed"
   },
   {
    "source": "Axios",
-   "title": "House passes bill to avert government shutdown",
-   "url": "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill"
-  },
-  {
-   "source": "Axios",
-   "title": "How Trump has failed to reshape the Federal Reserve",
-   "url": "https://www.axios.com/2026/12/09/trump-fed-warsh-warren-democrats-senate"
+   "title": "Americans get inflation relief — with a catch",
+   "url": "https://www.axios.com/2026/12/10/inflation-consumer-price-index-november-2026"
   },
   {
    "source": "Marketplace",
-   "title": "Worker compensation lags behind productivity",
-   "url": "https://www.marketplace.org/episode/2026/12/08/worker-compensation-lags-behind-productivity"
+   "title": "What'll it take to un-stick inflation?",
+   "url": "https://www.marketplace.org/episode/2026/12/10/whatll-it-take-to-unstick-inflation"
+  },
+  {
+   "source": "Marketplace",
+   "title": "After a Fed rate hike, what happens to borrowers?",
+   "url": "https://www.marketplace.org/episode/2026/12/09/after-a-fed-rate-hike-what-happens-to-borrowers"
   },
   {
    "source": "Axios",
-   "title": "Inside San Francisco's twin feelings of AI awe and dread as a city living years in the future",
-   "url": "https://www.axios.com/2026/12/09/san-francisco-ai-boom-awe-dread"
+   "title": "States report payroll disruptions amid cyber threat avalanche",
+   "url": "https://www.axios.com/2026/12/10/payroll-delays-states-cyber-incident"
   }
  ],
  "recap": [
   {
-   "kick": "Fed hikes",
-   "big": "4–4.25%",
-   "tone": "serious",
-   "hl": "The Fed raised rates a quarter point, to 4–4.25%, in a 12–0 vote.",
-   "why": "Borrowing costs for cards, car loans and mortgages stay high, and officials project more hikes in 2027.",
-   "watch": "Next meeting's projections, and whether inflation's 3.6% pace cools.",
-   "sources": [
-    {
-     "name": "Federal Reserve",
-     "title": "Federal Reserve issues FOMC statement",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-    },
-    {
-     "name": "Axios",
-     "title": "Fed raises rates, sees more to come in '27",
-     "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump"
-    }
-   ]
-  },
-  {
-   "kick": "More to come",
-   "big": "4.6%",
-   "tone": "warning",
-   "hl": "Officials now see rates at 4.6% by the end of 2027, up from 4.1%.",
-   "why": "That's about two more quarter-point hikes, because they expect inflation to take longer to fall.",
-   "sources": [
-    {
-     "name": "Federal Reserve",
-     "title": "Summary of Economic Projections, December 8–9, 2026",
-     "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
-    },
-    {
-     "name": "Indeed Hiring Lab",
-     "title": "December 2026 FOMC Reaction: A Long Road Back to Price Stability",
-     "url": "https://hiringlab.indeed.com/2026/12/09/december-2026-fomc-reaction/"
-    }
-   ]
-  },
-  {
-   "kick": "Oil eases",
-   "big": "−2.9%",
+   "kick": "Inflation cools",
+   "big": "3.7%",
    "tone": "good",
-   "hl": "Oil fell 2.9% over the past week, to $84.21 a barrel.",
-   "why": "Cheaper oil takes some pressure off gas prices, which are 17.4% higher than a year ago.",
+   "hl": "Yearly inflation eased to 3.7% from 3.9% as prices dipped 0.1% in November.",
+   "why": "Cheaper gas is real relief for budgets, but core prices are still rising at a 3.6% pace.",
+   "watch": "December's core reading: another 0.2% would start to convince the Fed.",
    "sources": [
     {
      "name": "FRED (St. Louis Fed)",
-     "title": "Crude Oil Prices: West Texas Intermediate",
-     "url": "https://fred.stlouisfed.org/series/DCOILWTICO"
+     "title": "Consumer Price Index for All Urban Consumers",
+     "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
+    },
+    {
+     "name": "Axios",
+     "title": "Americans get inflation relief — with a catch",
+     "url": "https://www.axios.com/2026/12/10/inflation-consumer-price-index-november-2026"
+    }
+   ]
+  },
+  {
+   "kick": "Gas drops",
+   "big": "−8.6%",
+   "tone": "good",
+   "hl": "Gasoline prices fell 8.6% in November.",
+   "why": "Fuel hits lower-income budgets hardest, and gas is still 22% pricier than a year ago.",
+   "sources": [
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "CPI: Gasoline (all types)",
+     "url": "https://fred.stlouisfed.org/series/CUSR0000SETB01"
+    },
+    {
+     "name": "Axios",
+     "title": "U.S. inflation cools sharply as gasoline prices drop",
+     "url": "https://www.axios.com/2026/12/10/cpi-inflation-november-fed"
+    }
+   ]
+  },
+  {
+   "kick": "Tech slides",
+   "big": "−3.0%",
+   "tone": "serious",
+   "hl": "The Nasdaq fell 3.0% Thursday and is 15.5% below its October high.",
+   "why": "AI-linked stocks are over half of the S&P 500, so a tech slide moves the whole market.",
+   "watch": "A 20% drop would trip the dashboard's stock-market tripwire.",
+   "sources": [
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "NASDAQ Composite Index",
+     "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+    },
+    {
+     "name": "Employ America",
+     "title": "Fixed Investment Booms and Volatility: How We View the Macro Risks of the AI Buildout",
+     "url": "https://www.employamerica.org/macro-suite-commentary/fixed-investment-booms-and-volatility-how-we-view-the-macro-risks-of-the-ai-buildout/"
+    }
+   ]
+  },
+  {
+   "kick": "Jobless claims",
+   "big": "193k",
+   "tone": "neutral",
+   "hl": "Jobless claims rose to 193,000 from a 1-year low of 181,000.",
+   "why": "Still a very low level of layoffs; one week's rise isn't a trend.",
+   "sources": [
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "Initial Claims",
+     "url": "https://fred.stlouisfed.org/series/ICSA"
     }
    ]
   }
  ],
  "ai_watch": {
   "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
-  "take": "No signal had new data, so the scorecard holds at 7 of 8. The Fed's statement now says productivity growth is strong, which matches the first signal (output per hour +2.1% with hours flat). Today's jobless claims are the next check on the layoff trigger. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "take": "No signal had new data, so the scorecard holds at 7 of 8. The layoff trigger moved slightly closer: initial jobless claims rose to 193,000 from a 1-year low of 181,000, though they remain low. Employ America now argues the AI investment boom itself is the main cyclical risk, which would turn quiet non-backfilling into layoffs only if that spending reverses. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
   "trigger": false,
   "signals": [
    {
@@ -263,7 +278,7 @@
   ]
  },
  "company_watch": {
-  "take": "The housing & mortgage company edged up to 71 (Caution) from 70; the shipping company holds at 51 and the retailer at 49 (both Watch). There was no new reporting on any of the three and no new state layoff notices. Yesterday's hike, with more projected for 2027, adds to pressure on rate-sensitive housing while leaving consumer and goods companies less exposed.",
+  "take": "No change today: the housing & mortgage company 71 (Caution), the shipping company 51 (Watch) and the retailer 49 (Watch). There was no new reporting on any of the three and no new state layoff notices. Lower gasoline prices help the retailer's customers, while the mortgage rate at 7.23% keeps pressure on housing.",
   "companies": [
    {
     "key": "housing",
@@ -290,13 +305,12 @@
   "articles": []
  },
  "sources_used": [
-  "Federal Reserve",
-  "Indeed Hiring Lab",
-  "Atlanta Fed",
-  "Employ America",
   "FRED (St. Louis Fed)",
+  "BLS (via FRED)",
+  "Employ America",
   "Axios",
   "Marketplace",
-  "BEA"
+  "Federal Reserve",
+  "Atlanta Fed"
  ]
 }

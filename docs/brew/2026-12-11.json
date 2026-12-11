@@ -1,0 +1,316 @@
+{
+ "date": "2026-12-11",
+ "edition": "daily",
+ "headline": "Prices fell 0.1% in November as gasoline dropped 8.6%, but core inflation is still running near 3.6%.",
+ "summary": "Consumer prices dipped 0.1% in November, bringing yearly inflation down to 3.7% from 3.9%, almost entirely because gasoline fell 8.6%. Core prices rose 0.2% and are up 3.6% at an annual pace over three months, so the relief the day after the Fed's hike is real for budgets but not yet for the Fed. The Nasdaq fell 3.0% Thursday and is now 15.5% below its October high, as Employ America warns the AI investment boom has become the economy's biggest cyclical risk.",
+ "themes": [
+  {
+   "title": "Gasoline pulled inflation down, but the core is still running hot",
+   "direction": "improving",
+   "area": "Inflation",
+   "dashboard": "Inflation F (17): CPI now 3.7% from a year ago (was 3.9%); gas prices +17.4% from a year ago before this report; stress-test 'inflation stuck high' on watch",
+   "body": "The consumer price index fell 0.1% in November after rising 0.35% in October, and yearly inflation eased to 3.7% from 3.9%. Gasoline did most of the work, falling 8.6% in the month, though it is still 22% higher than a year ago. Core prices, which exclude food and energy, rose 0.24% and are up 2.9% from a year ago, but their three-month pace is 3.6% annualized, which is why Axios calls it relief 'with a catch.' One month of cheaper gas doesn't change the Fed's view; a second month of core near 0.2% would.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "Consumer Price Index for All Urban Consumers",
+     "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
+    },
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "CPI less food and energy",
+     "url": "https://fred.stlouisfed.org/series/CPILFESL"
+    },
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "CPI: Gasoline (all types)",
+     "url": "https://fred.stlouisfed.org/series/CUSR0000SETB01"
+    },
+    {
+     "name": "Axios",
+     "title": "Americans get inflation relief — with a catch",
+     "url": "https://www.axios.com/2026/12/10/inflation-consumer-price-index-november-2026"
+    }
+   ]
+  },
+  {
+   "title": "Tech stocks fell sharply as a warning on the AI buildout landed",
+   "direction": "worsening",
+   "area": "Markets",
+   "dashboard": "Stress test: Nasdaq drop from its 1-year high on watch (trips at 20%); K-shape: top 1% own 51% of stocks",
+   "body": "The Nasdaq fell 3.0% on Thursday to 23,334, down 5.8% over the past week and 15.5% below its October 6 high, based on FRED daily closes. Employ America estimates that AI-exposed spending has risen to 7.8% of GDP, above the 6.2% peak of the late-1990s telecom boom and the 6.7% peak of the 2000s housing boom, and that AI-correlated stocks make up more than half of the S&P 500. Its view is that a reversal of that spending carries material recession risk over the next 18 months, even if the boom is concentrated in a few sectors. The dashboard's stock tripwire would trip at a 20% drop; it is on watch now.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "NASDAQ Composite Index",
+     "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+    },
+    {
+     "name": "Employ America",
+     "title": "Fixed Investment Booms and Volatility: How We View the Macro Risks of the AI Buildout",
+     "url": "https://www.employamerica.org/macro-suite-commentary/fixed-investment-booms-and-volatility-how-we-view-the-macro-risks-of-the-ai-buildout/"
+    },
+    {
+     "name": "Economy Report Card",
+     "title": "Dashboard",
+     "url": "https://econ-report-card.github.io/Econ-grade/"
+    }
+   ]
+  },
+  {
+   "title": "Jobless claims rose from their low but remain low",
+   "direction": "steady",
+   "area": "Labor",
+   "dashboard": "Labor C (53): jobless claims 4-week average now 192k; stress-test 'layoffs start' tripwire OK",
+   "body": "Initial jobless claims rose to 193,000 in the week to December 5 from 181,000, the lowest reading in a year. The four-week average edged down to 191,750 because an older, higher week dropped out. One week's rise is not a trend, and claims around 190,000 are still consistent with very few layoffs. The tripwire watches for a sustained rise from the low, so the next two reports matter more than this one.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "Initial Claims",
+     "url": "https://fred.stlouisfed.org/series/ICSA"
+    },
+    {
+     "name": "Economy Report Card",
+     "title": "Dashboard",
+     "url": "https://econ-report-card.github.io/Econ-grade/"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Wed Dec 16",
+   "what": "Atlanta Fed GDPNow update (now 1.5%)",
+   "why": "Whether the fourth-quarter estimate recovers from the trade-driven cut (Growth area)."
+  },
+  {
+   "when": "Thu Dec 17 8:30 am ET",
+   "what": "Weekly jobless claims",
+   "why": "The stress-test layoffs tripwire: a second weekly rise would start to matter."
+  }
+ ],
+ "question": {
+  "text": "If the AI investment boom is now a larger share of the economy than the telecom and housing booms were at their peaks, what happens to jobs that don't look AI-related when it cools?",
+  "reading": [
+   {
+    "name": "Employ America",
+    "title": "Fixed Investment Booms and Volatility: How We View the Macro Risks of the AI Buildout",
+    "url": "https://www.employamerica.org/macro-suite-commentary/fixed-investment-booms-and-volatility-how-we-view-the-macro-risks-of-the-ai-buildout/"
+   },
+   {
+    "name": "Marketplace",
+    "title": "What'll it take to un-stick inflation?",
+    "url": "https://www.marketplace.org/episode/2026/12/10/whatll-it-take-to-unstick-inflation"
+   },
+   {
+    "name": "Federal Reserve",
+    "title": "Federal Reserve issues FOMC statement",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+   }
+  ]
+ },
+ "headlines": [
+  {
+   "source": "Axios",
+   "title": "U.S. inflation cools sharply as gasoline prices drop",
+   "url": "https://www.axios.com/2026/12/10/cpi-inflation-november-fed"
+  },
+  {
+   "source": "Axios",
+   "title": "Americans get inflation relief — with a catch",
+   "url": "https://www.axios.com/2026/12/10/inflation-consumer-price-index-november-2026"
+  },
+  {
+   "source": "Marketplace",
+   "title": "What'll it take to un-stick inflation?",
+   "url": "https://www.marketplace.org/episode/2026/12/10/whatll-it-take-to-unstick-inflation"
+  },
+  {
+   "source": "Marketplace",
+   "title": "After a Fed rate hike, what happens to borrowers?",
+   "url": "https://www.marketplace.org/episode/2026/12/09/after-a-fed-rate-hike-what-happens-to-borrowers"
+  },
+  {
+   "source": "Axios",
+   "title": "States report payroll disruptions amid cyber threat avalanche",
+   "url": "https://www.axios.com/2026/12/10/payroll-delays-states-cyber-incident"
+  }
+ ],
+ "recap": [
+  {
+   "kick": "Inflation cools",
+   "big": "3.7%",
+   "tone": "good",
+   "hl": "Yearly inflation eased to 3.7% from 3.9% as prices dipped 0.1% in November.",
+   "why": "Cheaper gas is real relief for budgets, but core prices are still rising at a 3.6% pace.",
+   "watch": "December's core reading: another 0.2% would start to convince the Fed.",
+   "sources": [
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "Consumer Price Index for All Urban Consumers",
+     "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
+    },
+    {
+     "name": "Axios",
+     "title": "Americans get inflation relief — with a catch",
+     "url": "https://www.axios.com/2026/12/10/inflation-consumer-price-index-november-2026"
+    }
+   ]
+  },
+  {
+   "kick": "Gas drops",
+   "big": "−8.6%",
+   "tone": "good",
+   "hl": "Gasoline prices fell 8.6% in November.",
+   "why": "Fuel hits lower-income budgets hardest, and gas is still 22% pricier than a year ago.",
+   "sources": [
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "CPI: Gasoline (all types)",
+     "url": "https://fred.stlouisfed.org/series/CUSR0000SETB01"
+    },
+    {
+     "name": "Axios",
+     "title": "U.S. inflation cools sharply as gasoline prices drop",
+     "url": "https://www.axios.com/2026/12/10/cpi-inflation-november-fed"
+    }
+   ]
+  },
+  {
+   "kick": "Tech slides",
+   "big": "−3.0%",
+   "tone": "serious",
+   "hl": "The Nasdaq fell 3.0% Thursday and is 15.5% below its October high.",
+   "why": "AI-linked stocks are over half of the S&P 500, so a tech slide moves the whole market.",
+   "watch": "A 20% drop would trip the dashboard's stock-market tripwire.",
+   "sources": [
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "NASDAQ Composite Index",
+     "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+    },
+    {
+     "name": "Employ America",
+     "title": "Fixed Investment Booms and Volatility: How We View the Macro Risks of the AI Buildout",
+     "url": "https://www.employamerica.org/macro-suite-commentary/fixed-investment-booms-and-volatility-how-we-view-the-macro-risks-of-the-ai-buildout/"
+    }
+   ]
+  },
+  {
+   "kick": "Jobless claims",
+   "big": "193k",
+   "tone": "neutral",
+   "hl": "Jobless claims rose to 193,000 from a 1-year low of 181,000.",
+   "why": "Still a very low level of layoffs; one week's rise isn't a trend.",
+   "sources": [
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "Initial Claims",
+     "url": "https://fred.stlouisfed.org/series/ICSA"
+    }
+   ]
+  }
+ ],
+ "ai_watch": {
+  "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
+  "take": "No signal had new data, so the scorecard holds at 7 of 8. The layoff trigger moved slightly closer: initial jobless claims rose to 193,000 from a 1-year low of 181,000, though they remain low. Employ America now argues the AI investment boom itself is the main cyclical risk, which would turn quiet non-backfilling into layoffs only if that spending reverses. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "trigger": false,
+  "signals": [
+   {
+    "name": "Output rising without more work hours",
+    "fits": true,
+    "reading": "Output per hour +2.1% in a year (2010s average +1.3%); hours worked +0.2%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Workers' share of business income falling",
+    "fits": true,
+    "reading": "Labor share index 93.7: -1.5 in a year, -7.0 in five years",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Profits growing much faster than pay",
+    "fits": true,
+    "reading": "After-tax profits +18.3% in a year; total wages and salaries +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Jobs in exposed white-collar fields shrinking",
+    "fits": true,
+    "reading": "Information + computer-design jobs -2.7% in a year vs all jobs +0.5%",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Fewer job postings for AI-exposed roles",
+    "fits": true,
+    "reading": "Indeed postings for exposed roles at 83% of pre-pandemic vs 118% for other roles; +3% vs +9% in a year",
+    "as_of": "2026-11-13",
+    "new": false
+   },
+   {
+    "name": "Young college graduates struggling more than everyone else",
+    "fits": true,
+    "reading": "Unemployment for college grads aged 20–24 7.0% vs 4.0% overall (gap +2.6 pts, typical +0.4)",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Money shifting from people to software",
+    "fits": false,
+    "reading": "Business software investment +9.6% in a year vs all business investment +12.5% and wages +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Low hiring, low layoffs",
+    "fits": true,
+    "reading": "Hiring rate 3.4% (2015–19 average 3.8%); jobless claims +0% above their 1-year low",
+    "as_of": "2026-10-01",
+    "new": false
+   }
+  ]
+ },
+ "company_watch": {
+  "take": "No change today: the housing & mortgage company 71 (Caution), the shipping company 51 (Watch) and the retailer 49 (Watch). There was no new reporting on any of the three and no new state layoff notices. Lower gasoline prices help the retailer's customers, while the mortgage rate at 7.23% keeps pressure on housing.",
+  "companies": [
+   {
+    "key": "housing",
+    "label": "Housing & mortgage company",
+    "short": "Housing",
+    "score": 71,
+    "level": "Caution"
+   },
+   {
+    "key": "retail",
+    "label": "Retail company",
+    "short": "Retail",
+    "score": 49,
+    "level": "Watch"
+   },
+   {
+    "key": "shipping",
+    "label": "Shipping company",
+    "short": "Shipping",
+    "score": 51,
+    "level": "Watch"
+   }
+  ],
+  "articles": []
+ },
+ "sources_used": [
+  "FRED (St. Louis Fed)",
+  "BLS (via FRED)",
+  "Employ America",
+  "Axios",
+  "Marketplace",
+  "Federal Reserve",
+  "Atlanta Fed"
+ ]
+}
