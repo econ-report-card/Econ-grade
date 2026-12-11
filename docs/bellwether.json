@@ -12,7 +12,7 @@
    "text": "Caution. Biggest pressures: housing market and owner in cost-cutting mode.",
    "base": 70.8,
    "bumps": 0,
-   "change": 1,
+   "change": 0,
    "factors": [
     {
      "key": "parent",
@@ -41,7 +41,7 @@
      "updated": "2026-12-05",
      "evidence": "Revenue depends on home-sales volume. Scored live from mortgage rates and existing-home sales.",
      "sources": [],
-     "reading": "30-year mortgage rate 7.21%; existing-home sales 3.49M a year, -14.7% vs a year ago"
+     "reading": "30-year mortgage rate 7.23%; existing-home sales 3.49M a year, -14.7% vs a year ago"
     },
     {
      "key": "ai",
@@ -129,7 +129,7 @@
     "stock": {
      "from_high": -34.2,
      "chg_3m": 17.0,
-     "as_of": "2026-12-09"
+     "as_of": "2026-12-10"
     }
    },
    "judgment_updated": "2026-12-05",
@@ -153,6 +153,10 @@
     ],
     [
      "2026-12-09",
+     71
+    ],
+    [
+     "2026-12-11",
      71
     ]
    ]
@@ -282,7 +286,7 @@
     "stock": {
      "from_high": -3.9,
      "chg_3m": 10.3,
-     "as_of": "2026-12-09"
+     "as_of": "2026-12-10"
     }
    },
    "judgment_updated": "2026-12-05",
@@ -306,6 +310,10 @@
     ],
     [
      "2026-12-09",
+     49
+    ],
+    [
+     "2026-12-11",
      49
     ]
    ]
@@ -435,7 +443,7 @@
     "stock": {
      "from_high": -5.2,
      "chg_3m": 13.8,
-     "as_of": "2026-12-09"
+     "as_of": "2026-12-10"
     }
    },
    "judgment_updated": "2026-12-05",
@@ -459,6 +467,10 @@
     ],
     [
      "2026-12-09",
+     51
+    ],
+    [
+     "2026-12-11",
      51
     ]
    ]
@@ -500,5 +512,5 @@
   }
  ],
  "notes": [],
- "generated": "2026-12-09"
+ "generated": "2026-12-11"
 }
