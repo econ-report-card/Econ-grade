@@ -10,7 +10,7 @@
    "level": "Caution",
    "tone": "serious",
    "text": "Caution. Biggest pressures: housing market and owner in cost-cutting mode.",
-   "base": 70.8,
+   "base": 71.2,
    "bumps": 0,
    "change": 0,
    "factors": [
@@ -74,12 +74,12 @@
      "key": "strength",
      "name": "Financial strength (lowers pressure)",
      "weight": 10,
-     "score": 49,
+     "score": 52,
      "auto": "stock",
      "updated": "2026-12-05",
      "evidence": "The owner is highly profitable, at its best margins in about five years, so it isn't cutting out of distress. Adjusted live: a big fall in its stock raises pressure.",
      "sources": [],
-     "reading": "Stock -34.2% from its 52-week high, +17.0% in 3 months"
+     "reading": "Stock -36.6% from its 52-week high, +12.8% in 3 months"
     }
    ],
    "signals": [
@@ -127,9 +127,9 @@
      "last": "A sister of the housing company: 8 jobs, layoff, CA (dated 2026-01-15)."
     },
     "stock": {
-     "from_high": -34.2,
-     "chg_3m": 17.0,
-     "as_of": "2026-12-10"
+     "from_high": -36.6,
+     "chg_3m": 12.8,
+     "as_of": "2026-12-11"
     }
    },
    "judgment_updated": "2026-12-05",
@@ -157,6 +157,10 @@
     ],
     [
      "2026-12-11",
+     71
+    ],
+    [
+     "2026-12-12",
      71
     ]
    ]
@@ -242,7 +246,7 @@
      "updated": "2026-12-05",
      "evidence": "Profitable and raising its earnings outlook, after a difficult 2024–25. Adjusted live: a big fall in its stock raises pressure.",
      "sources": [],
-     "reading": "Stock -3.9% from its 52-week high, +10.3% in 3 months"
+     "reading": "Stock -7.7% from its 52-week high, +5.9% in 3 months"
     }
    ],
    "signals": [
@@ -284,9 +288,9 @@
      "last": "Retail company: 44 jobs, layoff, Washington D.C., DC (dated 2025-08-27)."
     },
     "stock": {
-     "from_high": -3.9,
-     "chg_3m": 10.3,
-     "as_of": "2026-12-10"
+     "from_high": -7.7,
+     "chg_3m": 5.9,
+     "as_of": "2026-12-11"
     }
    },
    "judgment_updated": "2026-12-05",
@@ -314,6 +318,10 @@
     ],
     [
      "2026-12-11",
+     49
+    ],
+    [
+     "2026-12-12",
      49
     ]
    ]
@@ -399,7 +407,7 @@
      "updated": "2026-12-05",
      "evidence": "Profitable, generating about $6 billion of free cash flow this year, and raising guidance. Adjusted live: a big fall in its stock raises pressure.",
      "sources": [],
-     "reading": "Stock -5.2% from its 52-week high, +13.8% in 3 months"
+     "reading": "Stock -9.0% from its 52-week high, +8.9% in 3 months"
     }
    ],
    "signals": [
@@ -441,9 +449,9 @@
      "last": "Shipping company: 172 jobs, layoff, 5700 Morrison Road, New Orleans, LA 70126, LA (dated 2026-07-30)."
     },
     "stock": {
-     "from_high": -5.2,
-     "chg_3m": 13.8,
-     "as_of": "2026-12-10"
+     "from_high": -9.0,
+     "chg_3m": 8.9,
+     "as_of": "2026-12-11"
     }
    },
    "judgment_updated": "2026-12-05",
@@ -471,6 +479,10 @@
     ],
     [
      "2026-12-11",
+     51
+    ],
+    [
+     "2026-12-12",
      51
     ]
    ]
@@ -511,6 +523,12 @@
    "tone": "critical"
   }
  ],
- "notes": [],
- "generated": "2026-12-11"
+ "notes": [
+  "Housing housing market unavailable (TimeoutError)",
+  "Retail consumer demand unavailable (TimeoutError)",
+  "Retail jobs across retail unavailable (TimeoutError)",
+  "Shipping freight and goods volume unavailable (TimeoutError)",
+  "Shipping jobs across delivery unavailable (TimeoutError)"
+ ],
+ "generated": "2026-12-12"
 }
