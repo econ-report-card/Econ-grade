@@ -1,21 +1,21 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "edition": "daily",
- "headline": "Prices fell 0.1% in November as gasoline dropped 8.6%, but core inflation is still running near 3.6%.",
- "summary": "Consumer prices dipped 0.1% in November, bringing yearly inflation down to 3.7% from 3.9%, almost entirely because gasoline fell 8.6%. Core prices rose 0.2% and are up 3.6% at an annual pace over three months, so the relief the day after the Fed's hike is real for budgets but not yet for the Fed. The Nasdaq fell 3.0% Thursday and is now 15.5% below its October high, as Employ America warns the AI investment boom has become the economy's biggest cyclical risk.",
+ "headline": "A Fed study finds the jump in diesel and jet fuel has added about 0.4 point to core inflation this year.",
+ "summary": "Fuel costs are reaching prices beyond the gas pump: a Fed staff note estimates refined fuel prices, up about 90% since January, have added roughly 0.4 point to core inflation and could add about 0.85% to core prices by the end of 2027. That helps explain why core inflation is still running near 3.6% even as gasoline fell in November. Forecasts for growth next year cluster around 1.6% to 2.5%, with tighter Fed policy now a drag.",
  "themes": [
   {
-   "title": "Gasoline pulled inflation down, but the core is still running hot",
-   "direction": "improving",
+   "title": "Expensive diesel and jet fuel are seeping into core inflation",
+   "direction": "worsening",
    "area": "Inflation",
-   "dashboard": "Inflation F (17): CPI now 3.7% from a year ago (was 3.9%); gas prices +17.4% from a year ago before this report; stress-test 'inflation stuck high' on watch",
-   "body": "The consumer price index fell 0.1% in November after rising 0.35% in October, and yearly inflation eased to 3.7% from 3.9%. Gasoline did most of the work, falling 8.6% in the month, though it is still 22% higher than a year ago. Core prices, which exclude food and energy, rose 0.24% and are up 2.9% from a year ago, but their three-month pace is 3.6% annualized, which is why Axios calls it relief 'with a catch.' One month of cheaper gas doesn't change the Fed's view; a second month of core near 0.2% would.",
-   "confidence": "high",
+   "dashboard": "Inflation F (17): core PCE 3.3% from a year ago; stress-test 'inflation stuck high' on watch (core PCE 3-month pace 3.6%)",
+   "body": "A Federal Reserve staff note published Friday finds that diesel and jet fuel prices have more than doubled since January, far more than crude oil, and that refined product prices are up roughly 90% by the producer price index. Based on past pass-through, that has added about 0.4 percentage point to core inflation through September and would add about 0.85% to the core PCE price level by the end of 2027 if prices stayed at September levels. Transportation services are most exposed: about $15 of a $100 taxi ride goes to refiners. This fits November's CPI, where gasoline fell 8.6% but core prices still rose at a 3.6% three-month pace. Marketplace reports diesel prices are now cooling from their record, which would slow this channel.",
+   "confidence": "medium",
    "sources": [
     {
-     "name": "FRED (St. Louis Fed)",
-     "title": "Consumer Price Index for All Urban Consumers",
-     "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
+     "name": "Federal Reserve (FEDS Notes)",
+     "title": "Slipping Through the Cracks: How Much Do Higher Refined Product Prices Add to Core Inflation?",
+     "url": "https://www.federalreserve.gov/econres/notes/feds-notes/slipping-through-the-cracks-how-much-do-higher-refined-product-prices-add-to-core-inflation-20261211.html"
     },
     {
      "name": "FRED (St. Louis Fed)",
@@ -23,49 +23,44 @@
      "url": "https://fred.stlouisfed.org/series/CPILFESL"
     },
     {
-     "name": "FRED (St. Louis Fed)",
-     "title": "CPI: Gasoline (all types)",
-     "url": "https://fred.stlouisfed.org/series/CUSR0000SETB01"
-    },
-    {
-     "name": "Axios",
-     "title": "Americans get inflation relief — with a catch",
-     "url": "https://www.axios.com/2026/12/10/inflation-consumer-price-index-november-2026"
+     "name": "Marketplace",
+     "title": "What's cooling record diesel prices?",
+     "url": "https://www.marketplace.org/episode/2026/12/07/whats-cooling-record-diesel-prices"
     }
    ]
   },
   {
-   "title": "Tech stocks fell sharply as a warning on the AI buildout landed",
-   "direction": "worsening",
-   "area": "Markets",
-   "dashboard": "Stress test: Nasdaq drop from its 1-year high on watch (trips at 20%); K-shape: top 1% own 51% of stocks",
-   "body": "The Nasdaq fell 3.0% on Thursday to 23,334, down 5.8% over the past week and 15.5% below its October 6 high, based on FRED daily closes. Employ America estimates that AI-exposed spending has risen to 7.8% of GDP, above the 6.2% peak of the late-1990s telecom boom and the 6.7% peak of the 2000s housing boom, and that AI-correlated stocks make up more than half of the S&P 500. Its view is that a reversal of that spending carries material recession risk over the next 18 months, even if the boom is concentrated in a few sectors. The dashboard's stock tripwire would trip at a 20% drop; it is on watch now.",
+   "title": "Growth forecasts for 2027 are converging lower as policy tightens",
+   "direction": "mixed",
+   "area": "Growth",
+   "dashboard": "Growth C+ (63): real GDP +2.3% from a year ago; NY Fed weekly index 3.75",
+   "body": "The New York Fed's research model now projects 2.6% growth for 2026 and 1.6% a year for 2027 through 2029, and says more restrictive monetary policy starts weighing on growth this quarter. The Fed's own projections, released Wednesday, are higher at 2.9% for 2026 and 2.5% for 2027. The Atlanta Fed's live estimate for this quarter is 1.5%. The model's big upward revision from September mostly reflects changes to the model itself, so the direction matters more than the level: forecasters agree growth slows next year, and disagree on how much.",
    "confidence": "medium",
    "sources": [
     {
-     "name": "FRED (St. Louis Fed)",
-     "title": "NASDAQ Composite Index",
-     "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "The New York Fed DSGE Model Forecast— December 2026",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/"
     },
     {
-     "name": "Employ America",
-     "title": "Fixed Investment Booms and Volatility: How We View the Macro Risks of the AI Buildout",
-     "url": "https://www.employamerica.org/macro-suite-commentary/fixed-investment-booms-and-volatility-how-we-view-the-macro-risks-of-the-ai-buildout/"
+     "name": "Federal Reserve",
+     "title": "Summary of Economic Projections, December 8–9, 2026",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
     },
     {
-     "name": "Economy Report Card",
-     "title": "Dashboard",
-     "url": "https://econ-report-card.github.io/Econ-grade/"
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
     }
    ]
   },
   {
-   "title": "Jobless claims rose from their low but remain low",
-   "direction": "steady",
+   "title": "Layoffs stay rare overall, but retail is shedding jobs",
+   "direction": "mixed",
    "area": "Labor",
-   "dashboard": "Labor C (53): jobless claims 4-week average now 192k; stress-test 'layoffs start' tripwire OK",
-   "body": "Initial jobless claims rose to 193,000 in the week to December 5 from 181,000, the lowest reading in a year. The four-week average edged down to 191,750 because an older, higher week dropped out. One week's rise is not a trend, and claims around 190,000 are still consistent with very few layoffs. The tripwire watches for a sustained rise from the low, so the next two reports matter more than this one.",
-   "confidence": "high",
+   "dashboard": "Labor C (53): unemployment 4.0%; jobless claims 193k last week (1-year low 181k); stress-test 'layoffs start' tripwire OK",
+   "body": "Initial jobless claims of 193,000 still describe very few layoffs nationwide. Within that, retail stands out: reporting this week says retail has lost the most jobs of any industry, more than tech, and a mall chain announced it will close all of its locations, putting more than 7,000 jobs at risk. Indeed Hiring Lab reports that a stalled labor market has dampened workers' outlook, immigrants most of all. A concentrated wave in one industry doesn't trip the national tripwire, but it is the kind of break that would show up first in weekly claims.",
+   "confidence": "low",
    "sources": [
     {
      "name": "FRED (St. Louis Fed)",
@@ -73,14 +68,29 @@
      "url": "https://fred.stlouisfed.org/series/ICSA"
     },
     {
-     "name": "Economy Report Card",
-     "title": "Dashboard",
-     "url": "https://econ-report-card.github.io/Econ-grade/"
+     "name": "MassLive",
+     "title": "Mall staple to close all locations, 7K+ employees face job uncertainty amid bankruptcy",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPb1l6SkxLWmF2SV9DcFEzT00zVjFKWFJNVnppdXJYc0JtU3V2dXJnalBCem1qbkpEMUZ2VmtjcTMzMUV3VllwN0ppU2tKZXc1dENvMWxqX25XMmhUb216d1JCZ3VBOV9HVXJXMTNOWEpvOExLbzVyVnVFcXJRUC1NS0VvZDhWeDRQVWF0S05Fa1BfcnVaME00WktMaEdhdVhFX0E3RlNPQ1RXc0FmaE9YR1BnU2VCRU1NVDhuUTgwQmRVc3hhS1FkQUVVOA?oc=5"
+    },
+    {
+     "name": "The American Bazaar",
+     "title": "Tech layoffs make headlines, but retail has lost the most jobs in America",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObE9lS0luWWMzYzBoUzhsNDBtc2Z0d1ZPUGg0V3JBVTM4NVBpeXVaTzJmLS1CeWltMnpyYXd4S19yOHdKVy1XQ2ZzUmVlNTZJVmpVNHl5dkJadWRDT3h0UF81NnlGWUJjWlB4MFQwLXg2S2hRbFBaUVBQa3hXeXNOdWdKUi1SblVtNXJweWlVMFNkaC1lbnNQSXBKRTBNZVVwMjNQNlZ0d3dHY0g0djFnM2s0YVJMOGJOMFBz?oc=5"
+    },
+    {
+     "name": "Indeed Hiring Lab",
+     "title": "The Immigrant Optimism Premium Fades",
+     "url": "https://hiringlab.indeed.com/2026/12/11/the-immigrant-optimism-premium-fades/"
     }
    ]
   }
  ],
  "calendar": [
+  {
+   "when": "Today",
+   "what": "No major US releases (Saturday)",
+   "why": "A good day to read the Fed note on fuel costs above."
+  },
   {
    "when": "Wed Dec 16",
    "what": "Atlanta Fed GDPNow update (now 1.5%)",
@@ -93,130 +103,119 @@
   }
  ],
  "question": {
-  "text": "If the AI investment boom is now a larger share of the economy than the telecom and housing booms were at their peaks, what happens to jobs that don't look AI-related when it cools?",
+  "text": "If fuel costs keep working their way into everyday prices through 2027, can the Fed bring inflation down without slowing the job market further?",
   "reading": [
    {
-    "name": "Employ America",
-    "title": "Fixed Investment Booms and Volatility: How We View the Macro Risks of the AI Buildout",
-    "url": "https://www.employamerica.org/macro-suite-commentary/fixed-investment-booms-and-volatility-how-we-view-the-macro-risks-of-the-ai-buildout/"
+    "name": "Federal Reserve (FEDS Notes)",
+    "title": "Slipping Through the Cracks: How Much Do Higher Refined Product Prices Add to Core Inflation?",
+    "url": "https://www.federalreserve.gov/econres/notes/feds-notes/slipping-through-the-cracks-how-much-do-higher-refined-product-prices-add-to-core-inflation-20261211.html"
    },
    {
-    "name": "Marketplace",
-    "title": "What'll it take to un-stick inflation?",
-    "url": "https://www.marketplace.org/episode/2026/12/10/whatll-it-take-to-unstick-inflation"
+    "name": "Federal Reserve (FEDS Notes)",
+    "title": "Consumer Sentiment Still Matters: How Consumers Responded to the 2025 Tariffs",
+    "url": "https://www.federalreserve.gov/econres/notes/feds-notes/consumer-sentiment-still-matters-how-consumers-responded-to-the-2025-tariffs-20261211.html"
    },
    {
-    "name": "Federal Reserve",
-    "title": "Federal Reserve issues FOMC statement",
-    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    "name": "Liberty Street Economics (NY Fed)",
+    "title": "The New York Fed DSGE Model Forecast— December 2026",
+    "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/"
    }
   ]
  },
  "headlines": [
   {
    "source": "Axios",
-   "title": "U.S. inflation cools sharply as gasoline prices drop",
-   "url": "https://www.axios.com/2026/12/10/cpi-inflation-november-fed"
+   "title": "Senate clears key hurdle to avert government shutdown",
+   "url": "https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline"
   },
   {
    "source": "Axios",
-   "title": "Americans get inflation relief — with a catch",
-   "url": "https://www.axios.com/2026/12/10/inflation-consumer-price-index-november-2026"
-  },
-  {
-   "source": "Marketplace",
-   "title": "What'll it take to un-stick inflation?",
-   "url": "https://www.marketplace.org/episode/2026/12/10/whatll-it-take-to-unstick-inflation"
-  },
-  {
-   "source": "Marketplace",
-   "title": "After a Fed rate hike, what happens to borrowers?",
-   "url": "https://www.marketplace.org/episode/2026/12/09/after-a-fed-rate-hike-what-happens-to-borrowers"
+   "title": "Why taxing AI energy use could gain steam",
+   "url": "https://www.axios.com/2026/12/11/taxing-ai-energy-gain-steam"
   },
   {
    "source": "Axios",
-   "title": "States report payroll disruptions amid cyber threat avalanche",
-   "url": "https://www.axios.com/2026/12/10/payroll-delays-states-cyber-incident"
+   "title": "Fast food's latest selling point? Feeling like a kid again",
+   "url": "https://www.axios.com/2026/12/11/fast-food-holiday-meals-toys-adults-collectibles"
+  },
+  {
+   "source": "Marketplace",
+   "title": "It’s good for the Fed to “shake it up\"",
+   "url": "https://www.marketplace.org/episode/2026/12/11/its-good-for-the-fed-to-shake-it-up"
   }
  ],
  "recap": [
   {
-   "kick": "Inflation cools",
-   "big": "3.7%",
-   "tone": "good",
-   "hl": "Yearly inflation eased to 3.7% from 3.9% as prices dipped 0.1% in November.",
-   "why": "Cheaper gas is real relief for budgets, but core prices are still rising at a 3.6% pace.",
-   "watch": "December's core reading: another 0.2% would start to convince the Fed.",
+   "kick": "Fuel costs spread",
+   "big": "+0.4 pts",
+   "tone": "warning",
+   "hl": "Pricier diesel and jet fuel added about 0.4 point to core inflation, a Fed study finds.",
+   "why": "Fuel is built into the cost of rides, flights and deliveries, so it shows up far beyond the gas pump.",
+   "watch": "Diesel is cooling from its record; if it keeps falling, this pressure fades in 2027.",
    "sources": [
     {
-     "name": "FRED (St. Louis Fed)",
-     "title": "Consumer Price Index for All Urban Consumers",
-     "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
+     "name": "Federal Reserve (FEDS Notes)",
+     "title": "Slipping Through the Cracks: How Much Do Higher Refined Product Prices Add to Core Inflation?",
+     "url": "https://www.federalreserve.gov/econres/notes/feds-notes/slipping-through-the-cracks-how-much-do-higher-refined-product-prices-add-to-core-inflation-20261211.html"
     },
     {
-     "name": "Axios",
-     "title": "Americans get inflation relief — with a catch",
-     "url": "https://www.axios.com/2026/12/10/inflation-consumer-price-index-november-2026"
+     "name": "Marketplace",
+     "title": "What's cooling record diesel prices?",
+     "url": "https://www.marketplace.org/episode/2026/12/07/whats-cooling-record-diesel-prices"
     }
    ]
   },
   {
-   "kick": "Gas drops",
-   "big": "−8.6%",
-   "tone": "good",
-   "hl": "Gasoline prices fell 8.6% in November.",
-   "why": "Fuel hits lower-income budgets hardest, and gas is still 22% pricier than a year ago.",
-   "sources": [
-    {
-     "name": "FRED (St. Louis Fed)",
-     "title": "CPI: Gasoline (all types)",
-     "url": "https://fred.stlouisfed.org/series/CUSR0000SETB01"
-    },
-    {
-     "name": "Axios",
-     "title": "U.S. inflation cools sharply as gasoline prices drop",
-     "url": "https://www.axios.com/2026/12/10/cpi-inflation-november-fed"
-    }
-   ]
-  },
-  {
-   "kick": "Tech slides",
-   "big": "−3.0%",
+   "kick": "Fuel prices",
+   "big": "2x",
    "tone": "serious",
-   "hl": "The Nasdaq fell 3.0% Thursday and is 15.5% below its October high.",
-   "why": "AI-linked stocks are over half of the S&P 500, so a tech slide moves the whole market.",
-   "watch": "A 20% drop would trip the dashboard's stock-market tripwire.",
+   "hl": "Diesel and jet fuel prices have more than doubled since January.",
+   "why": "About $15 of a $100 taxi ride goes to refiners, the Fed note estimates.",
    "sources": [
     {
-     "name": "FRED (St. Louis Fed)",
-     "title": "NASDAQ Composite Index",
-     "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
-    },
-    {
-     "name": "Employ America",
-     "title": "Fixed Investment Booms and Volatility: How We View the Macro Risks of the AI Buildout",
-     "url": "https://www.employamerica.org/macro-suite-commentary/fixed-investment-booms-and-volatility-how-we-view-the-macro-risks-of-the-ai-buildout/"
+     "name": "Federal Reserve (FEDS Notes)",
+     "title": "Slipping Through the Cracks: How Much Do Higher Refined Product Prices Add to Core Inflation?",
+     "url": "https://www.federalreserve.gov/econres/notes/feds-notes/slipping-through-the-cracks-how-much-do-higher-refined-product-prices-add-to-core-inflation-20261211.html"
     }
    ]
   },
   {
-   "kick": "Jobless claims",
-   "big": "193k",
-   "tone": "neutral",
-   "hl": "Jobless claims rose to 193,000 from a 1-year low of 181,000.",
-   "why": "Still a very low level of layoffs; one week's rise isn't a trend.",
+   "kick": "Growth next year",
+   "big": "1.6%",
+   "tone": "warning",
+   "hl": "The NY Fed's model sees growth slowing to 1.6% a year from 2027.",
+   "why": "Higher rates start weighing on growth this quarter, the model finds.",
    "sources": [
     {
-     "name": "FRED (St. Louis Fed)",
-     "title": "Initial Claims",
-     "url": "https://fred.stlouisfed.org/series/ICSA"
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "The New York Fed DSGE Model Forecast— December 2026",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/the-new-york-fed-dsge-model-forecast-december-2026/"
+    }
+   ]
+  },
+  {
+   "kick": "Retail jobs",
+   "big": "7,000+",
+   "tone": "serious",
+   "hl": "A mall chain is closing every store, putting more than 7,000 jobs at risk.",
+   "why": "One report finds retail has lost the most jobs of any industry, even as layoffs stay rare overall.",
+   "sources": [
+    {
+     "name": "MassLive",
+     "title": "Mall staple to close all locations, 7K+ employees face job uncertainty amid bankruptcy",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPb1l6SkxLWmF2SV9DcFEzT00zVjFKWFJNVnppdXJYc0JtU3V2dXJnalBCem1qbkpEMUZ2VmtjcTMzMUV3VllwN0ppU2tKZXc1dENvMWxqX25XMmhUb216d1JCZ3VBOV9HVXJXMTNOWEpvOExLbzVyVnVFcXJRUC1NS0VvZDhWeDRQVWF0S05Fa1BfcnVaME00WktMaEdhdVhFX0E3RlNPQ1RXc0FmaE9YR1BnU2VCRU1NVDhuUTgwQmRVc3hhS1FkQUVVOA?oc=5"
+    },
+    {
+     "name": "The American Bazaar",
+     "title": "Tech layoffs make headlines, but retail has lost the most jobs in America",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObE9lS0luWWMzYzBoUzhsNDBtc2Z0d1ZPUGg0V3JBVTM4NVBpeXVaTzJmLS1CeWltMnpyYXd4S19yOHdKVy1XQ2ZzUmVlNTZJVmpVNHl5dkJadWRDT3h0UF81NnlGWUJjWlB4MFQwLXg2S2hRbFBaUVBQa3hXeXNOdWdKUi1SblVtNXJweWlVMFNkaC1lbnNQSXBKRTBNZVVwMjNQNlZ0d3dHY0g0djFnM2s0YVJMOGJOMFBz?oc=5"
     }
    ]
   }
  ],
  "ai_watch": {
   "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
-  "take": "No signal had new data, so the scorecard holds at 7 of 8. The layoff trigger moved slightly closer: initial jobless claims rose to 193,000 from a 1-year low of 181,000, though they remain low. Employ America now argues the AI investment boom itself is the main cyclical risk, which would turn quiet non-backfilling into layoffs only if that spending reverses. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "take": "This morning's inputs didn't include a fresh scorecard, so these are the latest readings, unchanged since Thursday: 7 of 8 signals fit. The layoff trigger moved slightly closer this week as claims rose to 193,000 from a 1-year low of 181,000, still a very low level. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
   "trigger": false,
   "signals": [
    {
@@ -278,7 +277,7 @@
   ]
  },
  "company_watch": {
-  "take": "No change today: the housing & mortgage company 71 (Caution), the shipping company 51 (Watch) and the retailer 49 (Watch). There was no new reporting on any of the three and no new state layoff notices. Lower gasoline prices help the retailer's customers, while the mortgage rate at 7.23% keeps pressure on housing.",
+  "take": "Scores are unchanged: the housing & mortgage company 71 (Caution), the shipping company 51 (Watch) and the retailer 49 (Watch). The housing company's own research this week found pending home sales at a new low and new listings at their lowest since late 2023, and its economists expect another Fed hike in late January; that keeps housing the most pressured of the three. Reporting on the shipping company focused on rising labor costs ahead of its union contract talks, a cost-cutting pressure to watch rather than a change in its gauge.",
   "companies": [
    {
     "key": "housing",
@@ -302,15 +301,46 @@
     "level": "Watch"
    }
   ],
-  "articles": []
+  "articles": [
+   {
+    "company": "shipping",
+    "source": "Yahoo Finance",
+    "title": "Labor Costs Loom Over [shipping company] in 2027 Ahead of Teamsters Contract Talks",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLUlFQXdlck5yQXRhWFYtUGhtUmFTbGpXWFFZcnlLWnlEczVscU9SakRjWmxVdWlvVERmQ3J3WFRHMnR6NlFSbjJ1Yk9iQVNQUzU2TXB3MUNuNnFKT0FSYWoxamc2SEhBQmpDQ2ViTmg1dHdJLWxTT0FWaHlzLUplZk94dDFRYVlOeFBBSEQ1RG9mbWxu?oc=5",
+    "why": "Labor costs ahead of union talks bear on the cost-cutting factor."
+   },
+   {
+    "company": "shipping",
+    "source": "Briefs Finance",
+    "title": "JPMorgan Downgrades [shipping company] Ahead of 2028 Talks",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUUFtS19zRzhfQUI1cE5nckJLVW1Fdm5sZDlyUUotT3otdkszdTlWbjVDU3MwbElCSG1jWVJIaFF5c0M1emdsWEU5ZktkRFVnSWdMYUVMRk92Z3JSdlhDcUFXN25rNEFLc1lDQmpITmlMdzN6MjJtbHRNQVlFOFlnVS1LaEVkem1sMHJ4R3Y1SVVRdw?oc=5",
+    "why": "An analyst downgrade tied to contract talks bears on financial strength."
+   },
+   {
+    "company": "all",
+    "source": "MassLive",
+    "title": "Mall staple to close all locations, 7K+ employees face job uncertainty amid bankruptcy",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPb1l6SkxLWmF2SV9DcFEzT00zVjFKWFJNVnppdXJYc0JtU3V2dXJnalBCem1qbkpEMUZ2VmtjcTMzMUV3VllwN0ppU2tKZXc1dENvMWxqX25XMmhUb216d1JCZ3VBOV9HVXJXMTNOWEpvOExLbzVyVnVFcXJRUC1NS0VvZDhWeDRQVWF0S05Fa1BfcnVaME00WktMaEdhdVhFX0E3RlNPQ1RXc0FmaE9YR1BnU2VCRU1NVDhuUTgwQmRVc3hhS1FkQUVVOA?oc=5",
+    "why": "Store closures across retail bear on the 'jobs across retail' factor."
+   },
+   {
+    "company": "all",
+    "source": "The American Bazaar",
+    "title": "Tech layoffs make headlines, but retail has lost the most jobs in America",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObE9lS0luWWMzYzBoUzhsNDBtc2Z0d1ZPUGg0V3JBVTM4NVBpeXVaTzJmLS1CeWltMnpyYXd4S19yOHdKVy1XQ2ZzUmVlNTZJVmpVNHl5dkJadWRDT3h0UF81NnlGWUJjWlB4MFQwLXg2S2hRbFBaUVBQa3hXeXNOdWdKUi1SblVtNXJweWlVMFNkaC1lbnNQSXBKRTBNZVVwMjNQNlZ0d3dHY0g0djFnM2s0YVJMOGJOMFBz?oc=5",
+    "why": "Retail job losses across the industry bear on the retailer's industry factor."
+   }
+  ]
  },
  "sources_used": [
-  "FRED (St. Louis Fed)",
-  "BLS (via FRED)",
-  "Employ America",
-  "Axios",
-  "Marketplace",
   "Federal Reserve",
-  "Atlanta Fed"
+  "Liberty Street Economics (NY Fed)",
+  "Atlanta Fed",
+  "FRED (St. Louis Fed)",
+  "Marketplace",
+  "Indeed Hiring Lab",
+  "MassLive",
+  "The American Bazaar",
+  "Axios"
  ]
 }
