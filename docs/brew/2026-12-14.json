@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-14",
+ "edition": "daily",
+ "headline": "A quiet Monday after a hawkish week, with this week's growth and jobless-claims updates the readings to watch.",
+ "summary": "No major US data is due today. Last week left three open questions: whether the drop in the fourth-quarter growth estimate holds (Wednesday's GDPNow update), whether layoffs are starting to rise (Thursday's claims) and whether pressure on oil from tensions with Iran returns. Market and dashboard data are delayed this morning because the St. Louis Fed's data service isn't responding.",
+ "themes": [
+  {
+   "title": "Tensions with Iran put oil back in focus",
+   "direction": "worsening",
+   "area": "Global",
+   "dashboard": "Gas prices +17.4% from a year ago; stress-test 'inflation stuck high' on watch",
+   "body": "Axios reports that the president is weighing strikes on Iran and will meet Israel's new prime minister, while Saudi Arabia's defense minister plans to urge de-escalation. These reports don't include prices, but they matter because energy is already the main source of stubborn inflation: a Fed staff note found pricier diesel and jet fuel added about 0.4 point to core inflation this year. Oil was last at $84.21 a barrel on December 8, down 2.9% over that week. A renewed rise would work against the relief in November's gasoline prices.",
+   "confidence": "low",
+   "sources": [
+    {
+     "name": "Axios",
+     "title": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
+     "url": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran"
+    },
+    {
+     "name": "Axios",
+     "title": "Scoop: Saudi defense minister to meet Trump, urge deescalation in Iran",
+     "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran"
+    },
+    {
+     "name": "Federal Reserve (FEDS Notes)",
+     "title": "Slipping Through the Cracks: How Much Do Higher Refined Product Prices Add to Core Inflation?",
+     "url": "https://www.federalreserve.gov/econres/notes/feds-notes/slipping-through-the-cracks-how-much-do-higher-refined-product-prices-add-to-core-inflation-20261211.html"
+    }
+   ]
+  },
+  {
+   "title": "This week tests last week's growth scare",
+   "direction": "mixed",
+   "area": "Growth",
+   "dashboard": "Growth C+ (63); GDPNow fourth-quarter estimate 1.5%",
+   "body": "The Atlanta Fed's growth estimate fell from 3.1% to 1.5% last week, mostly because October imports jumped. Its update on Wednesday will show whether that holds as more data arrive. The Fed projects 2.9% growth for this year and 2.5% for next, so a recovery in the estimate would support its view that the economy can absorb higher rates; a further fall would challenge it.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    },
+    {
+     "name": "Federal Reserve",
+     "title": "Summary of Economic Projections, December 8–9, 2026",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+    }
+   ]
+  },
+  {
+   "title": "The politics of the AI boom are heating up",
+   "direction": "mixed",
+   "area": "Policy",
+   "dashboard": "AI & work watch: 7 of 8 signals fit; stress test: Nasdaq drop from its 1-year high on watch",
+   "body": "Axios reports that unions are warning Democrats considering 2028 runs not to ban data centers, after the vice president urged CEOs to share AI gains with workers. Both point to the same tension: AI spending supports jobs and growth now, while its benefits to workers are uncertain. Employ America estimates AI-related spending has reached 7.8% of GDP, so policy that slows the buildout would affect the wider economy, not just tech.",
+   "confidence": "low",
+   "sources": [
+    {
+     "name": "Axios",
+     "title": "Unions warn Dems weighing 2028 campaigns: Don't ban data centers",
+     "url": "https://www.axios.com/2026/12/13/unions-democrats-data-centers"
+    },
+    {
+     "name": "Axios",
+     "title": "Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains",
+     "url": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains"
+    },
+    {
+     "name": "Employ America",
+     "title": "Fixed Investment Booms and Volatility: How We View the Macro Risks of the AI Buildout",
+     "url": "https://www.employamerica.org/macro-suite-commentary/fixed-investment-booms-and-volatility-how-we-view-the-macro-risks-of-the-ai-buildout/"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Today",
+   "what": "No major US releases",
+   "why": "Readings on the dashboard won't move today."
+  },
+  {
+   "when": "Wed Dec 16",
+   "what": "Atlanta Fed GDPNow update (now 1.5%)",
+   "why": "Whether the fourth-quarter estimate recovers from the trade-driven cut (Growth area)."
+  },
+  {
+   "when": "Thu Dec 17 8:30 am ET",
+   "what": "Weekly jobless claims",
+   "why": "The stress-test layoffs tripwire: a second weekly rise would start to matter."
+  },
+  {
+   "when": "Fri Dec 18 8:30 am ET",
+   "what": "US international transactions, 3rd quarter (BEA)",
+   "why": "Context for the wider trade gap behind the lower growth estimate."
+  }
+ ],
+ "question": {
+  "text": "If AI spending is holding up growth and jobs now, should policymakers slow it down before the benefits reach workers, or let it run and deal with the risks later?",
+  "reading": [
+   {
+    "name": "Employ America",
+    "title": "Fixed Investment Booms and Volatility: How We View the Macro Risks of the AI Buildout",
+    "url": "https://www.employamerica.org/macro-suite-commentary/fixed-investment-booms-and-volatility-how-we-view-the-macro-risks-of-the-ai-buildout/"
+   },
+   {
+    "name": "Axios",
+    "title": "Exclusive: Vance warns of anti-AI revolution, prods CEOs to share gains",
+    "url": "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains"
+   },
+   {
+    "name": "Indeed Hiring Lab",
+    "title": "The Immigrant Optimism Premium Fades",
+    "url": "https://hiringlab.indeed.com/2026/12/11/the-immigrant-optimism-premium-fades/"
+   }
+  ]
+ },
+ "headlines": [
+  {
+   "source": "Axios",
+   "title": "Unions warn Dems weighing 2028 campaigns: Don't ban data centers",
+   "url": "https://www.axios.com/2026/12/13/unions-democrats-data-centers"
+  },
+  {
+   "source": "Axios",
+   "title": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
+   "url": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran"
+  },
+  {
+   "source": "Axios",
+   "title": "Exclusive: Visa CEO Ryan McInerney elected Business Roundtable chair",
+   "url": "https://www.axios.com/2026/12/13/visa-ceo-ryan-mcinerney-business-roundtable-chair"
+  },
+  {
+   "source": "Axios",
+   "title": "This Christmas, AI could spoil Santa's magic",
+   "url": "https://www.axios.com/2026/12/13/christmas-2026-ai-santa-chatgpt"
+  }
+ ],
+ "recap": [
+  {
+   "kick": "Iran and oil",
+   "tone": "warning",
+   "hl": "The president is weighing strikes on Iran, Axios reports.",
+   "why": "Energy is already the stickiest part of inflation; a jump in oil would undo November's relief at the pump.",
+   "watch": "Oil prices this week, last at $84.21 a barrel.",
+   "sources": [
+    {
+     "name": "Axios",
+     "title": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
+     "url": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran"
+    },
+    {
+     "name": "Axios",
+     "title": "Scoop: Saudi defense minister to meet Trump, urge deescalation in Iran",
+     "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran"
+    }
+   ]
+  },
+  {
+   "kick": "Week ahead",
+   "big": "1.5%",
+   "tone": "neutral",
+   "hl": "Wednesday's update shows whether the 1.5% growth estimate holds.",
+   "why": "A rebound would back the Fed's view that the economy can take higher rates.",
+   "sources": [
+    {
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    }
+   ]
+  },
+  {
+   "kick": "AI politics",
+   "tone": "neutral",
+   "hl": "Unions are warning Democrats not to ban data centers.",
+   "why": "AI construction supports jobs now, while the gains to workers are still uncertain.",
+   "sources": [
+    {
+     "name": "Axios",
+     "title": "Unions warn Dems weighing 2028 campaigns: Don't ban data centers",
+     "url": "https://www.axios.com/2026/12/13/unions-democrats-data-centers"
+    }
+   ]
+  }
+ ],
+ "ai_watch": {
+  "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
+  "take": "No signal had new data, so the scorecard holds at 7 of 8 and the layoff trigger is where it was: claims at 193,000, up from a 1-year low of 181,000. Thursday's claims report is the next check. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "trigger": false,
+  "signals": [
+   {
+    "name": "Output rising without more work hours",
+    "fits": true,
+    "reading": "Output per hour +2.1% in a year (2010s average +1.3%); hours worked +0.2%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Workers' share of business income falling",
+    "fits": true,
+    "reading": "Labor share index 93.7: -1.5 in a year, -7.0 in five years",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Profits growing much faster than pay",
+    "fits": true,
+    "reading": "After-tax profits +18.3% in a year; total wages and salaries +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Jobs in exposed white-collar fields shrinking",
+    "fits": true,
+    "reading": "Information + computer-design jobs -2.7% in a year vs all jobs +0.5%",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Fewer job postings for AI-exposed roles",
+    "fits": true,
+    "reading": "Indeed postings for exposed roles at 83% of pre-pandemic vs 118% for other roles; +3% vs +9% in a year",
+    "as_of": "2026-11-13",
+    "new": false
+   },
+   {
+    "name": "Young college graduates struggling more than everyone else",
+    "fits": true,
+    "reading": "Unemployment for college grads aged 20–24 7.0% vs 4.0% overall (gap +2.6 pts, typical +0.4)",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Money shifting from people to software",
+    "fits": false,
+    "reading": "Business software investment +9.6% in a year vs all business investment +12.5% and wages +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Low hiring, low layoffs",
+    "fits": true,
+    "reading": "Hiring rate 3.4% (2015–19 average 3.8%); jobless claims +0% above their 1-year low",
+    "as_of": "2026-10-01",
+    "new": false
+   }
+  ]
+ },
+ "company_watch": {
+  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 51 (Watch) and the retailer 49 (Watch). Weekend coverage of the shipping company's union leadership is background to next year's contract talks rather than news that moves its gauge, and another department-store closure adds to the run of retail store layoffs.",
+  "companies": [
+   {
+    "key": "housing",
+    "label": "Housing & mortgage company",
+    "short": "Housing",
+    "score": 71,
+    "level": "Caution"
+   },
+   {
+    "key": "retail",
+    "label": "Retail company",
+    "short": "Retail",
+    "score": 49,
+    "level": "Watch"
+   },
+   {
+    "key": "shipping",
+    "label": "Shipping company",
+    "short": "Shipping",
+    "score": 51,
+    "level": "Watch"
+   }
+  ],
+  "articles": []
+ },
+ "sources_used": [
+  "Axios",
+  "Federal Reserve",
+  "Atlanta Fed",
+  "Employ America",
+  "Indeed Hiring Lab",
+  "FRED (St. Louis Fed)"
+ ]
+}
