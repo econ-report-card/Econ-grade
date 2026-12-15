@@ -1,0 +1,286 @@
+{
+ "date": "2026-12-15",
+ "edition": "daily",
+ "headline": "A large aerospace employer is cutting 835 jobs in Washington state as attention turns to Thursday's layoff data.",
+ "summary": "Layoff announcements are picking up at individual employers, including 835 aerospace jobs in Washington state, though national jobless claims were last at a low 193,000. A NY Fed study finds that when flood insurance moved to risk-based prices, lower-income communities dropped coverage the most, a reminder of how thin household cushions are. Wednesday's growth estimate and Thursday's claims are this week's key readings; market data remain delayed because the St. Louis Fed's data service isn't responding.",
+ "themes": [
+  {
+   "title": "Layoffs are showing up at individual employers",
+   "direction": "worsening",
+   "area": "Labor",
+   "dashboard": "Labor C (53): jobless claims 193k last week (1-year low 181k); stress-test 'layoffs start' tripwire OK",
+   "body": "News reports show layoffs at a large aerospace manufacturer reaching 835 workers across several locations. Separately, the federal government agreed to new restrictions on layoffs of its own employees. National jobless claims, at 193,000 last week, still describe very few layoffs overall, so these are scattered rather than broad. Thursday's claims report will show whether they are adding up; two rises in a row would start to matter.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "The Spokesman-Review",
+     "title": "Boeing layoffs reach 835 WA workers",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdkgtNDFwNGNOR1pxZUlaZjBUZWd6REpURV9iRXhyQkxTMmpuWVJnbjl0bTdhQ3g4ZGRSRkxadjVZSDRxeEZabEhkdTJOQ2c5c3BuQzNtNjVBNi1OakRVc0xkYnFrOXE2ZFR6Z0MwQ1BrRnFUQUpnbVpuY21nTVpaVHpNMkYyVjVLYVE?oc=5"
+    },
+    {
+     "name": "Yahoo Finance",
+     "title": "Boeing layoffs affect more than 800 employees across multiple WA locations",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYjZqdkdsREZ4eU9LTWdjMGtVck14SHZMNUd4LThxcWx1YlAyR08yemJab0xJdHpwX2p6d1JoaFMza19maVJYazQ1dzl1c2ZzcXpDXzgtN1UycDZ1Rl9NTjFzejBvNTVoeUZLN05YMVRVbGRZTmJJaEd6S3Q4S2N2dUliaTVRUTNUeTg0VF9yWVpuQVkzSGEyTzl4NA?oc=5"
+    },
+    {
+     "name": "Federal News Network",
+     "title": "Trump administration agrees to new restrictions on federal employee layoffs",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT21JMlR4U2NMamJVTlByQnZvTFlGZGVxSWdqcDJ6dE9YVHo3YkoxZHZ0bkRBN0pRLW1ZOXN1UjVnbmFLZTFYUDNXYm9laGtVaWdWeVJwZi1ZMmFWbXI0c1BEXzU4UkduYjk0SmZPeDNnLVNKM0dheEdHVTlHYnJnRjlhWE1EWDNmTUl3TWJTNWRoWmdBek9BWERGRks4S2NWNEdCdWlfY3ROQ01xNjU3YXQ2Tk5PV2NQTHN1eTIyTWpuWlE?oc=5"
+    },
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "Initial Claims",
+     "url": "https://fred.stlouisfed.org/series/ICSA"
+    }
+   ]
+  },
+  {
+   "title": "Lower-income households are dropping flood insurance as prices rise",
+   "direction": "worsening",
+   "area": "Consumer",
+   "dashboard": "Cushions: Mixed (paychecks and savings thin); K-shape: lower-income strain Elevated",
+   "body": "A NY Fed study finds that after flood insurance moved to risk-based pricing in 2021–22, national single-family policies fell about 14%, from 3.37 million in 2021 to 2.90 million in 2025, mostly where coverage is voluntary. Renewal rates fell 1.3 to 1.6 points more in lower-income communities than in higher-income ones, and the drop among lower-income households was about twice as large for higher-risk homes. That fits the dashboard's cushions reading: households without savings are cutting protection rather than absorbing higher costs, which leaves them more exposed to a shock.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "When Flood Insurance Prices Reflect Risk, Who Stays Covered?",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/when-flood-insurance-prices-reflect-risk-who-stays-covered/"
+    }
+   ]
+  },
+  {
+   "title": "Diplomacy may ease some energy risk",
+   "direction": "improving",
+   "area": "Global",
+   "dashboard": "Gas prices +17.4% from a year ago; stress-test 'inflation stuck high' on watch",
+   "body": "Axios reports the president said Russia agreed to extend a holiday ceasefire with Ukraine and that Saudi Arabia's defense minister lobbied for de-escalation with Iran. Neither report includes oil prices, and oil data are delayed this morning. They matter because a Fed staff note found pricier diesel and jet fuel added about 0.4 point to core inflation this year; lower geopolitical risk would help that fade.",
+   "confidence": "low",
+   "sources": [
+    {
+     "name": "Axios",
+     "title": "Trump: Putin agrees to extend holiday ceasefire with Ukraine",
+     "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
+    },
+    {
+     "name": "Axios",
+     "title": "Scoop: Saudi defense minister lobbies Trump for deescalation in Iran",
+     "url": "https://www.axios.com/2026/12/13/saudi-defense-minister-meet-trump-deescalation-iran"
+    },
+    {
+     "name": "Federal Reserve (FEDS Notes)",
+     "title": "Slipping Through the Cracks: How Much Do Higher Refined Product Prices Add to Core Inflation?",
+     "url": "https://www.federalreserve.gov/econres/notes/feds-notes/slipping-through-the-cracks-how-much-do-higher-refined-product-prices-add-to-core-inflation-20261211.html"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Wed Dec 16",
+   "what": "Atlanta Fed GDPNow update (now 1.5%)",
+   "why": "Whether the fourth-quarter estimate recovers from the trade-driven cut (Growth area)."
+  },
+  {
+   "when": "Thu Dec 17 8:30 am ET",
+   "what": "Weekly jobless claims",
+   "why": "The stress-test layoffs tripwire: a second weekly rise would start to matter."
+  },
+  {
+   "when": "Fri Dec 18 8:30 am ET",
+   "what": "US international transactions, 3rd quarter (BEA)",
+   "why": "Context for the wider trade gap behind the lower growth estimate."
+  },
+  {
+   "when": "Wed Dec 23 8:30 am ET",
+   "what": "Personal income and spending with PCE inflation, November (BEA)",
+   "why": "The Fed's preferred inflation gauge and the stress-test core PCE tripwire."
+  }
+ ],
+ "question": {
+  "text": "When insurance prices finally reflect real risk, people who can least afford a loss drop coverage first. Who should carry that risk?",
+  "reading": [
+   {
+    "name": "Liberty Street Economics (NY Fed)",
+    "title": "When Flood Insurance Prices Reflect Risk, Who Stays Covered?",
+    "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/when-flood-insurance-prices-reflect-risk-who-stays-covered/"
+   },
+   {
+    "name": "Marketplace",
+    "title": "To fund Social Security, we've got a few options",
+    "url": "https://www.marketplace.org/episode/2026/12/14/to-fund-social-security-weve-got-a-few-options"
+   },
+   {
+    "name": "Federal Reserve",
+    "title": "Summary of Economic Projections, December 8–9, 2026",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+   }
+  ]
+ },
+ "headlines": [
+  {
+   "source": "Axios",
+   "title": "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
+   "url": "https://www.axios.com/2026/12/14/lisa-cook-hearing-ambush-mortgage-fraud"
+  },
+  {
+   "source": "Axios",
+   "title": "Trump: Putin agrees to extend holiday ceasefire with Ukraine",
+   "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
+  },
+  {
+   "source": "Axios",
+   "title": "AI anxiety defines 2026's words of the year",
+   "url": "https://www.axios.com/2026/12/14/ai-human-words-of-the-year"
+  },
+  {
+   "source": "Marketplace",
+   "title": "To fund Social Security, we've got a few options",
+   "url": "https://www.marketplace.org/episode/2026/12/14/to-fund-social-security-weve-got-a-few-options"
+  }
+ ],
+ "recap": [
+  {
+   "kick": "Layoff news",
+   "big": "835",
+   "tone": "serious",
+   "hl": "An aerospace manufacturer's layoffs reached 835 workers in Washington state.",
+   "why": "Cuts are showing up employer by employer, even though national layoffs are still low.",
+   "watch": "Thursday's jobless claims.",
+   "sources": [
+    {
+     "name": "The Spokesman-Review",
+     "title": "Boeing layoffs reach 835 WA workers",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdkgtNDFwNGNOR1pxZUlaZjBUZWd6REpURV9iRXhyQkxTMmpuWVJnbjl0bTdhQ3g4ZGRSRkxadjVZSDRxeEZabEhkdTJOQ2c5c3BuQzNtNjVBNi1OakRVc0xkYnFrOXE2ZFR6Z0MwQ1BrRnFUQUpnbVpuY21nTVpaVHpNMkYyVjVLYVE?oc=5"
+    }
+   ]
+  },
+  {
+   "kick": "Flood insurance",
+   "big": "−14%",
+   "tone": "warning",
+   "hl": "Flood insurance policies fell 14% after prices moved to match risk.",
+   "why": "Lower-income communities dropped coverage most, leaving them exposed to the losses they can least afford.",
+   "sources": [
+    {
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "When Flood Insurance Prices Reflect Risk, Who Stays Covered?",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/when-flood-insurance-prices-reflect-risk-who-stays-covered/"
+    }
+   ]
+  },
+  {
+   "kick": "Ceasefire extended",
+   "tone": "good",
+   "hl": "The president says Russia agreed to extend a holiday ceasefire with Ukraine.",
+   "why": "Lower geopolitical risk helps keep energy prices, a key source of inflation, in check.",
+   "sources": [
+    {
+     "name": "Axios",
+     "title": "Trump: Putin agrees to extend holiday ceasefire with Ukraine",
+     "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
+    }
+   ]
+  }
+ ],
+ "ai_watch": {
+  "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
+  "take": "No signal had new data, so the scorecard holds at 7 of 8. The layoff trigger hasn't moved: claims were last 193,000, up from a 1-year low of 181,000, and Thursday's report is the next check. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "trigger": false,
+  "signals": [
+   {
+    "name": "Output rising without more work hours",
+    "fits": true,
+    "reading": "Output per hour +2.1% in a year (2010s average +1.3%); hours worked +0.2%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Workers' share of business income falling",
+    "fits": true,
+    "reading": "Labor share index 93.7: -1.5 in a year, -7.0 in five years",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Profits growing much faster than pay",
+    "fits": true,
+    "reading": "After-tax profits +18.3% in a year; total wages and salaries +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Jobs in exposed white-collar fields shrinking",
+    "fits": true,
+    "reading": "Information + computer-design jobs -2.7% in a year vs all jobs +0.5%",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Fewer job postings for AI-exposed roles",
+    "fits": true,
+    "reading": "Indeed postings for exposed roles at 83% of pre-pandemic vs 118% for other roles; +3% vs +9% in a year",
+    "as_of": "2026-11-13",
+    "new": false
+   },
+   {
+    "name": "Young college graduates struggling more than everyone else",
+    "fits": true,
+    "reading": "Unemployment for college grads aged 20–24 7.0% vs 4.0% overall (gap +2.6 pts, typical +0.4)",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Money shifting from people to software",
+    "fits": false,
+    "reading": "Business software investment +9.6% in a year vs all business investment +12.5% and wages +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Low hiring, low layoffs",
+    "fits": true,
+    "reading": "Hiring rate 3.4% (2015–19 average 3.8%); jobless claims +0% above their 1-year low",
+    "as_of": "2026-10-01",
+    "new": false
+   }
+  ]
+ },
+ "company_watch": {
+  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 51 (Watch) and the retailer 49 (Watch). Coverage this week has been routine (holiday store hours, housing-trend forecasts), and no state layoff notices were filed by any of the three.",
+  "companies": [
+   {
+    "key": "housing",
+    "label": "Housing & mortgage company",
+    "short": "Housing",
+    "score": 71,
+    "level": "Caution"
+   },
+   {
+    "key": "retail",
+    "label": "Retail company",
+    "short": "Retail",
+    "score": 49,
+    "level": "Watch"
+   },
+   {
+    "key": "shipping",
+    "label": "Shipping company",
+    "short": "Shipping",
+    "score": 51,
+    "level": "Watch"
+   }
+  ],
+  "articles": []
+ },
+ "sources_used": [
+  "Liberty Street Economics (NY Fed)",
+  "The Spokesman-Review",
+  "Yahoo Finance",
+  "Federal News Network",
+  "Axios",
+  "Marketplace",
+  "Federal Reserve",
+  "Atlanta Fed"
+ ]
+}
