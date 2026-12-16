@@ -74,12 +74,12 @@
      "key": "strength",
      "name": "Financial strength (lowers pressure)",
      "weight": 10,
-     "score": 48,
+     "score": 49,
      "auto": "stock",
      "updated": "2026-12-05",
      "evidence": "The owner is highly profitable, at its best margins in about five years, so it isn't cutting out of distress. Adjusted live: a big fall in its stock raises pressure.",
      "sources": [],
-     "reading": "Stock -33.0% from its 52-week high, +19.1% in 3 months"
+     "reading": "Stock -34.0% from its 52-week high, +23.1% in 3 months"
     }
    ],
    "signals": [
@@ -127,9 +127,9 @@
      "last": "A sister of the housing company: 8 jobs, layoff, CA (dated 2026-01-15)."
     },
     "stock": {
-     "from_high": -33.0,
-     "chg_3m": 19.1,
-     "as_of": "2026-12-15"
+     "from_high": -34.0,
+     "chg_3m": 23.1,
+     "as_of": "2026-12-16"
     }
    },
    "judgment_updated": "2026-12-05",
@@ -258,7 +258,7 @@
      "updated": "2026-12-05",
      "evidence": "Profitable and raising its earnings outlook, after a difficult 2024–25. Adjusted live: a big fall in its stock raises pressure.",
      "sources": [],
-     "reading": "Stock -8.9% from its 52-week high, +5.5% in 3 months"
+     "reading": "Stock -9.3% from its 52-week high, +1.4% in 3 months"
     }
    ],
    "signals": [
@@ -300,9 +300,9 @@
      "last": "Retail company: 44 jobs, layoff, Washington D.C., DC (dated 2025-08-27)."
     },
     "stock": {
-     "from_high": -8.9,
-     "chg_3m": 5.5,
-     "as_of": "2026-12-15"
+     "from_high": -9.3,
+     "chg_3m": 1.4,
+     "as_of": "2026-12-16"
     }
    },
    "judgment_updated": "2026-12-05",
@@ -362,7 +362,7 @@
    "text": "Watch. Biggest pressures: cost-cutting mode and automation and network consolidation.",
    "base": 51.0,
    "bumps": 5,
-   "change": 5,
+   "change": 0,
    "factors": [
     {
      "key": "cuts",
@@ -431,7 +431,7 @@
      "updated": "2026-12-05",
      "evidence": "Profitable, generating about $6 billion of free cash flow this year, and raising guidance. Adjusted live: a big fall in its stock raises pressure.",
      "sources": [],
-     "reading": "Stock -9.5% from its 52-week high, +6.1% in 3 months"
+     "reading": "Stock -9.5% from its 52-week high, +8.4% in 3 months"
     }
    ],
    "signals": [
@@ -476,8 +476,8 @@
     },
     "stock": {
      "from_high": -9.5,
-     "chg_3m": 6.1,
-     "as_of": "2026-12-15"
+     "chg_3m": 8.4,
+     "as_of": "2026-12-16"
     }
    },
    "judgment_updated": "2026-12-05",
