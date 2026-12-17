@@ -1,26 +1,61 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "edition": "daily",
- "headline": "Without the AI boom, the US trade deficit would be the smallest since the late 1990s, a Peterson economist estimates.",
- "summary": "Data-center imports explain why the trade deficit hasn't shrunk: the Peterson Institute estimates it would be about 1.75% of GDP without the AI boom instead of 2.7%. That's the same import surge that cut the Atlanta Fed's growth estimate last week; its update comes today. On jobs, Indeed reports seasonal hiring hit its highest peak since 2022, while the shipping company's layoff gauge rose after a state notice. Market data remain delayed because the St. Louis Fed's data service isn't responding.",
+ "headline": "Workers in AI-exposed jobs now expect layoffs 28% more than others, a NY Fed study finds.",
+ "summary": "A NY Fed study finds workers in AI-exposed occupations have grown much more pessimistic about their jobs and the economy since 2024, a gap that widened sharply in 2025. A Fed governor said the 4.0% unemployment rate overstates the labor market's health, since it reflects fewer layoffs rather than more hiring, and estimated core inflation rose to 3.4%. The Atlanta Fed's growth estimate edged up to 1.7%; today's jobless claims are the next test.",
  "themes": [
   {
-   "title": "The AI boom is now the trade deficit",
+   "title": "Workers in AI-exposed jobs are bracing for layoffs",
+   "direction": "worsening",
+   "area": "Labor",
+   "dashboard": "AI & work watch: 7 of 8 signals fit; young college graduates' unemployment 7.0% vs 4.0% overall",
+   "body": "Using the NY Fed's consumer survey, researchers find that workers in more AI-exposed occupations put their odds of losing their job in the next year almost 3 percentage points (28%) higher than less-exposed workers as of June 2026, and gave a 53% higher probability that national unemployment will be higher in a year. The two groups' expectations moved together until 2023; the gap opened in 2024 and widened sharply after agentic coding tools were released in early 2025. The pessimism is strongest among college-educated and higher-income workers. Their expectations about their own jobs are still near pre-pandemic norms, but their view of the overall job market is well above them, so this is a warning in attitudes, not yet in layoffs.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "AI Exposure and the Rise of Labor Market Pessimism",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
+    }
+   ]
+  },
+  {
+   "title": "A Fed governor says low unemployment overstates labor strength",
+   "direction": "worsening",
+   "area": "Policy",
+   "dashboard": "Labor C (53): unemployment 4.0%, hiring rate 3.4%; Inflation F (17)",
+   "body": "Governor Bowman said Wednesday that unemployment overstates the job market's health: the job-finding rate is very low, especially for new entrants, long-term unemployment has risen, and much of the decline reflects fewer layoffs in sectors that rely on foreign workers. She noted more people holding multiple jobs to make ends meet, and said wage growth is not what is driving inflation. She estimated core PCE inflation rose to 3.4% in November, mostly from energy and the cost of inputs for the AI buildout, and said she supported last week's hike. Axios frames her speech and another by a Fed official as a 'family fight' over how strong the labor market really is.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+    },
+    {
+     "name": "Axios",
+     "title": "The Fed's \"family fight,\" in two speeches",
+     "url": "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams"
+    }
+   ]
+  },
+  {
+   "title": "Holiday spending is solid while bonuses shrink",
    "direction": "mixed",
-   "area": "Global",
-   "dashboard": "Growth C+ (63); GDPNow fourth-quarter estimate 1.5% (cut from 3.1% after October imports jumped)",
-   "body": "The trade deficit was 2.7% of GDP in the first three quarters of 2026, and the deficit in data-center goods alone was 2.1%, against a 2015–19 average of 0.6%, the Peterson Institute calculates. Adjusting for how rates and the dollar would have moved, it estimates the deficit would be about 1.75% of GDP without the boom, the smallest since the late 1990s. That explains last week's growth scare: October imports jumped by $24.8 billion, which pulled the Atlanta Fed's estimate down. The author stresses that a smaller deficit isn't automatically better; what matters here is that growth figures now swing with AI equipment shipments.",
+   "area": "Consumer",
+   "dashboard": "Consumer F (22): real retail sales +2.4% from a year ago; consumer sentiment 48",
+   "body": "Axios reports holiday spending is off to a strong start, while a separate Axios report says year-end bonuses are shrinking as the job market toughens. The Atlanta Fed's growth estimate for this quarter edged up to 1.7% from 1.5% on Wednesday and updates again today. That mix fits the dashboard's K-shape: spending is holding up even as sentiment sits near record lows and lower-paid workers' pay trails inflation.",
    "confidence": "medium",
    "sources": [
     {
-     "name": "Peterson Institute (PIIE)",
-     "title": "Without AI Boom a Much Smaller Trade Deficit",
-     "url": "https://www.piie.com/blogs/realtime-economics/2026/without-ai-boom-much-smaller-trade-deficit"
+     "name": "Axios",
+     "title": "Holiday spending is off to a strong start",
+     "url": "https://www.axios.com/2026/12/16/gas-prices-retail-sales-holiday-shopping"
     },
     {
-     "name": "BEA",
-     "title": "U.S. International Trade in Goods and Services, October 2026",
-     "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026"
+     "name": "Axios",
+     "title": "Bonus scrooges: Holiday payouts shrink amid a tougher job market",
+     "url": "https://www.axios.com/2026/12/16/holiday-bonus-christmas-pay"
     },
     {
      "name": "Atlanta Fed",
@@ -30,17 +65,22 @@
    ]
   },
   {
-   "title": "Seasonal hiring was strong even as layoff notices trickle in",
-   "direction": "mixed",
+   "title": "Layoff announcements keep coming one employer at a time",
+   "direction": "worsening",
    "area": "Labor",
-   "dashboard": "Labor C (53): jobless claims 193k last week (1-year low 181k); hiring rate 3.4% (2015–19 average 3.8%)",
-   "body": "Indeed Hiring Lab reports that seasonal hiring peaked earlier than usual this year, with more postings than any season since 2022. That's a good sign for retail and logistics demand, and it argues against a broad hiring freeze. At the same time, layoff announcements show scattered cuts, including plant closures at two Illinois truck-parts suppliers and a state notice for 94 jobs at the shipping company in California. Thursday's claims will show which picture is winning.",
+   "dashboard": "Stress-test 'layoffs start' tripwire OK; jobless claims last 193k (1-year low 181k)",
+   "body": "An aerospace manufacturer's 835 Washington state layoffs take effect next month, weeks after a report of 2,500 planned cuts, and a large apparel retailer cut 124 more jobs at its headquarters. These are scattered rather than broad, and national claims were last at 193,000. Today's report will show whether last week's rise from the 181,000 low continued.",
    "confidence": "medium",
    "sources": [
     {
-     "name": "Indeed Hiring Lab",
-     "title": "US Seasonal Hiring Reaches Highest Peak Since 2022",
-     "url": "https://hiringlab.indeed.com/2026/12/15/us-seasonal-hiring-reaches-highest-peak-since-2022/"
+     "name": "Yahoo Finance",
+     "title": "Boeing Layoffs Hit Puget Sound: 835 Jobs to Go Next Month, Weeks After Report of 2,500 Planned Cuts",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQUVBeGt6OWgweDVJRnp0QmdORVFnSjRud2hLTUNyWkxjYm5UUFp1N05VZUxSNHltWDVMQnVVbVU0aERxelF6YXB2LWg3OGZLaWVzcm1Gdi1ET0NuaFR4cGtNdmp2NFVfdE9PNkJCY01OajV6Tlk2RmNUQ09NTXZreU9BT3NmQkNBTGJDclRfdFdFb0I3Zk43WkpJbw?oc=5"
+    },
+    {
+     "name": "Yahoo Finance",
+     "title": "Another round of layoffs hits Gap's San Francisco HQ, cutting 124 jobs",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQazctNmI0YmhaUjN0eEd0cHFTMEFzbXBEbzd4X2FKZzZfVU52VmdUM095b1duYm1VMG1iWE94bmk0Qk9NMDFkREphYTdBQkJEMmVZekxtR1hlMWZRekptUXFSTXVfcDdXSUtWbkx6dVRtTEFLU1RBWGNHV3gxMzZGVFFzejJyM0tEaF9aaWNUdzlRUVpIS3ItakM2b0w?oc=5"
     },
     {
      "name": "FRED (St. Louis Fed)",
@@ -48,142 +88,143 @@
      "url": "https://fred.stlouisfed.org/series/ICSA"
     }
    ]
-  },
-  {
-   "title": "Washington is fighting over who writes the AI rules",
-   "direction": "mixed",
-   "area": "Policy",
-   "dashboard": "AI & work watch: 7 of 8 signals fit",
-   "body": "Axios reports a split among House Democrats over a proposed AI select committee, and that OpenAI has pitched new federal and global AI agencies. Marketplace reports data centers are adding pressure across the economy. With AI-related spending at about 7.8% of GDP by Employ America's estimate, how it is regulated now matters for growth and jobs, not just for tech.",
-   "confidence": "low",
-   "sources": [
-    {
-     "name": "Axios",
-     "title": "\"Gazillion dollar question\": Inside Dems' messy fight over who will write the rules on AI",
-     "url": "https://www.axios.com/2026/12/16/ai-house-democrats-select-committee-jeffries"
-    },
-    {
-     "name": "Axios",
-     "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
-     "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"
-    },
-    {
-     "name": "Marketplace",
-     "title": "Data centers add pressure to all corners of this economy",
-     "url": "https://www.marketplace.org/episode/2026/12/15/data-centers-add-pressure-to-all-corners-of-this-economy"
-    },
-    {
-     "name": "Employ America",
-     "title": "Fixed Investment Booms and Volatility: How We View the Macro Risks of the AI Buildout",
-     "url": "https://www.employamerica.org/macro-suite-commentary/fixed-investment-booms-and-volatility-how-we-view-the-macro-risks-of-the-ai-buildout/"
-    }
-   ]
   }
  ],
  "calendar": [
   {
-   "when": "Today",
-   "what": "Atlanta Fed GDPNow update (now 1.5%)",
-   "why": "Whether the fourth-quarter estimate recovers from the import-driven cut (Growth area)."
-  },
-  {
-   "when": "Thu Dec 17 8:30 am ET",
+   "when": "8:30 am ET",
    "what": "Weekly jobless claims",
-   "why": "The stress-test layoffs tripwire: a second weekly rise would start to matter."
+   "why": "The stress-test layoffs tripwire: a second weekly rise from the 1-year low would start to matter."
   },
   {
-   "when": "Fri Dec 18 8:30 am ET",
+   "when": "Today",
+   "what": "Atlanta Fed GDPNow update (now 1.7%)",
+   "why": "The live fourth-quarter growth estimate (Growth area)."
+  },
+  {
+   "when": "Fri 8:30 am ET",
    "what": "US international transactions, 3rd quarter (BEA)",
    "why": "More detail on the AI-driven import surge."
   },
   {
    "when": "Wed Dec 23 8:30 am ET",
    "what": "Personal income and spending with PCE inflation, November (BEA)",
-   "why": "The Fed's preferred inflation gauge and the stress-test core PCE tripwire."
+   "why": "The Fed's preferred inflation gauge; a Fed governor estimates core rose to 3.4%."
   }
  ],
  "question": {
-  "text": "If AI equipment imports now make up most of the trade deficit, does a bigger deficit mean the economy is weaker or that it's investing more?",
+  "text": "If the workers most worried about AI are college-educated and well paid, does that change who will push for limits on it, and how fast?",
   "reading": [
    {
-    "name": "Peterson Institute (PIIE)",
-    "title": "Without AI Boom a Much Smaller Trade Deficit",
-    "url": "https://www.piie.com/blogs/realtime-economics/2026/without-ai-boom-much-smaller-trade-deficit"
+    "name": "Liberty Street Economics (NY Fed)",
+    "title": "AI Exposure and the Rise of Labor Market Pessimism",
+    "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
    },
    {
-    "name": "Employ America",
-    "title": "Fixed Investment Booms and Volatility: How We View the Macro Risks of the AI Buildout",
-    "url": "https://www.employamerica.org/macro-suite-commentary/fixed-investment-booms-and-volatility-how-we-view-the-macro-risks-of-the-ai-buildout/"
+    "name": "Federal Reserve",
+    "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
    },
    {
-    "name": "Marketplace",
-    "title": "Data centers add pressure to all corners of this economy",
-    "url": "https://www.marketplace.org/episode/2026/12/15/data-centers-add-pressure-to-all-corners-of-this-economy"
+    "name": "Indeed Hiring Lab",
+    "title": "“Classic” Benefits Remain a Strong Draw for Job Seekers Across Ages",
+    "url": "https://hiringlab.indeed.com/2026/12/16/classic-benefits-remain-a-strong-draw-for-job-seekers-across-ages/"
    }
   ]
  },
  "headlines": [
   {
-   "source": "Marketplace",
-   "title": "Data centers add pressure to all corners of this economy",
-   "url": "https://www.marketplace.org/episode/2026/12/15/data-centers-add-pressure-to-all-corners-of-this-economy"
+   "source": "Axios",
+   "title": "Holiday spending is off to a strong start",
+   "url": "https://www.axios.com/2026/12/16/gas-prices-retail-sales-holiday-shopping"
   },
   {
    "source": "Axios",
-   "title": "The Affordable Care Act exchanges are shrinking",
-   "url": "https://www.axios.com/2026/12/15/affordable-care-act-exchanges-shrinking"
+   "title": "Bonus scrooges: Holiday payouts shrink amid a tougher job market",
+   "url": "https://www.axios.com/2026/12/16/holiday-bonus-christmas-pay"
   },
   {
    "source": "Axios",
-   "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
-   "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"
+   "title": "The Fed's \"family fight,\" in two speeches",
+   "url": "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams"
   },
   {
    "source": "Axios",
-   "title": "House GOP revolt tanks bid to advance defense policy bill",
-   "url": "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt"
+   "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+   "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+  },
+  {
+   "source": "Axios",
+   "title": "Historic majority of Americans back government-run health care",
+   "url": "https://www.axios.com/2026/12/16/gallup-poll-government-run-health-care-majority-2026"
   }
  ],
  "recap": [
   {
-   "kick": "AI and trade",
-   "big": "2.1%",
-   "tone": "neutral",
-   "hl": "Data-center imports now equal 2.1% of GDP, versus a 2015–19 average of 0.6%.",
-   "why": "Without the AI boom the trade deficit would be the smallest since the late 1990s.",
-   "sources": [
-    {
-     "name": "Peterson Institute (PIIE)",
-     "title": "Without AI Boom a Much Smaller Trade Deficit",
-     "url": "https://www.piie.com/blogs/realtime-economics/2026/without-ai-boom-much-smaller-trade-deficit"
-    }
-   ]
-  },
-  {
-   "kick": "Holiday hiring",
-   "tone": "good",
-   "hl": "Seasonal job postings hit their highest peak since 2022.",
-   "why": "Strong holiday hiring suggests stores and warehouses expect solid demand.",
-   "sources": [
-    {
-     "name": "Indeed Hiring Lab",
-     "title": "US Seasonal Hiring Reaches Highest Peak Since 2022",
-     "url": "https://hiringlab.indeed.com/2026/12/15/us-seasonal-hiring-reaches-highest-peak-since-2022/"
-    }
-   ]
-  },
-  {
-   "kick": "Layoff watch",
-   "big": "56",
+   "kick": "AI job worries",
+   "big": "28%",
    "tone": "warning",
-   "hl": "The shipping company's layoff gauge rose 5 points after a 94-job notice.",
-   "why": "It's still in Watch, but cost cuts and automation are its biggest pressures.",
-   "sources": []
+   "hl": "Workers in AI-exposed jobs expect layoffs 28% more than others, the NY Fed finds.",
+   "why": "The gap opened in 2024 and widened after agentic coding tools arrived; college grads worry most.",
+   "sources": [
+    {
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "AI Exposure and the Rise of Labor Market Pessimism",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
+    }
+   ]
+  },
+  {
+   "kick": "Fed governor",
+   "big": "3.4%",
+   "tone": "warning",
+   "hl": "A Fed governor estimates core inflation rose to 3.4% in November.",
+   "why": "She says energy and AI-buildout costs, not wages, are driving it, and that 4.0% unemployment overstates job strength.",
+   "watch": "Dec 23: the official November PCE figure.",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+    }
+   ]
+  },
+  {
+   "kick": "Holiday spending",
+   "tone": "good",
+   "hl": "Holiday spending is off to a strong start, Axios reports.",
+   "why": "Spending is holding up even as year-end bonuses shrink.",
+   "sources": [
+    {
+     "name": "Axios",
+     "title": "Holiday spending is off to a strong start",
+     "url": "https://www.axios.com/2026/12/16/gas-prices-retail-sales-holiday-shopping"
+    },
+    {
+     "name": "Axios",
+     "title": "Bonus scrooges: Holiday payouts shrink amid a tougher job market",
+     "url": "https://www.axios.com/2026/12/16/holiday-bonus-christmas-pay"
+    }
+   ]
+  },
+  {
+   "kick": "Growth estimate",
+   "big": "1.7%",
+   "tone": "neutral",
+   "hl": "The Atlanta Fed's fourth-quarter growth estimate edged up to 1.7%.",
+   "why": "It's still well below the 3.1% estimate before October's import surge.",
+   "sources": [
+    {
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    }
+   ]
   }
  ],
  "ai_watch": {
   "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
-  "take": "No signal had new data, so the scorecard holds at 7 of 8. Two items bear on the layoff trigger: Indeed reports seasonal hiring hit its highest peak since 2022, a point against a hiring freeze, while layoff announcements remain scattered. Thursday's claims report is the next check. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "take": "No scorecard signal had new data, but a NY Fed study adds a ninth piece of evidence from workers themselves: those in AI-exposed jobs now put their odds of losing their job in the next year almost 3 points (28%) higher than other workers, a gap that opened in 2024 and widened after agentic coding tools arrived in early 2025. A Fed governor also said falling unemployment reflects fewer layoffs, not broad hiring. The layoff trigger is unchanged ahead of today's claims report. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
   "trigger": false,
   "signals": [
    {
@@ -245,7 +286,7 @@
   ]
  },
  "company_watch": {
-  "take": "The shipping company rose 5 points to 56 (Watch) after a state layoff notice for 94 jobs in California, dated November 30; facility closures are already under way there, so the notice adds pressure without moving it to Warning. The housing & mortgage company holds at 71 (Caution) and launched an AI home-search assistant this week, which bears on its AI-strategy factor; the retailer holds at 49 (Watch). Together they still point to pressure in housing and logistics rather than consumer retail.",
+  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). Coverage was routine, though the shipping company's stock is headed for its first winning year since 2021, which eases the financial-strength factor slightly. A Fed governor said this week that higher mortgage rates are dragging home construction and sales down further, which keeps housing the most pressured of the three.",
   "companies": [
    {
     "key": "housing",
@@ -271,28 +312,20 @@
   ],
   "articles": [
    {
-    "company": "housing",
-    "source": "HousingWire",
-    "title": "Ask [housing company] gets an AI upgrade for persistent home search",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03eVdrbFhlaGdQYng5UGlZRGxRRUJPc2JUVWJKWVQxR21FdlhoLTlxQUF2SUZCY2RaMmNzM0hqWjAtYkhjano1VjJfM2dORjBxdjNYNW4tRlJEVkQ1X1lic3VWcXVEUzQxZFRj?oc=5",
-    "why": "A new AI search assistant bears on the AI-strategy factor."
-   },
-   {
     "company": "all",
-    "source": "Trucks, Parts, Service",
-    "title": "Two Illinois commercial vehicle suppliers announce plant closures and layoffs",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZGl6b013T3N6X19odG90endZa3oxOXNQWU8yUW9yWnFnOEdrUG91VlotM0tON3VCNWo0MDBrZ2E3N2VTdWZydjFhLTAyd3FtS3NwNkRwVGhDNVk0SG1ZRWRaVkFRSDliQ3JGWTFvMmRWRVVHOVpJUjdSMDVPYWZRX1U3dzdLaXZzeVlDeWNLZUpLenIwa1NaZ280NG95SzFFci1tYTFrRGxYdHZHcUU0UDJLNWxqQy1OSmc5ZjBSdzdOeTNYU1M3bUllNjB1TGt1aHNKUjVYaw?oc=5",
-    "why": "Plant closures at freight-equipment suppliers bear on the shipping industry's demand picture."
+    "source": "Yahoo Finance",
+    "title": "Another round of layoffs hits Gap's San Francisco HQ, cutting 124 jobs",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQazctNmI0YmhaUjN0eEd0cHFTMEFzbXBEbzd4X2FKZzZfVU52VmdUM095b1duYm1VMG1iWE94bmk0Qk9NMDFkREphYTdBQkJEMmVZekxtR1hlMWZRekptUXFSTXVfcDdXSUtWbkx6dVRtTEFLU1RBWGNHV3gxMzZGVFFzejJyM0tEaF9aaWNUdzlRUVpIS3ItakM2b0w?oc=5",
+    "why": "Another round of corporate retail cuts bears on the 'jobs across retail' factor."
    }
   ]
  },
  "sources_used": [
-  "Peterson Institute (PIIE)",
-  "BEA",
+  "Liberty Street Economics (NY Fed)",
+  "Federal Reserve",
   "Atlanta Fed",
-  "Indeed Hiring Lab",
-  "Employ America",
   "Axios",
-  "Marketplace"
+  "Yahoo Finance",
+  "Indeed Hiring Lab"
  ]
 }

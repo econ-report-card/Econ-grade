@@ -1,0 +1,331 @@
+{
+ "date": "2026-12-17",
+ "edition": "daily",
+ "headline": "Workers in AI-exposed jobs now expect layoffs 28% more than others, a NY Fed study finds.",
+ "summary": "A NY Fed study finds workers in AI-exposed occupations have grown much more pessimistic about their jobs and the economy since 2024, a gap that widened sharply in 2025. A Fed governor said the 4.0% unemployment rate overstates the labor market's health, since it reflects fewer layoffs rather than more hiring, and estimated core inflation rose to 3.4%. The Atlanta Fed's growth estimate edged up to 1.7%; today's jobless claims are the next test.",
+ "themes": [
+  {
+   "title": "Workers in AI-exposed jobs are bracing for layoffs",
+   "direction": "worsening",
+   "area": "Labor",
+   "dashboard": "AI & work watch: 7 of 8 signals fit; young college graduates' unemployment 7.0% vs 4.0% overall",
+   "body": "Using the NY Fed's consumer survey, researchers find that workers in more AI-exposed occupations put their odds of losing their job in the next year almost 3 percentage points (28%) higher than less-exposed workers as of June 2026, and gave a 53% higher probability that national unemployment will be higher in a year. The two groups' expectations moved together until 2023; the gap opened in 2024 and widened sharply after agentic coding tools were released in early 2025. The pessimism is strongest among college-educated and higher-income workers. Their expectations about their own jobs are still near pre-pandemic norms, but their view of the overall job market is well above them, so this is a warning in attitudes, not yet in layoffs.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "AI Exposure and the Rise of Labor Market Pessimism",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
+    }
+   ]
+  },
+  {
+   "title": "A Fed governor says low unemployment overstates labor strength",
+   "direction": "worsening",
+   "area": "Policy",
+   "dashboard": "Labor C (53): unemployment 4.0%, hiring rate 3.4%; Inflation F (17)",
+   "body": "Governor Bowman said Wednesday that unemployment overstates the job market's health: the job-finding rate is very low, especially for new entrants, long-term unemployment has risen, and much of the decline reflects fewer layoffs in sectors that rely on foreign workers. She noted more people holding multiple jobs to make ends meet, and said wage growth is not what is driving inflation. She estimated core PCE inflation rose to 3.4% in November, mostly from energy and the cost of inputs for the AI buildout, and said she supported last week's hike. Axios frames her speech and another by a Fed official as a 'family fight' over how strong the labor market really is.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+    },
+    {
+     "name": "Axios",
+     "title": "The Fed's \"family fight,\" in two speeches",
+     "url": "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams"
+    }
+   ]
+  },
+  {
+   "title": "Holiday spending is solid while bonuses shrink",
+   "direction": "mixed",
+   "area": "Consumer",
+   "dashboard": "Consumer F (22): real retail sales +2.4% from a year ago; consumer sentiment 48",
+   "body": "Axios reports holiday spending is off to a strong start, while a separate Axios report says year-end bonuses are shrinking as the job market toughens. The Atlanta Fed's growth estimate for this quarter edged up to 1.7% from 1.5% on Wednesday and updates again today. That mix fits the dashboard's K-shape: spending is holding up even as sentiment sits near record lows and lower-paid workers' pay trails inflation.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "Axios",
+     "title": "Holiday spending is off to a strong start",
+     "url": "https://www.axios.com/2026/12/16/gas-prices-retail-sales-holiday-shopping"
+    },
+    {
+     "name": "Axios",
+     "title": "Bonus scrooges: Holiday payouts shrink amid a tougher job market",
+     "url": "https://www.axios.com/2026/12/16/holiday-bonus-christmas-pay"
+    },
+    {
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    }
+   ]
+  },
+  {
+   "title": "Layoff announcements keep coming one employer at a time",
+   "direction": "worsening",
+   "area": "Labor",
+   "dashboard": "Stress-test 'layoffs start' tripwire OK; jobless claims last 193k (1-year low 181k)",
+   "body": "An aerospace manufacturer's 835 Washington state layoffs take effect next month, weeks after a report of 2,500 planned cuts, and a large apparel retailer cut 124 more jobs at its headquarters. These are scattered rather than broad, and national claims were last at 193,000. Today's report will show whether last week's rise from the 181,000 low continued.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "title": "Boeing Layoffs Hit Puget Sound: 835 Jobs to Go Next Month, Weeks After Report of 2,500 Planned Cuts",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQUVBeGt6OWgweDVJRnp0QmdORVFnSjRud2hLTUNyWkxjYm5UUFp1N05VZUxSNHltWDVMQnVVbVU0aERxelF6YXB2LWg3OGZLaWVzcm1Gdi1ET0NuaFR4cGtNdmp2NFVfdE9PNkJCY01OajV6Tlk2RmNUQ09NTXZreU9BT3NmQkNBTGJDclRfdFdFb0I3Zk43WkpJbw?oc=5"
+    },
+    {
+     "name": "Yahoo Finance",
+     "title": "Another round of layoffs hits Gap's San Francisco HQ, cutting 124 jobs",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQazctNmI0YmhaUjN0eEd0cHFTMEFzbXBEbzd4X2FKZzZfVU52VmdUM095b1duYm1VMG1iWE94bmk0Qk9NMDFkREphYTdBQkJEMmVZekxtR1hlMWZRekptUXFSTXVfcDdXSUtWbkx6dVRtTEFLU1RBWGNHV3gxMzZGVFFzejJyM0tEaF9aaWNUdzlRUVpIS3ItakM2b0w?oc=5"
+    },
+    {
+     "name": "FRED (St. Louis Fed)",
+     "title": "Initial Claims",
+     "url": "https://fred.stlouisfed.org/series/ICSA"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "when": "8:30 am ET",
+   "what": "Weekly jobless claims",
+   "why": "The stress-test layoffs tripwire: a second weekly rise from the 1-year low would start to matter."
+  },
+  {
+   "when": "Today",
+   "what": "Atlanta Fed GDPNow update (now 1.7%)",
+   "why": "The live fourth-quarter growth estimate (Growth area)."
+  },
+  {
+   "when": "Fri 8:30 am ET",
+   "what": "US international transactions, 3rd quarter (BEA)",
+   "why": "More detail on the AI-driven import surge."
+  },
+  {
+   "when": "Wed Dec 23 8:30 am ET",
+   "what": "Personal income and spending with PCE inflation, November (BEA)",
+   "why": "The Fed's preferred inflation gauge; a Fed governor estimates core rose to 3.4%."
+  }
+ ],
+ "question": {
+  "text": "If the workers most worried about AI are college-educated and well paid, does that change who will push for limits on it, and how fast?",
+  "reading": [
+   {
+    "name": "Liberty Street Economics (NY Fed)",
+    "title": "AI Exposure and the Rise of Labor Market Pessimism",
+    "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
+   },
+   {
+    "name": "Federal Reserve",
+    "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+   },
+   {
+    "name": "Indeed Hiring Lab",
+    "title": "“Classic” Benefits Remain a Strong Draw for Job Seekers Across Ages",
+    "url": "https://hiringlab.indeed.com/2026/12/16/classic-benefits-remain-a-strong-draw-for-job-seekers-across-ages/"
+   }
+  ]
+ },
+ "headlines": [
+  {
+   "source": "Axios",
+   "title": "Holiday spending is off to a strong start",
+   "url": "https://www.axios.com/2026/12/16/gas-prices-retail-sales-holiday-shopping"
+  },
+  {
+   "source": "Axios",
+   "title": "Bonus scrooges: Holiday payouts shrink amid a tougher job market",
+   "url": "https://www.axios.com/2026/12/16/holiday-bonus-christmas-pay"
+  },
+  {
+   "source": "Axios",
+   "title": "The Fed's \"family fight,\" in two speeches",
+   "url": "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams"
+  },
+  {
+   "source": "Axios",
+   "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+   "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
+  },
+  {
+   "source": "Axios",
+   "title": "Historic majority of Americans back government-run health care",
+   "url": "https://www.axios.com/2026/12/16/gallup-poll-government-run-health-care-majority-2026"
+  }
+ ],
+ "recap": [
+  {
+   "kick": "AI job worries",
+   "big": "28%",
+   "tone": "warning",
+   "hl": "Workers in AI-exposed jobs expect layoffs 28% more than others, the NY Fed finds.",
+   "why": "The gap opened in 2024 and widened after agentic coding tools arrived; college grads worry most.",
+   "sources": [
+    {
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "AI Exposure and the Rise of Labor Market Pessimism",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
+    }
+   ]
+  },
+  {
+   "kick": "Fed governor",
+   "big": "3.4%",
+   "tone": "warning",
+   "hl": "A Fed governor estimates core inflation rose to 3.4% in November.",
+   "why": "She says energy and AI-buildout costs, not wages, are driving it, and that 4.0% unemployment overstates job strength.",
+   "watch": "Dec 23: the official November PCE figure.",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+    }
+   ]
+  },
+  {
+   "kick": "Holiday spending",
+   "tone": "good",
+   "hl": "Holiday spending is off to a strong start, Axios reports.",
+   "why": "Spending is holding up even as year-end bonuses shrink.",
+   "sources": [
+    {
+     "name": "Axios",
+     "title": "Holiday spending is off to a strong start",
+     "url": "https://www.axios.com/2026/12/16/gas-prices-retail-sales-holiday-shopping"
+    },
+    {
+     "name": "Axios",
+     "title": "Bonus scrooges: Holiday payouts shrink amid a tougher job market",
+     "url": "https://www.axios.com/2026/12/16/holiday-bonus-christmas-pay"
+    }
+   ]
+  },
+  {
+   "kick": "Growth estimate",
+   "big": "1.7%",
+   "tone": "neutral",
+   "hl": "The Atlanta Fed's fourth-quarter growth estimate edged up to 1.7%.",
+   "why": "It's still well below the 3.1% estimate before October's import surge.",
+   "sources": [
+    {
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    }
+   ]
+  }
+ ],
+ "ai_watch": {
+  "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
+  "take": "No scorecard signal had new data, but a NY Fed study adds a ninth piece of evidence from workers themselves: those in AI-exposed jobs now put their odds of losing their job in the next year almost 3 points (28%) higher than other workers, a gap that opened in 2024 and widened after agentic coding tools arrived in early 2025. A Fed governor also said falling unemployment reflects fewer layoffs, not broad hiring. The layoff trigger is unchanged ahead of today's claims report. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "trigger": false,
+  "signals": [
+   {
+    "name": "Output rising without more work hours",
+    "fits": true,
+    "reading": "Output per hour +2.1% in a year (2010s average +1.3%); hours worked +0.2%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Workers' share of business income falling",
+    "fits": true,
+    "reading": "Labor share index 93.7: -1.5 in a year, -7.0 in five years",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Profits growing much faster than pay",
+    "fits": true,
+    "reading": "After-tax profits +18.3% in a year; total wages and salaries +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Jobs in exposed white-collar fields shrinking",
+    "fits": true,
+    "reading": "Information + computer-design jobs -2.7% in a year vs all jobs +0.5%",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Fewer job postings for AI-exposed roles",
+    "fits": true,
+    "reading": "Indeed postings for exposed roles at 83% of pre-pandemic vs 118% for other roles; +3% vs +9% in a year",
+    "as_of": "2026-11-13",
+    "new": false
+   },
+   {
+    "name": "Young college graduates struggling more than everyone else",
+    "fits": true,
+    "reading": "Unemployment for college grads aged 20–24 7.0% vs 4.0% overall (gap +2.6 pts, typical +0.4)",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Money shifting from people to software",
+    "fits": false,
+    "reading": "Business software investment +9.6% in a year vs all business investment +12.5% and wages +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Low hiring, low layoffs",
+    "fits": true,
+    "reading": "Hiring rate 3.4% (2015–19 average 3.8%); jobless claims +0% above their 1-year low",
+    "as_of": "2026-10-01",
+    "new": false
+   }
+  ]
+ },
+ "company_watch": {
+  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). Coverage was routine, though the shipping company's stock is headed for its first winning year since 2021, which eases the financial-strength factor slightly. A Fed governor said this week that higher mortgage rates are dragging home construction and sales down further, which keeps housing the most pressured of the three.",
+  "companies": [
+   {
+    "key": "housing",
+    "label": "Housing & mortgage company",
+    "short": "Housing",
+    "score": 71,
+    "level": "Caution"
+   },
+   {
+    "key": "retail",
+    "label": "Retail company",
+    "short": "Retail",
+    "score": 49,
+    "level": "Watch"
+   },
+   {
+    "key": "shipping",
+    "label": "Shipping company",
+    "short": "Shipping",
+    "score": 56,
+    "level": "Watch"
+   }
+  ],
+  "articles": [
+   {
+    "company": "all",
+    "source": "Yahoo Finance",
+    "title": "Another round of layoffs hits Gap's San Francisco HQ, cutting 124 jobs",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQazctNmI0YmhaUjN0eEd0cHFTMEFzbXBEbzd4X2FKZzZfVU52VmdUM095b1duYm1VMG1iWE94bmk0Qk9NMDFkREphYTdBQkJEMmVZekxtR1hlMWZRekptUXFSTXVfcDdXSUtWbkx6dVRtTEFLU1RBWGNHV3gxMzZGVFFzejJyM0tEaF9aaWNUdzlRUVpIS3ItakM2b0w?oc=5",
+    "why": "Another round of corporate retail cuts bears on the 'jobs across retail' factor."
+   }
+  ]
+ },
+ "sources_used": [
+  "Liberty Street Economics (NY Fed)",
+  "Federal Reserve",
+  "Atlanta Fed",
+  "Axios",
+  "Yahoo Finance",
+  "Indeed Hiring Lab"
+ ]
+}
