@@ -79,7 +79,7 @@
      "updated": "2026-12-05",
      "evidence": "The owner is highly profitable, at its best margins in about five years, so it isn't cutting out of distress. Adjusted live: a big fall in its stock raises pressure.",
      "sources": [],
-     "reading": "Stock -34.3% from its 52-week high, +25.3% in 3 months"
+     "reading": "Stock -34.3% from its 52-week high, +24.7% in 3 months"
     }
    ],
    "signals": [
@@ -128,8 +128,8 @@
     },
     "stock": {
      "from_high": -34.3,
-     "chg_3m": 25.3,
-     "as_of": "2026-12-17"
+     "chg_3m": 24.7,
+     "as_of": "2026-12-18"
     }
    },
    "judgment_updated": "2026-12-05",
@@ -177,6 +177,10 @@
     ],
     [
      "2026-12-17",
+     71
+    ],
+    [
+     "2026-12-18",
      71
     ]
    ]
@@ -262,7 +266,7 @@
      "updated": "2026-12-05",
      "evidence": "Profitable and raising its earnings outlook, after a difficult 2024–25. Adjusted live: a big fall in its stock raises pressure.",
      "sources": [],
-     "reading": "Stock -9.0% from its 52-week high, +2.8% in 3 months"
+     "reading": "Stock -7.2% from its 52-week high, +5.2% in 3 months"
     }
    ],
    "signals": [
@@ -304,9 +308,9 @@
      "last": "Retail company: 44 jobs, layoff, Washington D.C., DC (dated 2025-08-27)."
     },
     "stock": {
-     "from_high": -9.0,
-     "chg_3m": 2.8,
-     "as_of": "2026-12-17"
+     "from_high": -7.2,
+     "chg_3m": 5.2,
+     "as_of": "2026-12-18"
     }
    },
    "judgment_updated": "2026-12-05",
@@ -354,6 +358,10 @@
     ],
     [
      "2026-12-17",
+     49
+    ],
+    [
+     "2026-12-18",
      49
     ]
    ]
@@ -534,6 +542,10 @@
     [
      "2026-12-17",
      56
+    ],
+    [
+     "2026-12-18",
+     56
     ]
    ]
   }
@@ -577,8 +589,9 @@
   "Housing housing market unavailable (TimeoutError)",
   "Retail consumer demand unavailable (TimeoutError)",
   "Retail jobs across retail unavailable (TimeoutError)",
+  "Shipping stock unavailable this run (HTTPError); showing the last reading",
   "Shipping freight and goods volume unavailable (TimeoutError)",
   "Shipping jobs across delivery unavailable (TimeoutError)"
  ],
- "generated": "2026-12-17"
+ "generated": "2026-12-18"
 }
