@@ -1,17 +1,47 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "edition": "daily",
- "headline": "Workers in AI-exposed jobs now expect layoffs 28% more than others, a NY Fed study finds.",
- "summary": "A NY Fed study finds workers in AI-exposed occupations have grown much more pessimistic about their jobs and the economy since 2024, a gap that widened sharply in 2025. A Fed governor said the 4.0% unemployment rate overstates the labor market's health, since it reflects fewer layoffs rather than more hiring, and estimated core inflation rose to 3.4%. The Atlanta Fed's growth estimate edged up to 1.7%; today's jobless claims are the next test.",
+ "headline": "The Atlanta Fed's estimate of fourth-quarter growth slipped to 1.5% from 1.7%.",
+ "summary": "Growth estimates keep edging lower ahead of next week's GDP and PCE reports, and new survey work shows how thin many workers' savings are if layoffs pick up. Home prices are easing at the margin, and a free analysis argues new nuclear plants can pay off for investors as AI-driven power demand grows. Our main data feed is still down, so this brief can't confirm Thursday's jobless claims and the dashboard grades remain those of December 8.",
  "themes": [
   {
-   "title": "Workers in AI-exposed jobs are bracing for layoffs",
+   "title": "The growth estimate keeps drifting lower",
    "direction": "worsening",
-   "area": "Labor",
-   "dashboard": "AI & work watch: 7 of 8 signals fit; young college graduates' unemployment 7.0% vs 4.0% overall",
-   "body": "Using the NY Fed's consumer survey, researchers find that workers in more AI-exposed occupations put their odds of losing their job in the next year almost 3 percentage points (28%) higher than less-exposed workers as of June 2026, and gave a 53% higher probability that national unemployment will be higher in a year. The two groups' expectations moved together until 2023; the gap opened in 2024 and widened sharply after agentic coding tools were released in early 2025. The pessimism is strongest among college-educated and higher-income workers. Their expectations about their own jobs are still near pre-pandemic norms, but their view of the overall job market is well above them, so this is a warning in attitudes, not yet in layoffs.",
-   "confidence": "high",
+   "area": "Growth",
+   "dashboard": "Growth area: C+ (62.7), last updated December 8",
+   "body": "The Atlanta Fed's GDPNow model put fourth-quarter growth at 1.5% on December 17, down from 1.7% the day before and 3.1% on December 1, before October's import surge was counted. Its next update is December 23, the same morning as BEA's third estimate of third-quarter GDP and November personal spending. Today's BEA report on third-quarter international transactions adds detail on the import side; the Peterson Institute argued this week that without the AI boom the trade deficit would be much smaller, because much of the equipment for data centers is imported. A lower nowcast driven by imports is less worrying than one driven by weaker spending, but the estimate has now moved down in three of its last four updates.",
+   "confidence": "medium",
    "sources": [
+    {
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    },
+    {
+     "name": "Peterson Institute (PIIE)",
+     "title": "Without AI Boom a Much Smaller Trade Deficit",
+     "url": "https://www.piie.com/blogs/realtime-economics/2026/without-ai-boom-much-smaller-trade-deficit"
+    }
+   ]
+  },
+  {
+   "title": "Many workers have little cushion if layoffs pick up",
+   "direction": "worsening",
+   "area": "Consumer",
+   "dashboard": "Consumer area: F (22.1); stress test 'Layoffs start' tripwire: ok as of December 8",
+   "body": "Indeed Hiring Lab reports that almost a quarter of American workers couldn't cover a month of expenses if they lost their job, even as the labor market shows signs of strengthening. That fits a Fed governor's view this week that 4.0% unemployment overstates labor strength because it reflects few layoffs rather than broad hiring, and the NY Fed's finding that workers in AI-exposed jobs are bracing for job loss. Layoffs remain low, so this is a measure of vulnerability, not of current stress: if layoffs rose, spending could fall faster than incomes. Confidence is moderate because we could read only the summary of the Hiring Lab post.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "Indeed Hiring Lab",
+     "title": "Almost a Quarter of American Workers Couldn’t Cover a Month of Expenses if They Lost Their Job",
+     "url": "https://hiringlab.indeed.com/2026/12/17/american-workers-job-loss-expenses/"
+    },
+    {
+     "name": "Federal Reserve",
+     "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+    },
     {
      "name": "Liberty Street Economics (NY Fed)",
      "title": "AI Exposure and the Rise of Labor Market Pessimism",
@@ -20,72 +50,37 @@
    ]
   },
   {
-   "title": "A Fed governor says low unemployment overstates labor strength",
-   "direction": "worsening",
-   "area": "Policy",
-   "dashboard": "Labor C (53): unemployment 4.0%, hiring rate 3.4%; Inflation F (17)",
-   "body": "Governor Bowman said Wednesday that unemployment overstates the job market's health: the job-finding rate is very low, especially for new entrants, long-term unemployment has risen, and much of the decline reflects fewer layoffs in sectors that rely on foreign workers. She noted more people holding multiple jobs to make ends meet, and said wage growth is not what is driving inflation. She estimated core PCE inflation rose to 3.4% in November, mostly from energy and the cost of inputs for the AI buildout, and said she supported last week's hike. Axios frames her speech and another by a Fed official as a 'family fight' over how strong the labor market really is.",
-   "confidence": "high",
+   "title": "Home prices are easing as sales stay slow",
+   "direction": "improving",
+   "area": "Financial conditions",
+   "dashboard": "Financial conditions: D- (32.7); 30-year mortgage rate 7.23% (December 10)",
+   "body": "The housing & mortgage company's own weekly data show home-sale prices edged down for the fifth week in a row in the four weeks to December 13, with monthly payments also slightly lower and pending sales declining into the holidays. A Fortune report says home sales fell 14.7% this year to the slowest pace since 2010, against the 3% rise the company had predicted. Falling prices help buyers' affordability at the margin, but with mortgage rates above 7% the market is easing through fewer sales rather than a rebound.",
+   "confidence": "medium",
    "sources": [
     {
-     "name": "Federal Reserve",
-     "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
-     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
-    },
-    {
-     "name": "Axios",
-     "title": "The Fed's \"family fight,\" in two speeches",
-     "url": "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams"
+     "name": "Fortune",
+     "title": "[housing company] predicted 3% more home sales in 2026. Instead, sales fell 14.7% to the slowest pace since 2010",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbUhoRk1SV0VPZjVnbzRyd0VBQmxvNUpuRUhDanhGMTNRTWFFRU4zQmRlWWc4SG5HTFJSUWFuM3NtRk1SZWZ2V1VzWkNvaEhNM1lmSElaYUh4VWpIVVNfbmlJUzR6R2RQNVZwdU5JUlNiUUhxMHhGM2xFZjdHUEVVUVVjUGczZW9RLUE4WXlR?oc=5"
     }
    ]
   },
   {
-   "title": "Holiday spending is solid while bonuses shrink",
+   "title": "Power for the AI buildout is becoming a financing question",
    "direction": "mixed",
-   "area": "Consumer",
-   "dashboard": "Consumer F (22): real retail sales +2.4% from a year ago; consumer sentiment 48",
-   "body": "Axios reports holiday spending is off to a strong start, while a separate Axios report says year-end bonuses are shrinking as the job market toughens. The Atlanta Fed's growth estimate for this quarter edged up to 1.7% from 1.5% on Wednesday and updates again today. That mix fits the dashboard's K-shape: spending is holding up even as sentiment sits near record lows and lower-paid workers' pay trails inflation.",
-   "confidence": "medium",
+   "area": "Growth",
+   "dashboard": "Growth area: C+ (62.7), last updated December 8",
+   "body": "Employ America's new free analysis argues that large new nuclear plants can earn investor-grade returns with policies already in law: a two-unit reactor build costing $25 billion, with fixed-price power contracts bringing in $2.4 billion a year, would return 14.6% on equity using federal loans and the 50% investment tax credit. Marketplace reports that data centers are adding pressure across the economy, from power to land. Together they point to AI investment spilling into energy, which would extend the investment boom beyond chips and servers. This is a model of returns, not a sign that projects are being built, so confidence is low for now.",
+   "confidence": "low",
    "sources": [
     {
-     "name": "Axios",
-     "title": "Holiday spending is off to a strong start",
-     "url": "https://www.axios.com/2026/12/16/gas-prices-retail-sales-holiday-shopping"
+     "name": "Employ America",
+     "title": "Fission Possible Part II: The Project Finance Blueprint for US Nuclear",
+     "url": "https://www.employamerica.org/expanding-energy-production/fission-possible-part-ii-the-project-finance-blueprint-for-us-nuclear/"
     },
     {
-     "name": "Axios",
-     "title": "Bonus scrooges: Holiday payouts shrink amid a tougher job market",
-     "url": "https://www.axios.com/2026/12/16/holiday-bonus-christmas-pay"
-    },
-    {
-     "name": "Atlanta Fed",
-     "title": "GDPNow",
-     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
-    }
-   ]
-  },
-  {
-   "title": "Layoff announcements keep coming one employer at a time",
-   "direction": "worsening",
-   "area": "Labor",
-   "dashboard": "Stress-test 'layoffs start' tripwire OK; jobless claims last 193k (1-year low 181k)",
-   "body": "An aerospace manufacturer's 835 Washington state layoffs take effect next month, weeks after a report of 2,500 planned cuts, and a large apparel retailer cut 124 more jobs at its headquarters. These are scattered rather than broad, and national claims were last at 193,000. Today's report will show whether last week's rise from the 181,000 low continued.",
-   "confidence": "medium",
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "title": "Boeing Layoffs Hit Puget Sound: 835 Jobs to Go Next Month, Weeks After Report of 2,500 Planned Cuts",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQUVBeGt6OWgweDVJRnp0QmdORVFnSjRud2hLTUNyWkxjYm5UUFp1N05VZUxSNHltWDVMQnVVbVU0aERxelF6YXB2LWg3OGZLaWVzcm1Gdi1ET0NuaFR4cGtNdmp2NFVfdE9PNkJCY01OajV6Tlk2RmNUQ09NTXZreU9BT3NmQkNBTGJDclRfdFdFb0I3Zk43WkpJbw?oc=5"
-    },
-    {
-     "name": "Yahoo Finance",
-     "title": "Another round of layoffs hits Gap's San Francisco HQ, cutting 124 jobs",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQazctNmI0YmhaUjN0eEd0cHFTMEFzbXBEbzd4X2FKZzZfVU52VmdUM095b1duYm1VMG1iWE94bmk0Qk9NMDFkREphYTdBQkJEMmVZekxtR1hlMWZRekptUXFSTXVfcDdXSUtWbkx6dVRtTEFLU1RBWGNHV3gxMzZGVFFzejJyM0tEaF9aaWNUdzlRUVpIS3ItakM2b0w?oc=5"
-    },
-    {
-     "name": "FRED (St. Louis Fed)",
-     "title": "Initial Claims",
-     "url": "https://fred.stlouisfed.org/series/ICSA"
+     "name": "Marketplace",
+     "title": "Data centers add pressure to all corners of this economy",
+     "url": "https://www.marketplace.org/episode/2026/12/15/data-centers-add-pressure-to-all-corners-of-this-economy"
     }
    ]
   }
@@ -93,32 +88,27 @@
  "calendar": [
   {
    "when": "8:30 am ET",
-   "what": "Weekly jobless claims",
-   "why": "The stress-test layoffs tripwire: a second weekly rise from the 1-year low would start to matter."
-  },
-  {
-   "when": "Today",
-   "what": "Atlanta Fed GDPNow update (now 1.7%)",
-   "why": "The live fourth-quarter growth estimate (Growth area)."
-  },
-  {
-   "when": "Fri 8:30 am ET",
    "what": "US international transactions, 3rd quarter (BEA)",
-   "why": "More detail on the AI-driven import surge."
+   "why": "Shows how far AI-driven equipment imports widened the current-account deficit (Growth area)."
+  },
+  {
+   "when": "10:00 am ET",
+   "what": "Experimental quarterly consumer spending by state (BEA)",
+   "why": "A first look at where spending is holding up (Consumer area)."
   },
   {
    "when": "Wed Dec 23 8:30 am ET",
-   "what": "Personal income and spending with PCE inflation, November (BEA)",
-   "why": "The Fed's preferred inflation gauge; a Fed governor estimates core rose to 3.4%."
+   "what": "GDP third estimate for the 3rd quarter, and November personal income and spending with PCE inflation (BEA)",
+   "why": "The Fed's preferred inflation gauge (Inflation area) and the next GDPNow update, now 1.5%."
   }
  ],
  "question": {
-  "text": "If the workers most worried about AI are college-educated and well paid, does that change who will push for limits on it, and how fast?",
+  "text": "If almost a quarter of workers couldn't cover a month without pay, how quickly would a rise in layoffs show up in spending?",
   "reading": [
    {
-    "name": "Liberty Street Economics (NY Fed)",
-    "title": "AI Exposure and the Rise of Labor Market Pessimism",
-    "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
+    "name": "Indeed Hiring Lab",
+    "title": "Almost a Quarter of American Workers Couldn’t Cover a Month of Expenses if They Lost Their Job",
+    "url": "https://hiringlab.indeed.com/2026/12/17/american-workers-job-loss-expenses/"
    },
    {
     "name": "Federal Reserve",
@@ -126,93 +116,42 @@
     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
    },
    {
-    "name": "Indeed Hiring Lab",
-    "title": "“Classic” Benefits Remain a Strong Draw for Job Seekers Across Ages",
-    "url": "https://hiringlab.indeed.com/2026/12/16/classic-benefits-remain-a-strong-draw-for-job-seekers-across-ages/"
+    "name": "Liberty Street Economics (NY Fed)",
+    "title": "AI Exposure and the Rise of Labor Market Pessimism",
+    "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
    }
   ]
  },
  "headlines": [
   {
-   "source": "Axios",
-   "title": "Holiday spending is off to a strong start",
-   "url": "https://www.axios.com/2026/12/16/gas-prices-retail-sales-holiday-shopping"
+   "source": "Federal Reserve",
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
   },
   {
-   "source": "Axios",
-   "title": "Bonus scrooges: Holiday payouts shrink amid a tougher job market",
-   "url": "https://www.axios.com/2026/12/16/holiday-bonus-christmas-pay"
+   "source": "Fortune",
+   "title": "[housing company] predicted 3% more home sales in 2026. Instead, sales fell 14.7% to the slowest pace since 2010",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbUhoRk1SV0VPZjVnbzRyd0VBQmxvNUpuRUhDanhGMTNRTWFFRU4zQmRlWWc4SG5HTFJSUWFuM3NtRk1SZWZ2V1VzWkNvaEhNM1lmSElaYUh4VWpIVVNfbmlJUzR6R2RQNVZwdU5JUlNiUUhxMHhGM2xFZjdHUEVVUVVjUGczZW9RLUE4WXlR?oc=5"
   },
   {
-   "source": "Axios",
-   "title": "The Fed's \"family fight,\" in two speeches",
-   "url": "https://www.axios.com/2026/12/16/fed-labor-market-bowman-williams"
+   "source": "Liberty Street Economics (NY Fed)",
+   "title": "Creating Tokenized Money",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/creating-tokenized-money/"
   },
   {
-   "source": "Axios",
-   "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
-   "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai"
-  },
-  {
-   "source": "Axios",
-   "title": "Historic majority of Americans back government-run health care",
-   "url": "https://www.axios.com/2026/12/16/gallup-poll-government-run-health-care-majority-2026"
+   "source": "St. Louis Fed: FRED Blog",
+   "title": "Cost of living across the US",
+   "url": "https://fred.stlouisfed.org/blog/2026/12/cost-of-living-across-the-us"
   }
  ],
  "recap": [
   {
-   "kick": "AI job worries",
-   "big": "28%",
-   "tone": "warning",
-   "hl": "Workers in AI-exposed jobs expect layoffs 28% more than others, the NY Fed finds.",
-   "why": "The gap opened in 2024 and widened after agentic coding tools arrived; college grads worry most.",
-   "sources": [
-    {
-     "name": "Liberty Street Economics (NY Fed)",
-     "title": "AI Exposure and the Rise of Labor Market Pessimism",
-     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
-    }
-   ]
-  },
-  {
-   "kick": "Fed governor",
-   "big": "3.4%",
-   "tone": "warning",
-   "hl": "A Fed governor estimates core inflation rose to 3.4% in November.",
-   "why": "She says energy and AI-buildout costs, not wages, are driving it, and that 4.0% unemployment overstates job strength.",
-   "watch": "Dec 23: the official November PCE figure.",
-   "sources": [
-    {
-     "name": "Federal Reserve",
-     "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
-     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
-    }
-   ]
-  },
-  {
-   "kick": "Holiday spending",
-   "tone": "good",
-   "hl": "Holiday spending is off to a strong start, Axios reports.",
-   "why": "Spending is holding up even as year-end bonuses shrink.",
-   "sources": [
-    {
-     "name": "Axios",
-     "title": "Holiday spending is off to a strong start",
-     "url": "https://www.axios.com/2026/12/16/gas-prices-retail-sales-holiday-shopping"
-    },
-    {
-     "name": "Axios",
-     "title": "Bonus scrooges: Holiday payouts shrink amid a tougher job market",
-     "url": "https://www.axios.com/2026/12/16/holiday-bonus-christmas-pay"
-    }
-   ]
-  },
-  {
    "kick": "Growth estimate",
-   "big": "1.7%",
-   "tone": "neutral",
-   "hl": "The Atlanta Fed's fourth-quarter growth estimate edged up to 1.7%.",
-   "why": "It's still well below the 3.1% estimate before October's import surge.",
+   "big": "1.5%",
+   "tone": "warning",
+   "hl": "The Atlanta Fed's fourth-quarter growth estimate slipped to 1.5%.",
+   "why": "It was 3.1% on December 1; imports explain much of the drop.",
+   "watch": "Dec 23: GDP third estimate and the next update.",
    "sources": [
     {
      "name": "Atlanta Fed",
@@ -220,11 +159,52 @@
      "url": "https://www.atlantafed.org/cqer/research/gdpnow"
     }
    ]
+  },
+  {
+   "kick": "Thin cushions",
+   "big": "1 in 4",
+   "tone": "warning",
+   "hl": "Almost a quarter of workers couldn't cover a month of expenses after a job loss.",
+   "why": "Layoffs are low today, but many households have little room if that changes.",
+   "sources": [
+    {
+     "name": "Indeed Hiring Lab",
+     "title": "Almost a Quarter of American Workers Couldn’t Cover a Month of Expenses if They Lost Their Job",
+     "url": "https://hiringlab.indeed.com/2026/12/17/american-workers-job-loss-expenses/"
+    }
+   ]
+  },
+  {
+   "kick": "Home prices",
+   "tone": "good",
+   "hl": "Home-sale prices edged down for a fifth straight week.",
+   "why": "Monthly payments are slightly lower too, though sales remain slow.",
+   "sources": [
+    {
+     "name": "Fortune",
+     "title": "[housing company] predicted 3% more home sales in 2026. Instead, sales fell 14.7% to the slowest pace since 2010",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbUhoRk1SV0VPZjVnbzRyd0VBQmxvNUpuRUhDanhGMTNRTWFFRU4zQmRlWWc4SG5HTFJSUWFuM3NtRk1SZWZ2V1VzWkNvaEhNM1lmSElaYUh4VWpIVVNfbmlJUzR6R2RQNVZwdU5JUlNiUUhxMHhGM2xFZjdHUEVVUVVjUGczZW9RLUE4WXlR?oc=5"
+    }
+   ]
+  },
+  {
+   "kick": "AI and power",
+   "big": "$25B",
+   "tone": "neutral",
+   "hl": "A $25 billion nuclear plant could pay investors 14.6%, Employ America finds.",
+   "why": "It argues current law is enough to finance reactors as AI drives power demand.",
+   "sources": [
+    {
+     "name": "Employ America",
+     "title": "Fission Possible Part II: The Project Finance Blueprint for US Nuclear",
+     "url": "https://www.employamerica.org/expanding-energy-production/fission-possible-part-ii-the-project-finance-blueprint-for-us-nuclear/"
+    }
+   ]
   }
  ],
  "ai_watch": {
   "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
-  "take": "No scorecard signal had new data, but a NY Fed study adds a ninth piece of evidence from workers themselves: those in AI-exposed jobs now put their odds of losing their job in the next year almost 3 points (28%) higher than other workers, a gap that opened in 2024 and widened after agentic coding tools arrived in early 2025. A Fed governor also said falling unemployment reflects fewer layoffs, not broad hiring. The layoff trigger is unchanged ahead of today's claims report. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "take": "No scorecard signal had new data; our main data feed has been down since December 12, so Thursday's jobless claims couldn't be checked against the layoff trigger. Indeed Hiring Lab's finding that almost a quarter of workers couldn't cover a month without pay suggests a layoff wave would hit household spending quickly, which is why the trigger matters. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
   "trigger": false,
   "signals": [
    {
@@ -286,7 +266,7 @@
   ]
  },
  "company_watch": {
-  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). Coverage was routine, though the shipping company's stock is headed for its first winning year since 2021, which eases the financial-strength factor slightly. A Fed governor said this week that higher mortgage rates are dragging home construction and sales down further, which keeps housing the most pressured of the three.",
+  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). The housing company's own weekly data (no public link here) show prices and payments edging down as pending sales decline, and a Fortune report says this year's sales fell well short of its forecast, which keeps housing the most pressured of the three. Retail and shipping coverage was routine.",
   "companies": [
    {
     "key": "housing",
@@ -312,20 +292,22 @@
   ],
   "articles": [
    {
-    "company": "all",
-    "source": "Yahoo Finance",
-    "title": "Another round of layoffs hits Gap's San Francisco HQ, cutting 124 jobs",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQazctNmI0YmhaUjN0eEd0cHFTMEFzbXBEbzd4X2FKZzZfVU52VmdUM095b1duYm1VMG1iWE94bmk0Qk9NMDFkREphYTdBQkJEMmVZekxtR1hlMWZRekptUXFSTXVfcDdXSUtWbkx6dVRtTEFLU1RBWGNHV3gxMzZGVFFzejJyM0tEaF9aaWNUdzlRUVpIS3ItakM2b0w?oc=5",
-    "why": "Another round of corporate retail cuts bears on the 'jobs across retail' factor."
+    "company": "housing",
+    "source": "Fortune",
+    "title": "[housing company] predicted 3% more home sales in 2026. Instead, sales fell 14.7% to the slowest pace since 2010",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbUhoRk1SV0VPZjVnbzRyd0VBQmxvNUpuRUhDanhGMTNRTWFFRU4zQmRlWWc4SG5HTFJSUWFuM3NtRk1SZWZ2V1VzWkNvaEhNM1lmSElaYUh4VWpIVVNfbmlJUzR6R2RQNVZwdU5JUlNiUUhxMHhGM2xFZjdHUEVVUVVjUGczZW9RLUE4WXlR?oc=5",
+    "why": "A weaker housing market than the company expected bears on the 'housing market' factor."
    }
   ]
  },
  "sources_used": [
-  "Liberty Street Economics (NY Fed)",
-  "Federal Reserve",
   "Atlanta Fed",
-  "Axios",
-  "Yahoo Finance",
-  "Indeed Hiring Lab"
+  "Peterson Institute (PIIE)",
+  "Indeed Hiring Lab",
+  "Federal Reserve",
+  "Liberty Street Economics (NY Fed)",
+  "Employ America",
+  "Marketplace",
+  "Fortune"
  ]
 }
