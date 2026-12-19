@@ -1,0 +1,332 @@
+{
+ "date": "2026-12-19",
+ "edition": "daily",
+ "headline": "The US current-account deficit widened to $361.4 billion in the third quarter, 4.4% of GDP.",
+ "summary": "BEA's trade report confirms how much the import surge, much of it equipment for the AI buildout, weighed on the third quarter, and it helps explain why the Atlanta Fed's fourth-quarter growth estimate has slipped to 1.5%. Housing remains the weakest corner of the economy, small freight firms are failing, and the NY Fed weighs how stablecoins could shift credit away from lending. Our main data feed is still down, so jobless claims couldn't be checked and the dashboard grades remain those of December 8.",
+ "themes": [
+  {
+   "title": "The import surge shows up in the trade accounts",
+   "direction": "worsening",
+   "area": "Growth",
+   "dashboard": "Growth area: C+ (62.7), last updated December 8; GDPNow 1.5%",
+   "body": "BEA reported that the current-account deficit widened by $101.4 billion, or 39%, to $361.4 billion in the third quarter, mostly because of a larger goods deficit: imports and income paid abroad rose $91.9 billion while exports and income received fell $9.6 billion. At 4.4% of GDP, up from 3.2% in the second quarter, it is a large gap. The Peterson Institute argued this week that the trade deficit would be much smaller without the AI boom, since much of the equipment for data centers is imported. That matters for reading growth: the Atlanta Fed's fourth-quarter estimate has fallen from 3.1% on December 1 to 1.5% largely as imports were counted, which subtracts from GDP without meaning US demand is weaker. The US also borrowed a net $491.9 billion from abroad in the quarter, so foreign money is financing the buildout.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "BEA",
+     "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+     "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
+    },
+    {
+     "name": "Peterson Institute (PIIE)",
+     "title": "Without AI Boom a Much Smaller Trade Deficit",
+     "url": "https://www.piie.com/blogs/realtime-economics/2026/without-ai-boom-much-smaller-trade-deficit"
+    },
+    {
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    }
+   ]
+  },
+  {
+   "title": "Housing is in its own downturn",
+   "direction": "worsening",
+   "area": "Financial conditions",
+   "dashboard": "Financial conditions: D- (32.7); 30-year mortgage rate 7.23% (December 10)",
+   "body": "Axios ran the headline 'The U.S. economy may not be in a recession, but the housing market is,' and the housing & mortgage company's own weekly data this week showed home-sale prices edging down for a fifth week with pending sales declining. With mortgage rates above 7%, the market is adjusting through fewer sales and slowly softening prices. Housing is the most rate-sensitive part of the economy; so far its weakness hasn't spread to the dashboard's broader measures.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "Axios",
+     "title": "The U.S. economy may not be in a recession, but the housing market is",
+     "url": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates"
+    }
+   ]
+  },
+  {
+   "title": "Small freight firms are failing while big carriers invest",
+   "direction": "mixed",
+   "area": "Labor",
+   "dashboard": "Stress test 'Layoffs start' tripwire: ok as of December 8 (claims data unavailable since)",
+   "body": "FreightWaves reports that eight trucking and logistics firms filed for bankruptcy ahead of the holidays, and a beverage distributor in New Jersey plans 303 layoffs, the latest in a run of single-employer cuts. At the same time the shipping company the dashboard follows agreed to buy 20 freighter aircraft, a sign that large carriers still expect volume. Cuts at small firms are scattered and haven't shown up in weekly claims as of the last reading we have; we can't check this week's report while our data feed is down.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "FreightWaves",
+     "title": "8 trucking, logistics firms file for bankruptcy ahead of holidays",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlhqZjQtSUNmT1cwNWRkYVNJQXRsM1Z6MTlWbWxabHN3LTZTMTBXeWI4cEQyQ2xvMjhTSVhQZ2pnNFlTS29LaTFJN2tTRXQxQkRPQTlDemlyNFUtaUxnejFNUlJXSU5VMzgxNnBfTmNkMDR0ZE1GOUp2THZuMzZac2NwbG93YmFUZG10Vlo3dHJYVGhsVlIyRTEzRVh4UGc?oc=5"
+    },
+    {
+     "name": "NJBIZ",
+     "title": "High Grade Beverage plans 303 layoffs in Monmouth Junction",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iWjI5bHlScUZsQ1R2OERJeWNGNEczcXQtd0hfQkVvamxUcmlfT3NESUZvU3JyRHJtRGQtNkR0RmxoVVBiT24yaXYzME5VNDB3cWR5Z25fUE9obHc2dTFsQ1dsTXEydFpGSEFubm5UbmI5Y2tYT3c?oc=5"
+    },
+    {
+     "name": "KOMO",
+     "title": "[shipping company] agrees to buy 20 Boeing freighters amid Boeing layoffs in Washington state",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNUUV2UlFNVWg0VHZlSU1EOHRHa1dCVkRpSTh2djdKTTNCTEhjVDAwV0Y5WUxBdlh3a2NOU0F3OHFKdGVqeF93MmxJaVdiTTRPWmdxVS1DVVVyTzZ2cGNBZkIxbk5kbHo1MWxQN0ViYlBIcjJCQlVBTTZRTGhUcUZQSzlqNG9QUWYtVnUwSlZKV29pNHYtMWdwa1lOYUwwdXh3aFp3UkxTZmZwOUJNdDNvaGsyOTdiTDN6YndFWU1jQndxTVZpVmtIYjdfQ19QZ0lZTVNqQVF1YS1CR2ZCNVZEWWsxX2FZaGhfcmtQSk9OT0ZXdmZ0OE1pc3FXOEp6aDR0QkVsalZlX0E5WTRuby1OR0RreVRBU2s?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "How tokenized money is created could change who gets credit",
+   "direction": "steady",
+   "area": "Financial conditions",
+   "dashboard": "Financial conditions: D- (32.7)",
+   "body": "In a two-part NY Fed series, Todd Keister compares stablecoins with tokenized bank deposits. When a stablecoin is created, the issuer usually buys short-term government debt, so stablecoins largely finance the government; when a bank creates a deposit, at least part of it funds loans to firms and households. As holdings of tokenized money grow, the form they take can shift credit away from private lending, though stablecoins avoid the costs of deposit insurance and bank supervision. This is a long-run question, not a current stress.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "Stablecoins, Tokenized Deposits, or Both?",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/stablecoins-tokenized-deposits-or-both/"
+    },
+    {
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "Creating Tokenized Money",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/creating-tokenized-money/"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Today and Sunday",
+   "what": "No major US data releases",
+   "why": "A quiet weekend; the next big reports come Wednesday."
+  },
+  {
+   "when": "Wed Dec 23 8:30 am ET",
+   "what": "GDP third estimate for the 3rd quarter, and November personal income and spending with PCE inflation (BEA)",
+   "why": "The Fed's preferred inflation gauge (Inflation area, F) and the next GDPNow update, now 1.5%."
+  }
+ ],
+ "question": {
+  "text": "If the AI buildout is financed with imported equipment and foreign money, how much of the boom's growth stays in the US?",
+  "reading": [
+   {
+    "name": "BEA",
+    "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+    "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
+   },
+   {
+    "name": "Peterson Institute (PIIE)",
+    "title": "Without AI Boom a Much Smaller Trade Deficit",
+    "url": "https://www.piie.com/blogs/realtime-economics/2026/without-ai-boom-much-smaller-trade-deficit"
+   },
+   {
+    "name": "Atlanta Fed",
+    "title": "GDPNow",
+    "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+   }
+  ]
+ },
+ "headlines": [
+  {
+   "source": "BEA",
+   "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+   "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
+  },
+  {
+   "source": "Axios",
+   "title": "The U.S. economy may not be in a recession, but the housing market is",
+   "url": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates"
+  },
+  {
+   "source": "Axios",
+   "title": "Soaring health costs are splitting up some couples' insurance coverage",
+   "url": "https://www.axios.com/2026/12/18/health-coverage-cuts-spouses"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "8 trucking, logistics firms file for bankruptcy ahead of holidays",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlhqZjQtSUNmT1cwNWRkYVNJQXRsM1Z6MTlWbWxabHN3LTZTMTBXeWI4cEQyQ2xvMjhTSVhQZ2pnNFlTS29LaTFJN2tTRXQxQkRPQTlDemlyNFUtaUxnejFNUlJXSU5VMzgxNnBfTmNkMDR0ZE1GOUp2THZuMzZac2NwbG93YmFUZG10Vlo3dHJYVGhsVlIyRTEzRVh4UGc?oc=5"
+  },
+  {
+   "source": "Liberty Street Economics (NY Fed)",
+   "title": "Stablecoins, Tokenized Deposits, or Both?",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/stablecoins-tokenized-deposits-or-both/"
+  }
+ ],
+ "recap": [
+  {
+   "kick": "Trade gap",
+   "big": "4.4%",
+   "tone": "warning",
+   "hl": "The current-account deficit widened to $361.4 billion, 4.4% of GDP.",
+   "why": "Mostly goods imports, much of it equipment for the AI buildout; it was 3.2% last quarter.",
+   "watch": "Dec 23: GDP third estimate.",
+   "sources": [
+    {
+     "name": "BEA",
+     "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+     "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
+    }
+   ]
+  },
+  {
+   "kick": "Housing",
+   "tone": "serious",
+   "hl": "The economy may not be in a recession, but housing is, Axios says.",
+   "why": "Prices are edging down and pending sales are falling with mortgage rates above 7%.",
+   "sources": [
+    {
+     "name": "Axios",
+     "title": "The U.S. economy may not be in a recession, but the housing market is",
+     "url": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates"
+    }
+   ]
+  },
+  {
+   "kick": "Freight",
+   "big": "8",
+   "tone": "warning",
+   "hl": "Eight trucking and logistics firms filed for bankruptcy ahead of the holidays.",
+   "why": "Small freight firms are struggling even as big carriers buy new planes.",
+   "sources": [
+    {
+     "name": "FreightWaves",
+     "title": "8 trucking, logistics firms file for bankruptcy ahead of holidays",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlhqZjQtSUNmT1cwNWRkYVNJQXRsM1Z6MTlWbWxabHN3LTZTMTBXeWI4cEQyQ2xvMjhTSVhQZ2pnNFlTS29LaTFJN2tTRXQxQkRPQTlDemlyNFUtaUxnejFNUlJXSU5VMzgxNnBfTmNkMDR0ZE1GOUp2THZuMzZac2NwbG93YmFUZG10Vlo3dHJYVGhsVlIyRTEzRVh4UGc?oc=5"
+    },
+    {
+     "name": "KOMO",
+     "title": "[shipping company] agrees to buy 20 Boeing freighters amid Boeing layoffs in Washington state",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNUUV2UlFNVWg0VHZlSU1EOHRHa1dCVkRpSTh2djdKTTNCTEhjVDAwV0Y5WUxBdlh3a2NOU0F3OHFKdGVqeF93MmxJaVdiTTRPWmdxVS1DVVVyTzZ2cGNBZkIxbk5kbHo1MWxQN0ViYlBIcjJCQlVBTTZRTGhUcUZQSzlqNG9QUWYtVnUwSlZKV29pNHYtMWdwa1lOYUwwdXh3aFp3UkxTZmZwOUJNdDNvaGsyOTdiTDN6YndFWU1jQndxTVZpVmtIYjdfQ19QZ0lZTVNqQVF1YS1CR2ZCNVZEWWsxX2FZaGhfcmtQSk9OT0ZXdmZ0OE1pc3FXOEp6aDR0QkVsalZlX0E5WTRuby1OR0RreVRBU2s?oc=5"
+    }
+   ]
+  }
+ ],
+ "ai_watch": {
+  "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
+  "take": "No scorecard signal had new data, and with our main data feed down since December 12 the weekly claims reading behind the layoff trigger can't be updated. BEA's trade report shows how much of the AI buildout runs on imported equipment. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "trigger": false,
+  "signals": [
+   {
+    "name": "Output rising without more work hours",
+    "fits": true,
+    "reading": "Output per hour +2.1% in a year (2010s average +1.3%); hours worked +0.2%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Workers' share of business income falling",
+    "fits": true,
+    "reading": "Labor share index 93.7: -1.5 in a year, -7.0 in five years",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Profits growing much faster than pay",
+    "fits": true,
+    "reading": "After-tax profits +18.3% in a year; total wages and salaries +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Jobs in exposed white-collar fields shrinking",
+    "fits": true,
+    "reading": "Information + computer-design jobs -2.7% in a year vs all jobs +0.5%",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Fewer job postings for AI-exposed roles",
+    "fits": true,
+    "reading": "Indeed postings for exposed roles at 83% of pre-pandemic vs 118% for other roles; +3% vs +9% in a year",
+    "as_of": "2026-11-13",
+    "new": false
+   },
+   {
+    "name": "Young college graduates struggling more than everyone else",
+    "fits": true,
+    "reading": "Unemployment for college grads aged 20–24 7.0% vs 4.0% overall (gap +2.6 pts, typical +0.4)",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Money shifting from people to software",
+    "fits": false,
+    "reading": "Business software investment +9.6% in a year vs all business investment +12.5% and wages +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Low hiring, low layoffs",
+    "fits": true,
+    "reading": "Hiring rate 3.4% (2015–19 average 3.8%); jobless claims +0% above their 1-year low",
+    "as_of": "2026-10-01",
+    "new": false
+   }
+  ]
+ },
+ "company_watch": {
+  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). The housing company's chief technology officer is departing, a leadership change but not the CEO turnover the gauge watches for; the shipping company agreed to buy 20 freighter aircraft, a sign of confidence in volume; and the retailer is revamping its grocery departments as part of a store overhaul. Together they still point to pressure concentrated in housing while retail and shipping invest.",
+  "companies": [
+   {
+    "key": "housing",
+    "label": "Housing & mortgage company",
+    "short": "Housing",
+    "score": 71,
+    "level": "Caution"
+   },
+   {
+    "key": "retail",
+    "label": "Retail company",
+    "short": "Retail",
+    "score": 49,
+    "level": "Watch"
+   },
+   {
+    "key": "shipping",
+    "label": "Shipping company",
+    "short": "Shipping",
+    "score": 56,
+    "level": "Watch"
+   }
+  ],
+  "articles": [
+   {
+    "company": "housing",
+    "source": "GeekWire",
+    "title": "Tech Moves: [housing company] CTO to depart; Microsoft climate fund head leaves; Helion leadership changes",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalo0eGFsNmFuNld1R2kyclF6bUliTkMzM1lLbnRaZUttWkRFb0FRNWhQcU1mVnpNMU1sX1VVaGdlVFJ3dHdGSEVBdEcxd29QUTRDMnFIYlFva3VUY2hSZHFYeFN1RXFOUnFWWmpzZlAxNEdlMjVSb0h3eUpyZHFNNkg4WWJ6RDBUSWFnZU1Ud2VLRFREOGZqN3JxQ3VYMnBHd0dIMm5iU05Yb2RmYWhYeWd0REJseDV0TWZBVVJn?oc=5",
+    "why": "A senior leadership change bears on the 'leaders' warning signal, though it is not the CEO."
+   },
+   {
+    "company": "shipping",
+    "source": "KOMO",
+    "title": "[shipping company] agrees to buy 20 Boeing freighters amid Boeing layoffs in Washington state",
+    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNUUV2UlFNVWg0VHZlSU1EOHRHa1dCVkRpSTh2djdKTTNCTEhjVDAwV0Y5WUxBdlh3a2NOU0F3OHFKdGVqeF93MmxJaVdiTTRPWmdxVS1DVVVyTzZ2cGNBZkIxbk5kbHo1MWxQN0ViYlBIcjJCQlVBTTZRTGhUcUZQSzlqNG9QUWYtVnUwSlZKV29pNHYtMWdwa1lOYUwwdXh3aFp3UkxTZmZwOUJNdDNvaGsyOTdiTDN6YndFWU1jQndxTVZpVmtIYjdfQ19QZ0lZTVNqQVF1YS1CR2ZCNVZEWWsxX2FZaGhfcmtQSk9OT0ZXdmZ0OE1pc3FXOEp6aDR0QkVsalZlX0E5WTRuby1OR0RreVRBU2s?oc=5",
+    "why": "A large aircraft order points to expected demand, easing the demand factor."
+   },
+   {
+    "company": "retail",
+    "source": "Supermarket Perimeter",
+    "title": "[retail company] revamps grocery departments as part of sweeping store transformation",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa1hEMW1xQ1hMTHFMOE5IdHVCZHdTRXE4Z0VQWjNiVklkSGdyVS1QNGk0Q0M0eUdsdnVraS1DWnhjOUdsTjdkWk1IcUtKVjh1SFdnblpHMk50RktvNVA3cTU4VS1ENjBOdVZPcjV1bEM4WVpxS3k2a2lrMURUejhJUW1xUDhlUzhuNFhkMDBFT00ybUhhaGtBeUhiM05XNm9NQWJNNlI0aU5DU084TDdneFU5bGIwZlRpVDNSQXBPM1F6cFI5SFE?oc=5",
+    "why": "Investment in stores rather than cuts bears on the cost-cutting factor."
+   },
+   {
+    "company": "all",
+    "source": "FreightWaves",
+    "title": "8 trucking, logistics firms file for bankruptcy ahead of holidays",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlhqZjQtSUNmT1cwNWRkYVNJQXRsM1Z6MTlWbWxabHN3LTZTMTBXeWI4cEQyQ2xvMjhTSVhQZ2pnNFlTS29LaTFJN2tTRXQxQkRPQTlDemlyNFUtaUxnejFNUlJXSU5VMzgxNnBfTmNkMDR0ZE1GOUp2THZuMzZac2NwbG93YmFUZG10Vlo3dHJYVGhsVlIyRTEzRVh4UGc?oc=5",
+    "why": "Failures among small freight firms bear on 'jobs across delivery'."
+   }
+  ]
+ },
+ "sources_used": [
+  "BEA",
+  "Peterson Institute (PIIE)",
+  "Atlanta Fed",
+  "Axios",
+  "FreightWaves",
+  "NJBIZ",
+  "KOMO",
+  "GeekWire",
+  "Supermarket Perimeter",
+  "Liberty Street Economics (NY Fed)"
+ ]
+}
