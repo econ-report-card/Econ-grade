@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18T15:05:07+00:00",
+ "fetched": "2026-12-19T14:16:41+00:00",
  "sources": [
   {
    "id": "fed_press",
@@ -11,21 +11,21 @@
      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
      "date": "2026-12-17T20:30+00:00",
-     "new_24h": true,
+     "new_24h": false,
      "excerpt": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy"
     },
     {
      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
      "date": "2026-12-17T16:00+00:00",
-     "new_24h": true,
+     "new_24h": false,
      "excerpt": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank"
     },
     {
      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
      "date": "2026-12-17T16:00+00:00",
-     "new_24h": true,
+     "new_24h": false,
      "excerpt": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank"
     }
    ],
@@ -41,6 +41,13 @@
    "role": "What Fed officials are signaling",
    "items": [
     {
+     "title": "Bowman, Opening Remarks",
+     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+     "date": "2026-12-18T16:00+00:00",
+     "new_24h": true,
+     "excerpt": "Speech At the Policy Roundtable: A Discussion with Federal and State Financial Regulators and Industry Leaders, Little Rock, Arkansas"
+    },
+    {
      "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
      "date": "2026-12-16T14:00+00:00",
@@ -53,19 +60,12 @@
      "date": "2026-12-15T12:00+00:00",
      "new_24h": false,
      "excerpt": "Speech At the Financial Stability Board Virtual Outreach Event on the Consultation Report for Regulatory and Supervisory Modernisation (via pre-recorded video)"
-    },
-    {
-     "title": "Cook, Continuous Improvement in Financial Stability Analysis",
-     "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
-     "date": "2026-12-11T19:15+00:00",
-     "new_24h": false,
-     "excerpt": "Speech At the New York Association for Business Economics, New York, New York"
     }
    ],
    "status": "ok",
    "feed": "https://www.federalreserve.gov/feeds/speeches.xml",
    "feed_items": 15,
-   "latest": "2026-12-16T14:00+00:00"
+   "latest": "2026-12-18T16:00+00:00"
   },
   {
    "id": "fed_notes",
@@ -117,7 +117,7 @@
      "title": "Stablecoins, Tokenized Deposits, or Both?",
      "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/stablecoins-tokenized-deposits-or-both/",
      "date": "2026-12-18T12:00+00:00",
-     "new_24h": true,
+     "new_24h": false,
      "excerpt": "The first post in this series described three key features of money and how stablecoins and tokenized bank deposits provide them in different ways. This post, which is based on a recent Staff Report , focuses on the macroeconomic implications of whether firms and households use stablecoins, tokenized deposits, or a mix of the two."
     },
     {
@@ -171,7 +171,7 @@
      "title": "Cost of living across the US",
      "url": "https://fred.stlouisfed.org/blog/2026/12/cost-of-living-across-the-us",
      "date": "2026-12-17T08:00-06:00",
-     "new_24h": true,
+     "new_24h": false,
      "excerpt": "FRED can help us compare the relative cost of living across different regions in the US with BEA data known as regional price parities."
     },
     {
@@ -213,13 +213,6 @@
      "date": "2026-12-15T11:00+00:00",
      "new_24h": false,
      "excerpt": "Seasonal hiring hit its high point earlier than usual, with more postings than any season since 2022. The post US Seasonal Hiring Reaches Highest Peak Since 2022 appeared first on Indeed Hiring Lab ."
-    },
-    {
-     "title": "The Immigrant Optimism Premium Fades",
-     "url": "https://hiringlab.indeed.com/2026/12/11/the-immigrant-optimism-premium-fades/",
-     "date": "2026-12-11T15:43+00:00",
-     "new_24h": false,
-     "excerpt": "A stalled labor market appears to have dampened everyone’s outlook, immigrants most of all. The post The Immigrant Optimism Premium Fades appeared first on Indeed Hiring Lab ."
     }
    ],
    "status": "ok",
@@ -237,14 +230,14 @@
      "title": "US Activity Update: Activity Is Healthy, Momentum Is Stalling - 12/17/2026",
      "url": "https://www.employamerica.org/us-activity-monitor/us-activity-update-12-17-2026/",
      "date": "2026-12-17T19:59+00:00",
-     "new_24h": true,
+     "new_24h": false,
      "excerpt": "Composite Activity edges down to 1.11σ from 1.13σ"
     },
     {
      "title": "Fission Possible Part II: The Project Finance Blueprint for US Nuclear",
      "url": "https://www.employamerica.org/expanding-energy-production/fission-possible-part-ii-the-project-finance-blueprint-for-us-nuclear/",
      "date": "2026-12-17T14:01+00:00",
-     "new_24h": true,
+     "new_24h": false,
      "excerpt": "New nuclear projects can deliver an attractive return profile for investors by utilizing policies and financial tools Congress has already legislated."
     },
     {
@@ -299,6 +292,13 @@
      "excerpt": "The Democratic sweep in the mid-term elections opens the door to a constitutional issue that was not explicitly on the ballot.[1] As a result, Congress has a path toward its restoration as a separate and equal branch of government, reversing a steady erosion of its role over the last decade, though the restoration may not occur fully until another election cycle has passed. With respect to trade, at issue is whether President Donald Trump had the authority under the Constitution to impose his series of broad tariffs. If the courts do not answer this question, it will be answered by this…"
     },
     {
+     "title": "Are the Fed and the ECB diverging in worrisome ways?",
+     "url": "https://www.piie.com/publications/working-papers/2026/are-fed-and-ecb-diverging-worrisome-ways",
+     "date": "2026-12-18T07:00-05:00",
+     "new_24h": false,
+     "excerpt": "Shifting political pressures and new leadership at both the Federal Reserve and the European Central Bank (ECB) prompt the question: Might central banking practices on the two sides of the Atlantic be drifting apart in a way that could damage international economic performance? There are many differences in their assigned tasks, powers, and mandates—in how these have changed since the global financial crisis and in how they have been interpreted and fulfilled by decision-makers appointed in very different ways by strikingly dissimilar political actors. Although on present evidence it would be…"
+    },
+    {
      "title": "What's next for the EU-UK relationship?",
      "url": "https://www.piie.com/events/2026/whats-next-eu-uk-relationship",
      "date": "2026-12-16T09:00-05:00",
@@ -346,6 +346,55 @@
    "role": "Concise, even-toned news",
    "items": [
     {
+     "title": "Trump seeks to chart post-Bibi course in first meeting with Eisenkot",
+     "url": "https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda",
+     "date": "2026-12-19T12:00+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
+     "url": "https://www.axios.com/2026/12/19/us-population-shrinks-wwii-immigration-states",
+     "date": "2026-12-19T11:30+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Mangione sentenced to more than 35 years in UnitedHealthcare CEO's killing",
+     "url": "https://www.axios.com/2026/12/18/luigi-mangione-sentenced-ceo-killing",
+     "date": "2026-12-18T22:23+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Schumer plans 100 days of temptation for Senate Republicans",
+     "url": "https://www.axios.com/2026/12/18/schumer-senate-republicans-trump",
+     "date": "2026-12-18T20:39+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Commerce Department adds dozens of foreign companies to blacklist",
+     "url": "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick",
+     "date": "2026-12-18T19:39+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Scoop: Hassan targets Burgum over AI and data centers",
+     "url": "https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai",
+     "date": "2026-12-18T19:00+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "House Ethics refers Cory Mills to DOJ after sweeping misconduct probe",
+     "url": "https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct",
+     "date": "2026-12-18T15:48+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
      "title": "Soaring health costs are splitting up some couples' insurance coverage",
      "url": "https://www.axios.com/2026/12/18/health-coverage-cuts-spouses",
      "date": "2026-12-18T14:27+00:00",
@@ -363,77 +412,28 @@
      "title": "How natural gas is gaining ground among Democrats",
      "url": "https://www.axios.com/2026/12/18/natural-gas-gaining-ground-democrats",
      "date": "2026-12-18T10:15+00:00",
-     "new_24h": true,
+     "new_24h": false,
      "excerpt": "…"
     },
     {
      "title": "\"The Axios Show\": How Rep. DeLauro picks her battles with Trump",
      "url": "https://www.axios.com/2026/12/18/rosa-delauro-the-axios-show-trump",
      "date": "2026-12-18T10:00+00:00",
-     "new_24h": true,
+     "new_24h": false,
      "excerpt": "…"
     },
     {
      "title": "Bitter fights overshadow late breakthroughs in GOP's final sprint",
      "url": "https://www.axios.com/2026/12/18/senate-republicans-lutnick-congress-trump",
      "date": "2026-12-18T00:33+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "Scoop: Trump hires \"true MAGA warrior\" Caroline Wren",
-     "url": "https://www.axios.com/2026/12/17/scoop-trump-hires-true-maga-warrior-caroline-wren",
-     "date": "2026-12-17T20:55+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "AG Blanche says he has no knowledge on Alice Huang indictment",
-     "url": "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
-     "date": "2026-12-17T20:53+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "Epstein files fight enters a new phase after Trump's veto defeat",
-     "url": "https://www.axios.com/2026/12/17/epstein-files-veto-trump-congress-lawsuit-courts-victims",
-     "date": "2026-12-17T20:49+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "Congress overrides Trump's Epstein veto",
-     "url": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress",
-     "date": "2026-12-17T19:20+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "Lutnick goes toe-to-toe with senators in contentious Nvidia hearing",
-     "url": "https://www.axios.com/2026/12/17/nvidia-congress-commerce-howard-lutnick",
-     "date": "2026-12-17T18:11+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "Trump fires Tammy Bruce from her UN post",
-     "url": "https://www.axios.com/2026/12/17/trump-fires-tammy-bruce-un",
-     "date": "2026-12-17T17:53+00:00",
-     "new_24h": true,
-     "excerpt": "…"
-    },
-    {
-     "title": "Anthropic reveals trove of biological targets identified by AI",
-     "url": "https://www.axios.com/2026/12/17/anthropic-claude-biological-advances-medicine-science",
-     "date": "2026-12-17T17:19+00:00",
-     "new_24h": true,
+     "new_24h": false,
      "excerpt": "…"
     }
    ],
    "status": "ok",
    "feed": "https://api.axios.com/feed/",
    "feed_items": 100,
-   "latest": "2026-12-18T14:27+00:00"
+   "latest": "2026-12-19T12:00+00:00"
   },
   {
    "id": "marketplace",
@@ -442,16 +442,30 @@
    "role": "Plain-language economic news",
    "items": [
     {
-     "title": "Will U.S. chip manufacturing ever catch up?",
-     "url": "https://www.marketplace.org/episode/2026/12/17/will-us-chip-manufacturing-ever-catch-up",
-     "date": "2026-12-17T23:15+00:00",
+     "title": "Insurers made record profits last year. Where is the risk hiding?",
+     "url": "https://www.marketplace.org/episode/2026/12/19/insurers-made-record-profits-last-year-where-is-the-risk-hiding",
+     "date": "2026-12-19T11:00+00:00",
      "new_24h": true,
      "excerpt": "…"
     },
     {
-     "title": "Are you cyber-pocalypse prepping?",
-     "url": "https://www.marketplace.org/episode/2026/12/16/are-you-cyberpocalypse-prepping",
-     "date": "2026-12-16T23:15+00:00",
+     "title": "A thank you from Kai",
+     "url": "https://www.marketplace.org/episode/2026/12/18/a-thank-you-from-kai",
+     "date": "2026-12-18T23:42+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Wall Street's growing influence on Main Street",
+     "url": "https://www.marketplace.org/episode/2026/12/18/wall-streets-growing-influence-on-main-street",
+     "date": "2026-12-18T23:35+00:00",
+     "new_24h": true,
+     "excerpt": "…"
+    },
+    {
+     "title": "Will U.S. chip manufacturing ever catch up?",
+     "url": "https://www.marketplace.org/episode/2026/12/17/will-us-chip-manufacturing-ever-catch-up",
+     "date": "2026-12-17T23:15+00:00",
      "new_24h": false,
      "excerpt": "…"
     }
@@ -459,7 +473,7 @@
    "status": "ok",
    "feed": "https://www.marketplace.org/feed/podcast/marketplace/",
    "feed_items": 50,
-   "latest": "2026-12-17T23:15+00:00"
+   "latest": "2026-12-19T11:00+00:00"
   }
  ],
  "pages": [
@@ -766,8 +780,8 @@
       "last": "A sister of the housing company: 8 jobs, layoff, CA (dated 2026-01-15)."
      },
      "stock": {
-      "from_high": -34.3,
-      "chg_3m": 24.7,
+      "from_high": -33.5,
+      "chg_3m": 26.1,
       "as_of": "2026-12-18"
      }
     },
@@ -826,8 +840,8 @@
       "key": "strength",
       "name": "Financial strength (lowers pressure)",
       "weight": 10,
-      "score": 49,
-      "reading": "Stock -34.3% from its 52-week high, +24.7% in 3 months",
+      "score": 48,
+      "reading": "Stock -33.5% from its 52-week high, +26.1% in 3 months",
       "updated": "2026-12-05"
      }
     ]
@@ -878,8 +892,8 @@
       "last": "Retail company: 44 jobs, layoff, Washington D.C., DC (dated 2025-08-27)."
      },
      "stock": {
-      "from_high": -7.2,
-      "chg_3m": 5.2,
+      "from_high": -6.6,
+      "chg_3m": 5.8,
       "as_of": "2026-12-18"
      }
     },
@@ -939,7 +953,7 @@
       "name": "Financial strength (lowers pressure)",
       "weight": 10,
       "score": 35,
-      "reading": "Stock -7.2% from its 52-week high, +5.2% in 3 months",
+      "reading": "Stock -6.6% from its 52-week high, +5.8% in 3 months",
       "updated": "2026-12-05"
      }
     ]
@@ -992,9 +1006,9 @@
       "last": "Shipping company: 94 jobs, layoff, 1380 Shore Street  West Sacramento CA 95691, CA (dated 2026-11-30)."
      },
      "stock": {
-      "from_high": -8.5,
-      "chg_3m": 10.8,
-      "as_of": "2026-12-17"
+      "from_high": -8.4,
+      "chg_3m": 16.0,
+      "as_of": "2026-12-18"
      }
     },
     "judgment_updated": "2026-12-05",
@@ -1053,7 +1067,7 @@
       "name": "Financial strength (lowers pressure)",
       "weight": 10,
       "score": 35,
-      "reading": "Stock -8.5% from its 52-week high, +10.8% in 3 months",
+      "reading": "Stock -8.4% from its 52-week high, +16.0% in 3 months",
       "updated": "2026-12-05"
      }
     ]
@@ -1068,6 +1082,13 @@
     "role": "Company news",
     "items": [
      {
+      "title": "Pending Home Sales Fall 16.2%, [housing company] Says",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnhoalFXQjAtU1JteUdZekI0bTJoZE95WDBveGROSTVPMmJiQ04wTkJqRHFkRWxJWENaWTRBa3dfXzN3dENEMmdfbkgwMjROQ09oc25tN0lmMklHakZocmZJUGtwbWJuejRUdnlKc2lkYkNGZGM3UVY4a0VfcU9WVTAydjdBTlpZbEh3Zm5FR3Fpdw?oc=5",
+      "date": "2026-12-19T00:03+00:00",
+      "new_24h": true,
+      "excerpt": "Publisher: The Mortgage Reports (https://themortgagereports.com)"
+     },
+     {
       "title": "[housing company] predicted 3% more home sales in 2026. Instead, sales fell 14.7% to the slowest pace since 2010",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbUhoRk1SV0VPZjVnbzRyd0VBQmxvNUpuRUhDanhGMTNRTWFFRU4zQmRlWWc4SG5HTFJSUWFuM3NtRk1SZWZ2V1VzWkNvaEhNM1lmSElaYUh4VWpIVVNfbmlJUzR6R2RQNVZwdU5JUlNiUUhxMHhGM2xFZjdHUEVVUVVjUGczZW9RLUE4WXlR?oc=5",
       "date": "2026-12-17T08:02+00:00",
@@ -1075,11 +1096,11 @@
       "excerpt": "Publisher: Fortune (https://fortune.com)"
      },
      {
-      "title": "[housing company] flags 5 U.S. metros where home prices fall as much as 11.5%",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSlJvMnc1ai1QWXdSY3BULUZxdW5sZkVpbmhNRkJfdkMzY2VHaFZHcGhIUUdqcUhaQmdaaGRhb3BUS3d3NUVEU0FHWU0wQ1VCZGNNWHV3RUdfNXJ6QnpRYTN1MTBDWXBQdjM3b3ptQWJJMkFLZjlWY1BoREZYUV8wYVJhZUFnN1cx?oc=5",
-      "date": "2026-12-11T17:11+00:00",
+      "title": "Ask [housing company] gets an AI upgrade for persistent home search",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03eVdrbFhlaGdQYng5UGlZRGxRRUJPc2JUVWJKWVQxR21FdlhoLTlxQUF2SUZCY2RaMmNzM0hqWjAtYkhjano1VjJfM2dORjBxdjNYNW4tRlJEVkQ1X1lic3VWcXVEUzQxZFRj?oc=5",
+      "date": "2026-12-15T13:01+00:00",
       "new_24h": false,
-      "excerpt": "Publisher: TheStreet (https://www.thestreet.com)"
+      "excerpt": "Publisher: HousingWire (https://www.housingwire.com)"
      },
      {
       "title": "[housing company] Reports Home Prices, Monthly Mortgage Payments Keep Ticking Down",
@@ -1089,6 +1110,20 @@
       "excerpt": "Publisher: Morningstar (https://www.morningstar.com)"
      },
      {
+      "title": "[housing company's owner], Inc. [housing company's owner] stock price, news, quote and history",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PR2RlV2dIaXgxYllpcE56NC05WmlHaDRHaEJKUm9NLVFwSzlvd2U4ajVLU2NiaXJPdGVoRTNxbkxaVk9ZaGhkY1lueGZNRUdp?oc=5",
+      "date": "2026-12-17T09:15+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance UK (https://uk.finance.yahoo.com)"
+     },
+     {
+      "title": "Meet Ask [housing company]: A Search Companion That Finds Homes for You",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVUp1MmZILXJXRWN1b3hmSmJfVWdUMWlZTFRCSjU4d0hxQmxvLVVUX2tmYUlGSjNEd29NOHVLU0xVRHFuME5ET001OHJpV1FRYnEySlBXQTk3SmxCWGxjYmFBTmlyVW5oV0lWNnAyUnJteTFxcXNXdWs2RnZSVklwZklJSDVLQ2FQUHNuQUd6cElweVRMTHF3aE4wTkMySUF0d0ROWV93Z25reXFFRkh1cWR0QmxFaThPYmtzRldkSURUdnhySlpTbkk2VEl1WWM?oc=5",
+      "date": "2026-12-15T13:00+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: goSkagit (https://www.goskagit.com)"
+     },
+     {
       "title": "[housing company]: Homeowners Are Making Lifestyle Renovations for Extended Stays",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ1hsUWRyNnhiek5YTG8tZUFFSEZYLUhZNE82V0ZzeXBmLU9CbG13Z2lQd3phWmxCTExoUXZPb3kwTjk0SVJ1UHlVblJpcVVhMUg0N2ttWE44dmkzRnQyUTY2SUVLRzZzbXROWFBFN2ZjNlo1OWRkS1JUbjVUMTlud2FTdzVoeU9CYkV1ZmNfVlBpS0JyRXNKcVBweUQzc2dtWE05b1lCRnZFSDF4MHhYdng5Q0g?oc=5",
       "date": "2026-12-16T19:13+00:00",
@@ -1096,17 +1131,10 @@
       "excerpt": "Publisher: HomePage News (https://www.homepagenews.com)"
      },
      {
-      "title": "Zacks Industry Outlook Highlights [housing company's owner] and LendingTree",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRlI3QXlfMUJ1QV9TeUdvMmhOUU5uYVdUUkhSMmU2bVQ1bHBrZWpySFJvajd4d3JtQ0tMdXA5cU5Dazg3QXhEZG4tSXV3YmxoaTRwUGJoN3RfODdpSGwwaTNUTW9zUG5nS2hOYTlqMzRsMWdRTnlKWEtkN1Q1MG9lSEF3akkwWFlLR0hyM195bjdjTHdfLTF2TllYMHZMWnAzanZqXw?oc=5",
-      "date": "2026-12-16T07:43+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
-     },
-     {
       "title": "Tech Moves: [housing company] CTO to depart; Microsoft climate fund head leaves; Helion leadership changes",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalo0eGFsNmFuNld1R2kyclF6bUliTkMzM1lLbnRaZUttWkRFb0FRNWhQcU1mVnpNMU1sX1VVaGdlVFJ3dHdGSEVBdEcxd29QUTRDMnFIYlFva3VUY2hSZHFYeFN1RXFOUnFWWmpzZlAxNEdlMjVSb0h3eUpyZHFNNkg4WWJ6RDBUSWFnZU1Ud2VLRFREOGZqN3JxQ3VYMnBHd0dIMm5iU05Yb2RmYWhYeWd0REJseDV0TWZBVVJn?oc=5",
       "date": "2026-12-17T18:22+00:00",
-      "new_24h": true,
+      "new_24h": false,
       "excerpt": "Publisher: GeekWire (https://www.geekwire.com)"
      },
      {
@@ -1117,7 +1145,7 @@
       "excerpt": "Publisher: Property Portal Watch (https://www.onlinemarketplaces.com)"
      },
      {
-      "title": "8 Housing Market Trends From Zillow’s Zeitgeist, And [housing company]’s Report",
+      "title": "8 Housing Market Trends From Zillow’s Zeitgeist, And [housing company]’s 2027 Predictions",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdXN5a1RIaEhJcnU1Q09TQUZMcWc5QkM1NlgtN0V5NEgyUkxJQTdvd0h4VXlvdXE0bFRmWnI5SUM1a2NDN3NfaFdaNXB2azhlbGhYNWNPWlB5QnFVZjZkNlNkNl9oaV82WmJsZFZ5b3BCbnpCcW4wQ1VFNjZQRWxvSkhlbW9RMU5iMGhWR0VqdXNuTEZIT0ktWXBmSXZhcHE0NEY2eEFTV3NlRk9pNFYwSDBaTWF1bWVYcUYzNHdyc1BvU3duM1VkNzNB?oc=5",
       "date": "2026-12-15T04:04+00:00",
       "new_24h": false,
@@ -1131,30 +1159,16 @@
       "excerpt": "Publisher: TradingView (https://www.tradingview.com)"
      },
      {
-      "title": "RealScout’s ‘Client AI Search’ launches; ‘Ask [housing company]’ revamped",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc2xING5XcmhmQnVmbjcwMUhWbFh3SUhQTnN2a1ZuVE9rZ04zaDJfZ05aN3hzSEtVZ0VyLXRWUGxRUURxbVY3ODFUNHhKcXRza3J3RExfRnFQc21oYzF5MmlfcUVnQThvRTgwY3IydkRpOW1GNjRzYWgtUTZWT2NiUVloUllWNkxxSUM1X1d3N2VfalVoWDdiR29jOFBMWFE?oc=5",
-      "date": "2026-12-16T22:58+00:00",
+      "title": "[housing company] unveils AI tool for home search",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HckNXSWIya1RsdUY3OXJYd1NTc1pETi1FQkFWTk1lX29idWlHdUpkRkVleHBUNzRJWjZwRW12cWp0Uk1VVDhuV3E2TEh2TTlleDkwX3hoeTV2Qm9wT1NhdlVWcUc2WFdh?oc=5",
+      "date": "2026-12-15T13:41+00:00",
       "new_24h": false,
-      "excerpt": "Publisher: RealEstateNews.com (https://www.realestatenews.com)"
-     },
-     {
-      "title": "Bank of America Securities Keeps Their Buy Rating on [housing company's owner]",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQN3A2UXVpaXBZajJsNVFaSXNFVDJzMXFWdldJMjdzeUozZ1pXTmV5bmdwYU1iUkxMbmFyNEFfTzhWY3BkOFZieW5ad2phX1dKdHZTc01NMlhKYmtzaTZwY0hzSDRYRVYwWVFLNGVFeThEQVFMMEZRSGZ0NmMzT29SM2FxWGljRUJwYWxuemN5LWxyMnM0alZieHdJQm9NMGY0aFhFWWY3S0xqem9wdnBNOElVSTdzQnNsUGdoWnViLUpCcXFmc2xtVnlLQ2p6cUpNcTNUNmMzckhkZ0lFeGxCdHJVTXdLc2FrQnpKUUtn?oc=5",
-      "date": "2026-12-12T08:00+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: The Globe and Mail (https://www.theglobeandmail.com)"
-     },
-     {
-      "title": "What 2027 could bring for mortgage rates and home prices",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcWtaME5wcS15V3VyalpjalN1TmFfVlRheHNKaklPMHN2Zk5CVWN2QmpHWG1DZ0gwMnZKTWFray1DcnBEM3ZUcXN0RWZfYUJaeDQ0b1gxdzVZZXBFT2ZDU1VrQXFrNERvZFZVNWZCbVFTM1BIQnFQaDZPY3F1OXJZdVd3?oc=5",
-      "date": "2026-12-12T10:15+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Axios (https://www.axios.com)"
+      "excerpt": "Publisher: Ticker News (https://tickernews.co)"
      }
     ],
     "status": "ok",
-    "feed_items": 36,
-    "latest": "2026-12-18T13:24+00:00",
+    "feed_items": 37,
+    "latest": "2026-12-19T00:03+00:00",
     "company": "housing"
    },
    {
@@ -1214,21 +1228,21 @@
       "title": "Richmond’s Nightingale Ice Cream Sandwiches Bring Holiday Flavors to [retail company] Stores Nationwide",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVnFLczlGTlFYYXg3Tml4LVU0emxGTWtiaGFmc0NKWVNXQm1sSmxJNDhuYndPMy1oV1diTXBJMEpmeENQRDY3VHJXdUtZSlRYLUt0TlROeUFsNkp0aXcxdnhodm8yYjJSaXZIUl9BQ0J6SVYzUFlxZ3RfMDl0dzBuby1SVVgzVUJuZXNaSml6N3NEdTJPdFZfYkV2dVFpRW9vU2JHdlE2VmFtSVlyclRGTTA0ZTVzZHdkdzM1SmxlMmUyVVltYjNHUEtBODk3aU5xUUJCcUNTY1JOZw?oc=5",
       "date": "2026-12-17T16:21+00:00",
-      "new_24h": true,
+      "new_24h": false,
       "excerpt": "Publisher: WTVR.com (https://www.wtvr.com)"
      },
      {
-      "title": "[retail company] Stock Price and Chart — NYSE:[retail company]",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FV2N0dGl2ZU13YU1xd2lzOHhEZkYzclQyWnNIOGZXVHlleHpJOUJGV1NpZk83UmJid1VBeWRMTmFnV2FOcE1qbTF3am5QU2otNlF2NVp5aWM?oc=5",
-      "date": "2026-12-12T15:55+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: TradingView (https://www.tradingview.com)"
+      "title": "[retail company] COO Lisa Roath wants to make work easier for the retailer's 350,000 workers",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMHppaUstalFXSHk0b0JBaTRoekVVeWU4aGNtSHkteDF5Z3A1SzZSZG8zWjFVbnVJWG5WVkp2eHVjOXBxT19vY2lvMDI2UkNWeDdzOFZubkJmeGFCbnJaQXNBZUxJRDBjTktFLTJscjFNbDVyc0liblFSXzFKQmd0bGJ5b29xY1BTa3Z3MGlIcDJ2QjVWb2o0?oc=5",
+      "date": "2026-12-18T18:39+00:00",
+      "new_24h": true,
+      "excerpt": "Publisher: Fortune (https://fortune.com)"
      },
      {
       "title": "MONCLOS Makes Strong U.S. Debut at [retail company], Generating $210,000 in Sales Within Two Weeks and Ranking No. 2 Among Personal Care Bestsellers",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQUjFwOWZab3did2dYckxxSjdYR21hMGlDNE1TZFpSbUhjYnNpb3dKdndNeURDVEgzM3c1TnMwYVBHV1ZEQ3hnME5wVlJRNWFtdEUteEU3WDdvLVNqdi1nVGpmNnRJN1NVWE8wMENaZGhoTFJVbWU2eXpUUXF3WjJXQ3piS2RFQmthUVdKZlR5c2J6cjMwYnJWTUJ1T2djWUE3X0JzQWoyZWQ4a1hfQ0JPTTVKeEZDNV9KQV8weThsQUJPc01QaGVmMWhqcVJWeThoWVZKMzhIWXljZHp6TFpvYkRiM215QzlpV2tCRlI2Sjhvakhla21ZdXZFZnJaNFRqczItX0t4NWE?oc=5",
       "date": "2026-12-17T14:22+00:00",
-      "new_24h": true,
+      "new_24h": false,
       "excerpt": "Publisher: The Malaysian Reserve (https://themalaysianreserve.com)"
      },
      {
@@ -1244,6 +1258,13 @@
       "date": "2026-12-15T13:16+00:00",
       "new_24h": false,
       "excerpt": "Publisher: Cleburne Times-Review (https://www.cleburnetimesreview.com)"
+     },
+     {
+      "title": "[retail company], Kansas nonprofits provide holiday gifts to 14 Wichita families",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRGptZ0xJUFVoTWwzRkpSNWNVSUJIUjZ2UVgxbzhTRFNYT1ZUOWQ0Zk84YVo0NWticXlmT0hNT0pkQ3M5cWZYT1FJdHBDU1h0dVd2bUl5MUVZZTY2NThIaDB2UnNhRk1rT1d0Zm1HdWhNRG84bVBSRmZ4TnBKMnZzOVhfbjZKWUJkajFzOElPUUxseHUtMGYyM2VjMkI5di1S0gG0AUFVX3lxTE1XSW54eEJ3REJpRzRkd3RvbF83SVNGazh2dXlsNlh0LW9KV3FuakE2TGV5SmFQWi1QS0c2YnR5VzBLdmw0UFY1OWVwZ1VHXzAyT04tdVYzWURvcVVIWU1ZSnlnWXZtbjE1NWZNanFuUGljVEdJNWk2aHdUX1dSQ0NBWWxWWlk5endsamZINWM1Tl9PT0xJUGs4cmttVkdwRUVIbTF1T3F1MTA3VUx6R200WWVmOA?oc=5",
+      "date": "2026-12-16T03:43+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: KWCH (https://www.kwch.com)"
      },
      {
       "title": "Is [retail company] open on Christmas Eve? Retailer confirms 2026 holiday hours",
@@ -1277,27 +1298,20 @@
       "title": "[retail company] revamps grocery departments as part of sweeping store transformation",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa1hEMW1xQ1hMTHFMOE5IdHVCZHdTRXE4Z0VQWjNiVklkSGdyVS1QNGk0Q0M0eUdsdnVraS1DWnhjOUdsTjdkWk1IcUtKVjh1SFdnblpHMk50RktvNVA3cTU4VS1ENjBOdVZPcjV1bEM4WVpxS3k2a2lrMURUejhJUW1xUDhlUzhuNFhkMDBFT00ybUhhaGtBeUhiM05XNm9NQWJNNlI0aU5DU084TDdneFU5bGIwZlRpVDNSQXBPM1F6cFI5SFE?oc=5",
       "date": "2026-12-18T11:00+00:00",
-      "new_24h": true,
+      "new_24h": false,
       "excerpt": "Publisher: Supermarket Perimeter (https://www.supermarketperimeter.com)"
      },
      {
-      "title": "Kourtney Kardashian’s Lemme Expands Into Drink Mixes With Depuff Launch at [retail company]",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UejZzZDFiOEtVOTBLNGJmTmc2SWNXbHlOUmlkbU9zQlhjNTBzaUdzYmRDR3dxckk4OWhNMGo0Vm55VHhHWHl3ZGI0eGZVVEZCQ0lxY1RzYkZpaUZxcXptc1dRZFotUmtG?oc=5",
-      "date": "2026-12-18T13:07+00:00",
-      "new_24h": true,
-      "excerpt": "Publisher: International Business Times (https://mx.ibtimes.com)"
-     },
-     {
-      "title": "The Zacks Analyst Blog Highlights Best Buy, Five Below and [retail company]",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYkstaVA3YUQtNzB3X3lvWmFRZTdVenc1UzQyN2trY1BlSGI1Z045ZDRtUlpJSnpObTVNZmNlaHdCLXc1d1p2bl9GdlpaMTZZaWFUUEJoeXJYS2lVU0I3WUllT0pNYnY2bXdVWWVwYWIzTFI0Q1NGMVJDcFdiMWMzX0JsdVJ1Q3BNVFY2eDZuVG10NDlDMDV4dlRWd1pxenFvYjlBa282QlRHbUFDQXhPaWo5UlhERDVnWFlnOWRTaE1CemdsQnpDcmtPY0s5OF9jRndiNzk2Q0lENDljdS1mdXhB?oc=5",
-      "date": "2026-12-14T13:14+00:00",
+      "title": "TD Cowen maintains Hold on [retail company], raises price target to $175",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMWZ2MjluN1VNTnRVZmdURFZxUGg3aU5pYVVkaFVvOU1oWGlJdk9yclZUTUlxcl9xQ25ZTlFkejlrdWZzei1mRTZYNWRjWlk0UUszdXBmMF9uWThSRnIxQWlZR1VLRW9tRklQRFBYZGNJTXRqYktqLXhFMldWcmEzXzRUUmt2bVRtOC0xWDY4dWZmcThoOHZZTG5TTEkxZk5SeGQ3QUs2d2x2TU1jZ0hVX1NVS19LZw?oc=5",
+      "date": "2026-12-14T22:44+00:00",
       "new_24h": false,
-      "excerpt": "Publisher: The Globe and Mail (https://www.theglobeandmail.com)"
+      "excerpt": "Publisher: scanx.trade (https://scanx.trade)"
      }
     ],
     "status": "ok",
-    "feed_items": 37,
-    "latest": "2026-12-18T15:03+00:00",
+    "feed_items": 35,
+    "latest": "2026-12-19T12:00+00:00",
     "company": "retail"
    },
    {
@@ -1307,11 +1321,11 @@
     "role": "Company news",
     "items": [
      {
-      "title": "[shipping company] Heads Into Early Teamsters Contract Talks",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXBaYmc2WnNFTVg1ZDdKdzdvZGNrTTFLZUxTVFdsclhyS1p5dkM5N3Jydlg0Zm5tVXZhTFV5MlNXMEN0R1Zlc284amZNS0tjSjYwUktsNXA4NkRPTEVXWm1iaUN5UWRiNGdnY0FsZ2MwbVNRZUlDblpQWWRXM0RDZEM4X0FVbEZUSlhzb1ZWOXBPT09SUVdRbHZ3?oc=5",
-      "date": "2026-12-12T01:16+00:00",
+      "title": "Teamster Alert—[shipping company] is Looking to Cut Costs",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2TEtpSjlqN21RNHJaeEVLM3hKeGdqdlk3TnJ3T2t0R0hpQ09fd3NRa29iOGdTb2l6YkxqRXdSM1NPdnVmQ2FsNHhQd3dsQjNZS1g0WThPai1sbXhTdUNoNnluM1hNX0hYWFh2N25WTQ?oc=5",
+      "date": "2026-12-15T08:00+00:00",
       "new_24h": false,
-      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+      "excerpt": "Publisher: Teamsters for a Democratic Union (https://www.tdu.org)"
      },
      {
       "title": "DOGE Settlement Ups Protections But Allows for More Layoffs (2)",
@@ -1324,7 +1338,7 @@
       "title": "[shipping company] agrees to buy 20 Boeing freighters amid Boeing layoffs in Washington state",
       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNUUV2UlFNVWg0VHZlSU1EOHRHa1dCVkRpSTh2djdKTTNCTEhjVDAwV0Y5WUxBdlh3a2NOU0F3OHFKdGVqeF93MmxJaVdiTTRPWmdxVS1DVVVyTzZ2cGNBZkIxbk5kbHo1MWxQN0ViYlBIcjJCQlVBTTZRTGhUcUZQSzlqNG9QUWYtVnUwSlZKV29pNHYtMWdwa1lOYUwwdXh3aFp3UkxTZmZwOUJNdDNvaGsyOTdiTDN6YndFWU1jQndxTVZpVmtIYjdfQ19QZ0lZTVNqQVF1YS1CR2ZCNVZEWWsxX2FZaGhfcmtQSk9OT0ZXdmZ0OE1pc3FXOEp6aDR0QkVsalZlX0E5WTRuby1OR0RreVRBU2s?oc=5",
       "date": "2026-12-17T20:04+00:00",
-      "new_24h": true,
+      "new_24h": false,
       "excerpt": "Publisher: KOMO (https://komonews.com)"
      },
      {
@@ -1335,27 +1349,6 @@
       "excerpt": "Publisher: Sacramento Bee (https://www.sacbee.com)"
      },
      {
-      "title": "Here's Where I Think [shipping company] Stock Finishes 2027",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWmIwcjhmT1Q3ZlhNWXhGbXB6dnNZTW41VG1SelFsZndkem9kM2pnM0ZseHQxWGdqeGp5Zjk4OTdyZDEwR1k5OHp5RnM2V0lyY1NHUEEwajBubUhQOG90eThsOHRBMFZQU2xKR09qN2h4a2tORnJBVlItQkxNMXNJLQ?oc=5",
-      "date": "2026-12-18T09:07+00:00",
-      "new_24h": true,
-      "excerpt": "Publisher: Nasdaq (https://www.nasdaq.com)"
-     },
-     {
-      "title": "Microsoft Buyout Sign-Ups Point to Up to 4,800 Dec. 31 Exits",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLTR4Mllib1kxVnE1VXE5em0tVU4xUW1MN1hEa2djc3BzY3N0Qm5yaHVWZ2FsTHpvdFROZG5QN0w1UEhYNDg5elN0YVBTVGVCa1p6ODJBNG0wZ1RNTDJTMlp1SmtLSHQxNmwtT0Rzb1NWSEl1RGRsUG92SU5SczRXWnpn?oc=5",
-      "date": "2026-12-11T20:45+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: immigration-analytics.com (https://immigration-analytics.com)"
-     },
-     {
-      "title": "50 Years of TDU: a Proud Past, a Fighting Future",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE54RWdVeElBNG1fSTk1QnExd1pwQl96UElqOW0wREx4NUZIQUlBeDVqb1JqWVNZNDQ0QnhhZGluRHJkUQ?oc=5",
-      "date": "2026-12-11T18:35+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Teamsters for a Democratic Union (https://www.tdu.org)"
-     },
-     {
       "title": "Teamsters President Sean O'Brien goes 'On the Record'",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLVZZc2dmakhKX05qNjlGWF9xeEVvT2FiSktaNXhoNnotc3JEV3B1QUNRNDFtaGVKd1BPUmRIWEdfOElJSGpKNDlRdjE2QkhJcjVCV250ZUJKZElMU01OT2hCQy1oaTNKVVNiQ3RwVWlIb0wxdXhjeHJ0Nkp2NjlQWnNyM2NMTk9MWXhvTGVvSUItT2M?oc=5",
       "date": "2026-12-13T16:30+00:00",
@@ -1363,37 +1356,58 @@
       "excerpt": "Publisher: WCVB (https://www.wcvb.com)"
      },
      {
-      "title": "JPMorgan Downgrades [shipping company] Ahead of 2028 Talks",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUUFtS19zRzhfQUI1cE5nckJLVW1Fdm5sZDlyUUotT3otdkszdTlWbjVDU3MwbElCSG1jWVJIaFF5c0M1emdsWEU5ZktkRFVnSWdMYUVMRk92Z3JSdlhDcUFXN25rNEFLc1lDQmpITmlMdzN6MjJtbHRNQVlFOFlnVS1LaEVkem1sMHJ4R3Y1SVVRdw?oc=5",
-      "date": "2026-12-11T20:54+00:00",
+      "title": "Here's Where I Think [shipping company] Stock Finishes 2027",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVDB2N1IwUFRaMm1KS3pNeHR5NEZXRGhhR2ZyeVZIMjJKT0RZangtdmpVVDFqQnFyYlNYQ3NLNzg3eDRHRXoxZG9fdkNlT0M1aWdkT0o4Z2dnZVJIRlNpVEc5RjhlZHJZRVhBU0xqYmxWdUNiNEdYeTBkR0hZb3JXYUJmUXpJaEV3cWRXd0FnTEk?oc=5",
+      "date": "2026-12-18T08:47+00:00",
       "new_24h": false,
-      "excerpt": "Publisher: Briefs Finance (https://www.briefs.co)"
+      "excerpt": "Publisher: The Motley Fool (https://www.fool.com)"
      },
      {
-      "title": "BlackBerry blows past earnings forecast in third quarter, ups full-year forecast for third time",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQVotcXNocV8xbm9pWUNLdzFjZXQzSGVEV3psSmFmcEZfN1VmLUIzUXdmaEdqRld2d0ZNeFU4elJSNy1ZbWl1TFFkVTNleWJPRGhVVWZNLWM3b2g4ZWREOWdxcmgxaVRjM2VqazVJU0xTdHFwYWpQWnUtN1RxM21vSDZTSWl3a1lpZWVkNnJyZTl0S2dFS0N2cEhUU0ZlWEY4cTZSOTNvV25yTmpEUWc?oc=5",
-      "date": "2026-12-17T22:37+00:00",
-      "new_24h": true,
-      "excerpt": "Publisher: The Globe and Mail (https://www.theglobeandmail.com)"
+      "title": "Is [shipping company] Stock a Buy as It Heads for Its First Winning Year Since 2021?",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU212ZzZOZjVnNWlWRVFvQkhxSkY3TFNGTllJV09kN1daQVpVVWdRMG9MN19rNV9UalBPbGJ2bDRiZ0tabS1UTWY3ZjBHeVc1UmVMN1RXWVNCa0JxeVFzemJ4YXhNUXN3ZlRIaDdSUFZ0UGl0ZHpoNGNZLW5RRkF0QVJyQXpzQ2I0M3c?oc=5",
+      "date": "2026-12-16T14:25+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Nasdaq (https://www.nasdaq.com)"
+     },
+     {
+      "title": "[shipping company] buys 20 freighters from Boeing, including future 777-8F model",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tblNjUS1nQVhEeUFZYU9iVTUwRk5tbW9lQVZsMmFiejJ6cVl6dzhiOUF2XzNlNDdIYkZIZHc0N2VzcDhSQXZYV2ZKVjNUSTlmYkpNN0VBMVJKSzlSbDdrb18zVUo2TUg4a21wZy03a0bSAXZBVV95cUxPOC0yb21laXRqdDk0dHZ0MTlPVmUxNnpuVWZDMHVEVjF6dU1HdXRjUGg2QURDeFlKNmN4SnY4SFI5dk41eW9ocEVWYzZMM0RzT3RWMDBQa1JHcmh1UVFIdTZZei1mdzRnMkU2RWI2YWtuNVVORW1R?oc=5",
+      "date": "2026-12-17T21:40+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: FOX 13 Seattle (https://www.fox13seattle.com)"
      },
      {
       "title": "[shipping company] agrees to buy 20 Boeing freighters amid Boeing layoffs in Washington state",
       "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOdUpjbUVSWi1XTnB0LW0xazBvSEZQbmJfQ3dsNnFzMmlxSXZvR1I0b1RXNk92LXg5ek5OMWsxVExYRjlVUVg4QUNnSFZwYS11SHlLeExzanlpZVAtd3F1akg2WjBuU0MzYk83NVhqVklTTFBCQUsxdTEtcy0xSVJtSHFUYXBRX3d5V2hxS2ZjNi1WT1JLUTlGZXNPYlNzWXpTdnh2NkQ3NjJ0dEdOcHc5b1diWDZIRzRQY3Vibksxc0pObnF6Vy1DV3U0SXVOZU5lNVpnTDFsT3otN1h1QnR6MXd1T2lPdlFPYXlEVnRlOGRWQUhTTEp2bVNpSFhjTE9TZWZteDhtN1dFQThSQ1hzTFFETVAzSG1DWXFHQzFTdFliZnphQUtGeU9FWGQ?oc=5",
       "date": "2026-12-18T00:07+00:00",
-      "new_24h": true,
+      "new_24h": false,
       "excerpt": "Publisher: KOMO (https://komonews.com)"
      },
      {
       "title": "[shipping company] Stock Moves -1.31%: What You Should Know",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT0pMMUpyYWFvZEN1OThVMTZva2pJRmdwQUZlZXBjQ0NfQlhacE90c1lSa3NZa195RWVOQlhPV1dKWWNfRFhqZkxTWDBGZFlWbzlndjF0Tk1zV2pyd3AtTzE2cXd6ZjBvSDZrS1ExNlh3S3dJVlpJMkJTLUxNUGZmbi1QUG5KSEo5aEJSSnhKZ1U5aUxBZWVVSDl3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZVhUU0VXR0ZRUm1wZlU0SWhSMDhmVTZoelpwQTJpSjBiUXRWSExPbzRnMUUtUkl4NzEwYWw0WFJHeDVXYWZndWh2b2I5bDItd3RtS0tWU044dXhaRU9GaUwyLVJOMGhJbHZkNE02dm9yaE1Lblh5Q0tMZHpWYktiZXJTa0d1NFRqSUl5dkR1LWtNbnNDOGNlSUZ3?oc=5",
       "date": "2026-12-15T22:00+00:00",
       "new_24h": false,
-      "excerpt": "Publisher: Nasdaq (https://www.nasdaq.com)"
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     },
+     {
+      "title": "BlackBerry blows past earnings forecast in third quarter, ups full-year outlook for third time",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQVotcXNocV8xbm9pWUNLdzFjZXQzSGVEV3psSmFmcEZfN1VmLUIzUXdmaEdqRld2d0ZNeFU4elJSNy1ZbWl1TFFkVTNleWJPRGhVVWZNLWM3b2g4ZWREOWdxcmgxaVRjM2VqazVJU0xTdHFwYWpQWnUtN1RxM21vSDZTSWl3a1lpZWVkNnJyZTl0S2dFS0N2cEhUU0ZlWEY4cTZSOTNvV25yTmpEUWc?oc=5",
+      "date": "2026-12-17T22:37+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: The Globe and Mail (https://www.theglobeandmail.com)"
+     },
+     {
+      "title": "4 Household Names We Said Had Dividends in Danger. Did They Cut?",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNjMwTXNBWmNrckZ6SWFwbktNRkxfd1pHUG1DNHE2Y1FRNVVUZkNMTTgwLUVpNERUbW9JM2tVUC1HM0FuWnlDZDRZZVZiRGg4cTJGbW1CZEU4ekFhTFNpOFRCMnVqSXotX1hIMXlxWGVXUHU5X3hIeHJXSnotMWU4MjBuYXRzeDJ0RDktQnVrbVpuLXlYcTJwdVJDNHktRDA5TlZRZXk2R1JnQQ?oc=5",
+      "date": "2026-12-17T13:00+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: 24/7 Wall St. (https://247wallst.com)"
      }
     ],
     "status": "ok",
-    "feed_items": 39,
-    "latest": "2026-12-18T11:56+00:00",
+    "feed_items": 38,
+    "latest": "2026-12-18T20:30+00:00",
     "company": "shipping"
    },
    {
@@ -1402,6 +1416,13 @@
     "kind": "news",
     "role": "What each industry is doing",
     "items": [
+     {
+      "title": "Gap Inc. lays off 124 corporate employees",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DYzFZa3owRFlzSXN4SmFzLWM1SUlINV9WRVdvRldYY3dOS0R6eDY1Nzg3SDM5cklFaElJd1BnX2d0cm5UUmNJc0hnbzJrcHZOU1JpMkVES1V4RjdvUkFEaW0yMC1CbmZMZjhTSWpWaG1Rcmllak5sZXpXUQ?oc=5",
+      "date": "2026-12-17T17:17+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Retail Dive (https://www.retaildive.com)"
+     },
      {
       "title": "Some GoPro layoffs deferred until next year; more could follow",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc1o2RXhjLUtsZ1F0Wl8tbTNfTHVYdzVEOElJWkNDaUtKa1Q5UnVGLVcyZnE5eTR6RXRzYk9fYWtXd0R1NzZvcDU4M0ZjME1FbUFabGZyMnNnN1I5eG1uYjdpRS1lNjZqeXNBVWtkajVYX2M5OHpUR0lJUFlJcll2ZTlZTU56cG85bG84VkFaZnd0Q2QyQnJ2ZDlMcEZpX2x2TG9QX09PUklJaW5mOWlZR2hrVTY2c2pZeHc?oc=5",
@@ -1417,25 +1438,32 @@
       "excerpt": "Publisher: Federal News Network (https://federalnewsnetwork.com)"
      },
      {
-      "title": "Gap Inc. lays off 124 corporate employees",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DYzFZa3owRFlzSXN4SmFzLWM1SUlINV9WRVdvRldYY3dOS0R6eDY1Nzg3SDM5cklFaElJd1BnX2d0cm5UUmNJc0hnbzJrcHZOU1JpMkVES1V4RjdvUkFEaW0yMC1CbmZMZjhTSWpWaG1Rcmllak5sZXpXUQ?oc=5",
-      "date": "2026-12-17T17:17+00:00",
-      "new_24h": true,
-      "excerpt": "Publisher: Retail Dive (https://www.retaildive.com)"
-     },
-     {
-      "title": "Boeing Layoffs Hit Puget Sound: 835 Jobs to Go Next Month, Weeks After Report of 2,500 Planned Cuts",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQUVBeGt6OWgweDVJRnp0QmdORVFnSjRud2hLTUNyWkxjYm5UUFp1N05VZUxSNHltWDVMQnVVbVU0aERxelF6YXB2LWg3OGZLaWVzcm1Gdi1ET0NuaFR4cGtNdmp2NFVfdE9PNkJCY01OajV6Tlk2RmNUQ09NTXZreU9BT3NmQkNBTGJDclRfdFdFb0I3Zk43WkpJbw?oc=5",
-      "date": "2026-12-16T07:34+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
-     },
-     {
       "title": "High Grade Beverage plans 303 layoffs in Monmouth Junction",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iWjI5bHlScUZsQ1R2OERJeWNGNEczcXQtd0hfQkVvamxUcmlfT3NESUZvU3JyRHJtRGQtNkR0RmxoVVBiT24yaXYzME5VNDB3cWR5Z25fUE9obHc2dTFsQ1dsTXEydFpGSEFubm5UbmI5Y2tYT3c?oc=5",
       "date": "2026-12-18T13:04+00:00",
       "new_24h": true,
       "excerpt": "Publisher: NJBIZ (https://njbiz.com)"
+     },
+     {
+      "title": "Kroger touts store investments, job creation as it faces blowback over layoffs",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZEJtUUVRZ1piWTlKMEpvWm9ESlhZTEItdHRaZkhNNUxTT056YXdTZENBMGF2QnliN0wzaVZGci1Dc2hBcHhOMlRHQlI4dlZ1N1VRMkh0YmVoTjRsMjlENHR6T1RDUUpOTmtzOWdjTzJzVUF1X2hhM0hKd2otejVOZWF4UERZWTNkZ1hiX3BJZ09BVGNhRHk0V0ZjMVE1Ui0yVVZyMm1DOA?oc=5",
+      "date": "2026-12-18T16:27+00:00",
+      "new_24h": true,
+      "excerpt": "Publisher: Grocery Dive (https://www.grocerydive.com)"
+     },
+     {
+      "title": "IBM Layoffs Alert: What to Know as IBM Slashes Hundreds of Jobs",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZW15a0s3RjNOTFU0WkUzbXJ6WnY0Sk5obzlqN1QyODN3czB4S1VBeVhYTmM4cFFPWFZUQlR2RTNjcUVpSE9BUG80T18wQlVyc25reGY0R0pWRVZsRGJnbVFLWktKODQtUjVsX2lkQkdoWmx6VXFxT3UxUmx5UnItNDhibWQtY19yNk5OcWlXdFVYbUVLNkE?oc=5",
+      "date": "2026-12-17T21:32+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: Yahoo Finance (https://finance.yahoo.com)"
+     },
+     {
+      "title": "Boeing layoffs reach 835 WA workers",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdkgtNDFwNGNOR1pxZUlaZjBUZWd6REpURV9iRXhyQkxTMmpuWVJnbjl0bTdhQ3g4ZGRSRkxadjVZSDRxeEZabEhkdTJOQ2c5c3BuQzNtNjVBNi1OakRVc0xkYnFrOXE2ZFR6Z0MwQ1BrRnFUQUpnbVpuY21nTVpaVHpNMkYyVjVLYVE?oc=5",
+      "date": "2026-12-14T22:59+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: The Spokesman-Review (https://www.spokesman.com)"
      },
      {
       "title": "Contract’s end leads to 235 layoffs at Herndon business",
@@ -1452,6 +1480,13 @@
       "excerpt": "Publisher: Reuters (https://www.reuters.com)"
      },
      {
+      "title": "Commonwealth Financial Network in Waltham to lay off nearly 300 employees",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQlc4S1QxcWdrdDhWV1hZYXc3VGJhejAzWUV5Q3FmYTFOUzFycmZuR29UemJGc2NvSFBIa2NjY0RyM3NxOTEyeTAtUWJ1UmJVbDdELXpoZ0xyX2YxUU9CbkdmWHBGVU15clRXTzJuTHpXRW5MUTI5bnp5ai0ySHhDb2J4cDVubUZOM09sUWRWVHlDd3ZvODQ3dFRWSQ?oc=5",
+      "date": "2026-12-18T10:26+00:00",
+      "new_24h": false,
+      "excerpt": "Publisher: The Boston Globe (https://www.bostonglobe.com)"
+     },
+     {
       "title": "Two Illinois commercial vehicle suppliers announce plant closures and layoffs",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZGl6b013T3N6X19odG90endZa3oxOXNQWU8yUW9yWnFnOEdrUG91VlotM0tON3VCNWo0MDBrZ2E3N2VTdWZydjFhLTAyd3FtS3NwNkRwVGhDNVk0SG1ZRWRaVkFRSDliQ3JGWTFvMmRWRVVHOVpJUjdSMDVPYWZRX1U3dzdLaXZzeVlDeWNLZUpLenIwa1NaZ280NG95SzFFci1tYTFrRGxYdHZHcUU0UDJLNWxqQy1OSmc5ZjBSdzdOeTNYU1M3bUllNjB1TGt1aHNKUjVYaw?oc=5",
       "date": "2026-12-15T19:35+00:00",
@@ -1459,37 +1494,16 @@
       "excerpt": "Publisher: Trucks, Parts, Service (https://www.truckpartsandservice.com)"
      },
      {
-      "title": "Wantable Laying Off All But One Employee",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeG4tZnFXOXk1NnRWNWlFTWRGbWVrYjlGREF4SkFsX2dISVFuX1k2NkZJRlE4THBUM1d0Vm13RE1xblFXWXhGTFBQa0ZFNUtlUTZKSnV4WnlwRzBMLVBTLWNlcG9lSk1WMzlwbWlEZTdweHdMZXE5eUdWWG83RGlwRVc3T3dZUQ?oc=5",
-      "date": "2026-12-14T14:29+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Urban Milwaukee (https://urbanmilwaukee.com)"
-     },
-     {
-      "title": "8 trucking, logistics firms file for bankruptcy ahead of holidays",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlhqZjQtSUNmT1cwNWRkYVNJQXRsM1Z6MTlWbWxabHN3LTZTMTBXeWI4cEQyQ2xvMjhTSVhQZ2pnNFlTS29LaTFJN2tTRXQxQkRPQTlDemlyNFUtaUxnejFNUlJXSU5VMzgxNnBfTmNkMDR0ZE1GOUp2THZuMzZac2NwbG93YmFUZG10Vlo3dHJYVGhsVlIyRTEzRVh4UGc?oc=5",
-      "date": "2026-12-17T14:20+00:00",
+      "title": "CDC director announces some laid-off employees are returning to agency",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU1RHTUpQMmVYdnN3VzhEVGp5bHRmTE1UOERrYnJDRjhWRW1jVWVBMGRBQjIyVnhLVThnUlpzNVhNQkhIYmszb1BJeF9GOFJDZC12aTB3VXhKcERudjZXMWhFdVJReHlZYVBrRTJVeFk0MUxyMWFYa2I5UkJyd3UwTTQwblUzV2FUdDVHeDBZQ2xVVlVYMUlrMFh3aWdrUWVab3J0dmZaT2RoNmdxb1BIUEJMbU1nMUJ2R1h5cQ?oc=5",
+      "date": "2026-12-18T16:47+00:00",
       "new_24h": true,
-      "excerpt": "Publisher: FreightWaves (https://www.freightwaves.com)"
-     },
-     {
-      "title": "Fashion giant slashes staggering number of top jobs at Bay Area HQ as sales slump",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVUExU0E2WURfcHVLSkpjcVZ6VlJIQU1tazVBc2g1b2VTbFhESjhndmpNSDhscG1uOG9wQ25NNGY0eXh5QUg1a2xxOWJwM3JUeVQyMlBfd0licFNsbXBmc3ZmQ1FrV084T0ZIN0dFNVRGN0NGZm1JMG9ZVXoyZkxYZzRJSlB6aTV3UnVtbDRReHBkbkFGcmZYS2VVczdycW8?oc=5",
-      "date": "2026-12-16T02:59+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: New York Post (https://nypost.com)"
-     },
-     {
-      "title": "VW approves Audi’s $4bn US factory in Georgia to localise production and reduce tariff exposure",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV21yczRhbk4wcjlRZWgyMC11S3RJZXlXMEJ0aTdiVWk5X0lPcnloTW1yOUE4elRwTHNHalJlZzN6MDVCRlAtM1pWaHg3SnV5ejhIXzhIX2F1SXl6M0huRjUtMmpBQk9tT0NUem5lOEJxenN3TTJaVmljWkI4UUg2NEhpa2kzV29hcHVkRVZhZHVaT19aVjNFaUhpZkx6X1VyYXA4VXVFbw?oc=5",
-      "date": "2026-12-17T10:30+00:00",
-      "new_24h": false,
-      "excerpt": "Publisher: Automotive Logistics (https://www.automotivelogistics.media)"
+      "excerpt": "Publisher: Federal News Network (https://federalnewsnetwork.com)"
      }
     ],
     "status": "ok",
-    "feed_items": 54,
-    "latest": "2026-12-18T13:04+00:00",
+    "feed_items": 52,
+    "latest": "2026-12-19T06:25+00:00",
     "company": "all"
    }
   ]
