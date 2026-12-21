@@ -1,21 +1,21 @@
 {
- "date": "2026-12-20",
- "edition": "sunday",
- "headline": "This week growth estimates slipped to 1.5% and housing weakened further, while layoffs stayed scattered.",
- "summary": "The week after the Fed's rate hike brought a NY Fed study showing workers in AI-exposed jobs bracing for layoffs, a Fed governor arguing low unemployment overstates job strength, and a much wider import gap tied to the AI buildout pulling down growth estimates. Housing is the clearest weak spot, with pending sales down 16.2%. Our main data feed has been down since December 12, so this week's jobless claims couldn't be checked and the dashboard grades remain those of December 8.",
+ "date": "2026-12-21",
+ "edition": "daily",
+ "headline": "The Cleveland Fed's nowcast puts November core PCE inflation at 3.36%, ahead of Wednesday's official figure.",
+ "summary": "A quiet Monday before a holiday week that turns on one morning: Wednesday's GDP revision and November income, spending and PCE inflation. The Cleveland Fed's nowcast and a Fed governor's estimate both put core inflation near 3.4%, well above the Fed's 2% goal, while growth estimates have slipped to 1.5%. Our main data feed is still down, so the dashboard grades remain those of December 8.",
  "themes": [
   {
-   "title": "Worry about AI and jobs is spreading from data to workers",
-   "direction": "worsening",
-   "area": "Labor",
-   "dashboard": "AI & work watch: 7 of 8 signals fit; young college graduates' unemployment 7.0% vs 4.0% overall",
-   "body": "A NY Fed study found workers in AI-exposed occupations put their odds of losing their job in the next year almost 3 points (28%) higher than other workers, a gap that opened in 2024 and widened after agentic coding tools arrived in early 2025; the worry is strongest among college-educated, higher-income workers. The same day, Governor Bowman said 4.0% unemployment overstates the job market's health because the job-finding rate is very low, especially for new entrants, and the decline reflects fewer layoffs rather than broad hiring. Both fit the scorecard's pattern of few layoffs and little hiring. Neither shows layoffs rising yet.",
-   "confidence": "high",
+   "title": "Core inflation looks stuck near 3.4%",
+   "direction": "steady",
+   "area": "Inflation",
+   "dashboard": "Inflation area: F (17.2); stress test 'Inflation stuck high' tripwire: core PCE 3-month pace 3.6% (watch), as of December 8",
+   "body": "The Cleveland Fed's nowcast, updated December 18, puts November core PCE inflation at +0.25% for the month and 3.36% from a year earlier, with headline PCE at +0.06% and 3.70%; November's CPI showed gasoline down 8.6% for the month, which holds the headline number down. Governor Bowman estimated core PCE at 3.4% last week, so the two agree. The nowcast puts fourth-quarter core PCE at a 3.49% annual rate, which would keep the 'inflation stuck high' tripwire on watch. Wednesday's BEA report will confirm or revise these.",
+   "confidence": "medium",
    "sources": [
     {
-     "name": "Liberty Street Economics (NY Fed)",
-     "title": "AI Exposure and the Rise of Labor Market Pessimism",
-     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
+     "name": "Cleveland Fed",
+     "title": "Inflation Nowcasting",
+     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
     },
     {
      "name": "Federal Reserve",
@@ -25,11 +25,11 @@
    ]
   },
   {
-   "title": "Imports for the AI buildout are pulling down growth estimates",
-   "direction": "worsening",
+   "title": "Wednesday decides whether the growth slowdown is real",
+   "direction": "mixed",
    "area": "Growth",
    "dashboard": "Growth area: C+ (62.7), last updated December 8; GDPNow 1.5%",
-   "body": "The Atlanta Fed's fourth-quarter estimate ended the week at 1.5%, after 1.7% on Wednesday and 3.1% on December 1. BEA reported Friday that the current-account deficit widened 39% to $361.4 billion in the third quarter, 4.4% of GDP, mostly on goods imports, and the US borrowed a net $491.9 billion from abroad. The Peterson Institute argued the trade deficit would be much smaller without the AI boom. Imports subtract from GDP without meaning US demand is weaker, so the slide in the estimate may overstate weakness; Wednesday's GDP and spending reports will test that.",
+   "body": "The Atlanta Fed's fourth-quarter estimate has slipped from 3.1% on December 1 to 1.5%, largely as a wave of imports, much of it equipment for the AI buildout, was counted; BEA reported Friday that the third-quarter current-account deficit reached 4.4% of GDP. Imports lower measured GDP without meaning US demand is weaker. Wednesday brings BEA's third estimate of third-quarter GDP with corporate profits, November spending, and a GDPNow update, which together will show whether domestic demand is holding.",
    "confidence": "medium",
    "sources": [
     {
@@ -43,39 +43,19 @@
      "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
     },
     {
-     "name": "Peterson Institute (PIIE)",
-     "title": "Without AI Boom a Much Smaller Trade Deficit",
-     "url": "https://www.piie.com/blogs/realtime-economics/2026/without-ai-boom-much-smaller-trade-deficit"
+     "name": "BEA",
+     "title": "Release Schedule",
+     "url": "https://www.bea.gov/news/schedule"
     }
    ]
   },
   {
-   "title": "Housing is in its own downturn",
-   "direction": "worsening",
-   "area": "Housing",
-   "dashboard": "Financial conditions: D- (32.7); 30-year mortgage rate 7.23% (December 10)",
-   "body": "The housing & mortgage company reported pending home sales down 16.2%, and its weekly data showed home-sale prices edging down for a fifth straight week. Axios summed it up: the economy may not be in a recession, but the housing market is. With mortgage rates above 7% after the Fed's hike, the market is adjusting through far fewer sales and slowly softening prices. So far the weakness hasn't spread to the dashboard's broader measures.",
-   "confidence": "medium",
-   "sources": [
-    {
-     "name": "The Mortgage Reports",
-     "title": "Pending Home Sales Fall 16.2%, [housing company] Says",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnhoalFXQjAtU1JteUdZekI0bTJoZE95WDBveGROSTVPMmJiQ04wTkJqRHFkRWxJWENaWTRBa3dfXzN3dENEMmdfbkgwMjROQ09oc25tN0lmMklHakZocmZJUGtwbWJuejRUdnlKc2lkYkNGZGM3UVY4a0VfcU9WVTAydjdBTlpZbEh3Zm5FR3Fpdw?oc=5"
-    },
-    {
-     "name": "Axios",
-     "title": "The U.S. economy may not be in a recession, but the housing market is",
-     "url": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates"
-    }
-   ]
-  },
-  {
-   "title": "Spending holds up, but cushions are thin",
+   "title": "Holiday spending is solid, but incomes are the question",
    "direction": "mixed",
    "area": "Consumer",
    "dashboard": "Consumer area: F (22.1)",
-   "body": "Axios reported a strong start to holiday spending even as year-end bonuses shrink. Indeed Hiring Lab found almost a quarter of American workers couldn't cover a month of expenses if they lost their job. Layoffs this week stayed scattered: an aerospace manufacturer's 835 Washington state cuts take effect next month, a large apparel retailer cut 124 headquarters jobs, and eight trucking and logistics firms filed for bankruptcy. Spending is fine while jobs hold; the risk is how fast it would fall if layoffs broadened.",
-   "confidence": "medium",
+   "body": "Axios reported a strong start to holiday spending last week while year-end bonuses shrink, and Indeed Hiring Lab found almost a quarter of workers couldn't cover a month of expenses if they lost their job. Axios also looks at rising costs for Christmas tree farmers. Wednesday's personal income report will show whether incomes are keeping pace with spending or whether households are drawing down savings.",
+   "confidence": "low",
    "sources": [
     {
      "name": "Axios",
@@ -93,23 +73,18 @@
      "url": "https://hiringlab.indeed.com/2026/12/17/american-workers-job-loss-expenses/"
     },
     {
-     "name": "Yahoo Finance",
-     "title": "Boeing Layoffs Hit Puget Sound: 835 Jobs to Go Next Month, Weeks After Report of 2,500 Planned Cuts",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQUVBeGt6OWgweDVJRnp0QmdORVFnSjRud2hLTUNyWkxjYm5UUFp1N05VZUxSNHltWDVMQnVVbVU0aERxelF6YXB2LWg3OGZLaWVzcm1Gdi1ET0NuaFR4cGtNdmp2NFVfdE9PNkJCY01OajV6Tlk2RmNUQ09NTXZreU9BT3NmQkNBTGJDclRfdFdFb0I3Zk43WkpJbw?oc=5"
-    },
-    {
-     "name": "FreightWaves",
-     "title": "8 trucking, logistics firms file for bankruptcy ahead of holidays",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlhqZjQtSUNmT1cwNWRkYVNJQXRsM1Z6MTlWbWxabHN3LTZTMTBXeWI4cEQyQ2xvMjhTSVhQZ2pnNFlTS29LaTFJN2tTRXQxQkRPQTlDemlyNFUtaUxnejFNUlJXSU5VMzgxNnBfTmNkMDR0ZE1GOUp2THZuMzZac2NwbG93YmFUZG10Vlo3dHJYVGhsVlIyRTEzRVh4UGc?oc=5"
+     "name": "Axios",
+     "title": "The not-so-merry math behind Christmas tree farming",
+     "url": "https://www.axios.com/2026/12/20/christmas-tree-farms-rising-costs"
     }
    ]
   }
  ],
  "calendar": [
   {
-   "when": "Mon Dec 21 to Tue Dec 22",
-   "what": "No major BEA releases scheduled",
-   "why": "A quiet start to a holiday week."
+   "when": "Today",
+   "what": "No major US data releases",
+   "why": "A quiet start to a holiday-shortened week."
   },
   {
    "when": "Wed Dec 23 8:30 am ET",
@@ -119,12 +94,7 @@
   {
    "when": "Wed Dec 23 8:30 am ET",
    "what": "Personal income and spending with PCE inflation, November (BEA)",
-   "why": "The Fed's preferred inflation gauge (Inflation area, F); a Fed governor estimates core rose to 3.4%."
-  },
-  {
-   "when": "Wed Dec 23",
-   "what": "Atlanta Fed GDPNow update (now 1.5%)",
-   "why": "Incorporates the spending data (Growth area)."
+   "why": "The Fed's preferred inflation gauge (Inflation area, F); the Cleveland Fed nowcasts core at 3.36%."
   },
   {
    "when": "Fri Dec 25",
@@ -133,83 +103,59 @@
   }
  ],
  "question": {
-  "text": "If the AI buildout runs on imported equipment and foreign money, and the workers most exposed to it are bracing for layoffs, who in the US gains from the boom?",
+  "text": "If core inflation is stuck near 3.4% while growth estimates fall to 1.5%, which will the Fed weigh more heavily at its next meeting?",
   "reading": [
    {
-    "name": "Liberty Street Economics (NY Fed)",
-    "title": "AI Exposure and the Rise of Labor Market Pessimism",
-    "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
+    "name": "Cleveland Fed",
+    "title": "Inflation Nowcasting",
+    "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
    },
    {
-    "name": "BEA",
-    "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
-    "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
+    "name": "Federal Reserve",
+    "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
    },
    {
-    "name": "Peterson Institute (PIIE)",
-    "title": "Without AI Boom a Much Smaller Trade Deficit",
-    "url": "https://www.piie.com/blogs/realtime-economics/2026/without-ai-boom-much-smaller-trade-deficit"
+    "name": "Atlanta Fed",
+    "title": "GDPNow",
+    "url": "https://www.atlantafed.org/cqer/research/gdpnow"
    }
   ]
  },
  "headlines": [
   {
-   "source": "The Mortgage Reports",
-   "title": "Pending Home Sales Fall 16.2%, [housing company] Says",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnhoalFXQjAtU1JteUdZekI0bTJoZE95WDBveGROSTVPMmJiQ04wTkJqRHFkRWxJWENaWTRBa3dfXzN3dENEMmdfbkgwMjROQ09oc25tN0lmMklHakZocmZJUGtwbWJuejRUdnlKc2lkYkNGZGM3UVY4a0VfcU9WVTAydjdBTlpZbEh3Zm5FR3Fpdw?oc=5"
-  },
-  {
    "source": "Axios",
-   "title": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
-   "url": "https://www.axios.com/2026/12/19/us-population-shrinks-wwii-immigration-states"
+   "title": "The not-so-merry math behind Christmas tree farming",
+   "url": "https://www.axios.com/2026/12/20/christmas-tree-farms-rising-costs"
   },
   {
    "source": "BEA",
    "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
    "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
-  },
-  {
-   "source": "Axios",
-   "title": "The U.S. economy may not be in a recession, but the housing market is",
-   "url": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates"
   }
  ],
  "recap": [
   {
-   "kick": "Pending home sales",
-   "big": "−16.2%",
-   "tone": "serious",
-   "hl": "Pending home sales fell 16.2%, the housing & mortgage company reports.",
-   "why": "Prices have edged down five weeks running with mortgage rates above 7%.",
-   "sources": [
-    {
-     "name": "The Mortgage Reports",
-     "title": "Pending Home Sales Fall 16.2%, [housing company] Says",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnhoalFXQjAtU1JteUdZekI0bTJoZE95WDBveGROSTVPMmJiQ04wTkJqRHFkRWxJWENaWTRBa3dfXzN3dENEMmdfbkgwMjROQ09oc25tN0lmMklHakZocmZJUGtwbWJuejRUdnlKc2lkYkNGZGM3UVY4a0VfcU9WVTAydjdBTlpZbEh3Zm5FR3Fpdw?oc=5"
-    }
-   ]
-  },
-  {
-   "kick": "Shrinking states",
-   "big": "17",
-   "tone": "neutral",
-   "hl": "17 states shrank amid the immigration crackdown, the most since World War II.",
-   "why": "That's about a third of states losing people, Axios reports.",
-   "sources": [
-    {
-     "name": "Axios",
-     "title": "17 states shrink amid Trump's immigration crackdown, the most since World War II",
-     "url": "https://www.axios.com/2026/12/19/us-population-shrinks-wwii-immigration-states"
-    }
-   ]
-  },
-  {
-   "kick": "The week",
-   "big": "1.5%",
+   "kick": "Inflation preview",
+   "big": "3.36%",
    "tone": "warning",
-   "hl": "Growth estimates slipped to 1.5% as AI-driven imports widened the trade gap.",
-   "why": "The current-account deficit hit 4.4% of GDP in the third quarter.",
-   "watch": "Wed Dec 23: GDP, spending and PCE inflation.",
+   "hl": "The Cleveland Fed nowcasts November core PCE inflation at 3.36%.",
+   "why": "That matches a Fed governor's 3.4% estimate and stays well above the 2% goal.",
+   "watch": "Wed Dec 23: the official figure.",
+   "sources": [
+    {
+     "name": "Cleveland Fed",
+     "title": "Inflation Nowcasting",
+     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+    }
+   ]
+  },
+  {
+   "kick": "Big Wednesday",
+   "big": "1.5%",
+   "tone": "neutral",
+   "hl": "GDP, spending and inflation all land Wednesday morning.",
+   "why": "Growth estimates have slipped to 1.5%, mostly on imports; the data will show if demand is holding.",
    "sources": [
     {
      "name": "Atlanta Fed",
@@ -218,15 +164,15 @@
     },
     {
      "name": "BEA",
-     "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
-     "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
+     "title": "Release Schedule",
+     "url": "https://www.bea.gov/news/schedule"
     }
    ]
   }
  ],
  "ai_watch": {
   "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
-  "take": "Sunday scorecard: 7 of 8 signals still fit the picture of companies doing more without adding people, and none had new data this week. Output per hour is up 2.1% with hours flat, profits (+18.3%) are far outpacing wages (+4.1%), postings for AI-exposed roles are at 83% of pre-pandemic levels versus 118% for other roles, and college graduates aged 20–24 face 7.0% unemployment against 4.0% overall; the one miss is that software investment is growing more slowly than investment overall. What's new is evidence from workers themselves: the NY Fed found those in AI-exposed jobs bracing for layoffs, and a Fed governor said low unemployment reflects few layoffs, not hiring. The layoff trigger hadn't been hit as of the last claims data we have (week ending December 5); our data feed has been down since. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "take": "No scorecard signal had new data. Wednesday's GDP report includes third-quarter corporate profits, which will revise the 'profits growing much faster than pay' signal (now profits +18.3% vs wages +4.1%). Our data feed has been down since December 12, so the layoff trigger can't be checked against recent claims. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
   "trigger": false,
   "signals": [
    {
@@ -288,7 +234,7 @@
   ]
  },
  "company_watch": {
-  "take": "No change this week: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). The housing company reported pending sales down 16.2% and its chief technology officer is departing, while the shipping company ordered 20 freighter aircraft and the retailer is revamping its grocery departments. Together they point to pressure concentrated in rate-sensitive housing while retail and shipping keep investing.",
+  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). Weekend coverage was routine, mostly the retailer preparing for the final holiday rush. Pressure remains concentrated in rate-sensitive housing.",
   "companies": [
    {
     "key": "housing",
@@ -312,34 +258,14 @@
     "level": "Watch"
    }
   ],
-  "articles": [
-   {
-    "company": "housing",
-    "source": "The Mortgage Reports",
-    "title": "Pending Home Sales Fall 16.2%, [housing company] Says",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnhoalFXQjAtU1JteUdZekI0bTJoZE95WDBveGROSTVPMmJiQ04wTkJqRHFkRWxJWENaWTRBa3dfXzN3dENEMmdfbkgwMjROQ09oc25tN0lmMklHakZocmZJUGtwbWJuejRUdnlKc2lkYkNGZGM3UVY4a0VfcU9WVTAydjdBTlpZbEh3Zm5FR3Fpdw?oc=5",
-    "why": "A sharp drop in pending sales bears on the 'housing market' factor."
-   },
-   {
-    "company": "all",
-    "source": "Grocery Dive",
-    "title": "Kroger touts store investments, job creation as it faces blowback over layoffs",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZEJtUUVRZ1piWTlKMEpvWm9ESlhZTEItdHRaZkhNNUxTT056YXdTZENBMGF2QnliN0wzaVZGci1Dc2hBcHhOMlRHQlI4dlZ1N1VRMkh0YmVoTjRsMjlENHR6T1RDUUpOTmtzOWdjTzJzVUF1X2hhM0hKd2otejVOZWF4UERZWTNkZ1hiX3BJZ09BVGNhRHk0V0ZjMVE1Ui0yVVZyMm1DOA?oc=5",
-    "why": "Layoffs at a large grocer bear on 'jobs across retail'."
-   }
-  ]
+  "articles": []
  },
  "sources_used": [
-  "Liberty Street Economics (NY Fed)",
+  "Cleveland Fed",
   "Federal Reserve",
   "Atlanta Fed",
   "BEA",
-  "Peterson Institute (PIIE)",
-  "The Mortgage Reports",
   "Axios",
-  "Indeed Hiring Lab",
-  "Yahoo Finance",
-  "FreightWaves",
-  "Grocery Dive"
+  "Indeed Hiring Lab"
  ]
 }
