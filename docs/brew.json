@@ -1,15 +1,40 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "edition": "daily",
- "headline": "The Cleveland Fed's nowcast puts November core PCE inflation at 3.36%, ahead of Wednesday's official figure.",
- "summary": "A quiet Monday before a holiday week that turns on one morning: Wednesday's GDP revision and November income, spending and PCE inflation. The Cleveland Fed's nowcast and a Fed governor's estimate both put core inflation near 3.4%, well above the Fed's 2% goal, while growth estimates have slipped to 1.5%. Our main data feed is still down, so the dashboard grades remain those of December 8.",
+ "headline": "Pending home sales have fallen to their lowest level since the housing & mortgage company began tracking them.",
+ "summary": "Housing keeps weakening as mortgage rates stay above 7%, and that is the main news on a quiet day before Wednesday's GDP, income, spending and PCE inflation reports. The Cleveland Fed's nowcast still puts November core PCE at 3.36%. Our main data feed is still down, so the dashboard grades remain those of December 8.",
  "themes": [
   {
-   "title": "Core inflation looks stuck near 3.4%",
-   "direction": "steady",
+   "title": "Housing demand has hit a new low",
+   "direction": "worsening",
+   "area": "Housing",
+   "dashboard": "Financial conditions: D- (32.7); 30-year mortgage rate 7.23% (December 10)",
+   "body": "The housing & mortgage company says pending home sales are at the lowest level since it started tracking the data, following its report last week of a 16.2% drop. Home-sale prices had edged down for five straight weeks. Axios last week called housing the one part of the economy already in recession. With mortgage rates above 7% after the Fed's December hike, the adjustment is coming through far fewer sales rather than sharp price cuts, and it hasn't yet spread to the dashboard's broader measures.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "MPA",
+     "title": "[housing company] says pending home sales at lowest level since it started tracking data",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVktNTG9OWUdUTVZpYi1JOHhVWHV5Q2x2SkVBT2xjZUwzT2QzLVZxQ3ZRa19haTJTQVRVenNOaXNjLVZUNWpxWGdrdTQzWGVRUkRyVEo2NkJlUEEzamh0Vk9rbVJKbWVQMHBXMjQwYVZxSEJvN1pReldYQVduRWpmdThyUWkwNHVNMFBsVWV3aHNMbFlTT0xEbjJiOVZRNmJCenA4WHJQSmgzVThraEEtMFZMT19WUUdrSWFZQVBpSUlkdGZuc0xqaTNmalg3Z2JRSndzNlRRdlhQUU0?oc=5"
+    },
+    {
+     "name": "The Mortgage Reports",
+     "title": "Pending Home Sales Fall 16.2%, [housing company] Says",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnhoalFXQjAtU1JteUdZekI0bTJoZE95WDBveGROSTVPMmJiQ04wTkJqRHFkRWxJWENaWTRBa3dfXzN3dENEMmdfbkgwMjROQ09oc25tN0lmMklHakZocmZJUGtwbWJuejRUdnlKc2lkYkNGZGM3UVY4a0VfcU9WVTAydjdBTlpZbEh3Zm5FR3Fpdw?oc=5"
+    },
+    {
+     "name": "Axios",
+     "title": "The U.S. economy may not be in a recession, but the housing market is",
+     "url": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates"
+    }
+   ]
+  },
+  {
+   "title": "Tomorrow's data will test inflation and growth at once",
+   "direction": "mixed",
    "area": "Inflation",
-   "dashboard": "Inflation area: F (17.2); stress test 'Inflation stuck high' tripwire: core PCE 3-month pace 3.6% (watch), as of December 8",
-   "body": "The Cleveland Fed's nowcast, updated December 18, puts November core PCE inflation at +0.25% for the month and 3.36% from a year earlier, with headline PCE at +0.06% and 3.70%; November's CPI showed gasoline down 8.6% for the month, which holds the headline number down. Governor Bowman estimated core PCE at 3.4% last week, so the two agree. The nowcast puts fourth-quarter core PCE at a 3.49% annual rate, which would keep the 'inflation stuck high' tripwire on watch. Wednesday's BEA report will confirm or revise these.",
+   "dashboard": "Inflation area: F (17.2); core PCE 3-month pace 3.6% (watch); GDPNow 1.5%",
+   "body": "The Cleveland Fed's nowcast, updated Monday, still puts November core PCE inflation at +0.25% for the month and 3.36% from a year earlier, in line with Governor Bowman's 3.4% estimate. The Atlanta Fed's fourth-quarter growth estimate is 1.5%, down from 3.1% on December 1 mostly because of imports. Wednesday's BEA reports will show whether core inflation is stuck near 3.4% and whether domestic spending is holding up; a combination of firm inflation and slowing growth is the hardest case for the Fed.",
    "confidence": "medium",
    "sources": [
     {
@@ -21,26 +46,11 @@
      "name": "Federal Reserve",
      "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
-    }
-   ]
-  },
-  {
-   "title": "Wednesday decides whether the growth slowdown is real",
-   "direction": "mixed",
-   "area": "Growth",
-   "dashboard": "Growth area: C+ (62.7), last updated December 8; GDPNow 1.5%",
-   "body": "The Atlanta Fed's fourth-quarter estimate has slipped from 3.1% on December 1 to 1.5%, largely as a wave of imports, much of it equipment for the AI buildout, was counted; BEA reported Friday that the third-quarter current-account deficit reached 4.4% of GDP. Imports lower measured GDP without meaning US demand is weaker. Wednesday brings BEA's third estimate of third-quarter GDP with corporate profits, November spending, and a GDPNow update, which together will show whether domestic demand is holding.",
-   "confidence": "medium",
-   "sources": [
+    },
     {
      "name": "Atlanta Fed",
      "title": "GDPNow",
      "url": "https://www.atlantafed.org/cqer/research/gdpnow"
-    },
-    {
-     "name": "BEA",
-     "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
-     "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
     },
     {
      "name": "BEA",
@@ -50,32 +60,27 @@
    ]
   },
   {
-   "title": "Holiday spending is solid, but incomes are the question",
-   "direction": "mixed",
-   "area": "Consumer",
-   "dashboard": "Consumer area: F (22.1)",
-   "body": "Axios reported a strong start to holiday spending last week while year-end bonuses shrink, and Indeed Hiring Lab found almost a quarter of workers couldn't cover a month of expenses if they lost their job. Axios also looks at rising costs for Christmas tree farmers. Wednesday's personal income report will show whether incomes are keeping pace with spending or whether households are drawing down savings.",
+   "title": "Layoffs at large companies are following a common pattern",
+   "direction": "steady",
+   "area": "Labor",
+   "dashboard": "Stress test 'Layoffs start' tripwire: ok as of December 8 (claims data unavailable since); AI & work watch: 7 of 8 signals fit",
+   "body": "A Startup Fortune piece argues that large employers, the shipping company the dashboard follows among them, are running the same layoff playbook. The NY Fed found last week that workers in AI-exposed jobs are bracing for layoffs. These are steady, company-by-company cuts rather than a broad wave; weekly jobless claims were last at 193,000, and our data feed hasn't been able to update them since. The St. Louis Fed's FRED Blog also explains this week how seasonal adjustment handles the holiday hiring peak, which matters for reading December job numbers.",
    "confidence": "low",
    "sources": [
     {
-     "name": "Axios",
-     "title": "Holiday spending is off to a strong start",
-     "url": "https://www.axios.com/2026/12/16/gas-prices-retail-sales-holiday-shopping"
+     "name": "Startup Fortune",
+     "title": "Meta, Amazon, [shipping company] and a long list of rivals are running the same layoff playbook",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEdPelNlbFBrYUUxYzlnTUNhWUhpVGVTck1TNTZIRWZ5UlRwdUJpNWZEejhrWmpOMGZLS2oycDBGWVVFbGVFck82dkN5NnhuWWltVy1pdXlOYmF2ZUVETFlYMUhzREdrcDBoVHNoX2syTXNFNmtIQ1gzVkJFbE1MSXlWM2t6SDhndGhYNk4wR3pKZS1MS29kOThOM0ZiN29rMFVabm5fbWRTQQ?oc=5"
     },
     {
-     "name": "Axios",
-     "title": "Bonus scrooges: Holiday payouts shrink amid a tougher job market",
-     "url": "https://www.axios.com/2026/12/16/holiday-bonus-christmas-pay"
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "AI Exposure and the Rise of Labor Market Pessimism",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
     },
     {
-     "name": "Indeed Hiring Lab",
-     "title": "Almost a Quarter of American Workers Couldn’t Cover a Month of Expenses if They Lost Their Job",
-     "url": "https://hiringlab.indeed.com/2026/12/17/american-workers-job-loss-expenses/"
-    },
-    {
-     "name": "Axios",
-     "title": "The not-so-merry math behind Christmas tree farming",
-     "url": "https://www.axios.com/2026/12/20/christmas-tree-farms-rising-costs"
+     "name": "St. Louis Fed: FRED Blog",
+     "title": "When does holiday employment peak?",
+     "url": "https://fred.stlouisfed.org/blog/2026/12/when-does-holiday-employment-peak"
     }
    ]
   }
@@ -83,8 +88,8 @@
  "calendar": [
   {
    "when": "Today",
-   "what": "No major US data releases",
-   "why": "A quiet start to a holiday-shortened week."
+   "what": "No major BEA releases",
+   "why": "A quiet day before Wednesday's reports."
   },
   {
    "when": "Wed Dec 23 8:30 am ET",
@@ -97,23 +102,28 @@
    "why": "The Fed's preferred inflation gauge (Inflation area, F); the Cleveland Fed nowcasts core at 3.36%."
   },
   {
+   "when": "Wed Dec 23",
+   "what": "Atlanta Fed GDPNow update (now 1.5%)",
+   "why": "Incorporates the spending data (Growth area)."
+  },
+  {
    "when": "Fri Dec 25",
    "what": "Christmas: federal holiday",
    "why": "Markets and federal offices closed."
   }
  ],
  "question": {
-  "text": "If core inflation is stuck near 3.4% while growth estimates fall to 1.5%, which will the Fed weigh more heavily at its next meeting?",
+  "text": "If housing is already in its own recession, how long can the rest of the economy hold up without it?",
   "reading": [
    {
-    "name": "Cleveland Fed",
-    "title": "Inflation Nowcasting",
-    "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+    "name": "MPA",
+    "title": "[housing company] says pending home sales at lowest level since it started tracking data",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVktNTG9OWUdUTVZpYi1JOHhVWHV5Q2x2SkVBT2xjZUwzT2QzLVZxQ3ZRa19haTJTQVRVenNOaXNjLVZUNWpxWGdrdTQzWGVRUkRyVEo2NkJlUEEzamh0Vk9rbVJKbWVQMHBXMjQwYVZxSEJvN1pReldYQVduRWpmdThyUWkwNHVNMFBsVWV3aHNMbFlTT0xEbjJiOVZRNmJCenA4WHJQSmgzVThraEEtMFZMT19WUUdrSWFZQVBpSUlkdGZuc0xqaTNmalg3Z2JRSndzNlRRdlhQUU0?oc=5"
    },
    {
-    "name": "Federal Reserve",
-    "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
-    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+    "name": "Axios",
+    "title": "The U.S. economy may not be in a recession, but the housing market is",
+    "url": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates"
    },
    {
     "name": "Atlanta Fed",
@@ -124,43 +134,57 @@
  },
  "headlines": [
   {
-   "source": "Axios",
-   "title": "The not-so-merry math behind Christmas tree farming",
-   "url": "https://www.axios.com/2026/12/20/christmas-tree-farms-rising-costs"
+   "source": "MPA",
+   "title": "[housing company] says pending home sales at lowest level since it started tracking data",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVktNTG9OWUdUTVZpYi1JOHhVWHV5Q2x2SkVBT2xjZUwzT2QzLVZxQ3ZRa19haTJTQVRVenNOaXNjLVZUNWpxWGdrdTQzWGVRUkRyVEo2NkJlUEEzamh0Vk9rbVJKbWVQMHBXMjQwYVZxSEJvN1pReldYQVduRWpmdThyUWkwNHVNMFBsVWV3aHNMbFlTT0xEbjJiOVZRNmJCenA4WHJQSmgzVThraEEtMFZMT19WUUdrSWFZQVBpSUlkdGZuc0xqaTNmalg3Z2JRSndzNlRRdlhQUU0?oc=5"
   },
   {
-   "source": "BEA",
-   "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
-   "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
+   "source": "Axios",
+   "title": "Behind the Curtain: How to spread American wealth",
+   "url": "https://www.axios.com/2026/12/21/spread-wealth-stocks-trump-accounts"
+  },
+  {
+   "source": "St. Louis Fed: FRED Blog",
+   "title": "When does holiday employment peak?",
+   "url": "https://fred.stlouisfed.org/blog/2026/12/when-does-holiday-employment-peak"
+  },
+  {
+   "source": "Startup Fortune",
+   "title": "Meta, Amazon, [shipping company] and a long list of rivals are running the same layoff playbook",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEdPelNlbFBrYUUxYzlnTUNhWUhpVGVTck1TNTZIRWZ5UlRwdUJpNWZEejhrWmpOMGZLS2oycDBGWVVFbGVFck82dkN5NnhuWWltVy1pdXlOYmF2ZUVETFlYMUhzREdrcDBoVHNoX2syTXNFNmtIQ1gzVkJFbE1MSXlWM2t6SDhndGhYNk4wR3pKZS1MS29kOThOM0ZiN29rMFVabm5fbWRTQQ?oc=5"
   }
  ],
  "recap": [
   {
-   "kick": "Inflation preview",
-   "big": "3.36%",
-   "tone": "warning",
-   "hl": "The Cleveland Fed nowcasts November core PCE inflation at 3.36%.",
-   "why": "That matches a Fed governor's 3.4% estimate and stays well above the 2% goal.",
-   "watch": "Wed Dec 23: the official figure.",
+   "kick": "Housing",
+   "tone": "serious",
+   "hl": "Pending home sales hit their lowest level since tracking began.",
+   "why": "It follows a 16.2% drop reported last week, with mortgage rates above 7%.",
    "sources": [
     {
-     "name": "Cleveland Fed",
-     "title": "Inflation Nowcasting",
-     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+     "name": "MPA",
+     "title": "[housing company] says pending home sales at lowest level since it started tracking data",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVktNTG9OWUdUTVZpYi1JOHhVWHV5Q2x2SkVBT2xjZUwzT2QzLVZxQ3ZRa19haTJTQVRVenNOaXNjLVZUNWpxWGdrdTQzWGVRUkRyVEo2NkJlUEEzamh0Vk9rbVJKbWVQMHBXMjQwYVZxSEJvN1pReldYQVduRWpmdThyUWkwNHVNMFBsVWV3aHNMbFlTT0xEbjJiOVZRNmJCenA4WHJQSmgzVThraEEtMFZMT19WUUdrSWFZQVBpSUlkdGZuc0xqaTNmalg3Z2JRSndzNlRRdlhQUU0?oc=5"
+    },
+    {
+     "name": "The Mortgage Reports",
+     "title": "Pending Home Sales Fall 16.2%, [housing company] Says",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnhoalFXQjAtU1JteUdZekI0bTJoZE95WDBveGROSTVPMmJiQ04wTkJqRHFkRWxJWENaWTRBa3dfXzN3dENEMmdfbkgwMjROQ09oc25tN0lmMklHakZocmZJUGtwbWJuejRUdnlKc2lkYkNGZGM3UVY4a0VfcU9WVTAydjdBTlpZbEh3Zm5FR3Fpdw?oc=5"
     }
    ]
   },
   {
    "kick": "Big Wednesday",
-   "big": "1.5%",
+   "big": "3.36%",
    "tone": "neutral",
-   "hl": "GDP, spending and inflation all land Wednesday morning.",
-   "why": "Growth estimates have slipped to 1.5%, mostly on imports; the data will show if demand is holding.",
+   "hl": "GDP, spending and PCE inflation all land tomorrow morning.",
+   "why": "The Cleveland Fed nowcasts core PCE at 3.36%; growth estimates sit at 1.5%.",
+   "watch": "Wed Dec 23, 8:30 am ET.",
    "sources": [
     {
-     "name": "Atlanta Fed",
-     "title": "GDPNow",
-     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+     "name": "Cleveland Fed",
+     "title": "Inflation Nowcasting",
+     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
     },
     {
      "name": "BEA",
@@ -172,7 +196,7 @@
  ],
  "ai_watch": {
   "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
-  "take": "No scorecard signal had new data. Wednesday's GDP report includes third-quarter corporate profits, which will revise the 'profits growing much faster than pay' signal (now profits +18.3% vs wages +4.1%). Our data feed has been down since December 12, so the layoff trigger can't be checked against recent claims. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "take": "No scorecard signal had new data. Tomorrow's GDP report revises third-quarter corporate profits, the input to the 'profits growing much faster than pay' signal (now profits +18.3% vs wages +4.1%). Our data feed has been down since December 12, so the layoff trigger can't be checked against recent claims. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
   "trigger": false,
   "signals": [
    {
@@ -234,7 +258,7 @@
   ]
  },
  "company_watch": {
-  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). Weekend coverage was routine, mostly the retailer preparing for the final holiday rush. Pressure remains concentrated in rate-sensitive housing.",
+  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). The housing company reports pending sales at their lowest since it began tracking, though an analyst firm started covering its owner with a buy-equivalent rating; a Startup Fortune piece groups the shipping company with large employers following a common layoff playbook. Pressure remains concentrated in rate-sensitive housing.",
   "companies": [
    {
     "key": "housing",
@@ -258,14 +282,33 @@
     "level": "Watch"
    }
   ],
-  "articles": []
+  "articles": [
+   {
+    "company": "housing",
+    "source": "MPA",
+    "title": "[housing company] says pending home sales at lowest level since it started tracking data",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVktNTG9OWUdUTVZpYi1JOHhVWHV5Q2x2SkVBT2xjZUwzT2QzLVZxQ3ZRa19haTJTQVRVenNOaXNjLVZUNWpxWGdrdTQzWGVRUkRyVEo2NkJlUEEzamh0Vk9rbVJKbWVQMHBXMjQwYVZxSEJvN1pReldYQVduRWpmdThyUWkwNHVNMFBsVWV3aHNMbFlTT0xEbjJiOVZRNmJCenA4WHJQSmgzVThraEEtMFZMT19WUUdrSWFZQVBpSUlkdGZuc0xqaTNmalg3Z2JRSndzNlRRdlhQUU0?oc=5",
+    "why": "Record-low demand bears on the 'housing market' factor."
+   },
+   {
+    "company": "shipping",
+    "source": "Startup Fortune",
+    "title": "Meta, Amazon, [shipping company] and a long list of rivals are running the same layoff playbook",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEdPelNlbFBrYUUxYzlnTUNhWUhpVGVTck1TNTZIRWZ5UlRwdUJpNWZEejhrWmpOMGZLS2oycDBGWVVFbGVFck82dkN5NnhuWWltVy1pdXlOYmF2ZUVETFlYMUhzREdrcDBoVHNoX2syTXNFNmtIQ1gzVkJFbE1MSXlWM2t6SDhndGhYNk4wR3pKZS1MS29kOThOM0ZiN29rMFVabm5fbWRTQQ?oc=5",
+    "why": "Bears on the cost-cutting factor; commentary, not a new announcement."
+   }
+  ]
  },
  "sources_used": [
+  "MPA",
+  "The Mortgage Reports",
+  "Axios",
   "Cleveland Fed",
   "Federal Reserve",
   "Atlanta Fed",
   "BEA",
-  "Axios",
-  "Indeed Hiring Lab"
+  "Startup Fortune",
+  "Liberty Street Economics (NY Fed)",
+  "St. Louis Fed: FRED Blog"
  ]
 }
