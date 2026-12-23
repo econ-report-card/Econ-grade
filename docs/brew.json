@@ -1,40 +1,35 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "edition": "daily",
- "headline": "Pending home sales have fallen to their lowest level since the housing & mortgage company began tracking them.",
- "summary": "Housing keeps weakening as mortgage rates stay above 7%, and that is the main news on a quiet day before Wednesday's GDP, income, spending and PCE inflation reports. The Cleveland Fed's nowcast still puts November core PCE at 3.36%. Our main data feed is still down, so the dashboard grades remain those of December 8.",
+ "headline": "US home prices fell 0.1% in November, their first monthly decline in 16 months, the housing & mortgage company reports.",
+ "summary": "Housing's slowdown has reached prices: after weeks of falling pending sales, the national price measure slipped for the first time since mid-2025. This morning's 8:30 BEA reports on GDP, November income and spending, and PCE inflation are the week's main event; the Cleveland Fed nowcasts core PCE at 3.36%. Our main data feed is still down, so the dashboard grades remain those of December 8.",
  "themes": [
   {
-   "title": "Housing demand has hit a new low",
+   "title": "Housing weakness has reached prices",
    "direction": "worsening",
    "area": "Housing",
    "dashboard": "Financial conditions: D- (32.7); 30-year mortgage rate 7.23% (December 10)",
-   "body": "The housing & mortgage company says pending home sales are at the lowest level since it started tracking the data, following its report last week of a 16.2% drop. Home-sale prices had edged down for five straight weeks. Axios last week called housing the one part of the economy already in recession. With mortgage rates above 7% after the Fed's December hike, the adjustment is coming through far fewer sales rather than sharp price cuts, and it hasn't yet spread to the dashboard's broader measures.",
-   "confidence": "medium",
+   "body": "The housing & mortgage company reports that national home prices fell 0.1% from October to November, the first monthly decline in 16 months. Prices fell in 22 of the 50 most populous metro areas and rose in 22. It follows the company's reports that pending home sales dropped 16.2% and reached their lowest level since it began tracking. A 0.1% dip is small, but the direction matters: with mortgage rates above 7%, the market had been adjusting through fewer sales, and now prices are starting to give too.",
+   "confidence": "high",
    "sources": [
+    {
+     "name": "Ticker News",
+     "title": "U.S. home prices fall 0.1% in November, [housing company] says",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcklCOFlaWjJPUEhuLTMwaUpnd2dDUktBVm9oYXZwV0VOck5TNmdLN25qSlluUDlrMXlxUnN3NExYLWtoOVQ1NGMtS0VEWHBzWXMtYkktcWNMcTZtcy13VmpnY3U3aHRfSTlfaW9NVjBQanc?oc=5"
+    },
     {
      "name": "MPA",
      "title": "[housing company] says pending home sales at lowest level since it started tracking data",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVktNTG9OWUdUTVZpYi1JOHhVWHV5Q2x2SkVBT2xjZUwzT2QzLVZxQ3ZRa19haTJTQVRVenNOaXNjLVZUNWpxWGdrdTQzWGVRUkRyVEo2NkJlUEEzamh0Vk9rbVJKbWVQMHBXMjQwYVZxSEJvN1pReldYQVduRWpmdThyUWkwNHVNMFBsVWV3aHNMbFlTT0xEbjJiOVZRNmJCenA4WHJQSmgzVThraEEtMFZMT19WUUdrSWFZQVBpSUlkdGZuc0xqaTNmalg3Z2JRSndzNlRRdlhQUU0?oc=5"
-    },
-    {
-     "name": "The Mortgage Reports",
-     "title": "Pending Home Sales Fall 16.2%, [housing company] Says",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnhoalFXQjAtU1JteUdZekI0bTJoZE95WDBveGROSTVPMmJiQ04wTkJqRHFkRWxJWENaWTRBa3dfXzN3dENEMmdfbkgwMjROQ09oc25tN0lmMklHakZocmZJUGtwbWJuejRUdnlKc2lkYkNGZGM3UVY4a0VfcU9WVTAydjdBTlpZbEh3Zm5FR3Fpdw?oc=5"
-    },
-    {
-     "name": "Axios",
-     "title": "The U.S. economy may not be in a recession, but the housing market is",
-     "url": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates"
     }
    ]
   },
   {
-   "title": "Tomorrow's data will test inflation and growth at once",
+   "title": "Today's reports will test inflation and growth at once",
    "direction": "mixed",
    "area": "Inflation",
    "dashboard": "Inflation area: F (17.2); core PCE 3-month pace 3.6% (watch); GDPNow 1.5%",
-   "body": "The Cleveland Fed's nowcast, updated Monday, still puts November core PCE inflation at +0.25% for the month and 3.36% from a year earlier, in line with Governor Bowman's 3.4% estimate. The Atlanta Fed's fourth-quarter growth estimate is 1.5%, down from 3.1% on December 1 mostly because of imports. Wednesday's BEA reports will show whether core inflation is stuck near 3.4% and whether domestic spending is holding up; a combination of firm inflation and slowing growth is the hardest case for the Fed.",
+   "body": "At 8:30 am, BEA releases November personal income, spending and PCE inflation, plus its third estimate of third-quarter GDP with corporate profits. The Cleveland Fed's nowcast, updated Tuesday, puts core PCE at +0.25% for November and 3.36% from a year earlier, close to Governor Bowman's 3.4% estimate. The Atlanta Fed's fourth-quarter growth estimate has fallen from 3.1% on December 1 to 1.5%, largely because imports for the AI buildout widened the trade gap to 4.4% of GDP in the third quarter. Spending will show whether domestic demand is holding underneath.",
    "confidence": "medium",
    "sources": [
     {
@@ -54,57 +49,52 @@
     },
     {
      "name": "BEA",
-     "title": "Release Schedule",
-     "url": "https://www.bea.gov/news/schedule"
+     "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+     "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
     }
    ]
   },
   {
-   "title": "Layoffs at large companies are following a common pattern",
-   "direction": "steady",
-   "area": "Labor",
-   "dashboard": "Stress test 'Layoffs start' tripwire: ok as of December 8 (claims data unavailable since); AI & work watch: 7 of 8 signals fit",
-   "body": "A Startup Fortune piece argues that large employers, the shipping company the dashboard follows among them, are running the same layoff playbook. The NY Fed found last week that workers in AI-exposed jobs are bracing for layoffs. These are steady, company-by-company cuts rather than a broad wave; weekly jobless claims were last at 193,000, and our data feed hasn't been able to update them since. The St. Louis Fed's FRED Blog also explains this week how seasonal adjustment handles the holiday hiring peak, which matters for reading December job numbers.",
+   "title": "Exporters and freight firms are under strain",
+   "direction": "worsening",
+   "area": "Global",
+   "dashboard": "Growth area: C+ (62.7), last updated December 8",
+   "body": "Marketplace reports that it's hard out here for an exporter, and a logistics company is permanently closing a Tennessee facility with 75 layoffs, adding to last week's eight trucking and logistics bankruptcies. Goods exports fell in the third quarter while imports rose, BEA reported. The cuts remain small and scattered, but they are concentrated in goods and freight rather than spread across the economy.",
    "confidence": "low",
    "sources": [
     {
-     "name": "Startup Fortune",
-     "title": "Meta, Amazon, [shipping company] and a long list of rivals are running the same layoff playbook",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEdPelNlbFBrYUUxYzlnTUNhWUhpVGVTck1TNTZIRWZ5UlRwdUJpNWZEejhrWmpOMGZLS2oycDBGWVVFbGVFck82dkN5NnhuWWltVy1pdXlOYmF2ZUVETFlYMUhzREdrcDBoVHNoX2syTXNFNmtIQ1gzVkJFbE1MSXlWM2t6SDhndGhYNk4wR3pKZS1MS29kOThOM0ZiN29rMFVabm5fbWRTQQ?oc=5"
+     "name": "Marketplace",
+     "title": "It's hard out here for an exporter",
+     "url": "https://www.marketplace.org/episode/2026/12/21/its-hard-out-here-for-an-exporter"
     },
     {
-     "name": "Liberty Street Economics (NY Fed)",
-     "title": "AI Exposure and the Rise of Labor Market Pessimism",
-     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
+     "name": "Whatnow",
+     "title": "Logistics Company to Permanently Close Tennessee Facility, Announcing 75 Layoffs",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNnl6bmVwSDRSdUxmQVUwUUt6WTBXXzNmQTAyM1hrbG1ZQ1AxS0prWVRHczlpYzd3Sm9rdU1RZzZyLUgwZjc5cXNDeGlPTk1wRGlUcjFjd0RYMXM3SXZhbDE2YU9NR3lOUEZXUDUtcE9RSEsxRzhrVFN3X0g5Yy1ZYzR0N0JoSm5EcUtzcW5udDFBUWRKa1Jrc2FZMHNiSlEtNVF3TkdIdVIxcW82MVk3d0d3?oc=5"
     },
     {
-     "name": "St. Louis Fed: FRED Blog",
-     "title": "When does holiday employment peak?",
-     "url": "https://fred.stlouisfed.org/blog/2026/12/when-does-holiday-employment-peak"
+     "name": "BEA",
+     "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+     "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
     }
    ]
   }
  ],
  "calendar": [
   {
-   "when": "Today",
-   "what": "No major BEA releases",
-   "why": "A quiet day before Wednesday's reports."
-  },
-  {
-   "when": "Wed Dec 23 8:30 am ET",
-   "what": "GDP third estimate for the 3rd quarter, with corporate profits (BEA)",
-   "why": "Profits feed the AI watch's 'profits vs pay' signal (Growth area)."
-  },
-  {
-   "when": "Wed Dec 23 8:30 am ET",
+   "when": "8:30 am ET",
    "what": "Personal income and spending with PCE inflation, November (BEA)",
    "why": "The Fed's preferred inflation gauge (Inflation area, F); the Cleveland Fed nowcasts core at 3.36%."
   },
   {
-   "when": "Wed Dec 23",
+   "when": "8:30 am ET",
+   "what": "GDP third estimate for the 3rd quarter, with corporate profits (BEA)",
+   "why": "Profits feed the AI watch's 'profits vs pay' signal (Growth area)."
+  },
+  {
+   "when": "Today",
    "what": "Atlanta Fed GDPNow update (now 1.5%)",
-   "why": "Incorporates the spending data (Growth area)."
+   "why": "Incorporates today's spending data (Growth area)."
   },
   {
    "when": "Fri Dec 25",
@@ -113,73 +103,68 @@
   }
  ],
  "question": {
-  "text": "If housing is already in its own recession, how long can the rest of the economy hold up without it?",
+  "text": "If home prices start falling while core inflation stays near 3.4%, does the Fed treat housing as a reason to stop hiking?",
   "reading": [
    {
-    "name": "MPA",
-    "title": "[housing company] says pending home sales at lowest level since it started tracking data",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVktNTG9OWUdUTVZpYi1JOHhVWHV5Q2x2SkVBT2xjZUwzT2QzLVZxQ3ZRa19haTJTQVRVenNOaXNjLVZUNWpxWGdrdTQzWGVRUkRyVEo2NkJlUEEzamh0Vk9rbVJKbWVQMHBXMjQwYVZxSEJvN1pReldYQVduRWpmdThyUWkwNHVNMFBsVWV3aHNMbFlTT0xEbjJiOVZRNmJCenA4WHJQSmgzVThraEEtMFZMT19WUUdrSWFZQVBpSUlkdGZuc0xqaTNmalg3Z2JRSndzNlRRdlhQUU0?oc=5"
+    "name": "Ticker News",
+    "title": "U.S. home prices fall 0.1% in November, [housing company] says",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcklCOFlaWjJPUEhuLTMwaUpnd2dDUktBVm9oYXZwV0VOck5TNmdLN25qSlluUDlrMXlxUnN3NExYLWtoOVQ1NGMtS0VEWHBzWXMtYkktcWNMcTZtcy13VmpnY3U3aHRfSTlfaW9NVjBQanc?oc=5"
    },
    {
-    "name": "Axios",
-    "title": "The U.S. economy may not be in a recession, but the housing market is",
-    "url": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates"
+    "name": "Cleveland Fed",
+    "title": "Inflation Nowcasting",
+    "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
    },
    {
-    "name": "Atlanta Fed",
-    "title": "GDPNow",
-    "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    "name": "Federal Reserve",
+    "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
    }
   ]
  },
  "headlines": [
   {
-   "source": "MPA",
-   "title": "[housing company] says pending home sales at lowest level since it started tracking data",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVktNTG9OWUdUTVZpYi1JOHhVWHV5Q2x2SkVBT2xjZUwzT2QzLVZxQ3ZRa19haTJTQVRVenNOaXNjLVZUNWpxWGdrdTQzWGVRUkRyVEo2NkJlUEEzamh0Vk9rbVJKbWVQMHBXMjQwYVZxSEJvN1pReldYQVduRWpmdThyUWkwNHVNMFBsVWV3aHNMbFlTT0xEbjJiOVZRNmJCenA4WHJQSmgzVThraEEtMFZMT19WUUdrSWFZQVBpSUlkdGZuc0xqaTNmalg3Z2JRSndzNlRRdlhQUU0?oc=5"
+   "source": "Ticker News",
+   "title": "U.S. home prices fall 0.1% in November, [housing company] says",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcklCOFlaWjJPUEhuLTMwaUpnd2dDUktBVm9oYXZwV0VOck5TNmdLN25qSlluUDlrMXlxUnN3NExYLWtoOVQ1NGMtS0VEWHBzWXMtYkktcWNMcTZtcy13VmpnY3U3aHRfSTlfaW9NVjBQanc?oc=5"
   },
   {
-   "source": "Axios",
-   "title": "Behind the Curtain: How to spread American wealth",
-   "url": "https://www.axios.com/2026/12/21/spread-wealth-stocks-trump-accounts"
+   "source": "Federal Reserve",
+   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
   },
   {
-   "source": "St. Louis Fed: FRED Blog",
-   "title": "When does holiday employment peak?",
-   "url": "https://fred.stlouisfed.org/blog/2026/12/when-does-holiday-employment-peak"
+   "source": "Marketplace",
+   "title": "It's hard out here for an exporter",
+   "url": "https://www.marketplace.org/episode/2026/12/21/its-hard-out-here-for-an-exporter"
   },
   {
-   "source": "Startup Fortune",
-   "title": "Meta, Amazon, [shipping company] and a long list of rivals are running the same layoff playbook",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEdPelNlbFBrYUUxYzlnTUNhWUhpVGVTck1TNTZIRWZ5UlRwdUJpNWZEejhrWmpOMGZLS2oycDBGWVVFbGVFck82dkN5NnhuWWltVy1pdXlOYmF2ZUVETFlYMUhzREdrcDBoVHNoX2syTXNFNmtIQ1gzVkJFbE1MSXlWM2t6SDhndGhYNk4wR3pKZS1MS29kOThOM0ZiN29rMFVabm5fbWRTQQ?oc=5"
+   "source": "Peterson Institute (PIIE)",
+   "title": "If markets turn on France: Hard choices for the eurozone",
+   "url": "https://www.piie.com/blogs/realtime-economics/2026/if-markets-turn-france-hard-choices-eurozone"
   }
  ],
  "recap": [
   {
-   "kick": "Housing",
-   "tone": "serious",
-   "hl": "Pending home sales hit their lowest level since tracking began.",
-   "why": "It follows a 16.2% drop reported last week, with mortgage rates above 7%.",
+   "kick": "Home prices",
+   "big": "−0.1%",
+   "tone": "warning",
+   "hl": "US home prices fell 0.1% in November, the first monthly drop in 16 months.",
+   "why": "Prices fell in 22 of the 50 largest metros as pending sales hit record lows.",
    "sources": [
     {
-     "name": "MPA",
-     "title": "[housing company] says pending home sales at lowest level since it started tracking data",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVktNTG9OWUdUTVZpYi1JOHhVWHV5Q2x2SkVBT2xjZUwzT2QzLVZxQ3ZRa19haTJTQVRVenNOaXNjLVZUNWpxWGdrdTQzWGVRUkRyVEo2NkJlUEEzamh0Vk9rbVJKbWVQMHBXMjQwYVZxSEJvN1pReldYQVduRWpmdThyUWkwNHVNMFBsVWV3aHNMbFlTT0xEbjJiOVZRNmJCenA4WHJQSmgzVThraEEtMFZMT19WUUdrSWFZQVBpSUlkdGZuc0xqaTNmalg3Z2JRSndzNlRRdlhQUU0?oc=5"
-    },
-    {
-     "name": "The Mortgage Reports",
-     "title": "Pending Home Sales Fall 16.2%, [housing company] Says",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnhoalFXQjAtU1JteUdZekI0bTJoZE95WDBveGROSTVPMmJiQ04wTkJqRHFkRWxJWENaWTRBa3dfXzN3dENEMmdfbkgwMjROQ09oc25tN0lmMklHakZocmZJUGtwbWJuejRUdnlKc2lkYkNGZGM3UVY4a0VfcU9WVTAydjdBTlpZbEh3Zm5FR3Fpdw?oc=5"
+     "name": "Ticker News",
+     "title": "U.S. home prices fall 0.1% in November, [housing company] says",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcklCOFlaWjJPUEhuLTMwaUpnd2dDUktBVm9oYXZwV0VOck5TNmdLN25qSlluUDlrMXlxUnN3NExYLWtoOVQ1NGMtS0VEWHBzWXMtYkktcWNMcTZtcy13VmpnY3U3aHRfSTlfaW9NVjBQanc?oc=5"
     }
    ]
   },
   {
-   "kick": "Big Wednesday",
+   "kick": "Data day",
    "big": "3.36%",
    "tone": "neutral",
-   "hl": "GDP, spending and PCE inflation all land tomorrow morning.",
+   "hl": "GDP, spending and PCE inflation land at 8:30 this morning.",
    "why": "The Cleveland Fed nowcasts core PCE at 3.36%; growth estimates sit at 1.5%.",
-   "watch": "Wed Dec 23, 8:30 am ET.",
    "sources": [
     {
      "name": "Cleveland Fed",
@@ -196,7 +181,7 @@
  ],
  "ai_watch": {
   "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
-  "take": "No scorecard signal had new data. Tomorrow's GDP report revises third-quarter corporate profits, the input to the 'profits growing much faster than pay' signal (now profits +18.3% vs wages +4.1%). Our data feed has been down since December 12, so the layoff trigger can't be checked against recent claims. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "take": "No scorecard signal had new data yet; this morning's GDP report revises third-quarter corporate profits, the input to the 'profits growing much faster than pay' signal (now profits +18.3% vs wages +4.1%). Our data feed has been down since December 12, so the layoff trigger can't be checked against recent claims. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
   "trigger": false,
   "signals": [
    {
@@ -258,7 +243,7 @@
   ]
  },
  "company_watch": {
-  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). The housing company reports pending sales at their lowest since it began tracking, though an analyst firm started covering its owner with a buy-equivalent rating; a Startup Fortune piece groups the shipping company with large employers following a common layoff playbook. Pressure remains concentrated in rate-sensitive housing.",
+  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). The housing company's own data now show national prices slipping 0.1% in November, the first monthly decline in 16 months, on top of record-low pending sales, which keeps pressure on the housing-market factor. Retail and shipping coverage was routine holiday and stock commentary.",
   "companies": [
    {
     "key": "housing",
@@ -285,30 +270,29 @@
   "articles": [
    {
     "company": "housing",
-    "source": "MPA",
-    "title": "[housing company] says pending home sales at lowest level since it started tracking data",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVktNTG9OWUdUTVZpYi1JOHhVWHV5Q2x2SkVBT2xjZUwzT2QzLVZxQ3ZRa19haTJTQVRVenNOaXNjLVZUNWpxWGdrdTQzWGVRUkRyVEo2NkJlUEEzamh0Vk9rbVJKbWVQMHBXMjQwYVZxSEJvN1pReldYQVduRWpmdThyUWkwNHVNMFBsVWV3aHNMbFlTT0xEbjJiOVZRNmJCenA4WHJQSmgzVThraEEtMFZMT19WUUdrSWFZQVBpSUlkdGZuc0xqaTNmalg3Z2JRSndzNlRRdlhQUU0?oc=5",
-    "why": "Record-low demand bears on the 'housing market' factor."
+    "source": "Ticker News",
+    "title": "U.S. home prices fall 0.1% in November, [housing company] says",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcklCOFlaWjJPUEhuLTMwaUpnd2dDUktBVm9oYXZwV0VOck5TNmdLN25qSlluUDlrMXlxUnN3NExYLWtoOVQ1NGMtS0VEWHBzWXMtYkktcWNMcTZtcy13VmpnY3U3aHRfSTlfaW9NVjBQanc?oc=5",
+    "why": "The first price decline in 16 months bears on the 'housing market' factor."
    },
    {
-    "company": "shipping",
-    "source": "Startup Fortune",
-    "title": "Meta, Amazon, [shipping company] and a long list of rivals are running the same layoff playbook",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSEdPelNlbFBrYUUxYzlnTUNhWUhpVGVTck1TNTZIRWZ5UlRwdUJpNWZEejhrWmpOMGZLS2oycDBGWVVFbGVFck82dkN5NnhuWWltVy1pdXlOYmF2ZUVETFlYMUhzREdrcDBoVHNoX2syTXNFNmtIQ1gzVkJFbE1MSXlWM2t6SDhndGhYNk4wR3pKZS1MS29kOThOM0ZiN29rMFVabm5fbWRTQQ?oc=5",
-    "why": "Bears on the cost-cutting factor; commentary, not a new announcement."
+    "company": "all",
+    "source": "Whatnow",
+    "title": "Logistics Company to Permanently Close Tennessee Facility, Announcing 75 Layoffs",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNnl6bmVwSDRSdUxmQVUwUUt6WTBXXzNmQTAyM1hrbG1ZQ1AxS0prWVRHczlpYzd3Sm9rdU1RZzZyLUgwZjc5cXNDeGlPTk1wRGlUcjFjd0RYMXM3SXZhbDE2YU9NR3lOUEZXUDUtcE9RSEsxRzhrVFN3X0g5Yy1ZYzR0N0JoSm5EcUtzcW5udDFBUWRKa1Jrc2FZMHNiSlEtNVF3TkdIdVIxcW82MVk3d0d3?oc=5",
+    "why": "A logistics closure bears on 'jobs across delivery'."
    }
   ]
  },
  "sources_used": [
+  "Ticker News",
   "MPA",
-  "The Mortgage Reports",
-  "Axios",
   "Cleveland Fed",
   "Federal Reserve",
   "Atlanta Fed",
   "BEA",
-  "Startup Fortune",
-  "Liberty Street Economics (NY Fed)",
-  "St. Louis Fed: FRED Blog"
+  "Marketplace",
+  "Whatnow",
+  "Peterson Institute (PIIE)"
  ]
 }
