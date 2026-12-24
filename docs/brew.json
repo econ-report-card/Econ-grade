@@ -1,37 +1,47 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "edition": "daily",
- "headline": "US home prices fell 0.1% in November, their first monthly decline in 16 months, the housing & mortgage company reports.",
- "summary": "Housing's slowdown has reached prices: after weeks of falling pending sales, the national price measure slipped for the first time since mid-2025. This morning's 8:30 BEA reports on GDP, November income and spending, and PCE inflation are the week's main event; the Cleveland Fed nowcasts core PCE at 3.36%. Our main data feed is still down, so the dashboard grades remain those of December 8.",
+ "headline": "The Atlanta Fed's fourth-quarter growth estimate fell to 0.8%, while core PCE inflation held at 3.4%.",
+ "summary": "Wednesday's data left the economy in an awkward spot: core inflation is confirmed at 3.4%, more than half again the Fed's 2% goal, while the Atlanta Fed's live estimate of fourth-quarter growth dropped to 0.8% from 1.5%. Households kept spending, up 0.4% in November, slightly faster than their incomes. Our main data feed is still down, so the dashboard grades remain those of December 8.",
  "themes": [
   {
-   "title": "Housing weakness has reached prices",
+   "title": "Growth estimates have dropped below 1%",
    "direction": "worsening",
-   "area": "Housing",
-   "dashboard": "Financial conditions: D- (32.7); 30-year mortgage rate 7.23% (December 10)",
-   "body": "The housing & mortgage company reports that national home prices fell 0.1% from October to November, the first monthly decline in 16 months. Prices fell in 22 of the 50 most populous metro areas and rose in 22. It follows the company's reports that pending home sales dropped 16.2% and reached their lowest level since it began tracking. A 0.1% dip is small, but the direction matters: with mortgage rates above 7%, the market had been adjusting through fewer sales, and now prices are starting to give too.",
-   "confidence": "high",
+   "area": "Growth",
+   "dashboard": "Growth area: C+ (62.7), last updated December 8; GDPNow 0.8%",
+   "body": "The Atlanta Fed's GDPNow estimate for fourth-quarter growth fell to 0.8% on December 23, from 1.5% the week before and 3.1% on December 1; its next update is January 4. The drop came on the same day BEA reported real consumer spending up 0.3% in November, so the drop isn't explained by weak spending; earlier declines were driven mainly by imports, which hit 4.4% of GDP in the trade gap last quarter. The contrast with the past is sharp: BEA confirmed third-quarter growth at 4.3%, led by information and durable goods manufacturing, with private domestic demand up 5.5%. A model estimate isn't a GDP report, but three weeks of declines point to a weaker quarter.",
+   "confidence": "medium",
    "sources": [
     {
-     "name": "Ticker News",
-     "title": "U.S. home prices fall 0.1% in November, [housing company] says",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcklCOFlaWjJPUEhuLTMwaUpnd2dDUktBVm9oYXZwV0VOck5TNmdLN25qSlluUDlrMXlxUnN3NExYLWtoOVQ1NGMtS0VEWHBzWXMtYkktcWNMcTZtcy13VmpnY3U3aHRfSTlfaW9NVjBQanc?oc=5"
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
     },
     {
-     "name": "MPA",
-     "title": "[housing company] says pending home sales at lowest level since it started tracking data",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVktNTG9OWUdUTVZpYi1JOHhVWHV5Q2x2SkVBT2xjZUwzT2QzLVZxQ3ZRa19haTJTQVRVenNOaXNjLVZUNWpxWGdrdTQzWGVRUkRyVEo2NkJlUEEzamh0Vk9rbVJKbWVQMHBXMjQwYVZxSEJvN1pReldYQVduRWpmdThyUWkwNHVNMFBsVWV3aHNMbFlTT0xEbjJiOVZRNmJCenA4WHJQSmgzVThraEEtMFZMT19WUUdrSWFZQVBpSUlkdGZuc0xqaTNmalg3Z2JRSndzNlRRdlhQUU0?oc=5"
+     "name": "BEA",
+     "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+     "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+    },
+    {
+     "name": "BEA",
+     "title": "Personal Income and Outlays, November 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
     }
    ]
   },
   {
-   "title": "Today's reports will test inflation and growth at once",
-   "direction": "mixed",
+   "title": "Core inflation is confirmed near 3.4%",
+   "direction": "steady",
    "area": "Inflation",
-   "dashboard": "Inflation area: F (17.2); core PCE 3-month pace 3.6% (watch); GDPNow 1.5%",
-   "body": "At 8:30 am, BEA releases November personal income, spending and PCE inflation, plus its third estimate of third-quarter GDP with corporate profits. The Cleveland Fed's nowcast, updated Tuesday, puts core PCE at +0.25% for November and 3.36% from a year earlier, close to Governor Bowman's 3.4% estimate. The Atlanta Fed's fourth-quarter growth estimate has fallen from 3.1% on December 1 to 1.5%, largely because imports for the AI buildout widened the trade gap to 4.4% of GDP in the third quarter. Spending will show whether domestic demand is holding underneath.",
-   "confidence": "medium",
+   "dashboard": "Inflation area: F (17.2); stress test 'Inflation stuck high': core PCE 3-month pace 3.6% (watch), as of December 8",
+   "body": "BEA reported the PCE price index rose 0.1% in November and 3.8% from a year earlier; excluding food and energy it rose 0.2% and 3.4%. That matches the Cleveland Fed's nowcast (3.36%) and Governor Bowman's 3.4% estimate. Core inflation is not accelerating, but it isn't coming down either, so the 'inflation stuck high' tripwire stays on watch. With growth estimates falling, the Fed faces firm inflation and slowing growth at once.",
+   "confidence": "high",
    "sources": [
+    {
+     "name": "BEA",
+     "title": "Personal Income and Outlays, November 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    },
     {
      "name": "Cleveland Fed",
      "title": "Inflation Nowcasting",
@@ -41,79 +51,79 @@
      "name": "Federal Reserve",
      "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
-    },
-    {
-     "name": "Atlanta Fed",
-     "title": "GDPNow",
-     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
-    },
-    {
-     "name": "BEA",
-     "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
-     "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
     }
    ]
   },
   {
-   "title": "Exporters and freight firms are under strain",
-   "direction": "worsening",
-   "area": "Global",
-   "dashboard": "Growth area: C+ (62.7), last updated December 8",
-   "body": "Marketplace reports that it's hard out here for an exporter, and a logistics company is permanently closing a Tennessee facility with 75 layoffs, adding to last week's eight trucking and logistics bankruptcies. Goods exports fell in the third quarter while imports rose, BEA reported. The cuts remain small and scattered, but they are concentrated in goods and freight rather than spread across the economy.",
-   "confidence": "low",
+   "title": "Households are spending a bit faster than they earn",
+   "direction": "mixed",
+   "area": "Consumer",
+   "dashboard": "Consumer area: F (22.1)",
+   "body": "Personal income rose 0.3% in November, led by pay, business owners' income and investment income, partly offset by lower government benefits. Spending rose 0.4%, mostly on services, and after inflation it rose 0.3%, reversing October's 0.1% dip. The saving rate was 4.2%. Spending is holding up, which supports the holiday picture, but with income growth slower than spending, households have less room if job losses rise.",
+   "confidence": "high",
    "sources": [
     {
-     "name": "Marketplace",
-     "title": "It's hard out here for an exporter",
-     "url": "https://www.marketplace.org/episode/2026/12/21/its-hard-out-here-for-an-exporter"
-    },
+     "name": "BEA",
+     "title": "Personal Income and Outlays, November 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    }
+   ]
+  },
+  {
+   "title": "AI use at work keeps spreading",
+   "direction": "steady",
+   "area": "Labor",
+   "dashboard": "AI & work watch: 7 of 8 signals fit",
+   "body": "Indeed Hiring Lab's survey found AI use at work rose in all eight countries it covered, with expectations and concerns rising alongside it. BEA's GDP report showed the information industry among the leading contributors to third-quarter growth, and corporate profits rose $200.9 billion in the quarter. Together they fit the AI watch's picture of strong output and profits; they don't show whether AI is replacing workers.",
+   "confidence": "medium",
+   "sources": [
     {
-     "name": "Whatnow",
-     "title": "Logistics Company to Permanently Close Tennessee Facility, Announcing 75 Layoffs",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNnl6bmVwSDRSdUxmQVUwUUt6WTBXXzNmQTAyM1hrbG1ZQ1AxS0prWVRHczlpYzd3Sm9rdU1RZzZyLUgwZjc5cXNDeGlPTk1wRGlUcjFjd0RYMXM3SXZhbDE2YU9NR3lOUEZXUDUtcE9RSEsxRzhrVFN3X0g5Yy1ZYzR0N0JoSm5EcUtzcW5udDFBUWRKa1Jrc2FZMHNiSlEtNVF3TkdIdVIxcW82MVk3d0d3?oc=5"
+     "name": "Indeed Hiring Lab",
+     "title": "Two Workforces, One Year Later: AI Use Is Spreading, So Are Expectations and Concerns",
+     "url": "https://hiringlab.indeed.com/2026/12/22/ai-use-is-spreading-so-are-expectations-and-concerns/"
     },
     {
      "name": "BEA",
-     "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
-     "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026"
+     "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+     "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
     }
    ]
   }
  ],
  "calendar": [
   {
-   "when": "8:30 am ET",
-   "what": "Personal income and spending with PCE inflation, November (BEA)",
-   "why": "The Fed's preferred inflation gauge (Inflation area, F); the Cleveland Fed nowcasts core at 3.36%."
-  },
-  {
-   "when": "8:30 am ET",
-   "what": "GDP third estimate for the 3rd quarter, with corporate profits (BEA)",
-   "why": "Profits feed the AI watch's 'profits vs pay' signal (Growth area)."
-  },
-  {
    "when": "Today",
-   "what": "Atlanta Fed GDPNow update (now 1.5%)",
-   "why": "Incorporates today's spending data (Growth area)."
+   "what": "No BEA releases",
+   "why": "Christmas Eve."
   },
   {
    "when": "Fri Dec 25",
    "what": "Christmas: federal holiday",
    "why": "Markets and federal offices closed."
+  },
+  {
+   "when": "Mon Jan 4",
+   "what": "Atlanta Fed GDPNow update (now 0.8%)",
+   "why": "The next read on fourth-quarter growth (Growth area)."
+  },
+  {
+   "when": "Thu Jan 28 8:30 am ET",
+   "what": "Personal income and spending with PCE inflation, December (BEA)",
+   "why": "The next official read on core inflation, now 3.4% (Inflation area)."
   }
  ],
  "question": {
-  "text": "If home prices start falling while core inflation stays near 3.4%, does the Fed treat housing as a reason to stop hiking?",
+  "text": "If growth slows below 1% while core inflation stays at 3.4%, which way does the Fed lean after its December hike?",
   "reading": [
    {
-    "name": "Ticker News",
-    "title": "U.S. home prices fall 0.1% in November, [housing company] says",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcklCOFlaWjJPUEhuLTMwaUpnd2dDUktBVm9oYXZwV0VOck5TNmdLN25qSlluUDlrMXlxUnN3NExYLWtoOVQ1NGMtS0VEWHBzWXMtYkktcWNMcTZtcy13VmpnY3U3aHRfSTlfaW9NVjBQanc?oc=5"
+    "name": "Atlanta Fed",
+    "title": "GDPNow",
+    "url": "https://www.atlantafed.org/cqer/research/gdpnow"
    },
    {
-    "name": "Cleveland Fed",
-    "title": "Inflation Nowcasting",
-    "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+    "name": "BEA",
+    "title": "Personal Income and Outlays, November 2026",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
    },
    {
     "name": "Federal Reserve",
@@ -124,64 +134,98 @@
  },
  "headlines": [
   {
-   "source": "Ticker News",
-   "title": "U.S. home prices fall 0.1% in November, [housing company] says",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcklCOFlaWjJPUEhuLTMwaUpnd2dDUktBVm9oYXZwV0VOck5TNmdLN25qSlluUDlrMXlxUnN3NExYLWtoOVQ1NGMtS0VEWHBzWXMtYkktcWNMcTZtcy13VmpnY3U3aHRfSTlfaW9NVjBQanc?oc=5"
+   "source": "BEA",
+   "title": "Personal Income and Outlays, November 2026",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
   },
   {
-   "source": "Federal Reserve",
-   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+   "source": "BEA",
+   "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+   "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+  },
+  {
+   "source": "Indeed Hiring Lab",
+   "title": "US Labor Market Snapshot — December 2026",
+   "url": "https://hiringlab.indeed.com/2026/12/22/us-labor-market-snapshot-december-2026/"
+  },
+  {
+   "source": "Liberty Street Economics (NY Fed)",
+   "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
   },
   {
    "source": "Marketplace",
-   "title": "It's hard out here for an exporter",
-   "url": "https://www.marketplace.org/episode/2026/12/21/its-hard-out-here-for-an-exporter"
+   "title": "A precarious oil market stasis",
+   "url": "https://www.marketplace.org/episode/2026/12/22/a-precarious-oil-market-stasis"
   },
   {
-   "source": "Peterson Institute (PIIE)",
-   "title": "If markets turn on France: Hard choices for the eurozone",
-   "url": "https://www.piie.com/blogs/realtime-economics/2026/if-markets-turn-france-hard-choices-eurozone"
+   "source": "Axios",
+   "title": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord",
+   "url": "https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate"
   }
  ],
  "recap": [
   {
-   "kick": "Home prices",
-   "big": "−0.1%",
-   "tone": "warning",
-   "hl": "US home prices fell 0.1% in November, the first monthly drop in 16 months.",
-   "why": "Prices fell in 22 of the 50 largest metros as pending sales hit record lows.",
+   "kick": "Growth estimate",
+   "big": "0.8%",
+   "tone": "serious",
+   "hl": "The Atlanta Fed's fourth-quarter growth estimate fell to 0.8%.",
+   "why": "It was 3.1% on December 1 and 1.5% last week.",
+   "watch": "Jan 4: next update.",
    "sources": [
     {
-     "name": "Ticker News",
-     "title": "U.S. home prices fall 0.1% in November, [housing company] says",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcklCOFlaWjJPUEhuLTMwaUpnd2dDUktBVm9oYXZwV0VOck5TNmdLN25qSlluUDlrMXlxUnN3NExYLWtoOVQ1NGMtS0VEWHBzWXMtYkktcWNMcTZtcy13VmpnY3U3aHRfSTlfaW9NVjBQanc?oc=5"
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
     }
    ]
   },
   {
-   "kick": "Data day",
-   "big": "3.36%",
-   "tone": "neutral",
-   "hl": "GDP, spending and PCE inflation land at 8:30 this morning.",
-   "why": "The Cleveland Fed nowcasts core PCE at 3.36%; growth estimates sit at 1.5%.",
+   "kick": "Core inflation",
+   "big": "3.4%",
+   "tone": "warning",
+   "hl": "Core PCE inflation held at 3.4% in November, as forecast.",
+   "why": "Not accelerating, but still far above the Fed's 2% goal.",
    "sources": [
     {
-     "name": "Cleveland Fed",
-     "title": "Inflation Nowcasting",
-     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
-    },
+     "name": "BEA",
+     "title": "Personal Income and Outlays, November 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    }
+   ]
+  },
+  {
+   "kick": "Spending",
+   "big": "+0.4%",
+   "tone": "good",
+   "hl": "Consumer spending rose 0.4% in November, slightly faster than income.",
+   "why": "After inflation, spending rose 0.3%, reversing October's dip.",
+   "sources": [
     {
      "name": "BEA",
-     "title": "Release Schedule",
-     "url": "https://www.bea.gov/news/schedule"
+     "title": "Personal Income and Outlays, November 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    }
+   ]
+  },
+  {
+   "kick": "Third quarter",
+   "big": "4.3%",
+   "tone": "good",
+   "hl": "BEA confirmed third-quarter growth at 4.3%.",
+   "why": "Information and durable goods manufacturing led the gains.",
+   "sources": [
+    {
+     "name": "BEA",
+     "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+     "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
     }
    ]
   }
  ],
  "ai_watch": {
   "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
-  "take": "No scorecard signal had new data yet; this morning's GDP report revises third-quarter corporate profits, the input to the 'profits growing much faster than pay' signal (now profits +18.3% vs wages +4.1%). Our data feed has been down since December 12, so the layoff trigger can't be checked against recent claims. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "take": "BEA's third estimate shows corporate profits up $200.9 billion in the third quarter, revised down $5.2 billion, which leaves the 'profits growing much faster than pay' signal (profits +18.3% vs wages +4.1% a year earlier) essentially unchanged until our data feed refreshes. Indeed Hiring Lab found AI use at work rising in all eight countries it surveyed. The layoff trigger can't be checked against recent claims while our feed is down. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
   "trigger": false,
   "signals": [
    {
@@ -243,7 +287,7 @@
   ]
  },
  "company_watch": {
-  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). The housing company's own data now show national prices slipping 0.1% in November, the first monthly decline in 16 months, on top of record-low pending sales, which keeps pressure on the housing-market factor. Retail and shipping coverage was routine holiday and stock commentary.",
+  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). Coverage was light before the holiday; an analysis of the shipping company's aircraft order and automation push bears on its AI and automation factor, and two Tennessee closure notices added 146 layoffs across industries. Pressure remains concentrated in rate-sensitive housing.",
   "companies": [
    {
     "key": "housing",
@@ -269,30 +313,31 @@
   ],
   "articles": [
    {
-    "company": "housing",
-    "source": "Ticker News",
-    "title": "U.S. home prices fall 0.1% in November, [housing company] says",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcklCOFlaWjJPUEhuLTMwaUpnd2dDUktBVm9oYXZwV0VOck5TNmdLN25qSlluUDlrMXlxUnN3NExYLWtoOVQ1NGMtS0VEWHBzWXMtYkktcWNMcTZtcy13VmpnY3U3aHRfSTlfaW9NVjBQanc?oc=5",
-    "why": "The first price decline in 16 months bears on the 'housing market' factor."
+    "company": "shipping",
+    "source": "Yahoo Finance",
+    "title": "Is [shipping company] Fairly Valued Following Its Boeing And Automation Push?",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTnAxaHpnZVJSU1VlNTdZZU9oSi1NUVphbkNDcUZFT0JHRFJiOGc3UjBldkw2UXRVSGgyRUtZN1JPOC1BYy1GNUw1c1VTaXFxeDBRcWRwNUhtbnRKX2pxTlBXdHdWbGpoZG1DZTNCQ2hsdkxKcTFibFBiSXNlS0pvdUtsWGJHdDRFbUFOZnFPNG1sckEwb1FRX1pLZkQ?oc=5",
+    "why": "Bears on the AI and automation factor."
    },
    {
     "company": "all",
-    "source": "Whatnow",
-    "title": "Logistics Company to Permanently Close Tennessee Facility, Announcing 75 Layoffs",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNnl6bmVwSDRSdUxmQVUwUUt6WTBXXzNmQTAyM1hrbG1ZQ1AxS0prWVRHczlpYzd3Sm9rdU1RZzZyLUgwZjc5cXNDeGlPTk1wRGlUcjFjd0RYMXM3SXZhbDE2YU9NR3lOUEZXUDUtcE9RSEsxRzhrVFN3X0g5Yy1ZYzR0N0JoSm5EcUtzcW5udDFBUWRKa1Jrc2FZMHNiSlEtNVF3TkdIdVIxcW82MVk3d0d3?oc=5",
-    "why": "A logistics closure bears on 'jobs across delivery'."
+    "source": "WZTV",
+    "title": "146 Tennessee workers face layoffs as 2 companies file closure notices",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNVotVDhqNlNKUG9yb2ZnczViTndmZzByRVZkRHJta1FPeDFLSEM2MjhsYllkd3I0Q0ptT2o2RUk4Y0RrNkhrT2R6Rl9DM2tmaUoxMk1PV0x6SHNwRUtYWmpNbVAzSFFjTWQ2eWVhRmM1OG9lSDNkMzdud3J4WlBmanlpcHFUcEpyMU9Eb00yVWppSmVZZkM5M3JsRzRLdFp5?oc=5",
+    "why": "Closure notices bear on 'jobs across delivery' and retail."
    }
   ]
  },
  "sources_used": [
-  "Ticker News",
-  "MPA",
+  "BEA",
+  "Atlanta Fed",
   "Cleveland Fed",
   "Federal Reserve",
-  "Atlanta Fed",
-  "BEA",
+  "Indeed Hiring Lab",
+  "Liberty Street Economics (NY Fed)",
   "Marketplace",
-  "Whatnow",
-  "Peterson Institute (PIIE)"
+  "Axios",
+  "Yahoo Finance",
+  "WZTV"
  ]
 }

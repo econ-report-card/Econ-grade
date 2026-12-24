@@ -1,0 +1,343 @@
+{
+ "date": "2026-12-24",
+ "edition": "daily",
+ "headline": "The Atlanta Fed's fourth-quarter growth estimate fell to 0.8%, while core PCE inflation held at 3.4%.",
+ "summary": "Wednesday's data left the economy in an awkward spot: core inflation is confirmed at 3.4%, more than half again the Fed's 2% goal, while the Atlanta Fed's live estimate of fourth-quarter growth dropped to 0.8% from 1.5%. Households kept spending, up 0.4% in November, slightly faster than their incomes. Our main data feed is still down, so the dashboard grades remain those of December 8.",
+ "themes": [
+  {
+   "title": "Growth estimates have dropped below 1%",
+   "direction": "worsening",
+   "area": "Growth",
+   "dashboard": "Growth area: C+ (62.7), last updated December 8; GDPNow 0.8%",
+   "body": "The Atlanta Fed's GDPNow estimate for fourth-quarter growth fell to 0.8% on December 23, from 1.5% the week before and 3.1% on December 1; its next update is January 4. The drop came on the same day BEA reported real consumer spending up 0.3% in November, so the drop isn't explained by weak spending; earlier declines were driven mainly by imports, which hit 4.4% of GDP in the trade gap last quarter. The contrast with the past is sharp: BEA confirmed third-quarter growth at 4.3%, led by information and durable goods manufacturing, with private domestic demand up 5.5%. A model estimate isn't a GDP report, but three weeks of declines point to a weaker quarter.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    },
+    {
+     "name": "BEA",
+     "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+     "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+    },
+    {
+     "name": "BEA",
+     "title": "Personal Income and Outlays, November 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    }
+   ]
+  },
+  {
+   "title": "Core inflation is confirmed near 3.4%",
+   "direction": "steady",
+   "area": "Inflation",
+   "dashboard": "Inflation area: F (17.2); stress test 'Inflation stuck high': core PCE 3-month pace 3.6% (watch), as of December 8",
+   "body": "BEA reported the PCE price index rose 0.1% in November and 3.8% from a year earlier; excluding food and energy it rose 0.2% and 3.4%. That matches the Cleveland Fed's nowcast (3.36%) and Governor Bowman's 3.4% estimate. Core inflation is not accelerating, but it isn't coming down either, so the 'inflation stuck high' tripwire stays on watch. With growth estimates falling, the Fed faces firm inflation and slowing growth at once.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "BEA",
+     "title": "Personal Income and Outlays, November 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    },
+    {
+     "name": "Cleveland Fed",
+     "title": "Inflation Nowcasting",
+     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+    },
+    {
+     "name": "Federal Reserve",
+     "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+    }
+   ]
+  },
+  {
+   "title": "Households are spending a bit faster than they earn",
+   "direction": "mixed",
+   "area": "Consumer",
+   "dashboard": "Consumer area: F (22.1)",
+   "body": "Personal income rose 0.3% in November, led by pay, business owners' income and investment income, partly offset by lower government benefits. Spending rose 0.4%, mostly on services, and after inflation it rose 0.3%, reversing October's 0.1% dip. The saving rate was 4.2%. Spending is holding up, which supports the holiday picture, but with income growth slower than spending, households have less room if job losses rise.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "BEA",
+     "title": "Personal Income and Outlays, November 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    }
+   ]
+  },
+  {
+   "title": "AI use at work keeps spreading",
+   "direction": "steady",
+   "area": "Labor",
+   "dashboard": "AI & work watch: 7 of 8 signals fit",
+   "body": "Indeed Hiring Lab's survey found AI use at work rose in all eight countries it covered, with expectations and concerns rising alongside it. BEA's GDP report showed the information industry among the leading contributors to third-quarter growth, and corporate profits rose $200.9 billion in the quarter. Together they fit the AI watch's picture of strong output and profits; they don't show whether AI is replacing workers.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "Indeed Hiring Lab",
+     "title": "Two Workforces, One Year Later: AI Use Is Spreading, So Are Expectations and Concerns",
+     "url": "https://hiringlab.indeed.com/2026/12/22/ai-use-is-spreading-so-are-expectations-and-concerns/"
+    },
+    {
+     "name": "BEA",
+     "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+     "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Today",
+   "what": "No BEA releases",
+   "why": "Christmas Eve."
+  },
+  {
+   "when": "Fri Dec 25",
+   "what": "Christmas: federal holiday",
+   "why": "Markets and federal offices closed."
+  },
+  {
+   "when": "Mon Jan 4",
+   "what": "Atlanta Fed GDPNow update (now 0.8%)",
+   "why": "The next read on fourth-quarter growth (Growth area)."
+  },
+  {
+   "when": "Thu Jan 28 8:30 am ET",
+   "what": "Personal income and spending with PCE inflation, December (BEA)",
+   "why": "The next official read on core inflation, now 3.4% (Inflation area)."
+  }
+ ],
+ "question": {
+  "text": "If growth slows below 1% while core inflation stays at 3.4%, which way does the Fed lean after its December hike?",
+  "reading": [
+   {
+    "name": "Atlanta Fed",
+    "title": "GDPNow",
+    "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+   },
+   {
+    "name": "BEA",
+    "title": "Personal Income and Outlays, November 2026",
+    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+   },
+   {
+    "name": "Federal Reserve",
+    "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+   }
+  ]
+ },
+ "headlines": [
+  {
+   "source": "BEA",
+   "title": "Personal Income and Outlays, November 2026",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+  },
+  {
+   "source": "BEA",
+   "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+   "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+  },
+  {
+   "source": "Indeed Hiring Lab",
+   "title": "US Labor Market Snapshot — December 2026",
+   "url": "https://hiringlab.indeed.com/2026/12/22/us-labor-market-snapshot-december-2026/"
+  },
+  {
+   "source": "Liberty Street Economics (NY Fed)",
+   "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
+  },
+  {
+   "source": "Marketplace",
+   "title": "A precarious oil market stasis",
+   "url": "https://www.marketplace.org/episode/2026/12/22/a-precarious-oil-market-stasis"
+  },
+  {
+   "source": "Axios",
+   "title": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord",
+   "url": "https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate"
+  }
+ ],
+ "recap": [
+  {
+   "kick": "Growth estimate",
+   "big": "0.8%",
+   "tone": "serious",
+   "hl": "The Atlanta Fed's fourth-quarter growth estimate fell to 0.8%.",
+   "why": "It was 3.1% on December 1 and 1.5% last week.",
+   "watch": "Jan 4: next update.",
+   "sources": [
+    {
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    }
+   ]
+  },
+  {
+   "kick": "Core inflation",
+   "big": "3.4%",
+   "tone": "warning",
+   "hl": "Core PCE inflation held at 3.4% in November, as forecast.",
+   "why": "Not accelerating, but still far above the Fed's 2% goal.",
+   "sources": [
+    {
+     "name": "BEA",
+     "title": "Personal Income and Outlays, November 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    }
+   ]
+  },
+  {
+   "kick": "Spending",
+   "big": "+0.4%",
+   "tone": "good",
+   "hl": "Consumer spending rose 0.4% in November, slightly faster than income.",
+   "why": "After inflation, spending rose 0.3%, reversing October's dip.",
+   "sources": [
+    {
+     "name": "BEA",
+     "title": "Personal Income and Outlays, November 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    }
+   ]
+  },
+  {
+   "kick": "Third quarter",
+   "big": "4.3%",
+   "tone": "good",
+   "hl": "BEA confirmed third-quarter growth at 4.3%.",
+   "why": "Information and durable goods manufacturing led the gains.",
+   "sources": [
+    {
+     "name": "BEA",
+     "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+     "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+    }
+   ]
+  }
+ ],
+ "ai_watch": {
+  "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
+  "take": "BEA's third estimate shows corporate profits up $200.9 billion in the third quarter, revised down $5.2 billion, which leaves the 'profits growing much faster than pay' signal (profits +18.3% vs wages +4.1% a year earlier) essentially unchanged until our data feed refreshes. Indeed Hiring Lab found AI use at work rising in all eight countries it surveyed. The layoff trigger can't be checked against recent claims while our feed is down. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "trigger": false,
+  "signals": [
+   {
+    "name": "Output rising without more work hours",
+    "fits": true,
+    "reading": "Output per hour +2.1% in a year (2010s average +1.3%); hours worked +0.2%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Workers' share of business income falling",
+    "fits": true,
+    "reading": "Labor share index 93.7: -1.5 in a year, -7.0 in five years",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Profits growing much faster than pay",
+    "fits": true,
+    "reading": "After-tax profits +18.3% in a year; total wages and salaries +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Jobs in exposed white-collar fields shrinking",
+    "fits": true,
+    "reading": "Information + computer-design jobs -2.7% in a year vs all jobs +0.5%",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Fewer job postings for AI-exposed roles",
+    "fits": true,
+    "reading": "Indeed postings for exposed roles at 83% of pre-pandemic vs 118% for other roles; +3% vs +9% in a year",
+    "as_of": "2026-11-13",
+    "new": false
+   },
+   {
+    "name": "Young college graduates struggling more than everyone else",
+    "fits": true,
+    "reading": "Unemployment for college grads aged 20–24 7.0% vs 4.0% overall (gap +2.6 pts, typical +0.4)",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Money shifting from people to software",
+    "fits": false,
+    "reading": "Business software investment +9.6% in a year vs all business investment +12.5% and wages +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Low hiring, low layoffs",
+    "fits": true,
+    "reading": "Hiring rate 3.4% (2015–19 average 3.8%); jobless claims +0% above their 1-year low",
+    "as_of": "2026-10-01",
+    "new": false
+   }
+  ]
+ },
+ "company_watch": {
+  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). Coverage was light before the holiday; an analysis of the shipping company's aircraft order and automation push bears on its AI and automation factor, and two Tennessee closure notices added 146 layoffs across industries. Pressure remains concentrated in rate-sensitive housing.",
+  "companies": [
+   {
+    "key": "housing",
+    "label": "Housing & mortgage company",
+    "short": "Housing",
+    "score": 71,
+    "level": "Caution"
+   },
+   {
+    "key": "retail",
+    "label": "Retail company",
+    "short": "Retail",
+    "score": 49,
+    "level": "Watch"
+   },
+   {
+    "key": "shipping",
+    "label": "Shipping company",
+    "short": "Shipping",
+    "score": 56,
+    "level": "Watch"
+   }
+  ],
+  "articles": [
+   {
+    "company": "shipping",
+    "source": "Yahoo Finance",
+    "title": "Is [shipping company] Fairly Valued Following Its Boeing And Automation Push?",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTnAxaHpnZVJSU1VlNTdZZU9oSi1NUVphbkNDcUZFT0JHRFJiOGc3UjBldkw2UXRVSGgyRUtZN1JPOC1BYy1GNUw1c1VTaXFxeDBRcWRwNUhtbnRKX2pxTlBXdHdWbGpoZG1DZTNCQ2hsdkxKcTFibFBiSXNlS0pvdUtsWGJHdDRFbUFOZnFPNG1sckEwb1FRX1pLZkQ?oc=5",
+    "why": "Bears on the AI and automation factor."
+   },
+   {
+    "company": "all",
+    "source": "WZTV",
+    "title": "146 Tennessee workers face layoffs as 2 companies file closure notices",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNVotVDhqNlNKUG9yb2ZnczViTndmZzByRVZkRHJta1FPeDFLSEM2MjhsYllkd3I0Q0ptT2o2RUk4Y0RrNkhrT2R6Rl9DM2tmaUoxMk1PV0x6SHNwRUtYWmpNbVAzSFFjTWQ2eWVhRmM1OG9lSDNkMzdud3J4WlBmanlpcHFUcEpyMU9Eb00yVWppSmVZZkM5M3JsRzRLdFp5?oc=5",
+    "why": "Closure notices bear on 'jobs across delivery' and retail."
+   }
+  ]
+ },
+ "sources_used": [
+  "BEA",
+  "Atlanta Fed",
+  "Cleveland Fed",
+  "Federal Reserve",
+  "Indeed Hiring Lab",
+  "Liberty Street Economics (NY Fed)",
+  "Marketplace",
+  "Axios",
+  "Yahoo Finance",
+  "WZTV"
+ ]
+}
