@@ -79,7 +79,7 @@
      "updated": "2026-12-05",
      "evidence": "The owner is highly profitable, at its best margins in about five years, so it isn't cutting out of distress. Adjusted live: a big fall in its stock raises pressure.",
      "sources": [],
-     "reading": "Stock -33.5% from its 52-week high, +28.1% in 3 months"
+     "reading": "Stock -33.3% from its 52-week high, +28.5% in 3 months"
     }
    ],
    "signals": [
@@ -127,8 +127,8 @@
      "last": "A sister of the housing company: 8 jobs, layoff, CA (dated 2026-01-15)."
     },
     "stock": {
-     "from_high": -33.5,
-     "chg_3m": 28.1,
+     "from_high": -33.3,
+     "chg_3m": 28.5,
      "as_of": "2026-12-24"
     }
    },
@@ -205,6 +205,10 @@
     ],
     [
      "2026-12-24",
+     71
+    ],
+    [
+     "2026-12-25",
      71
     ]
    ]
@@ -290,7 +294,7 @@
      "updated": "2026-12-05",
      "evidence": "Profitable and raising its earnings outlook, after a difficult 2024–25. Adjusted live: a big fall in its stock raises pressure.",
      "sources": [],
-     "reading": "Stock -10.9% from its 52-week high, +1.2% in 3 months"
+     "reading": "Stock -11.6% from its 52-week high, +0.3% in 3 months"
     }
    ],
    "signals": [
@@ -332,8 +336,8 @@
      "last": "Retail company: 44 jobs, layoff, Washington D.C., DC (dated 2025-08-27)."
     },
     "stock": {
-     "from_high": -10.9,
-     "chg_3m": 1.2,
+     "from_high": -11.6,
+     "chg_3m": 0.3,
      "as_of": "2026-12-24"
     }
    },
@@ -410,6 +414,10 @@
     ],
     [
      "2026-12-24",
+     49
+    ],
+    [
+     "2026-12-25",
      49
     ]
    ]
@@ -495,7 +503,7 @@
      "updated": "2026-12-05",
      "evidence": "Profitable, generating about $6 billion of free cash flow this year, and raising guidance. Adjusted live: a big fall in its stock raises pressure.",
      "sources": [],
-     "reading": "Stock -4.0% from its 52-week high, +22.7% in 3 months"
+     "reading": "Stock -4.1% from its 52-week high, +22.5% in 3 months"
     }
    ],
    "signals": [
@@ -539,8 +547,8 @@
      "last": "Shipping company: 94 jobs, layoff, 1380 Shore Street  West Sacramento CA 95691, CA (dated 2026-11-30)."
     },
     "stock": {
-     "from_high": -4.0,
-     "chg_3m": 22.7,
+     "from_high": -4.1,
+     "chg_3m": 22.5,
      "as_of": "2026-12-24"
     }
    },
@@ -618,6 +626,10 @@
     [
      "2026-12-24",
      56
+    ],
+    [
+     "2026-12-25",
+     56
     ]
    ]
   }
@@ -664,5 +676,5 @@
   "Shipping freight and goods volume unavailable (TimeoutError)",
   "Shipping jobs across delivery unavailable (TimeoutError)"
  ],
- "generated": "2026-12-24"
+ "generated": "2026-12-25"
 }
