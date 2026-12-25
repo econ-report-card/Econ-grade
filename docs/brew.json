@@ -1,15 +1,35 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "edition": "daily",
- "headline": "The Atlanta Fed's fourth-quarter growth estimate fell to 0.8%, while core PCE inflation held at 3.4%.",
- "summary": "Wednesday's data left the economy in an awkward spot: core inflation is confirmed at 3.4%, more than half again the Fed's 2% goal, while the Atlanta Fed's live estimate of fourth-quarter growth dropped to 0.8% from 1.5%. Households kept spending, up 0.4% in November, slightly faster than their incomes. Our main data feed is still down, so the dashboard grades remain those of December 8.",
+ "headline": "A Fed study finds families with large stock holdings aren't driving the spending boom: stock wealth acts more as a cushion.",
+ "summary": "A quiet Christmas Day, with markets and federal offices closed. A new Fed note complicates the idea that a strong stock market is powering consumer spending, which matters for how long spending can hold up as growth estimates fall to 0.8% and core inflation stays at 3.4%. Housing remains the weak spot. Our main data feed is still down, so the dashboard grades remain those of December 8.",
  "themes": [
   {
-   "title": "Growth estimates have dropped below 1%",
+   "title": "Stock gains are a cushion, not a spending spree",
+   "direction": "steady",
+   "area": "Consumer",
+   "dashboard": "Consumer area: F (22.1); K-shape",
+   "body": "Using the Fed's 2025 Survey of Consumer Finances, a FEDS Note finds families with more stock wealth spend more than similar families, but little evidence their spending has risen faster than others' after recent market gains. The top 10% by stock wealth were no more likely to say their spending rose over the past year, and retail spending in the ZIP codes with the most stock wealth did not pull ahead of other areas between 2019 and 2025. One exception: stockholders with realized gains were more likely to own a recent new vehicle without a loan. The author concludes stock wealth acts more as a cushion than as fuel. If so, a stock market drop might weigh on spending less than feared.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "title": "FEDS Note: Cushion, Not Spree? Stock Market Wealth and Household Spending",
+     "url": "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html"
+    },
+    {
+     "name": "BEA",
+     "title": "Personal Income and Outlays, November 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    }
+   ]
+  },
+  {
+   "title": "The year ends with slowing growth and sticky inflation",
    "direction": "worsening",
    "area": "Growth",
-   "dashboard": "Growth area: C+ (62.7), last updated December 8; GDPNow 0.8%",
-   "body": "The Atlanta Fed's GDPNow estimate for fourth-quarter growth fell to 0.8% on December 23, from 1.5% the week before and 3.1% on December 1; its next update is January 4. The drop came on the same day BEA reported real consumer spending up 0.3% in November, so the drop isn't explained by weak spending; earlier declines were driven mainly by imports, which hit 4.4% of GDP in the trade gap last quarter. The contrast with the past is sharp: BEA confirmed third-quarter growth at 4.3%, led by information and durable goods manufacturing, with private domestic demand up 5.5%. A model estimate isn't a GDP report, but three weeks of declines point to a weaker quarter.",
+   "dashboard": "Growth area: C+ (62.7), last updated December 8; GDPNow 0.8%; core PCE 3.4%",
+   "body": "The Atlanta Fed's estimate of fourth-quarter growth fell to 0.8% on Wednesday, from 3.1% on December 1, while BEA confirmed core PCE inflation at 3.4% from a year earlier. Consumer spending rose 0.4% in November, a bit faster than income. Marketplace's year-end outlook episode takes up where things go from here. The next GDPNow update is January 4.",
    "confidence": "medium",
    "sources": [
     {
@@ -19,73 +39,33 @@
     },
     {
      "name": "BEA",
-     "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
-     "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
-    },
-    {
-     "name": "BEA",
-     "title": "Personal Income and Outlays, November 2026",
-     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
-    }
-   ]
-  },
-  {
-   "title": "Core inflation is confirmed near 3.4%",
-   "direction": "steady",
-   "area": "Inflation",
-   "dashboard": "Inflation area: F (17.2); stress test 'Inflation stuck high': core PCE 3-month pace 3.6% (watch), as of December 8",
-   "body": "BEA reported the PCE price index rose 0.1% in November and 3.8% from a year earlier; excluding food and energy it rose 0.2% and 3.4%. That matches the Cleveland Fed's nowcast (3.36%) and Governor Bowman's 3.4% estimate. Core inflation is not accelerating, but it isn't coming down either, so the 'inflation stuck high' tripwire stays on watch. With growth estimates falling, the Fed faces firm inflation and slowing growth at once.",
-   "confidence": "high",
-   "sources": [
-    {
-     "name": "BEA",
      "title": "Personal Income and Outlays, November 2026",
      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
     },
     {
-     "name": "Cleveland Fed",
-     "title": "Inflation Nowcasting",
-     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
-    },
-    {
-     "name": "Federal Reserve",
-     "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
-     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+     "name": "Marketplace",
+     "title": "The economy's year-end outlook",
+     "url": "https://www.marketplace.org/episode/2026/12/23/the-economys-yearend-outlook"
     }
    ]
   },
   {
-   "title": "Households are spending a bit faster than they earn",
-   "direction": "mixed",
-   "area": "Consumer",
-   "dashboard": "Consumer area: F (22.1)",
-   "body": "Personal income rose 0.3% in November, led by pay, business owners' income and investment income, partly offset by lower government benefits. Spending rose 0.4%, mostly on services, and after inflation it rose 0.3%, reversing October's 0.1% dip. The saving rate was 4.2%. Spending is holding up, which supports the holiday picture, but with income growth slower than spending, households have less room if job losses rise.",
-   "confidence": "high",
+   "title": "Housing weakness may reach builders' payrolls",
+   "direction": "worsening",
+   "area": "Housing",
+   "dashboard": "Financial conditions: D- (32.7); 30-year mortgage rate 7.23% (December 10)",
+   "body": "HousingWire asks whether new home sales are at a 'last stand before layoffs', after the housing & mortgage company reported national home prices fell 0.1% in November, the first monthly decline in 16 months, and pending sales at a record low. Builder layoffs would be one way housing's slump reaches the job market; our sources haven't reported any yet.",
+   "confidence": "low",
    "sources": [
     {
-     "name": "BEA",
-     "title": "Personal Income and Outlays, November 2026",
-     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
-    }
-   ]
-  },
-  {
-   "title": "AI use at work keeps spreading",
-   "direction": "steady",
-   "area": "Labor",
-   "dashboard": "AI & work watch: 7 of 8 signals fit",
-   "body": "Indeed Hiring Lab's survey found AI use at work rose in all eight countries it covered, with expectations and concerns rising alongside it. BEA's GDP report showed the information industry among the leading contributors to third-quarter growth, and corporate profits rose $200.9 billion in the quarter. Together they fit the AI watch's picture of strong output and profits; they don't show whether AI is replacing workers.",
-   "confidence": "medium",
-   "sources": [
-    {
-     "name": "Indeed Hiring Lab",
-     "title": "Two Workforces, One Year Later: AI Use Is Spreading, So Are Expectations and Concerns",
-     "url": "https://hiringlab.indeed.com/2026/12/22/ai-use-is-spreading-so-are-expectations-and-concerns/"
+     "name": "HousingWire",
+     "title": "New home sales: Is this the last stand before layoffs?",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFRXR05IeHZvcEhDQk1mekg5TGhEOVJXS2w3a3I4dHJmc2VFMFFpb256Ymk4a3prQkFNU3d0WHdyZEdVTWtBMnRTOTlqcUE0RHhMa3ZZLXRqa0RTd01fdmhDaHhZQ2JWTWV4eDVFVEtoYzZteXdyVVV6czhfY2NDZGlHWVQ?oc=5"
     },
     {
-     "name": "BEA",
-     "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
-     "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
+     "name": "Ticker News",
+     "title": "U.S. home prices fall 0.1% in November, [housing company] says",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcklCOFlaWjJPUEhuLTMwaUpnd2dDUktBVm9oYXZwV0VOck5TNmdLN25qSlluUDlrMXlxUnN3NExYLWtoOVQ1NGMtS0VEWHBzWXMtYkktcWNMcTZtcy13VmpnY3U3aHRfSTlfaW9NVjBQanc?oc=5"
     }
    ]
   }
@@ -93,13 +73,8 @@
  "calendar": [
   {
    "when": "Today",
-   "what": "No BEA releases",
-   "why": "Christmas Eve."
-  },
-  {
-   "when": "Fri Dec 25",
    "what": "Christmas: federal holiday",
-   "why": "Markets and federal offices closed."
+   "why": "Markets and federal offices closed; no data."
   },
   {
    "when": "Mon Jan 4",
@@ -113,12 +88,12 @@
   }
  ],
  "question": {
-  "text": "If growth slows below 1% while core inflation stays at 3.4%, which way does the Fed lean after its December hike?",
+  "text": "If stock wealth is a cushion rather than fuel, what is actually keeping spending growing while hiring stays weak?",
   "reading": [
    {
-    "name": "Atlanta Fed",
-    "title": "GDPNow",
-    "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    "name": "Federal Reserve",
+    "title": "FEDS Note: Cushion, Not Spree? Stock Market Wealth and Household Spending",
+    "url": "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html"
    },
    {
     "name": "BEA",
@@ -126,106 +101,72 @@
     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
    },
    {
-    "name": "Federal Reserve",
-    "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
-    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
+    "name": "Marketplace",
+    "title": "The economy's year-end outlook",
+    "url": "https://www.marketplace.org/episode/2026/12/23/the-economys-yearend-outlook"
    }
   ]
  },
  "headlines": [
   {
-   "source": "BEA",
-   "title": "Personal Income and Outlays, November 2026",
-   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+   "source": "Federal Reserve",
+   "title": "FEDS Note: Cushion, Not Spree? Stock Market Wealth and Household Spending",
+   "url": "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html"
   },
   {
-   "source": "BEA",
-   "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
-   "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
-  },
-  {
-   "source": "Indeed Hiring Lab",
-   "title": "US Labor Market Snapshot — December 2026",
-   "url": "https://hiringlab.indeed.com/2026/12/22/us-labor-market-snapshot-december-2026/"
-  },
-  {
-   "source": "Liberty Street Economics (NY Fed)",
-   "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
-   "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
-  },
-  {
-   "source": "Marketplace",
-   "title": "A precarious oil market stasis",
-   "url": "https://www.marketplace.org/episode/2026/12/22/a-precarious-oil-market-stasis"
+   "source": "HousingWire",
+   "title": "New home sales: Is this the last stand before layoffs?",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFRXR05IeHZvcEhDQk1mekg5TGhEOVJXS2w3a3I4dHJmc2VFMFFpb256Ymk4a3prQkFNU3d0WHdyZEdVTWtBMnRTOTlqcUE0RHhMa3ZZLXRqa0RTd01fdmhDaHhZQ2JWTWV4eDVFVEtoYzZteXdyVVV6czhfY2NDZGlHWVQ?oc=5"
   },
   {
    "source": "Axios",
-   "title": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord",
-   "url": "https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate"
+   "title": "Santa's new helpers: Robots, AI and autonomous trucks",
+   "url": "https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks"
+  },
+  {
+   "source": "Marketplace",
+   "title": "The economy's year-end outlook",
+   "url": "https://www.marketplace.org/episode/2026/12/23/the-economys-yearend-outlook"
   }
  ],
  "recap": [
   {
-   "kick": "Growth estimate",
+   "kick": "Stocks and spending",
+   "tone": "neutral",
+   "hl": "Big stockholders aren't driving the spending boom, a Fed study finds.",
+   "why": "Their spending hasn't risen faster than others'; stock wealth works more as a cushion.",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "title": "FEDS Note: Cushion, Not Spree? Stock Market Wealth and Household Spending",
+     "url": "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html"
+    }
+   ]
+  },
+  {
+   "kick": "Year-end check",
    "big": "0.8%",
-   "tone": "serious",
-   "hl": "The Atlanta Fed's fourth-quarter growth estimate fell to 0.8%.",
-   "why": "It was 3.1% on December 1 and 1.5% last week.",
-   "watch": "Jan 4: next update.",
+   "tone": "warning",
+   "hl": "Growth estimates end the year at 0.8%, with core inflation at 3.4%.",
+   "why": "Slowing growth with sticky inflation is the hardest mix for the Fed.",
+   "watch": "Jan 4: next GDPNow update.",
    "sources": [
     {
      "name": "Atlanta Fed",
      "title": "GDPNow",
      "url": "https://www.atlantafed.org/cqer/research/gdpnow"
-    }
-   ]
-  },
-  {
-   "kick": "Core inflation",
-   "big": "3.4%",
-   "tone": "warning",
-   "hl": "Core PCE inflation held at 3.4% in November, as forecast.",
-   "why": "Not accelerating, but still far above the Fed's 2% goal.",
-   "sources": [
+    },
     {
      "name": "BEA",
      "title": "Personal Income and Outlays, November 2026",
      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
-    }
-   ]
-  },
-  {
-   "kick": "Spending",
-   "big": "+0.4%",
-   "tone": "good",
-   "hl": "Consumer spending rose 0.4% in November, slightly faster than income.",
-   "why": "After inflation, spending rose 0.3%, reversing October's dip.",
-   "sources": [
-    {
-     "name": "BEA",
-     "title": "Personal Income and Outlays, November 2026",
-     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
-    }
-   ]
-  },
-  {
-   "kick": "Third quarter",
-   "big": "4.3%",
-   "tone": "good",
-   "hl": "BEA confirmed third-quarter growth at 4.3%.",
-   "why": "Information and durable goods manufacturing led the gains.",
-   "sources": [
-    {
-     "name": "BEA",
-     "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
-     "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd"
     }
    ]
   }
  ],
  "ai_watch": {
   "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
-  "take": "BEA's third estimate shows corporate profits up $200.9 billion in the third quarter, revised down $5.2 billion, which leaves the 'profits growing much faster than pay' signal (profits +18.3% vs wages +4.1% a year earlier) essentially unchanged until our data feed refreshes. Indeed Hiring Lab found AI use at work rising in all eight countries it surveyed. The layoff trigger can't be checked against recent claims while our feed is down. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "take": "No scorecard signal had new data. Axios looks at robots, AI and autonomous trucks in holiday delivery, the kind of automation the scorecard tracks through output and hours. The layoff trigger can't be checked against recent claims while our data feed is down. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
   "trigger": false,
   "signals": [
    {
@@ -287,7 +228,7 @@
   ]
  },
  "company_watch": {
-  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). Coverage was light before the holiday; an analysis of the shipping company's aircraft order and automation push bears on its AI and automation factor, and two Tennessee closure notices added 146 layoffs across industries. Pressure remains concentrated in rate-sensitive housing.",
+  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). Holiday coverage was routine. Pressure remains concentrated in rate-sensitive housing, where HousingWire asks whether builder layoffs are next.",
   "companies": [
    {
     "key": "housing",
@@ -313,31 +254,20 @@
   ],
   "articles": [
    {
-    "company": "shipping",
-    "source": "Yahoo Finance",
-    "title": "Is [shipping company] Fairly Valued Following Its Boeing And Automation Push?",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTnAxaHpnZVJSU1VlNTdZZU9oSi1NUVphbkNDcUZFT0JHRFJiOGc3UjBldkw2UXRVSGgyRUtZN1JPOC1BYy1GNUw1c1VTaXFxeDBRcWRwNUhtbnRKX2pxTlBXdHdWbGpoZG1DZTNCQ2hsdkxKcTFibFBiSXNlS0pvdUtsWGJHdDRFbUFOZnFPNG1sckEwb1FRX1pLZkQ?oc=5",
-    "why": "Bears on the AI and automation factor."
-   },
-   {
     "company": "all",
-    "source": "WZTV",
-    "title": "146 Tennessee workers face layoffs as 2 companies file closure notices",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNVotVDhqNlNKUG9yb2ZnczViTndmZzByRVZkRHJta1FPeDFLSEM2MjhsYllkd3I0Q0ptT2o2RUk4Y0RrNkhrT2R6Rl9DM2tmaUoxMk1PV0x6SHNwRUtYWmpNbVAzSFFjTWQ2eWVhRmM1OG9lSDNkMzdud3J4WlBmanlpcHFUcEpyMU9Eb00yVWppSmVZZkM5M3JsRzRLdFp5?oc=5",
-    "why": "Closure notices bear on 'jobs across delivery' and retail."
+    "source": "HousingWire",
+    "title": "New home sales: Is this the last stand before layoffs?",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFRXR05IeHZvcEhDQk1mekg5TGhEOVJXS2w3a3I4dHJmc2VFMFFpb256Ymk4a3prQkFNU3d0WHdyZEdVTWtBMnRTOTlqcUE0RHhMa3ZZLXRqa0RTd01fdmhDaHhZQ2JWTWV4eDVFVEtoYzZteXdyVVV6czhfY2NDZGlHWVQ?oc=5",
+    "why": "Possible builder layoffs bear on 'jobs across real estate'."
    }
   ]
  },
  "sources_used": [
+  "Federal Reserve",
   "BEA",
   "Atlanta Fed",
-  "Cleveland Fed",
-  "Federal Reserve",
-  "Indeed Hiring Lab",
-  "Liberty Street Economics (NY Fed)",
   "Marketplace",
-  "Axios",
-  "Yahoo Finance",
-  "WZTV"
+  "HousingWire",
+  "Axios"
  ]
 }
