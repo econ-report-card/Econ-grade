@@ -1,21 +1,21 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "edition": "daily",
- "headline": "A Fed study finds families with large stock holdings aren't driving the spending boom: stock wealth acts more as a cushion.",
- "summary": "A quiet Christmas Day, with markets and federal offices closed. A new Fed note complicates the idea that a strong stock market is powering consumer spending, which matters for how long spending can hold up as growth estimates fall to 0.8% and core inflation stays at 3.4%. Housing remains the weak spot. Our main data feed is still down, so the dashboard grades remain those of December 8.",
+ "headline": "US importers and consumers paid about 90% of the cost of the 2025–26 tariffs, the NY Fed's most-read research of the year found.",
+ "summary": "A quiet holiday Saturday with no new data, so today's brief looks at what the NY Fed's most-read research of 2026 says about the economy behind the dashboard: who paid for tariffs, why young workers struggle, and how unevenly gains are shared. Growth estimates sit at 0.8% and core inflation at 3.4%. Our main data feed is still down, so the dashboard grades remain those of December 8.",
  "themes": [
   {
-   "title": "Stock gains are a cushion, not a spending spree",
-   "direction": "steady",
-   "area": "Consumer",
-   "dashboard": "Consumer area: F (22.1); K-shape",
-   "body": "Using the Fed's 2025 Survey of Consumer Finances, a FEDS Note finds families with more stock wealth spend more than similar families, but little evidence their spending has risen faster than others' after recent market gains. The top 10% by stock wealth were no more likely to say their spending rose over the past year, and retail spending in the ZIP codes with the most stock wealth did not pull ahead of other areas between 2019 and 2025. One exception: stockholders with realized gains were more likely to own a recent new vehicle without a loan. The author concludes stock wealth acts more as a cushion than as fuel. If so, a stock market drop might weigh on spending less than feared.",
+   "title": "Tariffs were paid at home, but their inflation push is fading",
+   "direction": "improving",
+   "area": "Inflation",
+   "dashboard": "Inflation area: F (17.2); core PCE 3.4% (November)",
+   "body": "In the NY Fed's most-read post of 2026, researchers found US importers bore 94% of the tariff burden from January to August 2025, easing to 86% by November 2025, with foreign exporters barely cutting prices. A follow-up found tariffs had added 2.9 percentage points to goods inflation by February 2026, when goods prices would otherwise have fallen slightly, and projected that the effect on inflation would fade through September 2027 even as price levels stay higher. That fits core PCE holding at 3.4% rather than rising further, though tariffs are only one source of today's inflation.",
    "confidence": "high",
    "sources": [
     {
-     "name": "Federal Reserve",
-     "title": "FEDS Note: Cushion, Not Spree? Stock Market Wealth and Household Spending",
-     "url": "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html"
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
     },
     {
      "name": "BEA",
@@ -25,56 +25,56 @@
    ]
   },
   {
-   "title": "The year ends with slowing growth and sticky inflation",
-   "direction": "worsening",
-   "area": "Growth",
-   "dashboard": "Growth area: C+ (62.7), last updated December 8; GDPNow 0.8%; core PCE 3.4%",
-   "body": "The Atlanta Fed's estimate of fourth-quarter growth fell to 0.8% on Wednesday, from 3.1% on December 1, while BEA confirmed core PCE inflation at 3.4% from a year earlier. Consumer spending rose 0.4% in November, a bit faster than income. Marketplace's year-end outlook episode takes up where things go from here. The next GDPNow update is January 4.",
-   "confidence": "medium",
+   "title": "Young workers' troubles may predate AI",
+   "direction": "mixed",
+   "area": "Labor",
+   "dashboard": "AI & work watch: young college graduates' unemployment 7.0% vs 4.0% overall",
+   "body": "The NY Fed's second most-read post found the unemployment gap between younger and older workers widened in 'remotable' jobs after remote work rose following 2020, and stayed elevated, while it returned to normal in jobs that can't be done remotely. The authors say this predates the spread of AI and reflects how hard it is to train inexperienced workers from afar. That is a competing explanation for one of the AI watch's signals, the 7.0% unemployment rate for young college graduates, while this month's NY Fed survey found workers in AI-exposed jobs bracing for layoffs. Both forces may be at work.",
+   "confidence": "high",
    "sources": [
     {
-     "name": "Atlanta Fed",
-     "title": "GDPNow",
-     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
     },
     {
-     "name": "BEA",
-     "title": "Personal Income and Outlays, November 2026",
-     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
-    },
-    {
-     "name": "Marketplace",
-     "title": "The economy's year-end outlook",
-     "url": "https://www.marketplace.org/episode/2026/12/23/the-economys-yearend-outlook"
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "AI Exposure and the Rise of Labor Market Pessimism",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
     }
    ]
   },
   {
-   "title": "Housing weakness may reach builders' payrolls",
-   "direction": "worsening",
-   "area": "Housing",
-   "dashboard": "Financial conditions: D- (32.7); 30-year mortgage rate 7.23% (December 10)",
-   "body": "HousingWire asks whether new home sales are at a 'last stand before layoffs', after the housing & mortgage company reported national home prices fell 0.1% in November, the first monthly decline in 16 months, and pending sales at a record low. Builder layoffs would be one way housing's slump reaches the job market; our sources haven't reported any yet.",
+   "title": "Lower fuel prices are helping at the margin",
+   "direction": "improving",
+   "area": "Inflation",
+   "dashboard": "Inflation area: F (17.2)",
+   "body": "Marketplace reports that 'Christmas comes early for diesel prices', after November's CPI showed gasoline down 8.6% for the month. Headline PCE inflation rose just 0.1% in November, against 0.2% for core. A Fed note earlier this month found higher refined fuel prices had added about 0.4 point to core inflation, so a sustained drop in fuel prices could ease core too, with a lag.",
    "confidence": "low",
    "sources": [
     {
-     "name": "HousingWire",
-     "title": "New home sales: Is this the last stand before layoffs?",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFRXR05IeHZvcEhDQk1mekg5TGhEOVJXS2w3a3I4dHJmc2VFMFFpb256Ymk4a3prQkFNU3d0WHdyZEdVTWtBMnRTOTlqcUE0RHhMa3ZZLXRqa0RTd01fdmhDaHhZQ2JWTWV4eDVFVEtoYzZteXdyVVV6czhfY2NDZGlHWVQ?oc=5"
+     "name": "Marketplace",
+     "title": "Christmas comes early for diesel prices",
+     "url": "https://www.marketplace.org/episode/2026/12/24/christmas-comes-early-for-diesel-prices"
     },
     {
-     "name": "Ticker News",
-     "title": "U.S. home prices fall 0.1% in November, [housing company] says",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcklCOFlaWjJPUEhuLTMwaUpnd2dDUktBVm9oYXZwV0VOck5TNmdLN25qSlluUDlrMXlxUnN3NExYLWtoOVQ1NGMtS0VEWHBzWXMtYkktcWNMcTZtcy13VmpnY3U3aHRfSTlfaW9NVjBQanc?oc=5"
+     "name": "BEA",
+     "title": "Personal Income and Outlays, November 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    },
+    {
+     "name": "Federal Reserve",
+     "title": "FEDS Note: Slipping Through the Cracks: How Much Do Higher Refined Product Prices Add to Core Inflation?",
+     "url": "https://www.federalreserve.gov/econres/notes/feds-notes/slipping-through-the-cracks-how-much-do-higher-refined-product-prices-add-to-core-inflation-20261211.html"
     }
    ]
   }
  ],
  "calendar": [
   {
-   "when": "Today",
-   "what": "Christmas: federal holiday",
-   "why": "Markets and federal offices closed; no data."
+   "when": "Today and Sunday",
+   "what": "No US data releases",
+   "why": "Holiday weekend."
   },
   {
    "when": "Mon Jan 4",
@@ -88,73 +88,80 @@
   }
  ],
  "question": {
-  "text": "If stock wealth is a cushion rather than fuel, what is actually keeping spending growing while hiring stays weak?",
+  "text": "If young graduates struggled because remote work made them harder to train, could AI tools that coach new workers end up helping them rather than replacing them?",
   "reading": [
    {
-    "name": "Federal Reserve",
-    "title": "FEDS Note: Cushion, Not Spree? Stock Market Wealth and Household Spending",
-    "url": "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html"
+    "name": "Liberty Street Economics (NY Fed)",
+    "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+    "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
    },
    {
-    "name": "BEA",
-    "title": "Personal Income and Outlays, November 2026",
-    "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
-   },
-   {
-    "name": "Marketplace",
-    "title": "The economy's year-end outlook",
-    "url": "https://www.marketplace.org/episode/2026/12/23/the-economys-yearend-outlook"
+    "name": "Liberty Street Economics (NY Fed)",
+    "title": "AI Exposure and the Rise of Labor Market Pessimism",
+    "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
    }
   ]
  },
  "headlines": [
   {
-   "source": "Federal Reserve",
-   "title": "FEDS Note: Cushion, Not Spree? Stock Market Wealth and Household Spending",
-   "url": "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html"
-  },
-  {
-   "source": "HousingWire",
-   "title": "New home sales: Is this the last stand before layoffs?",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFRXR05IeHZvcEhDQk1mekg5TGhEOVJXS2w3a3I4dHJmc2VFMFFpb256Ymk4a3prQkFNU3d0WHdyZEdVTWtBMnRTOTlqcUE0RHhMa3ZZLXRqa0RTd01fdmhDaHhZQ2JWTWV4eDVFVEtoYzZteXdyVVV6czhfY2NDZGlHWVQ?oc=5"
-  },
-  {
-   "source": "Axios",
-   "title": "Santa's new helpers: Robots, AI and autonomous trucks",
-   "url": "https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks"
+   "source": "Liberty Street Economics (NY Fed)",
+   "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
   },
   {
    "source": "Marketplace",
-   "title": "The economy's year-end outlook",
-   "url": "https://www.marketplace.org/episode/2026/12/23/the-economys-yearend-outlook"
+   "title": "Christmas comes early for diesel prices",
+   "url": "https://www.marketplace.org/episode/2026/12/24/christmas-comes-early-for-diesel-prices"
+  },
+  {
+   "source": "Axios",
+   "title": "How America's shrinking child population is reshaping Christmas traditions",
+   "url": "https://www.axios.com/2026/12/25/christmas-fewer-children-diverse-shrinking"
+  },
+  {
+   "source": "Federal Reserve",
+   "title": "FEDS Note: Cushion, Not Spree? Stock Market Wealth and Household Spending",
+   "url": "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html"
   }
  ],
  "recap": [
   {
-   "kick": "Stocks and spending",
+   "kick": "Who paid tariffs",
+   "big": "~90%",
    "tone": "neutral",
-   "hl": "Big stockholders aren't driving the spending boom, a Fed study finds.",
-   "why": "Their spending hasn't risen faster than others'; stock wealth works more as a cushion.",
+   "hl": "US importers and consumers paid about 90% of tariff costs, the NY Fed found.",
+   "why": "Its most-read research of 2026; the inflation effect is projected to fade through 2027.",
    "sources": [
     {
-     "name": "Federal Reserve",
-     "title": "FEDS Note: Cushion, Not Spree? Stock Market Wealth and Household Spending",
-     "url": "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html"
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
     }
    ]
   },
   {
-   "kick": "Year-end check",
-   "big": "0.8%",
-   "tone": "warning",
-   "hl": "Growth estimates end the year at 0.8%, with core inflation at 3.4%.",
-   "why": "Slowing growth with sticky inflation is the hardest mix for the Fed.",
-   "watch": "Jan 4: next GDPNow update.",
+   "kick": "Young workers",
+   "tone": "neutral",
+   "hl": "Remote work, not only AI, may explain young workers' higher unemployment.",
+   "why": "The age gap widened in remote-friendly jobs after 2020, before AI spread.",
    "sources": [
     {
-     "name": "Atlanta Fed",
-     "title": "GDPNow",
-     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
+    }
+   ]
+  },
+  {
+   "kick": "Fuel",
+   "tone": "good",
+   "hl": "Diesel prices are falling into the holidays, Marketplace reports.",
+   "why": "Gasoline fell 8.6% in November, and headline PCE rose just 0.1%.",
+   "sources": [
+    {
+     "name": "Marketplace",
+     "title": "Christmas comes early for diesel prices",
+     "url": "https://www.marketplace.org/episode/2026/12/24/christmas-comes-early-for-diesel-prices"
     },
     {
      "name": "BEA",
@@ -166,7 +173,7 @@
  ],
  "ai_watch": {
   "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
-  "take": "No scorecard signal had new data. Axios looks at robots, AI and autonomous trucks in holiday delivery, the kind of automation the scorecard tracks through output and hours. The layoff trigger can't be checked against recent claims while our data feed is down. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "take": "No scorecard signal had new data, but NY Fed research offers a competing explanation for one signal: young workers' higher unemployment widened in remote-friendly jobs after 2020, before AI spread, because inexperienced workers are harder to train remotely. That weakens the case that the young-graduate signal reflects AI alone. The layoff trigger can't be checked against recent claims while our data feed is down. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
   "trigger": false,
   "signals": [
    {
@@ -228,7 +235,7 @@
   ]
  },
  "company_watch": {
-  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). Holiday coverage was routine. Pressure remains concentrated in rate-sensitive housing, where HousingWire asks whether builder layoffs are next.",
+  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). Holiday coverage was limited to store hours and stock commentary. Pressure remains concentrated in rate-sensitive housing.",
   "companies": [
    {
     "key": "housing",
@@ -252,22 +259,13 @@
     "level": "Watch"
    }
   ],
-  "articles": [
-   {
-    "company": "all",
-    "source": "HousingWire",
-    "title": "New home sales: Is this the last stand before layoffs?",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFRXR05IeHZvcEhDQk1mekg5TGhEOVJXS2w3a3I4dHJmc2VFMFFpb256Ymk4a3prQkFNU3d0WHdyZEdVTWtBMnRTOTlqcUE0RHhMa3ZZLXRqa0RTd01fdmhDaHhZQ2JWTWV4eDVFVEtoYzZteXdyVVV6czhfY2NDZGlHWVQ?oc=5",
-    "why": "Possible builder layoffs bear on 'jobs across real estate'."
-   }
-  ]
+  "articles": []
  },
  "sources_used": [
-  "Federal Reserve",
+  "Liberty Street Economics (NY Fed)",
   "BEA",
-  "Atlanta Fed",
   "Marketplace",
-  "HousingWire",
-  "Axios"
+  "Axios",
+  "Federal Reserve"
  ]
 }

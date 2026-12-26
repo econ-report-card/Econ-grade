@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-26",
+ "edition": "daily",
+ "headline": "US importers and consumers paid about 90% of the cost of the 2025–26 tariffs, the NY Fed's most-read research of the year found.",
+ "summary": "A quiet holiday Saturday with no new data, so today's brief looks at what the NY Fed's most-read research of 2026 says about the economy behind the dashboard: who paid for tariffs, why young workers struggle, and how unevenly gains are shared. Growth estimates sit at 0.8% and core inflation at 3.4%. Our main data feed is still down, so the dashboard grades remain those of December 8.",
+ "themes": [
+  {
+   "title": "Tariffs were paid at home, but their inflation push is fading",
+   "direction": "improving",
+   "area": "Inflation",
+   "dashboard": "Inflation area: F (17.2); core PCE 3.4% (November)",
+   "body": "In the NY Fed's most-read post of 2026, researchers found US importers bore 94% of the tariff burden from January to August 2025, easing to 86% by November 2025, with foreign exporters barely cutting prices. A follow-up found tariffs had added 2.9 percentage points to goods inflation by February 2026, when goods prices would otherwise have fallen slightly, and projected that the effect on inflation would fade through September 2027 even as price levels stay higher. That fits core PCE holding at 3.4% rather than rising further, though tariffs are only one source of today's inflation.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
+    },
+    {
+     "name": "BEA",
+     "title": "Personal Income and Outlays, November 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    }
+   ]
+  },
+  {
+   "title": "Young workers' troubles may predate AI",
+   "direction": "mixed",
+   "area": "Labor",
+   "dashboard": "AI & work watch: young college graduates' unemployment 7.0% vs 4.0% overall",
+   "body": "The NY Fed's second most-read post found the unemployment gap between younger and older workers widened in 'remotable' jobs after remote work rose following 2020, and stayed elevated, while it returned to normal in jobs that can't be done remotely. The authors say this predates the spread of AI and reflects how hard it is to train inexperienced workers from afar. That is a competing explanation for one of the AI watch's signals, the 7.0% unemployment rate for young college graduates, while this month's NY Fed survey found workers in AI-exposed jobs bracing for layoffs. Both forces may be at work.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
+    },
+    {
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "AI Exposure and the Rise of Labor Market Pessimism",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
+    }
+   ]
+  },
+  {
+   "title": "Lower fuel prices are helping at the margin",
+   "direction": "improving",
+   "area": "Inflation",
+   "dashboard": "Inflation area: F (17.2)",
+   "body": "Marketplace reports that 'Christmas comes early for diesel prices', after November's CPI showed gasoline down 8.6% for the month. Headline PCE inflation rose just 0.1% in November, against 0.2% for core. A Fed note earlier this month found higher refined fuel prices had added about 0.4 point to core inflation, so a sustained drop in fuel prices could ease core too, with a lag.",
+   "confidence": "low",
+   "sources": [
+    {
+     "name": "Marketplace",
+     "title": "Christmas comes early for diesel prices",
+     "url": "https://www.marketplace.org/episode/2026/12/24/christmas-comes-early-for-diesel-prices"
+    },
+    {
+     "name": "BEA",
+     "title": "Personal Income and Outlays, November 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    },
+    {
+     "name": "Federal Reserve",
+     "title": "FEDS Note: Slipping Through the Cracks: How Much Do Higher Refined Product Prices Add to Core Inflation?",
+     "url": "https://www.federalreserve.gov/econres/notes/feds-notes/slipping-through-the-cracks-how-much-do-higher-refined-product-prices-add-to-core-inflation-20261211.html"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Today and Sunday",
+   "what": "No US data releases",
+   "why": "Holiday weekend."
+  },
+  {
+   "when": "Mon Jan 4",
+   "what": "Atlanta Fed GDPNow update (now 0.8%)",
+   "why": "The next read on fourth-quarter growth (Growth area)."
+  },
+  {
+   "when": "Thu Jan 28 8:30 am ET",
+   "what": "Personal income and spending with PCE inflation, December (BEA)",
+   "why": "The next official read on core inflation, now 3.4% (Inflation area)."
+  }
+ ],
+ "question": {
+  "text": "If young graduates struggled because remote work made them harder to train, could AI tools that coach new workers end up helping them rather than replacing them?",
+  "reading": [
+   {
+    "name": "Liberty Street Economics (NY Fed)",
+    "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+    "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
+   },
+   {
+    "name": "Liberty Street Economics (NY Fed)",
+    "title": "AI Exposure and the Rise of Labor Market Pessimism",
+    "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
+   }
+  ]
+ },
+ "headlines": [
+  {
+   "source": "Liberty Street Economics (NY Fed)",
+   "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+   "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
+  },
+  {
+   "source": "Marketplace",
+   "title": "Christmas comes early for diesel prices",
+   "url": "https://www.marketplace.org/episode/2026/12/24/christmas-comes-early-for-diesel-prices"
+  },
+  {
+   "source": "Axios",
+   "title": "How America's shrinking child population is reshaping Christmas traditions",
+   "url": "https://www.axios.com/2026/12/25/christmas-fewer-children-diverse-shrinking"
+  },
+  {
+   "source": "Federal Reserve",
+   "title": "FEDS Note: Cushion, Not Spree? Stock Market Wealth and Household Spending",
+   "url": "https://www.federalreserve.gov/econres/notes/feds-notes/cushion-not-spree-stock-market-wealth-and-household-spending-20261223.html"
+  }
+ ],
+ "recap": [
+  {
+   "kick": "Who paid tariffs",
+   "big": "~90%",
+   "tone": "neutral",
+   "hl": "US importers and consumers paid about 90% of tariff costs, the NY Fed found.",
+   "why": "Its most-read research of 2026; the inflation effect is projected to fade through 2027.",
+   "sources": [
+    {
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
+    }
+   ]
+  },
+  {
+   "kick": "Young workers",
+   "tone": "neutral",
+   "hl": "Remote work, not only AI, may explain young workers' higher unemployment.",
+   "why": "The age gap widened in remote-friendly jobs after 2020, before AI spread.",
+   "sources": [
+    {
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
+    }
+   ]
+  },
+  {
+   "kick": "Fuel",
+   "tone": "good",
+   "hl": "Diesel prices are falling into the holidays, Marketplace reports.",
+   "why": "Gasoline fell 8.6% in November, and headline PCE rose just 0.1%.",
+   "sources": [
+    {
+     "name": "Marketplace",
+     "title": "Christmas comes early for diesel prices",
+     "url": "https://www.marketplace.org/episode/2026/12/24/christmas-comes-early-for-diesel-prices"
+    },
+    {
+     "name": "BEA",
+     "title": "Personal Income and Outlays, November 2026",
+     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+    }
+   ]
+  }
+ ],
+ "ai_watch": {
+  "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
+  "take": "No scorecard signal had new data, but NY Fed research offers a competing explanation for one signal: young workers' higher unemployment widened in remote-friendly jobs after 2020, before AI spread, because inexperienced workers are harder to train remotely. That weakens the case that the young-graduate signal reflects AI alone. The layoff trigger can't be checked against recent claims while our data feed is down. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "trigger": false,
+  "signals": [
+   {
+    "name": "Output rising without more work hours",
+    "fits": true,
+    "reading": "Output per hour +2.1% in a year (2010s average +1.3%); hours worked +0.2%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Workers' share of business income falling",
+    "fits": true,
+    "reading": "Labor share index 93.7: -1.5 in a year, -7.0 in five years",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Profits growing much faster than pay",
+    "fits": true,
+    "reading": "After-tax profits +18.3% in a year; total wages and salaries +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Jobs in exposed white-collar fields shrinking",
+    "fits": true,
+    "reading": "Information + computer-design jobs -2.7% in a year vs all jobs +0.5%",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Fewer job postings for AI-exposed roles",
+    "fits": true,
+    "reading": "Indeed postings for exposed roles at 83% of pre-pandemic vs 118% for other roles; +3% vs +9% in a year",
+    "as_of": "2026-11-13",
+    "new": false
+   },
+   {
+    "name": "Young college graduates struggling more than everyone else",
+    "fits": true,
+    "reading": "Unemployment for college grads aged 20–24 7.0% vs 4.0% overall (gap +2.6 pts, typical +0.4)",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Money shifting from people to software",
+    "fits": false,
+    "reading": "Business software investment +9.6% in a year vs all business investment +12.5% and wages +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Low hiring, low layoffs",
+    "fits": true,
+    "reading": "Hiring rate 3.4% (2015–19 average 3.8%); jobless claims +0% above their 1-year low",
+    "as_of": "2026-10-01",
+    "new": false
+   }
+  ]
+ },
+ "company_watch": {
+  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). Holiday coverage was limited to store hours and stock commentary. Pressure remains concentrated in rate-sensitive housing.",
+  "companies": [
+   {
+    "key": "housing",
+    "label": "Housing & mortgage company",
+    "short": "Housing",
+    "score": 71,
+    "level": "Caution"
+   },
+   {
+    "key": "retail",
+    "label": "Retail company",
+    "short": "Retail",
+    "score": 49,
+    "level": "Watch"
+   },
+   {
+    "key": "shipping",
+    "label": "Shipping company",
+    "short": "Shipping",
+    "score": 56,
+    "level": "Watch"
+   }
+  ],
+  "articles": []
+ },
+ "sources_used": [
+  "Liberty Street Economics (NY Fed)",
+  "BEA",
+  "Marketplace",
+  "Axios",
+  "Federal Reserve"
+ ]
+}
