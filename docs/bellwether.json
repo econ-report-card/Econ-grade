@@ -214,6 +214,10 @@
     [
      "2026-12-26",
      71
+    ],
+    [
+     "2026-12-27",
+     71
     ]
    ]
   },
@@ -426,6 +430,10 @@
     ],
     [
      "2026-12-26",
+     49
+    ],
+    [
+     "2026-12-27",
      49
     ]
    ]
@@ -642,6 +650,10 @@
     [
      "2026-12-26",
      56
+    ],
+    [
+     "2026-12-27",
+     56
     ]
    ]
   }
@@ -688,5 +700,5 @@
   "Shipping freight and goods volume unavailable (TimeoutError)",
   "Shipping jobs across delivery unavailable (TimeoutError)"
  ],
- "generated": "2026-12-26"
+ "generated": "2026-12-27"
 }
