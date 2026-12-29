@@ -1,0 +1,317 @@
+{
+ "date": "2026-12-29",
+ "edition": "daily",
+ "headline": "The US carried out strikes on Cuba, which cut diplomatic ties; energy analysts doubt the White House's energy-risk rationale.",
+ "summary": "Monday's news was dominated by US strikes on Cuba, a new geopolitical risk whose economic effects aren't yet clear. On the data side, a St. Louis Fed post finds electronics prices rising at double-digit rates after 15 years of declines, and mortgage rates remain above 7%. Our main data feed is still down, so the dashboard grades remain those of December 8 and we can't show market moves.",
+ "themes": [
+  {
+   "title": "Strikes on Cuba add geopolitical risk",
+   "direction": "worsening",
+   "area": "Global",
+   "dashboard": "Stress test: 'Stock-market drop' tripwire on watch as of December 8 (market data unavailable since)",
+   "body": "Axios reports that the US carried out strikes on Cuba, that Cuba has severed diplomatic ties with the US, and that the president defended the strikes by citing Cuba's weapons development. The White House also said Cuba posed risks to US energy, a claim energy analysts told Axios they are skeptical of. The economic effects aren't clear yet; the main thing to watch is energy prices, which we can't track while our market data feed is down.",
+   "confidence": "low",
+   "sources": [
+    {
+     "name": "Axios",
+     "title": "Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack",
+     "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+    },
+    {
+     "name": "Axios",
+     "title": "Trump cites Cuba's weapons development in defending U.S. strikes",
+     "url": "https://www.axios.com/2026/12/28/cuba-trump-attack-strike-weapons"
+    },
+    {
+     "name": "Axios",
+     "title": "Energy analysts are skeptical of White House claims that Cuba posed risks to U.S. energy",
+     "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-us-energy-threat"
+    }
+   ]
+  },
+  {
+   "title": "Electronics have turned from a deflation source to an inflation source",
+   "direction": "worsening",
+   "area": "Inflation",
+   "dashboard": "Inflation area: F (17.2); core PCE 3.4% (November), nowcast 3.38% for December",
+   "body": "A St. Louis Fed FRED Blog post notes that technology advances lowered prices for electronics and computers for 15 years, but inflation for these goods is now in the double digits. Falling electronics prices used to help hold down core goods inflation; their reversal works against progress on core inflation, which the Cleveland Fed's nowcast still puts near 3.4% for December. Axios also looks at the electricity trends behind rising power demand. We could read only the post's summary, so confidence is moderate.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "St. Louis Fed: FRED Blog",
+     "title": "What’s up? The price of electronics!",
+     "url": "https://fred.stlouisfed.org/blog/2026/12/whats-up-the-price-of-electronics"
+    },
+    {
+     "name": "Cleveland Fed",
+     "title": "Inflation Nowcasting",
+     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+    },
+    {
+     "name": "Axios",
+     "title": "The electricity trends driving America's energy future",
+     "url": "https://www.axios.com/2026/12/28/electricity-trends-energy-permitting"
+    }
+   ]
+  },
+  {
+   "title": "Mortgage rates stay above 7%",
+   "direction": "steady",
+   "area": "Housing",
+   "dashboard": "Financial conditions: D- (32.7); 30-year mortgage rate 7.21%",
+   "body": "The Globe and Mail reports mortgage rates at 7.21%, little changed from 7.23% earlier this month, and the housing & mortgage company's owner's stock down 19% in 2026. Home prices fell 0.1% in November, the first monthly decline in 16 months. With rates holding above 7%, the housing slowdown has no reason to ease soon.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "The Globe and Mail",
+     "title": "Mortgage Rates Hit 7.21%, and [housing company's owner] Stock Is Down 19% in 2026",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT3lnSXZTUVlBa0plckllYkdEQWVza2wxY1l1a181Zm5IbHFpcFZZdy1PbERiTm8zVVVKS2RIZ2kwTTNtbHBuZ3JaOG5IbE9RNmpjVW45QU5NUTZrdHN3d0ZmYWJvUjYyZEw1X3dTcnFPcUZ3NEVzNVFybHNQdzhwS0tWV05BUkREV3JyckxTaWk5bExJcGFaMDIyMnhsdUV5dDZnOGx5eHZCdmZheFVsSE5aZm5CMlJNZThYTlRobEIzMFNjQlF5dDc4cExaUWpNZVZNbHVNclcwelFBSXZrMzZWQVMtZlU?oc=5"
+    },
+    {
+     "name": "Ticker News",
+     "title": "U.S. home prices fall 0.1% in November, [housing company] says",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcklCOFlaWjJPUEhuLTMwaUpnd2dDUktBVm9oYXZwV0VOck5TNmdLN25qSlluUDlrMXlxUnN3NExYLWtoOVQ1NGMtS0VEWHBzWXMtYkktcWNMcTZtcy13VmpnY3U3aHRfSTlfaW9NVjBQanc?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "One state's mass layoffs fell this year",
+   "direction": "improving",
+   "area": "Labor",
+   "dashboard": "Stress test 'Layoffs start' tripwire: ok as of December 8 (claims data unavailable since)",
+   "body": "OregonLive reports that Oregon's mass layoffs dropped in 2026 from a historic high in 2025. That fits the national pattern of low layoffs alongside weak hiring, though one state is a small sample, and we can't check national weekly claims while our data feed is down.",
+   "confidence": "low",
+   "sources": [
+    {
+     "name": "OregonLive.com",
+     "title": "Oregon mass layoffs drop in 2026 from historic 2025 high",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZW1mN0Y1eGJ5eFNsRXFHRzdpcFUyNUtHR2tWcGNzMUt4LUJkci1waGlYcUF3MDI2cUpYT2hiZGFVLU9KWTk4QW96d0pOMXFRZjgzb3VvLXVoNnRlMWZzclNRNGtoczdFQUVOcVFibzQ0bElQLVVCM2xMdTg2OHNIWGRjNkhGcTBOcEliQ1MtQlh1ZkZLRXBDVUQ0M05xNk9yTGktUGhkSVPSAbwBQVVfeXFMUEZzeDl3c0R1dmRfSTRMLWVWd2RJN0lhM3FqZG40TnRvcWRKTnF2bTdsY21CMVlVT1llY01lZURMUjBxeHQ4VFUzN2RiY3VDbmpMRzgxMldXLTV1b0s4NUpscGU5VzdmZG1ROUhJV1hCSUE3dHlnU245WGU4bU9YdjV1ZWQwNV95RzZvb2JGMzNnc3pYdEkwZTZ5c0lTZjl3alpGdlNqaHQ5NWNrZ1RsanVJN2prYXg3WE1JdU4?oc=5"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Tue Dec 29 to Thu Dec 31",
+   "what": "No BEA releases scheduled",
+   "why": "A quiet year-end week."
+  },
+  {
+   "when": "Fri Jan 1",
+   "what": "New Year's Day: federal holiday",
+   "why": "Markets and federal offices closed."
+  },
+  {
+   "when": "Mon Jan 4",
+   "what": "Atlanta Fed GDPNow update (now 0.8%)",
+   "why": "The next read on fourth-quarter growth (Growth area)."
+  }
+ ],
+ "question": {
+  "text": "If electronics, long a reliable source of falling prices, are now rising at double digits, how much of today's inflation comes from the AI and power buildout rather than from tariffs or wages?",
+  "reading": [
+   {
+    "name": "St. Louis Fed: FRED Blog",
+    "title": "What’s up? The price of electronics!",
+    "url": "https://fred.stlouisfed.org/blog/2026/12/whats-up-the-price-of-electronics"
+   },
+   {
+    "name": "Axios",
+    "title": "The electricity trends driving America's energy future",
+    "url": "https://www.axios.com/2026/12/28/electricity-trends-energy-permitting"
+   },
+   {
+    "name": "Cleveland Fed",
+    "title": "Inflation Nowcasting",
+    "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+   }
+  ]
+ },
+ "headlines": [
+  {
+   "source": "Axios",
+   "title": "Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack",
+   "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+  },
+  {
+   "source": "Axios",
+   "title": "Energy analysts are skeptical of White House claims that Cuba posed risks to U.S. energy",
+   "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-us-energy-threat"
+  },
+  {
+   "source": "St. Louis Fed: FRED Blog",
+   "title": "What’s up? The price of electronics!",
+   "url": "https://fred.stlouisfed.org/blog/2026/12/whats-up-the-price-of-electronics"
+  },
+  {
+   "source": "The Globe and Mail",
+   "title": "Mortgage Rates Hit 7.21%, and [housing company's owner] Stock Is Down 19% in 2026",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT3lnSXZTUVlBa0plckllYkdEQWVza2wxY1l1a181Zm5IbHFpcFZZdy1PbERiTm8zVVVKS2RIZ2kwTTNtbHBuZ3JaOG5IbE9RNmpjVW45QU5NUTZrdHN3d0ZmYWJvUjYyZEw1X3dTcnFPcUZ3NEVzNVFybHNQdzhwS0tWV05BUkREV3JyckxTaWk5bExJcGFaMDIyMnhsdUV5dDZnOGx5eHZCdmZheFVsSE5aZm5CMlJNZThYTlRobEIzMFNjQlF5dDc4cExaUWpNZVZNbHVNclcwelFBSXZrMzZWQVMtZlU?oc=5"
+  },
+  {
+   "source": "OregonLive.com",
+   "title": "Oregon mass layoffs drop in 2026 from historic 2025 high",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZW1mN0Y1eGJ5eFNsRXFHRzdpcFUyNUtHR2tWcGNzMUt4LUJkci1waGlYcUF3MDI2cUpYT2hiZGFVLU9KWTk4QW96d0pOMXFRZjgzb3VvLXVoNnRlMWZzclNRNGtoczdFQUVOcVFibzQ0bElQLVVCM2xMdTg2OHNIWGRjNkhGcTBOcEliQ1MtQlh1ZkZLRXBDVUQ0M05xNk9yTGktUGhkSVPSAbwBQVVfeXFMUEZzeDl3c0R1dmRfSTRMLWVWd2RJN0lhM3FqZG40TnRvcWRKTnF2bTdsY21CMVlVT1llY01lZURMUjBxeHQ4VFUzN2RiY3VDbmpMRzgxMldXLTV1b0s4NUpscGU5VzdmZG1ROUhJV1hCSUE3dHlnU245WGU4bU9YdjV1ZWQwNV95RzZvb2JGMzNnc3pYdEkwZTZ5c0lTZjl3alpGdlNqaHQ5NWNrZ1RsanVJN2prYXg3WE1JdU4?oc=5"
+  }
+ ],
+ "recap": [
+  {
+   "kick": "Cuba strikes",
+   "tone": "warning",
+   "hl": "The US struck Cuba, and Cuba cut diplomatic ties, Axios reports.",
+   "why": "Energy analysts doubt the White House's claim that Cuba posed risks to US energy.",
+   "sources": [
+    {
+     "name": "Axios",
+     "title": "Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack",
+     "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+    },
+    {
+     "name": "Axios",
+     "title": "Energy analysts are skeptical of White House claims that Cuba posed risks to U.S. energy",
+     "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-us-energy-threat"
+    }
+   ]
+  },
+  {
+   "kick": "Electronics prices",
+   "tone": "warning",
+   "hl": "Electronics prices are rising at double-digit rates after 15 years of declines.",
+   "why": "A former source of falling prices is now adding to inflation, the St. Louis Fed notes.",
+   "sources": [
+    {
+     "name": "St. Louis Fed: FRED Blog",
+     "title": "What’s up? The price of electronics!",
+     "url": "https://fred.stlouisfed.org/blog/2026/12/whats-up-the-price-of-electronics"
+    }
+   ]
+  },
+  {
+   "kick": "Mortgage rates",
+   "big": "7.21%",
+   "tone": "neutral",
+   "hl": "Mortgage rates are at 7.21%, little changed this month.",
+   "why": "Home prices just posted their first monthly drop in 16 months.",
+   "sources": [
+    {
+     "name": "The Globe and Mail",
+     "title": "Mortgage Rates Hit 7.21%, and [housing company's owner] Stock Is Down 19% in 2026",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT3lnSXZTUVlBa0plckllYkdEQWVza2wxY1l1a181Zm5IbHFpcFZZdy1PbERiTm8zVVVKS2RIZ2kwTTNtbHBuZ3JaOG5IbE9RNmpjVW45QU5NUTZrdHN3d0ZmYWJvUjYyZEw1X3dTcnFPcUZ3NEVzNVFybHNQdzhwS0tWV05BUkREV3JyckxTaWk5bExJcGFaMDIyMnhsdUV5dDZnOGx5eHZCdmZheFVsSE5aZm5CMlJNZThYTlRobEIzMFNjQlF5dDc4cExaUWpNZVZNbHVNclcwelFBSXZrMzZWQVMtZlU?oc=5"
+    }
+   ]
+  }
+ ],
+ "ai_watch": {
+  "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
+  "take": "No scorecard signal had new data. The layoff trigger can't be checked against recent claims while our data feed is down. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "trigger": false,
+  "signals": [
+   {
+    "name": "Output rising without more work hours",
+    "fits": true,
+    "reading": "Output per hour +2.1% in a year (2010s average +1.3%); hours worked +0.2%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Workers' share of business income falling",
+    "fits": true,
+    "reading": "Labor share index 93.7: -1.5 in a year, -7.0 in five years",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Profits growing much faster than pay",
+    "fits": true,
+    "reading": "After-tax profits +18.3% in a year; total wages and salaries +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Jobs in exposed white-collar fields shrinking",
+    "fits": true,
+    "reading": "Information + computer-design jobs -2.7% in a year vs all jobs +0.5%",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Fewer job postings for AI-exposed roles",
+    "fits": true,
+    "reading": "Indeed postings for exposed roles at 83% of pre-pandemic vs 118% for other roles; +3% vs +9% in a year",
+    "as_of": "2026-11-13",
+    "new": false
+   },
+   {
+    "name": "Young college graduates struggling more than everyone else",
+    "fits": true,
+    "reading": "Unemployment for college grads aged 20–24 7.0% vs 4.0% overall (gap +2.6 pts, typical +0.4)",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Money shifting from people to software",
+    "fits": false,
+    "reading": "Business software investment +9.6% in a year vs all business investment +12.5% and wages +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Low hiring, low layoffs",
+    "fits": true,
+    "reading": "Hiring rate 3.4% (2015–19 average 3.8%); jobless claims +0% above their 1-year low",
+    "as_of": "2026-10-01",
+    "new": false
+   }
+  ]
+ },
+ "company_watch": {
+  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). Coverage noted mortgage rates at 7.21% and the housing company's owner's stock down 19% this year, consistent with its Caution level; retail and shipping coverage was stock commentary. Pressure remains concentrated in rate-sensitive housing.",
+  "companies": [
+   {
+    "key": "housing",
+    "label": "Housing & mortgage company",
+    "short": "Housing",
+    "score": 71,
+    "level": "Caution"
+   },
+   {
+    "key": "retail",
+    "label": "Retail company",
+    "short": "Retail",
+    "score": 49,
+    "level": "Watch"
+   },
+   {
+    "key": "shipping",
+    "label": "Shipping company",
+    "short": "Shipping",
+    "score": 56,
+    "level": "Watch"
+   }
+  ],
+  "articles": [
+   {
+    "company": "housing",
+    "source": "The Globe and Mail",
+    "title": "Mortgage Rates Hit 7.21%, and [housing company's owner] Stock Is Down 19% in 2026",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT3lnSXZTUVlBa0plckllYkdEQWVza2wxY1l1a181Zm5IbHFpcFZZdy1PbERiTm8zVVVKS2RIZ2kwTTNtbHBuZ3JaOG5IbE9RNmpjVW45QU5NUTZrdHN3d0ZmYWJvUjYyZEw1X3dTcnFPcUZ3NEVzNVFybHNQdzhwS0tWV05BUkREV3JyckxTaWk5bExJcGFaMDIyMnhsdUV5dDZnOGx5eHZCdmZheFVsSE5aZm5CMlJNZThYTlRobEIzMFNjQlF5dDc4cExaUWpNZVZNbHVNclcwelFBSXZrMzZWQVMtZlU?oc=5",
+    "why": "Rates above 7% bear on the 'housing market' factor."
+   },
+   {
+    "company": "all",
+    "source": "OregonLive.com",
+    "title": "Oregon mass layoffs drop in 2026 from historic 2025 high",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZW1mN0Y1eGJ5eFNsRXFHRzdpcFUyNUtHR2tWcGNzMUt4LUJkci1waGlYcUF3MDI2cUpYT2hiZGFVLU9KWTk4QW96d0pOMXFRZjgzb3VvLXVoNnRlMWZzclNRNGtoczdFQUVOcVFibzQ0bElQLVVCM2xMdTg2OHNIWGRjNkhGcTBOcEliQ1MtQlh1ZkZLRXBDVUQ0M05xNk9yTGktUGhkSVPSAbwBQVVfeXFMUEZzeDl3c0R1dmRfSTRMLWVWd2RJN0lhM3FqZG40TnRvcWRKTnF2bTdsY21CMVlVT1llY01lZURMUjBxeHQ4VFUzN2RiY3VDbmpMRzgxMldXLTV1b0s4NUpscGU5VzdmZG1ROUhJV1hCSUE3dHlnU245WGU4bU9YdjV1ZWQwNV95RzZvb2JGMzNnc3pYdEkwZTZ5c0lTZjl3alpGdlNqaHQ5NWNrZ1RsanVJN2prYXg3WE1JdU4?oc=5",
+    "why": "Fewer mass layoffs in one state bear on 'jobs across' the watched industries."
+   }
+  ]
+ },
+ "sources_used": [
+  "Axios",
+  "St. Louis Fed: FRED Blog",
+  "Cleveland Fed",
+  "The Globe and Mail",
+  "Ticker News",
+  "OregonLive.com"
+ ]
+}

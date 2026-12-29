@@ -1,88 +1,98 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "edition": "daily",
- "headline": "The Cleveland Fed's nowcast puts December core PCE inflation at 3.38%, little changed from November's 3.4%.",
- "summary": "A quiet year-end week with no BEA releases. The Cleveland Fed's early read on December shows core inflation still stuck near 3.4%, while the Atlanta Fed's fourth-quarter growth estimate sits at 0.8%, which sets up a hard choice at the Fed's January 26–27 meeting. Our main data feed is still down, so the dashboard grades remain those of December 8.",
+ "headline": "The US carried out strikes on Cuba, which cut diplomatic ties; energy analysts doubt the White House's energy-risk rationale.",
+ "summary": "Monday's news was dominated by US strikes on Cuba, a new geopolitical risk whose economic effects aren't yet clear. On the data side, a St. Louis Fed post finds electronics prices rising at double-digit rates after 15 years of declines, and mortgage rates remain above 7%. Our main data feed is still down, so the dashboard grades remain those of December 8 and we can't show market moves.",
  "themes": [
   {
-   "title": "December's early inflation read shows no progress",
-   "direction": "steady",
-   "area": "Inflation",
-   "dashboard": "Inflation area: F (17.2); stress test 'Inflation stuck high': core PCE 3-month pace 3.6% (watch), as of December 8",
-   "body": "The Cleveland Fed's nowcast, updated December 24, puts December core PCE inflation at +0.28% for the month and 3.38% from a year earlier, after the official 3.4% for November. Headline PCE is nowcast at 3.57% and CPI at 3.40%. A monthly pace near 0.3% is well above what 2% inflation requires, so the 'inflation stuck high' tripwire stays on watch. NY Fed research projects the tariff boost to inflation will fade through 2027, but the nowcast doesn't show that yet.",
-   "confidence": "medium",
-   "sources": [
-    {
-     "name": "Cleveland Fed",
-     "title": "Inflation Nowcasting",
-     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
-    },
-    {
-     "name": "BEA",
-     "title": "Personal Income and Outlays, November 2026",
-     "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
-    },
-    {
-     "name": "Liberty Street Economics (NY Fed)",
-     "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
-     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
-    }
-   ]
-  },
-  {
-   "title": "The Fed's January choice is getting harder",
-   "direction": "mixed",
-   "area": "Policy",
-   "dashboard": "Growth area: C+ (62.7), last updated December 8; GDPNow 0.8%",
-   "body": "The Fed raised rates on December 9 and meets next on January 26–27. Since its hike, the Atlanta Fed's estimate of fourth-quarter growth has dropped from 3.1% to 0.8%, while core inflation has held at 3.4% and is nowcast at 3.38% for December. Slowing growth argues for a pause; inflation that isn't falling argues against easing. December's official PCE inflation figure won't arrive until January 28, the day after the meeting, so the Fed will decide on earlier data.",
-   "confidence": "medium",
-   "sources": [
-    {
-     "name": "Atlanta Fed",
-     "title": "GDPNow",
-     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
-    },
-    {
-     "name": "Cleveland Fed",
-     "title": "Inflation Nowcasting",
-     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
-    },
-    {
-     "name": "Federal Reserve",
-     "title": "Meeting calendars and information",
-     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-    }
-   ]
-  },
-  {
-   "title": "AI tools are starting to act without being asked",
-   "direction": "steady",
-   "area": "Labor",
-   "dashboard": "AI & work watch: 7 of 8 signals fit",
-   "body": "Axios reports that AI is 'done waiting for your prompts': tools are moving toward agents that act on their own. That follows Indeed Hiring Lab's finding that AI use at work rose in all eight countries it surveyed, and an Axios report that workers don't want to be AI's fall guy. Agents that take on whole tasks are the kind of change that could let companies do more with fewer hires; the scorecard will show it through output, hours and postings, not announcements.",
+   "title": "Strikes on Cuba add geopolitical risk",
+   "direction": "worsening",
+   "area": "Global",
+   "dashboard": "Stress test: 'Stock-market drop' tripwire on watch as of December 8 (market data unavailable since)",
+   "body": "Axios reports that the US carried out strikes on Cuba, that Cuba has severed diplomatic ties with the US, and that the president defended the strikes by citing Cuba's weapons development. The White House also said Cuba posed risks to US energy, a claim energy analysts told Axios they are skeptical of. The economic effects aren't clear yet; the main thing to watch is energy prices, which we can't track while our market data feed is down.",
    "confidence": "low",
    "sources": [
     {
      "name": "Axios",
-     "title": "AI is done waiting for your prompts, heralding a new era",
-     "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts"
-    },
-    {
-     "name": "Indeed Hiring Lab",
-     "title": "Two Workforces, One Year Later: AI Use Is Spreading, So Are Expectations and Concerns",
-     "url": "https://hiringlab.indeed.com/2026/12/22/ai-use-is-spreading-so-are-expectations-and-concerns/"
+     "title": "Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack",
+     "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
     },
     {
      "name": "Axios",
-     "title": "Workers don't want to be AI's fall guy",
-     "url": "https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility"
+     "title": "Trump cites Cuba's weapons development in defending U.S. strikes",
+     "url": "https://www.axios.com/2026/12/28/cuba-trump-attack-strike-weapons"
+    },
+    {
+     "name": "Axios",
+     "title": "Energy analysts are skeptical of White House claims that Cuba posed risks to U.S. energy",
+     "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-us-energy-threat"
+    }
+   ]
+  },
+  {
+   "title": "Electronics have turned from a deflation source to an inflation source",
+   "direction": "worsening",
+   "area": "Inflation",
+   "dashboard": "Inflation area: F (17.2); core PCE 3.4% (November), nowcast 3.38% for December",
+   "body": "A St. Louis Fed FRED Blog post notes that technology advances lowered prices for electronics and computers for 15 years, but inflation for these goods is now in the double digits. Falling electronics prices used to help hold down core goods inflation; their reversal works against progress on core inflation, which the Cleveland Fed's nowcast still puts near 3.4% for December. Axios also looks at the electricity trends behind rising power demand. We could read only the post's summary, so confidence is moderate.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "St. Louis Fed: FRED Blog",
+     "title": "What’s up? The price of electronics!",
+     "url": "https://fred.stlouisfed.org/blog/2026/12/whats-up-the-price-of-electronics"
+    },
+    {
+     "name": "Cleveland Fed",
+     "title": "Inflation Nowcasting",
+     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+    },
+    {
+     "name": "Axios",
+     "title": "The electricity trends driving America's energy future",
+     "url": "https://www.axios.com/2026/12/28/electricity-trends-energy-permitting"
+    }
+   ]
+  },
+  {
+   "title": "Mortgage rates stay above 7%",
+   "direction": "steady",
+   "area": "Housing",
+   "dashboard": "Financial conditions: D- (32.7); 30-year mortgage rate 7.21%",
+   "body": "The Globe and Mail reports mortgage rates at 7.21%, little changed from 7.23% earlier this month, and the housing & mortgage company's owner's stock down 19% in 2026. Home prices fell 0.1% in November, the first monthly decline in 16 months. With rates holding above 7%, the housing slowdown has no reason to ease soon.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "The Globe and Mail",
+     "title": "Mortgage Rates Hit 7.21%, and [housing company's owner] Stock Is Down 19% in 2026",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT3lnSXZTUVlBa0plckllYkdEQWVza2wxY1l1a181Zm5IbHFpcFZZdy1PbERiTm8zVVVKS2RIZ2kwTTNtbHBuZ3JaOG5IbE9RNmpjVW45QU5NUTZrdHN3d0ZmYWJvUjYyZEw1X3dTcnFPcUZ3NEVzNVFybHNQdzhwS0tWV05BUkREV3JyckxTaWk5bExJcGFaMDIyMnhsdUV5dDZnOGx5eHZCdmZheFVsSE5aZm5CMlJNZThYTlRobEIzMFNjQlF5dDc4cExaUWpNZVZNbHVNclcwelFBSXZrMzZWQVMtZlU?oc=5"
+    },
+    {
+     "name": "Ticker News",
+     "title": "U.S. home prices fall 0.1% in November, [housing company] says",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcklCOFlaWjJPUEhuLTMwaUpnd2dDUktBVm9oYXZwV0VOck5TNmdLN25qSlluUDlrMXlxUnN3NExYLWtoOVQ1NGMtS0VEWHBzWXMtYkktcWNMcTZtcy13VmpnY3U3aHRfSTlfaW9NVjBQanc?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "One state's mass layoffs fell this year",
+   "direction": "improving",
+   "area": "Labor",
+   "dashboard": "Stress test 'Layoffs start' tripwire: ok as of December 8 (claims data unavailable since)",
+   "body": "OregonLive reports that Oregon's mass layoffs dropped in 2026 from a historic high in 2025. That fits the national pattern of low layoffs alongside weak hiring, though one state is a small sample, and we can't check national weekly claims while our data feed is down.",
+   "confidence": "low",
+   "sources": [
+    {
+     "name": "OregonLive.com",
+     "title": "Oregon mass layoffs drop in 2026 from historic 2025 high",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZW1mN0Y1eGJ5eFNsRXFHRzdpcFUyNUtHR2tWcGNzMUt4LUJkci1waGlYcUF3MDI2cUpYT2hiZGFVLU9KWTk4QW96d0pOMXFRZjgzb3VvLXVoNnRlMWZzclNRNGtoczdFQUVOcVFibzQ0bElQLVVCM2xMdTg2OHNIWGRjNkhGcTBOcEliQ1MtQlh1ZkZLRXBDVUQ0M05xNk9yTGktUGhkSVPSAbwBQVVfeXFMUEZzeDl3c0R1dmRfSTRMLWVWd2RJN0lhM3FqZG40TnRvcWRKTnF2bTdsY21CMVlVT1llY01lZURMUjBxeHQ4VFUzN2RiY3VDbmpMRzgxMldXLTV1b0s4NUpscGU5VzdmZG1ROUhJV1hCSUE3dHlnU245WGU4bU9YdjV1ZWQwNV95RzZvb2JGMzNnc3pYdEkwZTZ5c0lTZjl3alpGdlNqaHQ5NWNrZ1RsanVJN2prYXg3WE1JdU4?oc=5"
     }
    ]
   }
  ],
  "calendar": [
   {
-   "when": "Mon Dec 28 to Thu Dec 31",
+   "when": "Tue Dec 29 to Thu Dec 31",
    "what": "No BEA releases scheduled",
    "why": "A quiet year-end week."
   },
@@ -95,83 +105,105 @@
    "when": "Mon Jan 4",
    "what": "Atlanta Fed GDPNow update (now 0.8%)",
    "why": "The next read on fourth-quarter growth (Growth area)."
-  },
-  {
-   "when": "Tue Jan 26 to Wed Jan 27",
-   "what": "FOMC meeting",
-   "why": "The first rate decision since December's hike."
   }
  ],
  "question": {
-  "text": "If core inflation is still running near 0.3% a month while growth slows below 1%, how long can the Fed wait before one of them forces its hand?",
+  "text": "If electronics, long a reliable source of falling prices, are now rising at double digits, how much of today's inflation comes from the AI and power buildout rather than from tariffs or wages?",
   "reading": [
+   {
+    "name": "St. Louis Fed: FRED Blog",
+    "title": "What’s up? The price of electronics!",
+    "url": "https://fred.stlouisfed.org/blog/2026/12/whats-up-the-price-of-electronics"
+   },
+   {
+    "name": "Axios",
+    "title": "The electricity trends driving America's energy future",
+    "url": "https://www.axios.com/2026/12/28/electricity-trends-energy-permitting"
+   },
    {
     "name": "Cleveland Fed",
     "title": "Inflation Nowcasting",
     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
-   },
-   {
-    "name": "Atlanta Fed",
-    "title": "GDPNow",
-    "url": "https://www.atlantafed.org/cqer/research/gdpnow"
-   },
-   {
-    "name": "Liberty Street Economics (NY Fed)",
-    "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
-    "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
    }
   ]
  },
  "headlines": [
   {
    "source": "Axios",
-   "title": "AI is done waiting for your prompts, heralding a new era",
-   "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts"
+   "title": "Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack",
+   "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
   },
   {
-   "source": "Cleveland Fed",
-   "title": "Inflation Nowcasting",
-   "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+   "source": "Axios",
+   "title": "Energy analysts are skeptical of White House claims that Cuba posed risks to U.S. energy",
+   "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-us-energy-threat"
+  },
+  {
+   "source": "St. Louis Fed: FRED Blog",
+   "title": "What’s up? The price of electronics!",
+   "url": "https://fred.stlouisfed.org/blog/2026/12/whats-up-the-price-of-electronics"
+  },
+  {
+   "source": "The Globe and Mail",
+   "title": "Mortgage Rates Hit 7.21%, and [housing company's owner] Stock Is Down 19% in 2026",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT3lnSXZTUVlBa0plckllYkdEQWVza2wxY1l1a181Zm5IbHFpcFZZdy1PbERiTm8zVVVKS2RIZ2kwTTNtbHBuZ3JaOG5IbE9RNmpjVW45QU5NUTZrdHN3d0ZmYWJvUjYyZEw1X3dTcnFPcUZ3NEVzNVFybHNQdzhwS0tWV05BUkREV3JyckxTaWk5bExJcGFaMDIyMnhsdUV5dDZnOGx5eHZCdmZheFVsSE5aZm5CMlJNZThYTlRobEIzMFNjQlF5dDc4cExaUWpNZVZNbHVNclcwelFBSXZrMzZWQVMtZlU?oc=5"
+  },
+  {
+   "source": "OregonLive.com",
+   "title": "Oregon mass layoffs drop in 2026 from historic 2025 high",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZW1mN0Y1eGJ5eFNsRXFHRzdpcFUyNUtHR2tWcGNzMUt4LUJkci1waGlYcUF3MDI2cUpYT2hiZGFVLU9KWTk4QW96d0pOMXFRZjgzb3VvLXVoNnRlMWZzclNRNGtoczdFQUVOcVFibzQ0bElQLVVCM2xMdTg2OHNIWGRjNkhGcTBOcEliQ1MtQlh1ZkZLRXBDVUQ0M05xNk9yTGktUGhkSVPSAbwBQVVfeXFMUEZzeDl3c0R1dmRfSTRMLWVWd2RJN0lhM3FqZG40TnRvcWRKTnF2bTdsY21CMVlVT1llY01lZURMUjBxeHQ4VFUzN2RiY3VDbmpMRzgxMldXLTV1b0s4NUpscGU5VzdmZG1ROUhJV1hCSUE3dHlnU245WGU4bU9YdjV1ZWQwNV95RzZvb2JGMzNnc3pYdEkwZTZ5c0lTZjl3alpGdlNqaHQ5NWNrZ1RsanVJN2prYXg3WE1JdU4?oc=5"
   }
  ],
  "recap": [
   {
-   "kick": "December inflation",
-   "big": "3.38%",
+   "kick": "Cuba strikes",
    "tone": "warning",
-   "hl": "The Cleveland Fed nowcasts December core PCE inflation at 3.38%.",
-   "why": "Barely below November's 3.4%, and running near 0.3% a month.",
+   "hl": "The US struck Cuba, and Cuba cut diplomatic ties, Axios reports.",
+   "why": "Energy analysts doubt the White House's claim that Cuba posed risks to US energy.",
    "sources": [
     {
-     "name": "Cleveland Fed",
-     "title": "Inflation Nowcasting",
-     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+     "name": "Axios",
+     "title": "Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack",
+     "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+    },
+    {
+     "name": "Axios",
+     "title": "Energy analysts are skeptical of White House claims that Cuba posed risks to U.S. energy",
+     "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-us-energy-threat"
     }
    ]
   },
   {
-   "kick": "Fed's next move",
-   "big": "Jan 26–27",
-   "tone": "neutral",
-   "hl": "The Fed meets in January with growth at 0.8% and inflation at 3.4%.",
-   "why": "Growth argues for a pause; stubborn inflation argues against easing.",
+   "kick": "Electronics prices",
+   "tone": "warning",
+   "hl": "Electronics prices are rising at double-digit rates after 15 years of declines.",
+   "why": "A former source of falling prices is now adding to inflation, the St. Louis Fed notes.",
    "sources": [
     {
-     "name": "Federal Reserve",
-     "title": "Meeting calendars and information",
-     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-    },
+     "name": "St. Louis Fed: FRED Blog",
+     "title": "What’s up? The price of electronics!",
+     "url": "https://fred.stlouisfed.org/blog/2026/12/whats-up-the-price-of-electronics"
+    }
+   ]
+  },
+  {
+   "kick": "Mortgage rates",
+   "big": "7.21%",
+   "tone": "neutral",
+   "hl": "Mortgage rates are at 7.21%, little changed this month.",
+   "why": "Home prices just posted their first monthly drop in 16 months.",
+   "sources": [
     {
-     "name": "Atlanta Fed",
-     "title": "GDPNow",
-     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+     "name": "The Globe and Mail",
+     "title": "Mortgage Rates Hit 7.21%, and [housing company's owner] Stock Is Down 19% in 2026",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT3lnSXZTUVlBa0plckllYkdEQWVza2wxY1l1a181Zm5IbHFpcFZZdy1PbERiTm8zVVVKS2RIZ2kwTTNtbHBuZ3JaOG5IbE9RNmpjVW45QU5NUTZrdHN3d0ZmYWJvUjYyZEw1X3dTcnFPcUZ3NEVzNVFybHNQdzhwS0tWV05BUkREV3JyckxTaWk5bExJcGFaMDIyMnhsdUV5dDZnOGx5eHZCdmZheFVsSE5aZm5CMlJNZThYTlRobEIzMFNjQlF5dDc4cExaUWpNZVZNbHVNclcwelFBSXZrMzZWQVMtZlU?oc=5"
     }
    ]
   }
  ],
  "ai_watch": {
   "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
-  "take": "No scorecard signal had new data. Axios reports AI tools moving from answering prompts to acting on their own, a shift that could change how many people companies need; the scorecard would show it in output rising faster than hours. The layoff trigger can't be checked against recent claims while our data feed is down. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "take": "No scorecard signal had new data. The layoff trigger can't be checked against recent claims while our data feed is down. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
   "trigger": false,
   "signals": [
    {
@@ -233,7 +265,7 @@
   ]
  },
  "company_watch": {
-  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). Holiday-week coverage was routine. Pressure remains concentrated in rate-sensitive housing.",
+  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). Coverage noted mortgage rates at 7.21% and the housing company's owner's stock down 19% this year, consistent with its Caution level; retail and shipping coverage was stock commentary. Pressure remains concentrated in rate-sensitive housing.",
   "companies": [
    {
     "key": "housing",
@@ -257,15 +289,29 @@
     "level": "Watch"
    }
   ],
-  "articles": []
+  "articles": [
+   {
+    "company": "housing",
+    "source": "The Globe and Mail",
+    "title": "Mortgage Rates Hit 7.21%, and [housing company's owner] Stock Is Down 19% in 2026",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT3lnSXZTUVlBa0plckllYkdEQWVza2wxY1l1a181Zm5IbHFpcFZZdy1PbERiTm8zVVVKS2RIZ2kwTTNtbHBuZ3JaOG5IbE9RNmpjVW45QU5NUTZrdHN3d0ZmYWJvUjYyZEw1X3dTcnFPcUZ3NEVzNVFybHNQdzhwS0tWV05BUkREV3JyckxTaWk5bExJcGFaMDIyMnhsdUV5dDZnOGx5eHZCdmZheFVsSE5aZm5CMlJNZThYTlRobEIzMFNjQlF5dDc4cExaUWpNZVZNbHVNclcwelFBSXZrMzZWQVMtZlU?oc=5",
+    "why": "Rates above 7% bear on the 'housing market' factor."
+   },
+   {
+    "company": "all",
+    "source": "OregonLive.com",
+    "title": "Oregon mass layoffs drop in 2026 from historic 2025 high",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZW1mN0Y1eGJ5eFNsRXFHRzdpcFUyNUtHR2tWcGNzMUt4LUJkci1waGlYcUF3MDI2cUpYT2hiZGFVLU9KWTk4QW96d0pOMXFRZjgzb3VvLXVoNnRlMWZzclNRNGtoczdFQUVOcVFibzQ0bElQLVVCM2xMdTg2OHNIWGRjNkhGcTBOcEliQ1MtQlh1ZkZLRXBDVUQ0M05xNk9yTGktUGhkSVPSAbwBQVVfeXFMUEZzeDl3c0R1dmRfSTRMLWVWd2RJN0lhM3FqZG40TnRvcWRKTnF2bTdsY21CMVlVT1llY01lZURMUjBxeHQ4VFUzN2RiY3VDbmpMRzgxMldXLTV1b0s4NUpscGU5VzdmZG1ROUhJV1hCSUE3dHlnU245WGU4bU9YdjV1ZWQwNV95RzZvb2JGMzNnc3pYdEkwZTZ5c0lTZjl3alpGdlNqaHQ5NWNrZ1RsanVJN2prYXg3WE1JdU4?oc=5",
+    "why": "Fewer mass layoffs in one state bear on 'jobs across' the watched industries."
+   }
+  ]
  },
  "sources_used": [
-  "Cleveland Fed",
-  "BEA",
-  "Liberty Street Economics (NY Fed)",
-  "Atlanta Fed",
-  "Federal Reserve",
   "Axios",
-  "Indeed Hiring Lab"
+  "St. Louis Fed: FRED Blog",
+  "Cleveland Fed",
+  "The Globe and Mail",
+  "Ticker News",
+  "OregonLive.com"
  ]
 }
