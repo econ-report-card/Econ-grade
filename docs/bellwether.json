@@ -10,7 +10,7 @@
    "level": "Caution",
    "tone": "serious",
    "text": "Caution. Biggest pressures: housing market and owner in cost-cutting mode.",
-   "base": 70.8,
+   "base": 71.2,
    "bumps": 0,
    "change": 0,
    "factors": [
@@ -74,12 +74,12 @@
      "key": "strength",
      "name": "Financial strength (lowers pressure)",
      "weight": 10,
-     "score": 49,
+     "score": 52,
      "auto": "stock",
      "updated": "2026-12-05",
      "evidence": "The owner is highly profitable, at its best margins in about five years, so it isn't cutting out of distress. Adjusted live: a big fall in its stock raises pressure.",
      "sources": [],
-     "reading": "Stock -34.2% from its 52-week high, +31.9% in 3 months"
+     "reading": "Stock -36.5% from its 52-week high, +29.2% in 3 months"
     }
    ],
    "signals": [
@@ -127,9 +127,9 @@
      "last": "A sister of the housing company: 8 jobs, layoff, CA (dated 2026-01-15)."
     },
     "stock": {
-     "from_high": -34.2,
-     "chg_3m": 31.9,
-     "as_of": "2026-12-29"
+     "from_high": -36.5,
+     "chg_3m": 29.2,
+     "as_of": "2026-12-30"
     }
    },
    "judgment_updated": "2026-12-05",
@@ -225,6 +225,10 @@
     ],
     [
      "2026-12-29",
+     71
+    ],
+    [
+     "2026-12-30",
      71
     ]
    ]
@@ -310,7 +314,7 @@
      "updated": "2026-12-05",
      "evidence": "Profitable and raising its earnings outlook, after a difficult 2024–25. Adjusted live: a big fall in its stock raises pressure.",
      "sources": [],
-     "reading": "Stock -10.0% from its 52-week high, +2.9% in 3 months"
+     "reading": "Stock -10.7% from its 52-week high, +1.8% in 3 months"
     }
    ],
    "signals": [
@@ -352,9 +356,9 @@
      "last": "Retail company: 44 jobs, layoff, Washington D.C., DC (dated 2025-08-27)."
     },
     "stock": {
-     "from_high": -10.0,
-     "chg_3m": 2.9,
-     "as_of": "2026-12-29"
+     "from_high": -10.7,
+     "chg_3m": 1.8,
+     "as_of": "2026-12-30"
     }
    },
    "judgment_updated": "2026-12-05",
@@ -450,6 +454,10 @@
     ],
     [
      "2026-12-29",
+     49
+    ],
+    [
+     "2026-12-30",
      49
     ]
    ]
@@ -535,7 +543,7 @@
      "updated": "2026-12-05",
      "evidence": "Profitable, generating about $6 billion of free cash flow this year, and raising guidance. Adjusted live: a big fall in its stock raises pressure.",
      "sources": [],
-     "reading": "Stock -3.4% from its 52-week high, +23.4% in 3 months"
+     "reading": "Stock -3.8% from its 52-week high, +23.5% in 3 months"
     }
    ],
    "signals": [
@@ -579,9 +587,9 @@
      "last": "Shipping company: 94 jobs, layoff, 1380 Shore Street  West Sacramento CA 95691, CA (dated 2026-11-30)."
     },
     "stock": {
-     "from_high": -3.4,
-     "chg_3m": 23.4,
-     "as_of": "2026-12-29"
+     "from_high": -3.8,
+     "chg_3m": 23.5,
+     "as_of": "2026-12-30"
     }
    },
    "judgment_updated": "2026-12-05",
@@ -678,6 +686,10 @@
     [
      "2026-12-29",
      56
+    ],
+    [
+     "2026-12-30",
+     56
     ]
    ]
   }
@@ -724,5 +736,5 @@
   "Shipping freight and goods volume unavailable (TimeoutError)",
   "Shipping jobs across delivery unavailable (TimeoutError)"
  ],
- "generated": "2026-12-29"
+ "generated": "2026-12-30"
 }
