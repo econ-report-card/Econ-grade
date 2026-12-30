@@ -1,46 +1,36 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "edition": "daily",
- "headline": "The US carried out strikes on Cuba, which cut diplomatic ties; energy analysts doubt the White House's energy-risk rationale.",
- "summary": "Monday's news was dominated by US strikes on Cuba, a new geopolitical risk whose economic effects aren't yet clear. On the data side, a St. Louis Fed post finds electronics prices rising at double-digit rates after 15 years of declines, and mortgage rates remain above 7%. Our main data feed is still down, so the dashboard grades remain those of December 8 and we can't show market moves.",
+ "headline": "The Cleveland Fed's nowcast now puts fourth-quarter core PCE inflation at a 3.65% annual rate, while growth estimates sit at 0.8%.",
+ "summary": "With November's data folded in, the Cleveland Fed's estimate of fourth-quarter core inflation rose to a 3.65% annual pace from 3.49% a week earlier, while the Atlanta Fed's growth estimate is 0.8%. That mix of firmer inflation and slowing growth is what the Fed takes into its January 26–27 meeting. Our main data feed is still down, so the dashboard grades remain those of December 8.",
  "themes": [
   {
-   "title": "Strikes on Cuba add geopolitical risk",
+   "title": "Fourth-quarter inflation is running hotter than it looked",
    "direction": "worsening",
-   "area": "Global",
-   "dashboard": "Stress test: 'Stock-market drop' tripwire on watch as of December 8 (market data unavailable since)",
-   "body": "Axios reports that the US carried out strikes on Cuba, that Cuba has severed diplomatic ties with the US, and that the president defended the strikes by citing Cuba's weapons development. The White House also said Cuba posed risks to US energy, a claim energy analysts told Axios they are skeptical of. The economic effects aren't clear yet; the main thing to watch is energy prices, which we can't track while our market data feed is down.",
-   "confidence": "low",
+   "area": "Inflation",
+   "dashboard": "Inflation area: F (17.2); stress test 'Inflation stuck high': core PCE 3-month pace 3.6% (watch), as of December 8",
+   "body": "The Cleveland Fed's nowcast, updated December 29, puts fourth-quarter core PCE inflation at a 3.65% annual rate, up from 3.49% on December 21, and headline PCE at 3.60%. For December alone it still expects core PCE of +0.28% and 3.38% from a year earlier. A quarterly pace above 3.5% is close to the 3.6% three-month pace that put the 'inflation stuck high' tripwire on watch, so the tripwire is unlikely to clear soon.",
+   "confidence": "medium",
    "sources": [
     {
-     "name": "Axios",
-     "title": "Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack",
-     "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
-    },
-    {
-     "name": "Axios",
-     "title": "Trump cites Cuba's weapons development in defending U.S. strikes",
-     "url": "https://www.axios.com/2026/12/28/cuba-trump-attack-strike-weapons"
-    },
-    {
-     "name": "Axios",
-     "title": "Energy analysts are skeptical of White House claims that Cuba posed risks to U.S. energy",
-     "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-us-energy-threat"
+     "name": "Cleveland Fed",
+     "title": "Inflation Nowcasting",
+     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
     }
    ]
   },
   {
-   "title": "Electronics have turned from a deflation source to an inflation source",
-   "direction": "worsening",
-   "area": "Inflation",
-   "dashboard": "Inflation area: F (17.2); core PCE 3.4% (November), nowcast 3.38% for December",
-   "body": "A St. Louis Fed FRED Blog post notes that technology advances lowered prices for electronics and computers for 15 years, but inflation for these goods is now in the double digits. Falling electronics prices used to help hold down core goods inflation; their reversal works against progress on core inflation, which the Cleveland Fed's nowcast still puts near 3.4% for December. Axios also looks at the electricity trends behind rising power demand. We could read only the post's summary, so confidence is moderate.",
+   "title": "Slowing growth and firm inflation set up the Fed's January meeting",
+   "direction": "mixed",
+   "area": "Policy",
+   "dashboard": "Growth area: C+ (62.7), last updated December 8; GDPNow 0.8%",
+   "body": "The Atlanta Fed's estimate of fourth-quarter growth is 0.8%, down from 3.1% on December 1, while the inflation nowcast for the quarter has risen. The Fed raised rates on December 9 and meets next on January 26–27. Axios lays out five key questions for markets in 2027, and Marketplace explains what a stronger dollar means for the economy; both bear on financial conditions the dashboard can't update while our data feed is down.",
    "confidence": "medium",
    "sources": [
     {
-     "name": "St. Louis Fed: FRED Blog",
-     "title": "What’s up? The price of electronics!",
-     "url": "https://fred.stlouisfed.org/blog/2026/12/whats-up-the-price-of-electronics"
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
     },
     {
      "name": "Cleveland Fed",
@@ -48,53 +38,68 @@
      "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
     },
     {
-     "name": "Axios",
-     "title": "The electricity trends driving America's energy future",
-     "url": "https://www.axios.com/2026/12/28/electricity-trends-energy-permitting"
-    }
-   ]
-  },
-  {
-   "title": "Mortgage rates stay above 7%",
-   "direction": "steady",
-   "area": "Housing",
-   "dashboard": "Financial conditions: D- (32.7); 30-year mortgage rate 7.21%",
-   "body": "The Globe and Mail reports mortgage rates at 7.21%, little changed from 7.23% earlier this month, and the housing & mortgage company's owner's stock down 19% in 2026. Home prices fell 0.1% in November, the first monthly decline in 16 months. With rates holding above 7%, the housing slowdown has no reason to ease soon.",
-   "confidence": "medium",
-   "sources": [
-    {
-     "name": "The Globe and Mail",
-     "title": "Mortgage Rates Hit 7.21%, and [housing company's owner] Stock Is Down 19% in 2026",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT3lnSXZTUVlBa0plckllYkdEQWVza2wxY1l1a181Zm5IbHFpcFZZdy1PbERiTm8zVVVKS2RIZ2kwTTNtbHBuZ3JaOG5IbE9RNmpjVW45QU5NUTZrdHN3d0ZmYWJvUjYyZEw1X3dTcnFPcUZ3NEVzNVFybHNQdzhwS0tWV05BUkREV3JyckxTaWk5bExJcGFaMDIyMnhsdUV5dDZnOGx5eHZCdmZheFVsSE5aZm5CMlJNZThYTlRobEIzMFNjQlF5dDc4cExaUWpNZVZNbHVNclcwelFBSXZrMzZWQVMtZlU?oc=5"
+     "name": "Federal Reserve",
+     "title": "Meeting calendars and information",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
     },
     {
-     "name": "Ticker News",
-     "title": "U.S. home prices fall 0.1% in November, [housing company] says",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zcklCOFlaWjJPUEhuLTMwaUpnd2dDUktBVm9oYXZwV0VOck5TNmdLN25qSlluUDlrMXlxUnN3NExYLWtoOVQ1NGMtS0VEWHBzWXMtYkktcWNMcTZtcy13VmpnY3U3aHRfSTlfaW9NVjBQanc?oc=5"
+     "name": "Axios",
+     "title": "Five key questions the market faces in 2027",
+     "url": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027"
+    },
+    {
+     "name": "Marketplace",
+     "title": "What it means when the dollar gets \"stronger\"",
+     "url": "https://www.marketplace.org/episode/2026/12/28/what-it-means-when-the-dollar-gets-stronger"
     }
    ]
   },
   {
-   "title": "One state's mass layoffs fell this year",
-   "direction": "improving",
+   "title": "Parcel and distribution firms are under cost pressure",
+   "direction": "worsening",
    "area": "Labor",
    "dashboard": "Stress test 'Layoffs start' tripwire: ok as of December 8 (claims data unavailable since)",
-   "body": "OregonLive reports that Oregon's mass layoffs dropped in 2026 from a historic high in 2025. That fits the national pattern of low layoffs alongside weak hiring, though one state is a small sample, and we can't check national weekly claims while our data feed is down.",
+   "body": "The Loadstar reports that rising costs are driving opposing trends in the US parcel market, and a Florida-based distribution firm is cutting over 300 workers in Texas. These add to this month's trucking bankruptcies and logistics closures. Cuts in freight and distribution are steady but scattered, and we can't check whether they're showing up in national claims.",
    "confidence": "low",
    "sources": [
     {
-     "name": "OregonLive.com",
-     "title": "Oregon mass layoffs drop in 2026 from historic 2025 high",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZW1mN0Y1eGJ5eFNsRXFHRzdpcFUyNUtHR2tWcGNzMUt4LUJkci1waGlYcUF3MDI2cUpYT2hiZGFVLU9KWTk4QW96d0pOMXFRZjgzb3VvLXVoNnRlMWZzclNRNGtoczdFQUVOcVFibzQ0bElQLVVCM2xMdTg2OHNIWGRjNkhGcTBOcEliQ1MtQlh1ZkZLRXBDVUQ0M05xNk9yTGktUGhkSVPSAbwBQVVfeXFMUEZzeDl3c0R1dmRfSTRMLWVWd2RJN0lhM3FqZG40TnRvcWRKTnF2bTdsY21CMVlVT1llY01lZURMUjBxeHQ4VFUzN2RiY3VDbmpMRzgxMldXLTV1b0s4NUpscGU5VzdmZG1ROUhJV1hCSUE3dHlnU245WGU4bU9YdjV1ZWQwNV95RzZvb2JGMzNnc3pYdEkwZTZ5c0lTZjl3alpGdlNqaHQ5NWNrZ1RsanVJN2prYXg3WE1JdU4?oc=5"
+     "name": "The Loadstar",
+     "title": "News Rising costs drive opposing trends in the US parcel market",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHFORU9WWFZKUVlNUEk4NEpFcXBJX3Y0ZHFJX3A0VVpjWGVMM2syaVFuVkhnSVhXdi0wdjBkbU9Rd09ZRmZXcnhraU94SVlSUnZsNXBVMjczWXd6ZkktWl9peDZfS0FZMHdtM3JpamRnVERCLTFtSXFSN1JmRFF3aGEtZ1pPTVcxT0JF?oc=5"
+    },
+    {
+     "name": "Chron",
+     "title": "Over 300 Texas workers cut by Florida-based distribution firm",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0LVI3TnE5N2FQZzEwcHdoQ2NxQjk0VnQ4TGotS1RMZjdaN1NFREllY0RjY0xGNWFZZk9hMW5ZZ1V4WnZUUC1QMGpYTWgwVEo1QklBVUlVNnVBLWx5V3FrRjN5UHpTSGRzaDB3emtxckJHWUZxM2tDMmFXSWc?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "Geopolitical risk is rising on two fronts",
+   "direction": "worsening",
+   "area": "Global",
+   "dashboard": "Stress test: 'Stock-market drop' tripwire on watch as of December 8",
+   "body": "After the US strikes on Cuba, Axios reports Democrats are preparing to fight the administration on war powers, and that the vice president met Israel's security chief as the president weighs his next move on Iran. The economic channel to watch is energy prices, which we can't track while our market data feed is down.",
+   "confidence": "low",
+   "sources": [
+    {
+     "name": "Axios",
+     "title": "Inside Democrats' game plan to fight Trump on Cuba",
+     "url": "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries"
+    },
+    {
+     "name": "Axios",
+     "title": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
+     "url": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel"
     }
    ]
   }
  ],
  "calendar": [
   {
-   "when": "Tue Dec 29 to Thu Dec 31",
+   "when": "Wed Dec 30 to Thu Dec 31",
    "what": "No BEA releases scheduled",
-   "why": "A quiet year-end week."
+   "why": "A quiet year-end."
   },
   {
    "when": "Fri Jan 1",
@@ -105,105 +110,116 @@
    "when": "Mon Jan 4",
    "what": "Atlanta Fed GDPNow update (now 0.8%)",
    "why": "The next read on fourth-quarter growth (Growth area)."
+  },
+  {
+   "when": "Tue Feb 9",
+   "what": "Congressional hearing on AI with the heads of major AI labs",
+   "why": "Bears on the AI & work watch."
   }
  ],
  "question": {
-  "text": "If electronics, long a reliable source of falling prices, are now rising at double digits, how much of today's inflation comes from the AI and power buildout rather than from tariffs or wages?",
+  "text": "If fourth-quarter inflation runs near 3.65% while growth slows below 1%, is the economy closer to stagflation than the dashboard's grades show?",
   "reading": [
-   {
-    "name": "St. Louis Fed: FRED Blog",
-    "title": "What’s up? The price of electronics!",
-    "url": "https://fred.stlouisfed.org/blog/2026/12/whats-up-the-price-of-electronics"
-   },
-   {
-    "name": "Axios",
-    "title": "The electricity trends driving America's energy future",
-    "url": "https://www.axios.com/2026/12/28/electricity-trends-energy-permitting"
-   },
    {
     "name": "Cleveland Fed",
     "title": "Inflation Nowcasting",
     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+   },
+   {
+    "name": "Atlanta Fed",
+    "title": "GDPNow",
+    "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+   },
+   {
+    "name": "Axios",
+    "title": "Five key questions the market faces in 2027",
+    "url": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027"
    }
   ]
  },
  "headlines": [
   {
    "source": "Axios",
-   "title": "Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack",
-   "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+   "title": "Five key questions the market faces in 2027",
+   "url": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027"
   },
   {
    "source": "Axios",
-   "title": "Energy analysts are skeptical of White House claims that Cuba posed risks to U.S. energy",
-   "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-us-energy-threat"
+   "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+   "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
   },
   {
-   "source": "St. Louis Fed: FRED Blog",
-   "title": "What’s up? The price of electronics!",
-   "url": "https://fred.stlouisfed.org/blog/2026/12/whats-up-the-price-of-electronics"
+   "source": "Marketplace",
+   "title": "What it means when the dollar gets \"stronger\"",
+   "url": "https://www.marketplace.org/episode/2026/12/28/what-it-means-when-the-dollar-gets-stronger"
   },
   {
-   "source": "The Globe and Mail",
-   "title": "Mortgage Rates Hit 7.21%, and [housing company's owner] Stock Is Down 19% in 2026",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT3lnSXZTUVlBa0plckllYkdEQWVza2wxY1l1a181Zm5IbHFpcFZZdy1PbERiTm8zVVVKS2RIZ2kwTTNtbHBuZ3JaOG5IbE9RNmpjVW45QU5NUTZrdHN3d0ZmYWJvUjYyZEw1X3dTcnFPcUZ3NEVzNVFybHNQdzhwS0tWV05BUkREV3JyckxTaWk5bExJcGFaMDIyMnhsdUV5dDZnOGx5eHZCdmZheFVsSE5aZm5CMlJNZThYTlRobEIzMFNjQlF5dDc4cExaUWpNZVZNbHVNclcwelFBSXZrMzZWQVMtZlU?oc=5"
+   "source": "The Loadstar",
+   "title": "News Rising costs drive opposing trends in the US parcel market",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHFORU9WWFZKUVlNUEk4NEpFcXBJX3Y0ZHFJX3A0VVpjWGVMM2syaVFuVkhnSVhXdi0wdjBkbU9Rd09ZRmZXcnhraU94SVlSUnZsNXBVMjczWXd6ZkktWl9peDZfS0FZMHdtM3JpamRnVERCLTFtSXFSN1JmRFF3aGEtZ1pPTVcxT0JF?oc=5"
   },
   {
-   "source": "OregonLive.com",
-   "title": "Oregon mass layoffs drop in 2026 from historic 2025 high",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZW1mN0Y1eGJ5eFNsRXFHRzdpcFUyNUtHR2tWcGNzMUt4LUJkci1waGlYcUF3MDI2cUpYT2hiZGFVLU9KWTk4QW96d0pOMXFRZjgzb3VvLXVoNnRlMWZzclNRNGtoczdFQUVOcVFibzQ0bElQLVVCM2xMdTg2OHNIWGRjNkhGcTBOcEliQ1MtQlh1ZkZLRXBDVUQ0M05xNk9yTGktUGhkSVPSAbwBQVVfeXFMUEZzeDl3c0R1dmRfSTRMLWVWd2RJN0lhM3FqZG40TnRvcWRKTnF2bTdsY21CMVlVT1llY01lZURMUjBxeHQ4VFUzN2RiY3VDbmpMRzgxMldXLTV1b0s4NUpscGU5VzdmZG1ROUhJV1hCSUE3dHlnU245WGU4bU9YdjV1ZWQwNV95RzZvb2JGMzNnc3pYdEkwZTZ5c0lTZjl3alpGdlNqaHQ5NWNrZ1RsanVJN2prYXg3WE1JdU4?oc=5"
+   "source": "Chron",
+   "title": "Over 300 Texas workers cut by Florida-based distribution firm",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0LVI3TnE5N2FQZzEwcHdoQ2NxQjk0VnQ4TGotS1RMZjdaN1NFREllY0RjY0xGNWFZZk9hMW5ZZ1V4WnZUUC1QMGpYTWgwVEo1QklBVUlVNnVBLWx5V3FrRjN5UHpTSGRzaDB3emtxckJHWUZxM2tDMmFXSWc?oc=5"
   }
  ],
  "recap": [
   {
-   "kick": "Cuba strikes",
+   "kick": "Inflation nowcast",
+   "big": "3.65%",
    "tone": "warning",
-   "hl": "The US struck Cuba, and Cuba cut diplomatic ties, Axios reports.",
-   "why": "Energy analysts doubt the White House's claim that Cuba posed risks to US energy.",
+   "hl": "The Cleveland Fed puts fourth-quarter core PCE inflation at a 3.65% pace.",
+   "why": "Up from 3.49% a week ago, with growth estimates at 0.8%.",
+   "sources": [
+    {
+     "name": "Cleveland Fed",
+     "title": "Inflation Nowcasting",
+     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+    },
+    {
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    }
+   ]
+  },
+  {
+   "kick": "AI hearing",
+   "tone": "neutral",
+   "hl": "Top AI lab chiefs will testify to Congress at a Feb. 9 hearing, Axios reports.",
+   "why": "Axios reported last week that Congress 'literally can't keep up' with all the AI bills.",
    "sources": [
     {
      "name": "Axios",
-     "title": "Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack",
-     "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+     "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+     "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
     },
     {
      "name": "Axios",
-     "title": "Energy analysts are skeptical of White House claims that Cuba posed risks to U.S. energy",
-     "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-us-energy-threat"
+     "title": "Congress \"literally can't keep up\" with all the AI bills",
+     "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt"
     }
    ]
   },
   {
-   "kick": "Electronics prices",
+   "kick": "Distribution cuts",
+   "big": "300+",
    "tone": "warning",
-   "hl": "Electronics prices are rising at double-digit rates after 15 years of declines.",
-   "why": "A former source of falling prices is now adding to inflation, the St. Louis Fed notes.",
+   "hl": "A distribution firm is cutting over 300 workers in Texas.",
+   "why": "Freight and distribution cuts have been steady this month.",
    "sources": [
     {
-     "name": "St. Louis Fed: FRED Blog",
-     "title": "What’s up? The price of electronics!",
-     "url": "https://fred.stlouisfed.org/blog/2026/12/whats-up-the-price-of-electronics"
-    }
-   ]
-  },
-  {
-   "kick": "Mortgage rates",
-   "big": "7.21%",
-   "tone": "neutral",
-   "hl": "Mortgage rates are at 7.21%, little changed this month.",
-   "why": "Home prices just posted their first monthly drop in 16 months.",
-   "sources": [
-    {
-     "name": "The Globe and Mail",
-     "title": "Mortgage Rates Hit 7.21%, and [housing company's owner] Stock Is Down 19% in 2026",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT3lnSXZTUVlBa0plckllYkdEQWVza2wxY1l1a181Zm5IbHFpcFZZdy1PbERiTm8zVVVKS2RIZ2kwTTNtbHBuZ3JaOG5IbE9RNmpjVW45QU5NUTZrdHN3d0ZmYWJvUjYyZEw1X3dTcnFPcUZ3NEVzNVFybHNQdzhwS0tWV05BUkREV3JyckxTaWk5bExJcGFaMDIyMnhsdUV5dDZnOGx5eHZCdmZheFVsSE5aZm5CMlJNZThYTlRobEIzMFNjQlF5dDc4cExaUWpNZVZNbHVNclcwelFBSXZrMzZWQVMtZlU?oc=5"
+     "name": "Chron",
+     "title": "Over 300 Texas workers cut by Florida-based distribution firm",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0LVI3TnE5N2FQZzEwcHdoQ2NxQjk0VnQ4TGotS1RMZjdaN1NFREllY0RjY0xGNWFZZk9hMW5ZZ1V4WnZUUC1QMGpYTWgwVEo1QklBVUlVNnVBLWx5V3FrRjN5UHpTSGRzaDB3emtxckJHWUZxM2tDMmFXSWc?oc=5"
     }
    ]
   }
  ],
  "ai_watch": {
   "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
-  "take": "No scorecard signal had new data. The layoff trigger can't be checked against recent claims while our data feed is down. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "take": "No scorecard signal had new data. Axios reports the heads of major AI labs will testify to Congress at a February 9 hearing. The layoff trigger can't be checked against recent claims while our data feed is down. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
   "trigger": false,
   "signals": [
    {
@@ -265,7 +281,7 @@
   ]
  },
  "company_watch": {
-  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). Coverage noted mortgage rates at 7.21% and the housing company's owner's stock down 19% this year, consistent with its Caution level; retail and shipping coverage was stock commentary. Pressure remains concentrated in rate-sensitive housing.",
+  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). The Loadstar reports rising costs are driving opposing trends in the US parcel market, which bears on the shipping company's demand and cost factors; housing and retail coverage was routine. Pressure remains concentrated in rate-sensitive housing.",
   "companies": [
    {
     "key": "housing",
@@ -291,27 +307,28 @@
   ],
   "articles": [
    {
-    "company": "housing",
-    "source": "The Globe and Mail",
-    "title": "Mortgage Rates Hit 7.21%, and [housing company's owner] Stock Is Down 19% in 2026",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT3lnSXZTUVlBa0plckllYkdEQWVza2wxY1l1a181Zm5IbHFpcFZZdy1PbERiTm8zVVVKS2RIZ2kwTTNtbHBuZ3JaOG5IbE9RNmpjVW45QU5NUTZrdHN3d0ZmYWJvUjYyZEw1X3dTcnFPcUZ3NEVzNVFybHNQdzhwS0tWV05BUkREV3JyckxTaWk5bExJcGFaMDIyMnhsdUV5dDZnOGx5eHZCdmZheFVsSE5aZm5CMlJNZThYTlRobEIzMFNjQlF5dDc4cExaUWpNZVZNbHVNclcwelFBSXZrMzZWQVMtZlU?oc=5",
-    "why": "Rates above 7% bear on the 'housing market' factor."
+    "company": "shipping",
+    "source": "The Loadstar",
+    "title": "News Rising costs drive opposing trends in the US parcel market",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHFORU9WWFZKUVlNUEk4NEpFcXBJX3Y0ZHFJX3A0VVpjWGVMM2syaVFuVkhnSVhXdi0wdjBkbU9Rd09ZRmZXcnhraU94SVlSUnZsNXBVMjczWXd6ZkktWl9peDZfS0FZMHdtM3JpamRnVERCLTFtSXFSN1JmRFF3aGEtZ1pPTVcxT0JF?oc=5",
+    "why": "Bears on the demand and cost-cutting factors."
    },
    {
     "company": "all",
-    "source": "OregonLive.com",
-    "title": "Oregon mass layoffs drop in 2026 from historic 2025 high",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZW1mN0Y1eGJ5eFNsRXFHRzdpcFUyNUtHR2tWcGNzMUt4LUJkci1waGlYcUF3MDI2cUpYT2hiZGFVLU9KWTk4QW96d0pOMXFRZjgzb3VvLXVoNnRlMWZzclNRNGtoczdFQUVOcVFibzQ0bElQLVVCM2xMdTg2OHNIWGRjNkhGcTBOcEliQ1MtQlh1ZkZLRXBDVUQ0M05xNk9yTGktUGhkSVPSAbwBQVVfeXFMUEZzeDl3c0R1dmRfSTRMLWVWd2RJN0lhM3FqZG40TnRvcWRKTnF2bTdsY21CMVlVT1llY01lZURMUjBxeHQ4VFUzN2RiY3VDbmpMRzgxMldXLTV1b0s4NUpscGU5VzdmZG1ROUhJV1hCSUE3dHlnU245WGU4bU9YdjV1ZWQwNV95RzZvb2JGMzNnc3pYdEkwZTZ5c0lTZjl3alpGdlNqaHQ5NWNrZ1RsanVJN2prYXg3WE1JdU4?oc=5",
-    "why": "Fewer mass layoffs in one state bear on 'jobs across' the watched industries."
+    "source": "Chron",
+    "title": "Over 300 Texas workers cut by Florida-based distribution firm",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0LVI3TnE5N2FQZzEwcHdoQ2NxQjk0VnQ4TGotS1RMZjdaN1NFREllY0RjY0xGNWFZZk9hMW5ZZ1V4WnZUUC1QMGpYTWgwVEo1QklBVUlVNnVBLWx5V3FrRjN5UHpTSGRzaDB3emtxckJHWUZxM2tDMmFXSWc?oc=5",
+    "why": "Distribution layoffs bear on 'jobs across delivery'."
    }
   ]
  },
  "sources_used": [
-  "Axios",
-  "St. Louis Fed: FRED Blog",
   "Cleveland Fed",
-  "The Globe and Mail",
-  "Ticker News",
-  "OregonLive.com"
+  "Atlanta Fed",
+  "Federal Reserve",
+  "Axios",
+  "Marketplace",
+  "The Loadstar",
+  "Chron"
  ]
 }
