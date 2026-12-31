@@ -1,0 +1,317 @@
+{
+ "date": "2026-12-31",
+ "edition": "daily",
+ "headline": "Starter-home prices rose just 0.3% from a year earlier in November, the smallest gain on record, the housing & mortgage company reports.",
+ "summary": "The year ends with housing cooling at every price level, core inflation still near 3.4% and fourth-quarter growth estimates at 0.8%. A look back at one tech giant's year shows the pattern the AI watch tracks: record spending alongside record layoffs. Our main data feed is still down, so the dashboard grades remain those of December 8.",
+ "themes": [
+  {
+   "title": "Even starter homes are losing buyers",
+   "direction": "worsening",
+   "area": "Housing",
+   "dashboard": "Financial conditions: D- (32.7); 30-year mortgage rate 7.21%",
+   "body": "The housing & mortgage company reports starter-home sales fell 6.9% from a year earlier in November, after two years of increases that ended in September; mid-priced and high-priced homes fell more. The median starter-home price rose just 0.3% to $260,908, the smallest gain in its records. That follows national prices slipping 0.1% in November and pending sales at a record low. With mortgage rates at 7.21%, slower price growth isn't yet bringing buyers back, and forecasts for some markets point to another sluggish year in 2027.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "Ticker News",
+     "title": "Starter homes lose buyers as price growth stalls",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ScDZqYU9pRUprNlpoLW9IWUU2anl4aG5Tc2ZVRE9HRFNRSjg5ZTRESktuc09vcW5UQnZxbWR5bjU0UmRpNUxvMnRWNXhDRmlVWlZOOW11Z2VCTGpKZWI0WEdUZDVQRkhZcm00UENGZmNCRkh6WGpaZUVOWQ?oc=5"
+    },
+    {
+     "name": "Las Vegas Review-Journal",
+     "title": "Las Vegas housing market faces another sluggish year in 2027, forecasts show",
+     "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxPVGRoR25IMmJZcGE1WFJfbFVBVHZjTFNtc1VnSENIZjFzY3otUnpmcTJIU3ctSXZNT0xSSUdqcG5RNXBEalRFeU9JRWVpbm5BUk5OcUk3ZlhsTU1MYTI2Vy1ycFBPQlVEVS1CNGxlNC1NZGhidHZjckg4UE5iWU9fRGJZbEZLYTZtYXAyVlkyT21CY052UWU1ck5JWjBScnJvLXg4X3pOYzlNcGUzdHBBVXVvNXZXQ19xMFlqZWpMcXdyRWZ6OTNuWnpnUXEtQlRtdmVtM2pzT0lLVmEyVkNSaTBDREpXOE5kSE9JWHJuQ3ZuMFpndnJOY2d6eFNfS0ltZUtCSGVYMnp1bDRoekRDV2ZpaG95bVAxQ3g0RWcwWWJnTl9ZSzllUUR0TUduQ2tmaXA1YzRxWENjUDRONUlvYjlTc1RMUGUtTUwxSmVVQWJVSFNSU1NnV1diakt3NkZUNEFELUJMX3NGT3EwckR1WWVQbXRWMHk3Y2RCWENFeEdvN0g4VlhPYnpabkp0R05UcEw4Z3o1bnJOeFlBREVTX2FjeFFPM3FCLTdNSVFEX05iUQ?oc=5"
+    },
+    {
+     "name": "The Globe and Mail",
+     "title": "Mortgage Rates Hit 7.21%, and [housing company's owner] Stock Is Down 19% in 2026",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT3lnSXZTUVlBa0plckllYkdEQWVza2wxY1l1a181Zm5IbHFpcFZZdy1PbERiTm8zVVVKS2RIZ2kwTTNtbHBuZ3JaOG5IbE9RNmpjVW45QU5NUTZrdHN3d0ZmYWJvUjYyZEw1X3dTcnFPcUZ3NEVzNVFybHNQdzhwS0tWV05BUkREV3JyckxTaWk5bExJcGFaMDIyMnhsdUV5dDZnOGx5eHZCdmZheFVsSE5aZm5CMlJNZThYTlRobEIzMFNjQlF5dDc4cExaUWpNZVZNbHVNclcwelFBSXZrMzZWQVMtZlU?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "One tech giant spent record sums while cutting record numbers of jobs",
+   "direction": "worsening",
+   "area": "Labor",
+   "dashboard": "AI & work watch: 7 of 8 signals fit; 'Profits growing much faster than pay' fits",
+   "body": "GeekWire's look back at Amazon's year sums it up as new highs, record layoffs and a $220 billion spending spree. That combination is what the AI watch tracks: companies investing heavily while employing fewer people. Axios notes the 2026 IPO market was top-heavy and reports AI models are now teaching themselves to drive real cars. These are signs of where money is flowing; whether AI is the cause of the job cuts can't be read from company announcements.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "GeekWire",
+     "title": "The year in Amazon: New highs, record layoffs and a $220 billion spending spree",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdXE0b3ZRZWltZS1LdlFBUzdwY2lvdkw1dmlIQl9rejJ4bEN0Q196a1dOemNGNE80Z01OdWoxRk9QZU50MkRiMXNPNE9ETmxGNWNZd0h3N3pLMEVqc24zVWZrX2xTOGVZR1FMWk1LTG9adkVEY051TzZmS1FBdmo0WGVsRGxZOXdZUl9mcjZHaTdDcm5EVFB5MlJnMGdKd1U2T0pWSmRNSlhSVnM?oc=5"
+    },
+    {
+     "name": "Axios",
+     "title": "The 2026 IPO market was top-heavy",
+     "url": "https://www.axios.com/2026/12/30/ipo-market-spacex-anthropic-openai"
+    },
+    {
+     "name": "Axios",
+     "title": "AI models are teaching themselves to drive real cars",
+     "url": "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test"
+    }
+   ]
+  },
+  {
+   "title": "Inflation and growth end the year pulling apart",
+   "direction": "mixed",
+   "area": "Inflation",
+   "dashboard": "Inflation area: F (17.2); GDPNow 0.8%",
+   "body": "The Cleveland Fed's nowcast, updated December 30, keeps December core PCE at 3.38% from a year earlier and the fourth quarter at a 3.65% annual pace, while the Atlanta Fed's growth estimate for the quarter is 0.8%. The Fed raised rates on December 9 and meets next on January 26–27, with inflation well above its 2% goal and growth slowing.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "Cleveland Fed",
+     "title": "Inflation Nowcasting",
+     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+    },
+    {
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    },
+    {
+     "name": "Federal Reserve",
+     "title": "Meeting calendars and information",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Today",
+   "what": "No BEA releases scheduled",
+   "why": "New Year's Eve."
+  },
+  {
+   "when": "Fri Jan 1",
+   "what": "New Year's Day: federal holiday",
+   "why": "Markets and federal offices closed."
+  },
+  {
+   "when": "Mon Jan 4",
+   "what": "Atlanta Fed GDPNow update (now 0.8%)",
+   "why": "The next read on fourth-quarter growth (Growth area)."
+  },
+  {
+   "when": "Tue Jan 26 to Wed Jan 27",
+   "what": "FOMC meeting",
+   "why": "The first rate decision since December's hike."
+  }
+ ],
+ "question": {
+  "text": "If companies can spend record sums on AI while cutting record numbers of jobs, what would make them start hiring again in 2027?",
+  "reading": [
+   {
+    "name": "GeekWire",
+    "title": "The year in Amazon: New highs, record layoffs and a $220 billion spending spree",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdXE0b3ZRZWltZS1LdlFBUzdwY2lvdkw1dmlIQl9rejJ4bEN0Q196a1dOemNGNE80Z01OdWoxRk9QZU50MkRiMXNPNE9ETmxGNWNZd0h3N3pLMEVqc24zVWZrX2xTOGVZR1FMWk1LTG9adkVEY051TzZmS1FBdmo0WGVsRGxZOXdZUl9mcjZHaTdDcm5EVFB5MlJnMGdKd1U2T0pWSmRNSlhSVnM?oc=5"
+   },
+   {
+    "name": "Liberty Street Economics (NY Fed)",
+    "title": "AI Exposure and the Rise of Labor Market Pessimism",
+    "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
+   },
+   {
+    "name": "Axios",
+    "title": "The 2026 IPO market was top-heavy",
+    "url": "https://www.axios.com/2026/12/30/ipo-market-spacex-anthropic-openai"
+   }
+  ]
+ },
+ "headlines": [
+  {
+   "source": "Ticker News",
+   "title": "Starter homes lose buyers as price growth stalls",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ScDZqYU9pRUprNlpoLW9IWUU2anl4aG5Tc2ZVRE9HRFNRSjg5ZTRESktuc09vcW5UQnZxbWR5bjU0UmRpNUxvMnRWNXhDRmlVWlZOOW11Z2VCTGpKZWI0WEdUZDVQRkhZcm00UENGZmNCRkh6WGpaZUVOWQ?oc=5"
+  },
+  {
+   "source": "GeekWire",
+   "title": "The year in Amazon: New highs, record layoffs and a $220 billion spending spree",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdXE0b3ZRZWltZS1LdlFBUzdwY2lvdkw1dmlIQl9rejJ4bEN0Q196a1dOemNGNE80Z01OdWoxRk9QZU50MkRiMXNPNE9ETmxGNWNZd0h3N3pLMEVqc24zVWZrX2xTOGVZR1FMWk1LTG9adkVEY051TzZmS1FBdmo0WGVsRGxZOXdZUl9mcjZHaTdDcm5EVFB5MlJnMGdKd1U2T0pWSmRNSlhSVnM?oc=5"
+  },
+  {
+   "source": "Axios",
+   "title": "The 2026 IPO market was top-heavy",
+   "url": "https://www.axios.com/2026/12/30/ipo-market-spacex-anthropic-openai"
+  },
+  {
+   "source": "Las Vegas Review-Journal",
+   "title": "Las Vegas housing market faces another sluggish year in 2027, forecasts show",
+   "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxPVGRoR25IMmJZcGE1WFJfbFVBVHZjTFNtc1VnSENIZjFzY3otUnpmcTJIU3ctSXZNT0xSSUdqcG5RNXBEalRFeU9JRWVpbm5BUk5OcUk3ZlhsTU1MYTI2Vy1ycFBPQlVEVS1CNGxlNC1NZGhidHZjckg4UE5iWU9fRGJZbEZLYTZtYXAyVlkyT21CY052UWU1ck5JWjBScnJvLXg4X3pOYzlNcGUzdHBBVXVvNXZXQ19xMFlqZWpMcXdyRWZ6OTNuWnpnUXEtQlRtdmVtM2pzT0lLVmEyVkNSaTBDREpXOE5kSE9JWHJuQ3ZuMFpndnJOY2d6eFNfS0ltZUtCSGVYMnp1bDRoekRDV2ZpaG95bVAxQ3g0RWcwWWJnTl9ZSzllUUR0TUduQ2tmaXA1YzRxWENjUDRONUlvYjlTc1RMUGUtTUwxSmVVQWJVSFNSU1NnV1diakt3NkZUNEFELUJMX3NGT3EwckR1WWVQbXRWMHk3Y2RCWENFeEdvN0g4VlhPYnpabkp0R05UcEw4Z3o1bnJOeFlBREVTX2FjeFFPM3FCLTdNSVFEX05iUQ?oc=5"
+  },
+  {
+   "source": "Virginia Business",
+   "title": "59 layoffs planned for two Williamsburg vacation properties",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb2J2Y3QyRFRMcUtJSXhvS2RSTVNYWFE1TE5Eb21OZ093TG43V2ZsRVdXS3piWGtUOERGSF94RjBtTTJvWFJTbFNLOXM3OVpZUjh4R2JXcEZuR3ZDOWE4X2Jra0JlWFdzT2IwcjcxOTZiREtXYm1DSklZc1NrV1VuT3pKYw?oc=5"
+  }
+ ],
+ "recap": [
+  {
+   "kick": "Starter homes",
+   "big": "+0.3%",
+   "tone": "warning",
+   "hl": "Starter-home prices rose just 0.3% in a year, the smallest gain on record.",
+   "why": "Starter-home sales fell 6.9%, and pricier homes fell more.",
+   "sources": [
+    {
+     "name": "Ticker News",
+     "title": "Starter homes lose buyers as price growth stalls",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ScDZqYU9pRUprNlpoLW9IWUU2anl4aG5Tc2ZVRE9HRFNRSjg5ZTRESktuc09vcW5UQnZxbWR5bjU0UmRpNUxvMnRWNXhDRmlVWlZOOW11Z2VCTGpKZWI0WEdUZDVQRkhZcm00UENGZmNCRkh6WGpaZUVOWQ?oc=5"
+    }
+   ]
+  },
+  {
+   "kick": "Spend and cut",
+   "big": "$220B",
+   "tone": "warning",
+   "hl": "Amazon's year: new highs, record layoffs and a $220 billion spending spree.",
+   "why": "Heavy investment with fewer workers is the pattern the AI watch tracks.",
+   "sources": [
+    {
+     "name": "GeekWire",
+     "title": "The year in Amazon: New highs, record layoffs and a $220 billion spending spree",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdXE0b3ZRZWltZS1LdlFBUzdwY2lvdkw1dmlIQl9rejJ4bEN0Q196a1dOemNGNE80Z01OdWoxRk9QZU50MkRiMXNPNE9ETmxGNWNZd0h3N3pLMEVqc24zVWZrX2xTOGVZR1FMWk1LTG9adkVEY051TzZmS1FBdmo0WGVsRGxZOXdZUl9mcjZHaTdDcm5EVFB5MlJnMGdKd1U2T0pWSmRNSlhSVnM?oc=5"
+    }
+   ]
+  },
+  {
+   "kick": "Year-end check",
+   "big": "3.38%",
+   "tone": "neutral",
+   "hl": "Core inflation is nowcast at 3.38% for December, with growth estimates at 0.8%.",
+   "why": "The Fed meets January 26–27.",
+   "sources": [
+    {
+     "name": "Cleveland Fed",
+     "title": "Inflation Nowcasting",
+     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+    },
+    {
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    }
+   ]
+  }
+ ],
+ "ai_watch": {
+  "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
+  "take": "No scorecard signal had new data. GeekWire's year-end summary of Amazon, record layoffs alongside a $220 billion spending spree, is the pattern the scorecard measures across the economy: investment and output rising without more workers. The layoff trigger can't be checked against recent claims while our data feed is down. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "trigger": false,
+  "signals": [
+   {
+    "name": "Output rising without more work hours",
+    "fits": true,
+    "reading": "Output per hour +2.1% in a year (2010s average +1.3%); hours worked +0.2%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Workers' share of business income falling",
+    "fits": true,
+    "reading": "Labor share index 93.7: -1.5 in a year, -7.0 in five years",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Profits growing much faster than pay",
+    "fits": true,
+    "reading": "After-tax profits +18.3% in a year; total wages and salaries +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Jobs in exposed white-collar fields shrinking",
+    "fits": true,
+    "reading": "Information + computer-design jobs -2.7% in a year vs all jobs +0.5%",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Fewer job postings for AI-exposed roles",
+    "fits": true,
+    "reading": "Indeed postings for exposed roles at 83% of pre-pandemic vs 118% for other roles; +3% vs +9% in a year",
+    "as_of": "2026-11-13",
+    "new": false
+   },
+   {
+    "name": "Young college graduates struggling more than everyone else",
+    "fits": true,
+    "reading": "Unemployment for college grads aged 20–24 7.0% vs 4.0% overall (gap +2.6 pts, typical +0.4)",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Money shifting from people to software",
+    "fits": false,
+    "reading": "Business software investment +9.6% in a year vs all business investment +12.5% and wages +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Low hiring, low layoffs",
+    "fits": true,
+    "reading": "Hiring rate 3.4% (2015–19 average 3.8%); jobless claims +0% above their 1-year low",
+    "as_of": "2026-10-01",
+    "new": false
+   }
+  ]
+ },
+ "company_watch": {
+  "take": "No change to end the year: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). The housing company's own data (no public link here) show starter-home sales down 6.9% from a year earlier and price growth at a record low, keeping housing the most pressured of the three; retail and shipping coverage was routine.",
+  "companies": [
+   {
+    "key": "housing",
+    "label": "Housing & mortgage company",
+    "short": "Housing",
+    "score": 71,
+    "level": "Caution"
+   },
+   {
+    "key": "retail",
+    "label": "Retail company",
+    "short": "Retail",
+    "score": 49,
+    "level": "Watch"
+   },
+   {
+    "key": "shipping",
+    "label": "Shipping company",
+    "short": "Shipping",
+    "score": 56,
+    "level": "Watch"
+   }
+  ],
+  "articles": [
+   {
+    "company": "housing",
+    "source": "Ticker News",
+    "title": "Starter homes lose buyers as price growth stalls",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ScDZqYU9pRUprNlpoLW9IWUU2anl4aG5Tc2ZVRE9HRFNRSjg5ZTRESktuc09vcW5UQnZxbWR5bjU0UmRpNUxvMnRWNXhDRmlVWlZOOW11Z2VCTGpKZWI0WEdUZDVQRkhZcm00UENGZmNCRkh6WGpaZUVOWQ?oc=5",
+    "why": "Cooling demand even for starter homes bears on the 'housing market' factor."
+   },
+   {
+    "company": "all",
+    "source": "Virginia Business",
+    "title": "59 layoffs planned for two Williamsburg vacation properties",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb2J2Y3QyRFRMcUtJSXhvS2RSTVNYWFE1TE5Eb21OZ093TG43V2ZsRVdXS3piWGtUOERGSF94RjBtTTJvWFJTbFNLOXM3OVpZUjh4R2JXcEZuR3ZDOWE4X2Jra0JlWFdzT2IwcjcxOTZiREtXYm1DSklZc1NrV1VuT3pKYw?oc=5",
+    "why": "Hospitality layoffs are outside the watched industries; a sign cuts are scattered."
+   }
+  ]
+ },
+ "sources_used": [
+  "Ticker News",
+  "Las Vegas Review-Journal",
+  "The Globe and Mail",
+  "GeekWire",
+  "Axios",
+  "Cleveland Fed",
+  "Atlanta Fed",
+  "Federal Reserve",
+  "Virginia Business"
+ ]
+}

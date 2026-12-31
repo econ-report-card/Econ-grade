@@ -1,105 +1,90 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "edition": "daily",
- "headline": "The Cleveland Fed's nowcast now puts fourth-quarter core PCE inflation at a 3.65% annual rate, while growth estimates sit at 0.8%.",
- "summary": "With November's data folded in, the Cleveland Fed's estimate of fourth-quarter core inflation rose to a 3.65% annual pace from 3.49% a week earlier, while the Atlanta Fed's growth estimate is 0.8%. That mix of firmer inflation and slowing growth is what the Fed takes into its January 26–27 meeting. Our main data feed is still down, so the dashboard grades remain those of December 8.",
+ "headline": "Starter-home prices rose just 0.3% from a year earlier in November, the smallest gain on record, the housing & mortgage company reports.",
+ "summary": "The year ends with housing cooling at every price level, core inflation still near 3.4% and fourth-quarter growth estimates at 0.8%. A look back at one tech giant's year shows the pattern the AI watch tracks: record spending alongside record layoffs. Our main data feed is still down, so the dashboard grades remain those of December 8.",
  "themes": [
   {
-   "title": "Fourth-quarter inflation is running hotter than it looked",
+   "title": "Even starter homes are losing buyers",
    "direction": "worsening",
+   "area": "Housing",
+   "dashboard": "Financial conditions: D- (32.7); 30-year mortgage rate 7.21%",
+   "body": "The housing & mortgage company reports starter-home sales fell 6.9% from a year earlier in November, after two years of increases that ended in September; mid-priced and high-priced homes fell more. The median starter-home price rose just 0.3% to $260,908, the smallest gain in its records. That follows national prices slipping 0.1% in November and pending sales at a record low. With mortgage rates at 7.21%, slower price growth isn't yet bringing buyers back, and forecasts for some markets point to another sluggish year in 2027.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "Ticker News",
+     "title": "Starter homes lose buyers as price growth stalls",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ScDZqYU9pRUprNlpoLW9IWUU2anl4aG5Tc2ZVRE9HRFNRSjg5ZTRESktuc09vcW5UQnZxbWR5bjU0UmRpNUxvMnRWNXhDRmlVWlZOOW11Z2VCTGpKZWI0WEdUZDVQRkhZcm00UENGZmNCRkh6WGpaZUVOWQ?oc=5"
+    },
+    {
+     "name": "Las Vegas Review-Journal",
+     "title": "Las Vegas housing market faces another sluggish year in 2027, forecasts show",
+     "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxPVGRoR25IMmJZcGE1WFJfbFVBVHZjTFNtc1VnSENIZjFzY3otUnpmcTJIU3ctSXZNT0xSSUdqcG5RNXBEalRFeU9JRWVpbm5BUk5OcUk3ZlhsTU1MYTI2Vy1ycFBPQlVEVS1CNGxlNC1NZGhidHZjckg4UE5iWU9fRGJZbEZLYTZtYXAyVlkyT21CY052UWU1ck5JWjBScnJvLXg4X3pOYzlNcGUzdHBBVXVvNXZXQ19xMFlqZWpMcXdyRWZ6OTNuWnpnUXEtQlRtdmVtM2pzT0lLVmEyVkNSaTBDREpXOE5kSE9JWHJuQ3ZuMFpndnJOY2d6eFNfS0ltZUtCSGVYMnp1bDRoekRDV2ZpaG95bVAxQ3g0RWcwWWJnTl9ZSzllUUR0TUduQ2tmaXA1YzRxWENjUDRONUlvYjlTc1RMUGUtTUwxSmVVQWJVSFNSU1NnV1diakt3NkZUNEFELUJMX3NGT3EwckR1WWVQbXRWMHk3Y2RCWENFeEdvN0g4VlhPYnpabkp0R05UcEw4Z3o1bnJOeFlBREVTX2FjeFFPM3FCLTdNSVFEX05iUQ?oc=5"
+    },
+    {
+     "name": "The Globe and Mail",
+     "title": "Mortgage Rates Hit 7.21%, and [housing company's owner] Stock Is Down 19% in 2026",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT3lnSXZTUVlBa0plckllYkdEQWVza2wxY1l1a181Zm5IbHFpcFZZdy1PbERiTm8zVVVKS2RIZ2kwTTNtbHBuZ3JaOG5IbE9RNmpjVW45QU5NUTZrdHN3d0ZmYWJvUjYyZEw1X3dTcnFPcUZ3NEVzNVFybHNQdzhwS0tWV05BUkREV3JyckxTaWk5bExJcGFaMDIyMnhsdUV5dDZnOGx5eHZCdmZheFVsSE5aZm5CMlJNZThYTlRobEIzMFNjQlF5dDc4cExaUWpNZVZNbHVNclcwelFBSXZrMzZWQVMtZlU?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "One tech giant spent record sums while cutting record numbers of jobs",
+   "direction": "worsening",
+   "area": "Labor",
+   "dashboard": "AI & work watch: 7 of 8 signals fit; 'Profits growing much faster than pay' fits",
+   "body": "GeekWire's look back at Amazon's year sums it up as new highs, record layoffs and a $220 billion spending spree. That combination is what the AI watch tracks: companies investing heavily while employing fewer people. Axios notes the 2026 IPO market was top-heavy and reports AI models are now teaching themselves to drive real cars. These are signs of where money is flowing; whether AI is the cause of the job cuts can't be read from company announcements.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "GeekWire",
+     "title": "The year in Amazon: New highs, record layoffs and a $220 billion spending spree",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdXE0b3ZRZWltZS1LdlFBUzdwY2lvdkw1dmlIQl9rejJ4bEN0Q196a1dOemNGNE80Z01OdWoxRk9QZU50MkRiMXNPNE9ETmxGNWNZd0h3N3pLMEVqc24zVWZrX2xTOGVZR1FMWk1LTG9adkVEY051TzZmS1FBdmo0WGVsRGxZOXdZUl9mcjZHaTdDcm5EVFB5MlJnMGdKd1U2T0pWSmRNSlhSVnM?oc=5"
+    },
+    {
+     "name": "Axios",
+     "title": "The 2026 IPO market was top-heavy",
+     "url": "https://www.axios.com/2026/12/30/ipo-market-spacex-anthropic-openai"
+    },
+    {
+     "name": "Axios",
+     "title": "AI models are teaching themselves to drive real cars",
+     "url": "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test"
+    }
+   ]
+  },
+  {
+   "title": "Inflation and growth end the year pulling apart",
+   "direction": "mixed",
    "area": "Inflation",
-   "dashboard": "Inflation area: F (17.2); stress test 'Inflation stuck high': core PCE 3-month pace 3.6% (watch), as of December 8",
-   "body": "The Cleveland Fed's nowcast, updated December 29, puts fourth-quarter core PCE inflation at a 3.65% annual rate, up from 3.49% on December 21, and headline PCE at 3.60%. For December alone it still expects core PCE of +0.28% and 3.38% from a year earlier. A quarterly pace above 3.5% is close to the 3.6% three-month pace that put the 'inflation stuck high' tripwire on watch, so the tripwire is unlikely to clear soon.",
+   "dashboard": "Inflation area: F (17.2); GDPNow 0.8%",
+   "body": "The Cleveland Fed's nowcast, updated December 30, keeps December core PCE at 3.38% from a year earlier and the fourth quarter at a 3.65% annual pace, while the Atlanta Fed's growth estimate for the quarter is 0.8%. The Fed raised rates on December 9 and meets next on January 26–27, with inflation well above its 2% goal and growth slowing.",
    "confidence": "medium",
    "sources": [
     {
      "name": "Cleveland Fed",
      "title": "Inflation Nowcasting",
      "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
-    }
-   ]
-  },
-  {
-   "title": "Slowing growth and firm inflation set up the Fed's January meeting",
-   "direction": "mixed",
-   "area": "Policy",
-   "dashboard": "Growth area: C+ (62.7), last updated December 8; GDPNow 0.8%",
-   "body": "The Atlanta Fed's estimate of fourth-quarter growth is 0.8%, down from 3.1% on December 1, while the inflation nowcast for the quarter has risen. The Fed raised rates on December 9 and meets next on January 26–27. Axios lays out five key questions for markets in 2027, and Marketplace explains what a stronger dollar means for the economy; both bear on financial conditions the dashboard can't update while our data feed is down.",
-   "confidence": "medium",
-   "sources": [
+    },
     {
      "name": "Atlanta Fed",
      "title": "GDPNow",
      "url": "https://www.atlantafed.org/cqer/research/gdpnow"
     },
     {
-     "name": "Cleveland Fed",
-     "title": "Inflation Nowcasting",
-     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
-    },
-    {
      "name": "Federal Reserve",
      "title": "Meeting calendars and information",
      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-    },
-    {
-     "name": "Axios",
-     "title": "Five key questions the market faces in 2027",
-     "url": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027"
-    },
-    {
-     "name": "Marketplace",
-     "title": "What it means when the dollar gets \"stronger\"",
-     "url": "https://www.marketplace.org/episode/2026/12/28/what-it-means-when-the-dollar-gets-stronger"
-    }
-   ]
-  },
-  {
-   "title": "Parcel and distribution firms are under cost pressure",
-   "direction": "worsening",
-   "area": "Labor",
-   "dashboard": "Stress test 'Layoffs start' tripwire: ok as of December 8 (claims data unavailable since)",
-   "body": "The Loadstar reports that rising costs are driving opposing trends in the US parcel market, and a Florida-based distribution firm is cutting over 300 workers in Texas. These add to this month's trucking bankruptcies and logistics closures. Cuts in freight and distribution are steady but scattered, and we can't check whether they're showing up in national claims.",
-   "confidence": "low",
-   "sources": [
-    {
-     "name": "The Loadstar",
-     "title": "News Rising costs drive opposing trends in the US parcel market",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHFORU9WWFZKUVlNUEk4NEpFcXBJX3Y0ZHFJX3A0VVpjWGVMM2syaVFuVkhnSVhXdi0wdjBkbU9Rd09ZRmZXcnhraU94SVlSUnZsNXBVMjczWXd6ZkktWl9peDZfS0FZMHdtM3JpamRnVERCLTFtSXFSN1JmRFF3aGEtZ1pPTVcxT0JF?oc=5"
-    },
-    {
-     "name": "Chron",
-     "title": "Over 300 Texas workers cut by Florida-based distribution firm",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0LVI3TnE5N2FQZzEwcHdoQ2NxQjk0VnQ4TGotS1RMZjdaN1NFREllY0RjY0xGNWFZZk9hMW5ZZ1V4WnZUUC1QMGpYTWgwVEo1QklBVUlVNnVBLWx5V3FrRjN5UHpTSGRzaDB3emtxckJHWUZxM2tDMmFXSWc?oc=5"
-    }
-   ]
-  },
-  {
-   "title": "Geopolitical risk is rising on two fronts",
-   "direction": "worsening",
-   "area": "Global",
-   "dashboard": "Stress test: 'Stock-market drop' tripwire on watch as of December 8",
-   "body": "After the US strikes on Cuba, Axios reports Democrats are preparing to fight the administration on war powers, and that the vice president met Israel's security chief as the president weighs his next move on Iran. The economic channel to watch is energy prices, which we can't track while our market data feed is down.",
-   "confidence": "low",
-   "sources": [
-    {
-     "name": "Axios",
-     "title": "Inside Democrats' game plan to fight Trump on Cuba",
-     "url": "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries"
-    },
-    {
-     "name": "Axios",
-     "title": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
-     "url": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel"
     }
    ]
   }
  ],
  "calendar": [
   {
-   "when": "Wed Dec 30 to Thu Dec 31",
+   "when": "Today",
    "what": "No BEA releases scheduled",
-   "why": "A quiet year-end."
+   "why": "New Year's Eve."
   },
   {
    "when": "Fri Jan 1",
@@ -112,65 +97,93 @@
    "why": "The next read on fourth-quarter growth (Growth area)."
   },
   {
-   "when": "Tue Feb 9",
-   "what": "Congressional hearing on AI with the heads of major AI labs",
-   "why": "Bears on the AI & work watch."
+   "when": "Tue Jan 26 to Wed Jan 27",
+   "what": "FOMC meeting",
+   "why": "The first rate decision since December's hike."
   }
  ],
  "question": {
-  "text": "If fourth-quarter inflation runs near 3.65% while growth slows below 1%, is the economy closer to stagflation than the dashboard's grades show?",
+  "text": "If companies can spend record sums on AI while cutting record numbers of jobs, what would make them start hiring again in 2027?",
   "reading": [
    {
-    "name": "Cleveland Fed",
-    "title": "Inflation Nowcasting",
-    "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+    "name": "GeekWire",
+    "title": "The year in Amazon: New highs, record layoffs and a $220 billion spending spree",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdXE0b3ZRZWltZS1LdlFBUzdwY2lvdkw1dmlIQl9rejJ4bEN0Q196a1dOemNGNE80Z01OdWoxRk9QZU50MkRiMXNPNE9ETmxGNWNZd0h3N3pLMEVqc24zVWZrX2xTOGVZR1FMWk1LTG9adkVEY051TzZmS1FBdmo0WGVsRGxZOXdZUl9mcjZHaTdDcm5EVFB5MlJnMGdKd1U2T0pWSmRNSlhSVnM?oc=5"
    },
    {
-    "name": "Atlanta Fed",
-    "title": "GDPNow",
-    "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    "name": "Liberty Street Economics (NY Fed)",
+    "title": "AI Exposure and the Rise of Labor Market Pessimism",
+    "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
    },
    {
     "name": "Axios",
-    "title": "Five key questions the market faces in 2027",
-    "url": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027"
+    "title": "The 2026 IPO market was top-heavy",
+    "url": "https://www.axios.com/2026/12/30/ipo-market-spacex-anthropic-openai"
    }
   ]
  },
  "headlines": [
   {
-   "source": "Axios",
-   "title": "Five key questions the market faces in 2027",
-   "url": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027"
+   "source": "Ticker News",
+   "title": "Starter homes lose buyers as price growth stalls",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ScDZqYU9pRUprNlpoLW9IWUU2anl4aG5Tc2ZVRE9HRFNRSjg5ZTRESktuc09vcW5UQnZxbWR5bjU0UmRpNUxvMnRWNXhDRmlVWlZOOW11Z2VCTGpKZWI0WEdUZDVQRkhZcm00UENGZmNCRkh6WGpaZUVOWQ?oc=5"
+  },
+  {
+   "source": "GeekWire",
+   "title": "The year in Amazon: New highs, record layoffs and a $220 billion spending spree",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdXE0b3ZRZWltZS1LdlFBUzdwY2lvdkw1dmlIQl9rejJ4bEN0Q196a1dOemNGNE80Z01OdWoxRk9QZU50MkRiMXNPNE9ETmxGNWNZd0h3N3pLMEVqc24zVWZrX2xTOGVZR1FMWk1LTG9adkVEY051TzZmS1FBdmo0WGVsRGxZOXdZUl9mcjZHaTdDcm5EVFB5MlJnMGdKd1U2T0pWSmRNSlhSVnM?oc=5"
   },
   {
    "source": "Axios",
-   "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
-   "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
+   "title": "The 2026 IPO market was top-heavy",
+   "url": "https://www.axios.com/2026/12/30/ipo-market-spacex-anthropic-openai"
   },
   {
-   "source": "Marketplace",
-   "title": "What it means when the dollar gets \"stronger\"",
-   "url": "https://www.marketplace.org/episode/2026/12/28/what-it-means-when-the-dollar-gets-stronger"
+   "source": "Las Vegas Review-Journal",
+   "title": "Las Vegas housing market faces another sluggish year in 2027, forecasts show",
+   "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxPVGRoR25IMmJZcGE1WFJfbFVBVHZjTFNtc1VnSENIZjFzY3otUnpmcTJIU3ctSXZNT0xSSUdqcG5RNXBEalRFeU9JRWVpbm5BUk5OcUk3ZlhsTU1MYTI2Vy1ycFBPQlVEVS1CNGxlNC1NZGhidHZjckg4UE5iWU9fRGJZbEZLYTZtYXAyVlkyT21CY052UWU1ck5JWjBScnJvLXg4X3pOYzlNcGUzdHBBVXVvNXZXQ19xMFlqZWpMcXdyRWZ6OTNuWnpnUXEtQlRtdmVtM2pzT0lLVmEyVkNSaTBDREpXOE5kSE9JWHJuQ3ZuMFpndnJOY2d6eFNfS0ltZUtCSGVYMnp1bDRoekRDV2ZpaG95bVAxQ3g0RWcwWWJnTl9ZSzllUUR0TUduQ2tmaXA1YzRxWENjUDRONUlvYjlTc1RMUGUtTUwxSmVVQWJVSFNSU1NnV1diakt3NkZUNEFELUJMX3NGT3EwckR1WWVQbXRWMHk3Y2RCWENFeEdvN0g4VlhPYnpabkp0R05UcEw4Z3o1bnJOeFlBREVTX2FjeFFPM3FCLTdNSVFEX05iUQ?oc=5"
   },
   {
-   "source": "The Loadstar",
-   "title": "News Rising costs drive opposing trends in the US parcel market",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHFORU9WWFZKUVlNUEk4NEpFcXBJX3Y0ZHFJX3A0VVpjWGVMM2syaVFuVkhnSVhXdi0wdjBkbU9Rd09ZRmZXcnhraU94SVlSUnZsNXBVMjczWXd6ZkktWl9peDZfS0FZMHdtM3JpamRnVERCLTFtSXFSN1JmRFF3aGEtZ1pPTVcxT0JF?oc=5"
-  },
-  {
-   "source": "Chron",
-   "title": "Over 300 Texas workers cut by Florida-based distribution firm",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0LVI3TnE5N2FQZzEwcHdoQ2NxQjk0VnQ4TGotS1RMZjdaN1NFREllY0RjY0xGNWFZZk9hMW5ZZ1V4WnZUUC1QMGpYTWgwVEo1QklBVUlVNnVBLWx5V3FrRjN5UHpTSGRzaDB3emtxckJHWUZxM2tDMmFXSWc?oc=5"
+   "source": "Virginia Business",
+   "title": "59 layoffs planned for two Williamsburg vacation properties",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb2J2Y3QyRFRMcUtJSXhvS2RSTVNYWFE1TE5Eb21OZ093TG43V2ZsRVdXS3piWGtUOERGSF94RjBtTTJvWFJTbFNLOXM3OVpZUjh4R2JXcEZuR3ZDOWE4X2Jra0JlWFdzT2IwcjcxOTZiREtXYm1DSklZc1NrV1VuT3pKYw?oc=5"
   }
  ],
  "recap": [
   {
-   "kick": "Inflation nowcast",
-   "big": "3.65%",
+   "kick": "Starter homes",
+   "big": "+0.3%",
    "tone": "warning",
-   "hl": "The Cleveland Fed puts fourth-quarter core PCE inflation at a 3.65% pace.",
-   "why": "Up from 3.49% a week ago, with growth estimates at 0.8%.",
+   "hl": "Starter-home prices rose just 0.3% in a year, the smallest gain on record.",
+   "why": "Starter-home sales fell 6.9%, and pricier homes fell more.",
+   "sources": [
+    {
+     "name": "Ticker News",
+     "title": "Starter homes lose buyers as price growth stalls",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ScDZqYU9pRUprNlpoLW9IWUU2anl4aG5Tc2ZVRE9HRFNRSjg5ZTRESktuc09vcW5UQnZxbWR5bjU0UmRpNUxvMnRWNXhDRmlVWlZOOW11Z2VCTGpKZWI0WEdUZDVQRkhZcm00UENGZmNCRkh6WGpaZUVOWQ?oc=5"
+    }
+   ]
+  },
+  {
+   "kick": "Spend and cut",
+   "big": "$220B",
+   "tone": "warning",
+   "hl": "Amazon's year: new highs, record layoffs and a $220 billion spending spree.",
+   "why": "Heavy investment with fewer workers is the pattern the AI watch tracks.",
+   "sources": [
+    {
+     "name": "GeekWire",
+     "title": "The year in Amazon: New highs, record layoffs and a $220 billion spending spree",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdXE0b3ZRZWltZS1LdlFBUzdwY2lvdkw1dmlIQl9rejJ4bEN0Q196a1dOemNGNE80Z01OdWoxRk9QZU50MkRiMXNPNE9ETmxGNWNZd0h3N3pLMEVqc24zVWZrX2xTOGVZR1FMWk1LTG9adkVEY051TzZmS1FBdmo0WGVsRGxZOXdZUl9mcjZHaTdDcm5EVFB5MlJnMGdKd1U2T0pWSmRNSlhSVnM?oc=5"
+    }
+   ]
+  },
+  {
+   "kick": "Year-end check",
+   "big": "3.38%",
+   "tone": "neutral",
+   "hl": "Core inflation is nowcast at 3.38% for December, with growth estimates at 0.8%.",
+   "why": "The Fed meets January 26–27.",
    "sources": [
     {
      "name": "Cleveland Fed",
@@ -183,43 +196,11 @@
      "url": "https://www.atlantafed.org/cqer/research/gdpnow"
     }
    ]
-  },
-  {
-   "kick": "AI hearing",
-   "tone": "neutral",
-   "hl": "Top AI lab chiefs will testify to Congress at a Feb. 9 hearing, Axios reports.",
-   "why": "Axios reported last week that Congress 'literally can't keep up' with all the AI bills.",
-   "sources": [
-    {
-     "name": "Axios",
-     "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
-     "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
-    },
-    {
-     "name": "Axios",
-     "title": "Congress \"literally can't keep up\" with all the AI bills",
-     "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt"
-    }
-   ]
-  },
-  {
-   "kick": "Distribution cuts",
-   "big": "300+",
-   "tone": "warning",
-   "hl": "A distribution firm is cutting over 300 workers in Texas.",
-   "why": "Freight and distribution cuts have been steady this month.",
-   "sources": [
-    {
-     "name": "Chron",
-     "title": "Over 300 Texas workers cut by Florida-based distribution firm",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0LVI3TnE5N2FQZzEwcHdoQ2NxQjk0VnQ4TGotS1RMZjdaN1NFREllY0RjY0xGNWFZZk9hMW5ZZ1V4WnZUUC1QMGpYTWgwVEo1QklBVUlVNnVBLWx5V3FrRjN5UHpTSGRzaDB3emtxckJHWUZxM2tDMmFXSWc?oc=5"
-    }
-   ]
   }
  ],
  "ai_watch": {
   "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
-  "take": "No scorecard signal had new data. Axios reports the heads of major AI labs will testify to Congress at a February 9 hearing. The layoff trigger can't be checked against recent claims while our data feed is down. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "take": "No scorecard signal had new data. GeekWire's year-end summary of Amazon, record layoffs alongside a $220 billion spending spree, is the pattern the scorecard measures across the economy: investment and output rising without more workers. The layoff trigger can't be checked against recent claims while our data feed is down. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
   "trigger": false,
   "signals": [
    {
@@ -281,7 +262,7 @@
   ]
  },
  "company_watch": {
-  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). The Loadstar reports rising costs are driving opposing trends in the US parcel market, which bears on the shipping company's demand and cost factors; housing and retail coverage was routine. Pressure remains concentrated in rate-sensitive housing.",
+  "take": "No change to end the year: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). The housing company's own data (no public link here) show starter-home sales down 6.9% from a year earlier and price growth at a record low, keeping housing the most pressured of the three; retail and shipping coverage was routine.",
   "companies": [
    {
     "key": "housing",
@@ -307,28 +288,30 @@
   ],
   "articles": [
    {
-    "company": "shipping",
-    "source": "The Loadstar",
-    "title": "News Rising costs drive opposing trends in the US parcel market",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSHFORU9WWFZKUVlNUEk4NEpFcXBJX3Y0ZHFJX3A0VVpjWGVMM2syaVFuVkhnSVhXdi0wdjBkbU9Rd09ZRmZXcnhraU94SVlSUnZsNXBVMjczWXd6ZkktWl9peDZfS0FZMHdtM3JpamRnVERCLTFtSXFSN1JmRFF3aGEtZ1pPTVcxT0JF?oc=5",
-    "why": "Bears on the demand and cost-cutting factors."
+    "company": "housing",
+    "source": "Ticker News",
+    "title": "Starter homes lose buyers as price growth stalls",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ScDZqYU9pRUprNlpoLW9IWUU2anl4aG5Tc2ZVRE9HRFNRSjg5ZTRESktuc09vcW5UQnZxbWR5bjU0UmRpNUxvMnRWNXhDRmlVWlZOOW11Z2VCTGpKZWI0WEdUZDVQRkhZcm00UENGZmNCRkh6WGpaZUVOWQ?oc=5",
+    "why": "Cooling demand even for starter homes bears on the 'housing market' factor."
    },
    {
     "company": "all",
-    "source": "Chron",
-    "title": "Over 300 Texas workers cut by Florida-based distribution firm",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0LVI3TnE5N2FQZzEwcHdoQ2NxQjk0VnQ4TGotS1RMZjdaN1NFREllY0RjY0xGNWFZZk9hMW5ZZ1V4WnZUUC1QMGpYTWgwVEo1QklBVUlVNnVBLWx5V3FrRjN5UHpTSGRzaDB3emtxckJHWUZxM2tDMmFXSWc?oc=5",
-    "why": "Distribution layoffs bear on 'jobs across delivery'."
+    "source": "Virginia Business",
+    "title": "59 layoffs planned for two Williamsburg vacation properties",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb2J2Y3QyRFRMcUtJSXhvS2RSTVNYWFE1TE5Eb21OZ093TG43V2ZsRVdXS3piWGtUOERGSF94RjBtTTJvWFJTbFNLOXM3OVpZUjh4R2JXcEZuR3ZDOWE4X2Jra0JlWFdzT2IwcjcxOTZiREtXYm1DSklZc1NrV1VuT3pKYw?oc=5",
+    "why": "Hospitality layoffs are outside the watched industries; a sign cuts are scattered."
    }
   ]
  },
  "sources_used": [
+  "Ticker News",
+  "Las Vegas Review-Journal",
+  "The Globe and Mail",
+  "GeekWire",
+  "Axios",
   "Cleveland Fed",
   "Atlanta Fed",
   "Federal Reserve",
-  "Axios",
-  "Marketplace",
-  "The Loadstar",
-  "Chron"
+  "Virginia Business"
  ]
 }
