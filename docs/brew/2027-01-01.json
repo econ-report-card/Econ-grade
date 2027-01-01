@@ -1,0 +1,344 @@
+{
+ "date": "2027-01-01",
+ "edition": "daily",
+ "headline": "Fed minutes show almost all officials expect further rate increases, with most saying progress on inflation has stalled.",
+ "summary": "Minutes of the Fed's December meeting, released Wednesday, show a committee focused on inflation: most officials said progress had stalled, many worried it is becoming entrenched, and almost all expected to raise rates further. They were written before growth estimates fell to 0.8%. Layoffs in transportation and tech rounded out 2026. Our main data feed is still down, so the dashboard grades remain those of December 8.",
+ "themes": [
+  {
+   "title": "The Fed is leaning toward more hikes",
+   "direction": "worsening",
+   "area": "Policy",
+   "dashboard": "Financial conditions: D- (32.7); stress test 'Inflation stuck high' on watch",
+   "body": "The minutes of the December 8–9 meeting, when the Fed raised its rate range to 4–4.25% unanimously, say almost all participants judged that further increases would likely be appropriate under their baseline outlooks. Most said progress toward 2% inflation had stalled, and many worried elevated inflation may be becoming entrenched as firms' price-setting shifts. Officials said demand for inputs to the data center buildout was driving up related prices, and several had raised their estimates of the neutral rate because of strong investment and productivity. They noted financial conditions had tightened on higher borrowing rates, market volatility, a stronger dollar and a reassessment of AI-related companies. The meeting came before the Atlanta Fed's fourth-quarter growth estimate fell from 3.1% to 0.8%, so the January 26–27 meeting will weigh that slowdown against inflation the Cleveland Fed nowcasts at 3.38%.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    },
+    {
+     "name": "Atlanta Fed",
+     "title": "GDPNow",
+     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+    },
+    {
+     "name": "Cleveland Fed",
+     "title": "Inflation Nowcasting",
+     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+    },
+    {
+     "name": "Federal Reserve",
+     "title": "Meeting calendars and information",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+   ]
+  },
+  {
+   "title": "Officials see AI investment as both engine and risk",
+   "direction": "mixed",
+   "area": "Growth",
+   "dashboard": "Growth area: C+ (62.7), last updated December 8; AI & work watch: 7 of 8 signals fit",
+   "body": "The minutes list a reassessment of AI-related investment, including from data center regulation or public concerns, as a downside risk that could mean slower investment, lower stock prices and less household spending. Officials also credited strong productivity gains for supporting growth. Yahoo Finance reports that tech layoffs still surged in 2026 despite billions in AI investment. The Fed sees the AI buildout lifting both growth and inflation; a pullback would ease inflation but hit growth and wealth.",
+   "confidence": "high",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    },
+    {
+     "name": "Yahoo Finance",
+     "title": "The AI boom brought billions in investment. Tech layoffs still surged in 2026",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmc0QlpqT1hUYXpLTXlDbzFEVlVCQi1lSGxOX1hDR19IeU5LTmFDRi1qRlFxTVJQbzIzd2JMbTE2VDhUVURYa2tBOFdfeEVKYlJiWFdheVJWMTRJcWFzWEYtT2IweEI4T2VITUFucm1NYmJ1LWR2RExQUUVqbmxhVFBkMm9JcDIzeGN2M0gtVUk5YWJHUzVBUmhiTlp4RnFM?oc=5"
+    }
+   ]
+  },
+  {
+   "title": "Transportation layoffs closed out the year",
+   "direction": "worsening",
+   "area": "Labor",
+   "dashboard": "Stress test 'Layoffs start' tripwire: ok as of December 8 (claims data unavailable since)",
+   "body": "FreightWaves counts over 1,700 transportation and logistics workers laid off as 2027 approaches, and a large apparel retailer plans to close stores and cut 215 jobs in 2027. Fed officials in December saw layoffs and claims as low and several took little signal from November's payroll decline; a couple flagged strain among lower- and moderate-income households, including elevated delinquencies. The freight cuts are concentrated rather than broad, and we can't check national claims while our data feed is down.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "FreightWaves",
+     "title": "Over 1,700 transportation, logistics-related workers laid off as 2027 looms",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeGdiZm1oaWdxOGszQnVPdU1FeHUyd29MLTRwZnFTb0R2aHlxOTI5WDBhOFdzRWRfZFlwVm1GZWVBa2U4YXdydlVuRDd2bDJ6dldrWGJyVFV0amdzb1U3aC1OTjNTcXl1ZEpPQjI3WG5PM3ktdWlUdFczTGpRb0IwUTRsVnRPWmFOU0FKbU9BMUpndjBEV0VkUWdCbGhRU2NVUXVqU2FBSldyMUE?oc=5"
+    },
+    {
+     "name": "The American Bazaar",
+     "title": "Gap to close stores and lay off 215 workers in 2027 as retailer restructures business",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLWZaVjhjRU9YM21uV2FfTnFOeWZnd2Z5RlJRa0xHWGN2N0FZbE1LUXpGRll3V1RWT00tZmY1SS1NTFBQbWR5Q2xBZC1GaWZqS2MwdUVFdEJYdUtnWmRSblp6SDlsQ2dxVWhObmdpMWhFZ3d1aV91c0dycDdacGNEaC1rSlg2d2NmdXB1Q19HZlRLSVZmaHI0dVh3SFQ3c2cxOXFGazdR?oc=5"
+    },
+    {
+     "name": "Federal Reserve",
+     "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    }
+   ]
+  },
+  {
+   "title": "Housing: sellers now outnumber buyers",
+   "direction": "worsening",
+   "area": "Housing",
+   "dashboard": "Financial conditions: D- (32.7); 30-year mortgage rate 7.21%",
+   "body": "Fortune reports that sellers outnumber buyers across the US, and RealEstateNews.com reports demand for starter homes weakened as mortgage rates rose, following the housing & mortgage company's report that starter-home price growth hit a record low. Marketplace notes minimum wages rise in some states with the new year, a modest lift for lower-paid workers' budgets.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "Fortune",
+     "title": "Sellers outnumber buyers across the U.S. In Orange County, the median earner can afford just 6% of listings",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdTlCbUZYVWlEOEtudE1JSVhVWUlIQTh2M1RaMTc1Q0NNdFVzWjFuNjZ4SlVaWUo2LV9laDJzV1VaWDZHb0t5T3c4TTRYbnVtbzBIM0tFclp1bTZnS3BxUWdCX05JMzlJLWlNaTlMaUswZGRwRWVtWHQ5QkFHX3RtV2tVOGdjcVF2bTVQbExuWQ?oc=5"
+    },
+    {
+     "name": "RealEstateNews.com",
+     "title": "Demand for starter homes weakened as mortgage rates surged",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR3g3SDhTUHBVUXZJZWxvS0pySFhxUF9ERlpPUzFaU0t4aTRvWnJyaW56TEhsTVk2SEk4dWR5a0VCbndwNnhERXN1Y0NQWnNqaEVnVDRoQV9Ld3RCb1VGOW1nQjlSb2hINjhDRDJwd2lReHQ4ZkVCQVVES0Z4bUprT2xYLUYtR0RkZkNfRkhUZWlTdkNQRWlBWUk4WldXMnVkSEE?oc=5"
+    },
+    {
+     "name": "Marketplace",
+     "title": "New year will bring higher minimum wage (in some states)",
+     "url": "https://www.marketplace.org/episode/2026/12/30/new-year-will-bring-higher-minimum-wage-in-some-states"
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "when": "Today",
+   "what": "New Year's Day: federal holiday",
+   "why": "Markets and federal offices closed."
+  },
+  {
+   "when": "Mon Jan 4",
+   "what": "Atlanta Fed GDPNow update (now 0.8%)",
+   "why": "The next read on fourth-quarter growth (Growth area)."
+  },
+  {
+   "when": "Tue Jan 26 to Wed Jan 27",
+   "what": "FOMC meeting",
+   "why": "Almost all officials expected further increases as of December."
+  }
+ ],
+ "question": {
+  "text": "If the Fed expected more hikes before growth estimates fell to 0.8%, will a slowing economy change its mind, or will stalled inflation win out?",
+  "reading": [
+   {
+    "name": "Federal Reserve",
+    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+   },
+   {
+    "name": "Atlanta Fed",
+    "title": "GDPNow",
+    "url": "https://www.atlantafed.org/cqer/research/gdpnow"
+   },
+   {
+    "name": "Cleveland Fed",
+    "title": "Inflation Nowcasting",
+    "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
+   }
+  ]
+ },
+ "headlines": [
+  {
+   "source": "Federal Reserve",
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+  },
+  {
+   "source": "Yahoo Finance",
+   "title": "The AI boom brought billions in investment. Tech layoffs still surged in 2026",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmc0QlpqT1hUYXpLTXlDbzFEVlVCQi1lSGxOX1hDR19IeU5LTmFDRi1qRlFxTVJQbzIzd2JMbTE2VDhUVURYa2tBOFdfeEVKYlJiWFdheVJWMTRJcWFzWEYtT2IweEI4T2VITUFucm1NYmJ1LWR2RExQUUVqbmxhVFBkMm9JcDIzeGN2M0gtVUk5YWJHUzVBUmhiTlp4RnFM?oc=5"
+  },
+  {
+   "source": "FreightWaves",
+   "title": "Over 1,700 transportation, logistics-related workers laid off as 2027 looms",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeGdiZm1oaWdxOGszQnVPdU1FeHUyd29MLTRwZnFTb0R2aHlxOTI5WDBhOFdzRWRfZFlwVm1GZWVBa2U4YXdydlVuRDd2bDJ6dldrWGJyVFV0amdzb1U3aC1OTjNTcXl1ZEpPQjI3WG5PM3ktdWlUdFczTGpRb0IwUTRsVnRPWmFOU0FKbU9BMUpndjBEV0VkUWdCbGhRU2NVUXVqU2FBSldyMUE?oc=5"
+  },
+  {
+   "source": "Fortune",
+   "title": "Sellers outnumber buyers across the U.S. In Orange County, the median earner can afford just 6% of listings",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdTlCbUZYVWlEOEtudE1JSVhVWUlIQTh2M1RaMTc1Q0NNdFVzWjFuNjZ4SlVaWUo2LV9laDJzV1VaWDZHb0t5T3c4TTRYbnVtbzBIM0tFclp1bTZnS3BxUWdCX05JMzlJLWlNaTlMaUswZGRwRWVtWHQ5QkFHX3RtV2tVOGdjcVF2bTVQbExuWQ?oc=5"
+  },
+  {
+   "source": "Marketplace",
+   "title": "New year will bring higher minimum wage (in some states)",
+   "url": "https://www.marketplace.org/episode/2026/12/30/new-year-will-bring-higher-minimum-wage-in-some-states"
+  },
+  {
+   "source": "Axios",
+   "title": "Trump meets with national security team to weigh fresh strikes on Iran",
+   "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+  }
+ ],
+ "recap": [
+  {
+   "kick": "Fed minutes",
+   "tone": "warning",
+   "hl": "Almost all Fed officials expected further rate increases, December minutes show.",
+   "why": "Most said progress on inflation had stalled; many worried it is becoming entrenched.",
+   "watch": "Jan 26–27: next FOMC meeting.",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    }
+   ]
+  },
+  {
+   "kick": "AI and prices",
+   "tone": "warning",
+   "hl": "Fed officials say the data center buildout is driving up prices.",
+   "why": "They also list an AI investment pullback as a risk to growth and stocks.",
+   "sources": [
+    {
+     "name": "Federal Reserve",
+     "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    }
+   ]
+  },
+  {
+   "kick": "Freight layoffs",
+   "big": "1,700+",
+   "tone": "warning",
+   "hl": "Over 1,700 transportation and logistics workers were laid off as 2027 approached.",
+   "why": "Cuts remain concentrated in freight rather than broad.",
+   "sources": [
+    {
+     "name": "FreightWaves",
+     "title": "Over 1,700 transportation, logistics-related workers laid off as 2027 looms",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeGdiZm1oaWdxOGszQnVPdU1FeHUyd29MLTRwZnFTb0R2aHlxOTI5WDBhOFdzRWRfZFlwVm1GZWVBa2U4YXdydlVuRDd2bDJ6dldrWGJyVFV0amdzb1U3aC1OTjNTcXl1ZEpPQjI3WG5PM3ktdWlUdFczTGpRb0IwUTRsVnRPWmFOU0FKbU9BMUpndjBEV0VkUWdCbGhRU2NVUXVqU2FBSldyMUE?oc=5"
+    }
+   ]
+  }
+ ],
+ "ai_watch": {
+  "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
+  "take": "No scorecard signal had new data, but the Fed's December minutes matter for the trigger: officials credited strong productivity gains, saw low layoffs, and listed a reassessment of AI investment as a risk that could cut investment, stock prices and spending. A pullback of that kind, with the Fed still expecting to raise rates, is the path by which quiet non-backfilling could turn into layoffs. Yahoo Finance reports tech layoffs surged in 2026 despite heavy AI investment. The trigger can't be checked against recent claims while our data feed is down. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "trigger": false,
+  "signals": [
+   {
+    "name": "Output rising without more work hours",
+    "fits": true,
+    "reading": "Output per hour +2.1% in a year (2010s average +1.3%); hours worked +0.2%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Workers' share of business income falling",
+    "fits": true,
+    "reading": "Labor share index 93.7: -1.5 in a year, -7.0 in five years",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Profits growing much faster than pay",
+    "fits": true,
+    "reading": "After-tax profits +18.3% in a year; total wages and salaries +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Jobs in exposed white-collar fields shrinking",
+    "fits": true,
+    "reading": "Information + computer-design jobs -2.7% in a year vs all jobs +0.5%",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Fewer job postings for AI-exposed roles",
+    "fits": true,
+    "reading": "Indeed postings for exposed roles at 83% of pre-pandemic vs 118% for other roles; +3% vs +9% in a year",
+    "as_of": "2026-11-13",
+    "new": false
+   },
+   {
+    "name": "Young college graduates struggling more than everyone else",
+    "fits": true,
+    "reading": "Unemployment for college grads aged 20–24 7.0% vs 4.0% overall (gap +2.6 pts, typical +0.4)",
+    "as_of": "2026-11-01",
+    "new": false
+   },
+   {
+    "name": "Money shifting from people to software",
+    "fits": false,
+    "reading": "Business software investment +9.6% in a year vs all business investment +12.5% and wages +4.1%",
+    "as_of": "2026-07-01",
+    "new": false
+   },
+   {
+    "name": "Low hiring, low layoffs",
+    "fits": true,
+    "reading": "Hiring rate 3.4% (2015–19 average 3.8%); jobless claims +0% above their 1-year low",
+    "as_of": "2026-10-01",
+    "new": false
+   }
+  ]
+ },
+ "company_watch": {
+  "take": "No change to start the year: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). Coverage extended the housing company's starter-home report, and Fortune reports sellers now outnumber buyers nationally, keeping housing the most pressured; the shipping company's stock rose nine straight sessions, and retail coverage was routine. FreightWaves' count of 1,700-plus transportation layoffs bears on jobs across delivery.",
+  "companies": [
+   {
+    "key": "housing",
+    "label": "Housing & mortgage company",
+    "short": "Housing",
+    "score": 71,
+    "level": "Caution"
+   },
+   {
+    "key": "retail",
+    "label": "Retail company",
+    "short": "Retail",
+    "score": 49,
+    "level": "Watch"
+   },
+   {
+    "key": "shipping",
+    "label": "Shipping company",
+    "short": "Shipping",
+    "score": 56,
+    "level": "Watch"
+   }
+  ],
+  "articles": [
+   {
+    "company": "housing",
+    "source": "Fortune",
+    "title": "Sellers outnumber buyers across the U.S. In Orange County, the median earner can afford just 6% of listings",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdTlCbUZYVWlEOEtudE1JSVhVWUlIQTh2M1RaMTc1Q0NNdFVzWjFuNjZ4SlVaWUo2LV9laDJzV1VaWDZHb0t5T3c4TTRYbnVtbzBIM0tFclp1bTZnS3BxUWdCX05JMzlJLWlNaTlMaUswZGRwRWVtWHQ5QkFHX3RtV2tVOGdjcVF2bTVQbExuWQ?oc=5",
+    "why": "More sellers than buyers bears on the 'housing market' factor."
+   },
+   {
+    "company": "all",
+    "source": "FreightWaves",
+    "title": "Over 1,700 transportation, logistics-related workers laid off as 2027 looms",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeGdiZm1oaWdxOGszQnVPdU1FeHUyd29MLTRwZnFTb0R2aHlxOTI5WDBhOFdzRWRfZFlwVm1GZWVBa2U4YXdydlVuRDd2bDJ6dldrWGJyVFV0amdzb1U3aC1OTjNTcXl1ZEpPQjI3WG5PM3ktdWlUdFczTGpRb0IwUTRsVnRPWmFOU0FKbU9BMUpndjBEV0VkUWdCbGhRU2NVUXVqU2FBSldyMUE?oc=5",
+    "why": "Transportation layoffs bear on 'jobs across delivery'."
+   },
+   {
+    "company": "all",
+    "source": "The American Bazaar",
+    "title": "Gap to close stores and lay off 215 workers in 2027 as retailer restructures business",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLWZaVjhjRU9YM21uV2FfTnFOeWZnd2Z5RlJRa0xHWGN2N0FZbE1LUXpGRll3V1RWT00tZmY1SS1NTFBQbWR5Q2xBZC1GaWZqS2MwdUVFdEJYdUtnWmRSblp6SDlsQ2dxVWhObmdpMWhFZ3d1aV91c0dycDdacGNEaC1rSlg2d2NmdXB1Q19HZlRLSVZmaHI0dVh3SFQ3c2cxOXFGazdR?oc=5",
+    "why": "Store closures bear on 'jobs across retail'."
+   }
+  ]
+ },
+ "sources_used": [
+  "Federal Reserve",
+  "Atlanta Fed",
+  "Cleveland Fed",
+  "Yahoo Finance",
+  "FreightWaves",
+  "The American Bazaar",
+  "Fortune",
+  "RealEstateNews.com",
+  "Marketplace",
+  "Axios"
+ ]
+}
