@@ -1,115 +1,80 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "edition": "daily",
- "headline": "Fed minutes show almost all officials expect further rate increases, with most saying progress on inflation has stalled.",
- "summary": "Minutes of the Fed's December meeting, released Wednesday, show a committee focused on inflation: most officials said progress had stalled, many worried it is becoming entrenched, and almost all expected to raise rates further. They were written before growth estimates fell to 0.8%. Layoffs in transportation and tech rounded out 2026. Our main data feed is still down, so the dashboard grades remain those of December 8.",
+ "headline": "The new year brings a new tariff, Marketplace reports, as Fed officials already count tariffs among the pressures keeping inflation high.",
+ "summary": "A quiet holiday Saturday. The year opened with a new tariff, Medicaid work rules, and more states declaring cyber emergencies over AI-driven hacking. Fed minutes released this week say new tariffs were one reason officials expect inflation pressure to persist. Our main data feed is still down, so the dashboard grades remain those of December 8.",
  "themes": [
   {
-   "title": "The Fed is leaning toward more hikes",
+   "title": "A new tariff adds to inflation pressure",
    "direction": "worsening",
-   "area": "Policy",
-   "dashboard": "Financial conditions: D- (32.7); stress test 'Inflation stuck high' on watch",
-   "body": "The minutes of the December 8–9 meeting, when the Fed raised its rate range to 4–4.25% unanimously, say almost all participants judged that further increases would likely be appropriate under their baseline outlooks. Most said progress toward 2% inflation had stalled, and many worried elevated inflation may be becoming entrenched as firms' price-setting shifts. Officials said demand for inputs to the data center buildout was driving up related prices, and several had raised their estimates of the neutral rate because of strong investment and productivity. They noted financial conditions had tightened on higher borrowing rates, market volatility, a stronger dollar and a reassessment of AI-related companies. The meeting came before the Atlanta Fed's fourth-quarter growth estimate fell from 3.1% to 0.8%, so the January 26–27 meeting will weigh that slowdown against inflation the Cleveland Fed nowcasts at 3.38%.",
-   "confidence": "high",
+   "area": "Inflation",
+   "dashboard": "Inflation area: F (17.2); core PCE nowcast 3.38% for December",
+   "body": "Marketplace's New Year's Eve episode, 'New year, new tariff', covers a new tariff arriving with the new year. The Fed's December minutes cited new tariffs announced between meetings, along with strong AI investment demand and unsettled energy markets, as reasons inflation pressure would likely continue. NY Fed research found US buyers paid about 90% of the 2025–26 tariffs and projected their effect on inflation would fade through 2027; a new round could slow that fading. We couldn't open the episode, so details of the tariff aren't included here.",
+   "confidence": "low",
    "sources": [
-    {
-     "name": "Federal Reserve",
-     "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
-    },
-    {
-     "name": "Atlanta Fed",
-     "title": "GDPNow",
-     "url": "https://www.atlantafed.org/cqer/research/gdpnow"
-    },
-    {
-     "name": "Cleveland Fed",
-     "title": "Inflation Nowcasting",
-     "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
-    },
-    {
-     "name": "Federal Reserve",
-     "title": "Meeting calendars and information",
-     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-    }
-   ]
-  },
-  {
-   "title": "Officials see AI investment as both engine and risk",
-   "direction": "mixed",
-   "area": "Growth",
-   "dashboard": "Growth area: C+ (62.7), last updated December 8; AI & work watch: 7 of 8 signals fit",
-   "body": "The minutes list a reassessment of AI-related investment, including from data center regulation or public concerns, as a downside risk that could mean slower investment, lower stock prices and less household spending. Officials also credited strong productivity gains for supporting growth. Yahoo Finance reports that tech layoffs still surged in 2026 despite billions in AI investment. The Fed sees the AI buildout lifting both growth and inflation; a pullback would ease inflation but hit growth and wealth.",
-   "confidence": "high",
-   "sources": [
-    {
-     "name": "Federal Reserve",
-     "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
-    },
-    {
-     "name": "Yahoo Finance",
-     "title": "The AI boom brought billions in investment. Tech layoffs still surged in 2026",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmc0QlpqT1hUYXpLTXlDbzFEVlVCQi1lSGxOX1hDR19IeU5LTmFDRi1qRlFxTVJQbzIzd2JMbTE2VDhUVURYa2tBOFdfeEVKYlJiWFdheVJWMTRJcWFzWEYtT2IweEI4T2VITUFucm1NYmJ1LWR2RExQUUVqbmxhVFBkMm9JcDIzeGN2M0gtVUk5YWJHUzVBUmhiTlp4RnFM?oc=5"
-    }
-   ]
-  },
-  {
-   "title": "Transportation layoffs closed out the year",
-   "direction": "worsening",
-   "area": "Labor",
-   "dashboard": "Stress test 'Layoffs start' tripwire: ok as of December 8 (claims data unavailable since)",
-   "body": "FreightWaves counts over 1,700 transportation and logistics workers laid off as 2027 approaches, and a large apparel retailer plans to close stores and cut 215 jobs in 2027. Fed officials in December saw layoffs and claims as low and several took little signal from November's payroll decline; a couple flagged strain among lower- and moderate-income households, including elevated delinquencies. The freight cuts are concentrated rather than broad, and we can't check national claims while our data feed is down.",
-   "confidence": "medium",
-   "sources": [
-    {
-     "name": "FreightWaves",
-     "title": "Over 1,700 transportation, logistics-related workers laid off as 2027 looms",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeGdiZm1oaWdxOGszQnVPdU1FeHUyd29MLTRwZnFTb0R2aHlxOTI5WDBhOFdzRWRfZFlwVm1GZWVBa2U4YXdydlVuRDd2bDJ6dldrWGJyVFV0amdzb1U3aC1OTjNTcXl1ZEpPQjI3WG5PM3ktdWlUdFczTGpRb0IwUTRsVnRPWmFOU0FKbU9BMUpndjBEV0VkUWdCbGhRU2NVUXVqU2FBSldyMUE?oc=5"
-    },
-    {
-     "name": "The American Bazaar",
-     "title": "Gap to close stores and lay off 215 workers in 2027 as retailer restructures business",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLWZaVjhjRU9YM21uV2FfTnFOeWZnd2Z5RlJRa0xHWGN2N0FZbE1LUXpGRll3V1RWT00tZmY1SS1NTFBQbWR5Q2xBZC1GaWZqS2MwdUVFdEJYdUtnWmRSblp6SDlsQ2dxVWhObmdpMWhFZ3d1aV91c0dycDdacGNEaC1rSlg2d2NmdXB1Q19HZlRLSVZmaHI0dVh3SFQ3c2cxOXFGazdR?oc=5"
-    },
-    {
-     "name": "Federal Reserve",
-     "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
-    }
-   ]
-  },
-  {
-   "title": "Housing: sellers now outnumber buyers",
-   "direction": "worsening",
-   "area": "Housing",
-   "dashboard": "Financial conditions: D- (32.7); 30-year mortgage rate 7.21%",
-   "body": "Fortune reports that sellers outnumber buyers across the US, and RealEstateNews.com reports demand for starter homes weakened as mortgage rates rose, following the housing & mortgage company's report that starter-home price growth hit a record low. Marketplace notes minimum wages rise in some states with the new year, a modest lift for lower-paid workers' budgets.",
-   "confidence": "medium",
-   "sources": [
-    {
-     "name": "Fortune",
-     "title": "Sellers outnumber buyers across the U.S. In Orange County, the median earner can afford just 6% of listings",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdTlCbUZYVWlEOEtudE1JSVhVWUlIQTh2M1RaMTc1Q0NNdFVzWjFuNjZ4SlVaWUo2LV9laDJzV1VaWDZHb0t5T3c4TTRYbnVtbzBIM0tFclp1bTZnS3BxUWdCX05JMzlJLWlNaTlMaUswZGRwRWVtWHQ5QkFHX3RtV2tVOGdjcVF2bTVQbExuWQ?oc=5"
-    },
-    {
-     "name": "RealEstateNews.com",
-     "title": "Demand for starter homes weakened as mortgage rates surged",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR3g3SDhTUHBVUXZJZWxvS0pySFhxUF9ERlpPUzFaU0t4aTRvWnJyaW56TEhsTVk2SEk4dWR5a0VCbndwNnhERXN1Y0NQWnNqaEVnVDRoQV9Ld3RCb1VGOW1nQjlSb2hINjhDRDJwd2lReHQ4ZkVCQVVES0Z4bUprT2xYLUYtR0RkZkNfRkhUZWlTdkNQRWlBWUk4WldXMnVkSEE?oc=5"
-    },
     {
      "name": "Marketplace",
-     "title": "New year will bring higher minimum wage (in some states)",
-     "url": "https://www.marketplace.org/episode/2026/12/30/new-year-will-bring-higher-minimum-wage-in-some-states"
+     "title": "New year, new tariff",
+     "url": "https://www.marketplace.org/episode/2026/12/31/new-year-new-tariff"
+    },
+    {
+     "name": "Federal Reserve",
+     "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    },
+    {
+     "name": "Liberty Street Economics (NY Fed)",
+     "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+     "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
+    }
+   ]
+  },
+  {
+   "title": "Medicaid work rules take effect",
+   "direction": "worsening",
+   "area": "Consumer",
+   "dashboard": "Consumer area: F (22.1); K-shape",
+   "body": "Axios reports that sick people face a stress test from new Medicaid work rules. Losing coverage could raise out-of-pocket costs for lower-income households, the group a couple of Fed officials flagged in December for financial strain and elevated delinquencies. The size of the effect depends on how many lose coverage, which isn't known yet.",
+   "confidence": "low",
+   "sources": [
+    {
+     "name": "Axios",
+     "title": "Sick people face stress test from Medicaid work rules",
+     "url": "https://www.axios.com/2027/01/01/medicaid-work-rules-illness-stress-test"
+    },
+    {
+     "name": "Federal Reserve",
+     "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    }
+   ]
+  },
+  {
+   "title": "States are declaring cyber emergencies over AI hacking",
+   "direction": "worsening",
+   "area": "Policy",
+   "dashboard": "AI & work watch",
+   "body": "Axios reports Virginia became the fifth state in December to declare a cyber emergency tied to AI-driven hacking. The Fed's December minutes listed cybersecurity breaches among the downside risks to the economy.",
+   "confidence": "medium",
+   "sources": [
+    {
+     "name": "Axios",
+     "title": "Virginia is the 5th state this month to declare a cyber emergency",
+     "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia"
+    },
+    {
+     "name": "Federal Reserve",
+     "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
     }
    ]
   }
  ],
  "calendar": [
   {
-   "when": "Today",
-   "what": "New Year's Day: federal holiday",
-   "why": "Markets and federal offices closed."
+   "when": "Today and Sunday",
+   "what": "No US data releases",
+   "why": "Holiday weekend."
   },
   {
    "when": "Mon Jan 4",
@@ -119,69 +84,63 @@
   {
    "when": "Tue Jan 26 to Wed Jan 27",
    "what": "FOMC meeting",
-   "why": "Almost all officials expected further increases as of December."
+   "why": "Almost all officials expected further rate increases as of December."
   }
  ],
  "question": {
-  "text": "If the Fed expected more hikes before growth estimates fell to 0.8%, will a slowing economy change its mind, or will stalled inflation win out?",
+  "text": "If new tariffs keep arriving as the old ones' effect fades, can goods inflation ever settle back to where it was?",
   "reading": [
+   {
+    "name": "Marketplace",
+    "title": "New year, new tariff",
+    "url": "https://www.marketplace.org/episode/2026/12/31/new-year-new-tariff"
+   },
+   {
+    "name": "Liberty Street Economics (NY Fed)",
+    "title": "Who Pays, Who Gains: Our Top Five Posts of 2026",
+    "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/who-pays-who-gains-our-top-five-posts-of-2026/"
+   },
    {
     "name": "Federal Reserve",
     "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
-   },
-   {
-    "name": "Atlanta Fed",
-    "title": "GDPNow",
-    "url": "https://www.atlantafed.org/cqer/research/gdpnow"
-   },
-   {
-    "name": "Cleveland Fed",
-    "title": "Inflation Nowcasting",
-    "url": "https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting"
    }
   ]
  },
  "headlines": [
   {
-   "source": "Federal Reserve",
-   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-   "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
-  },
-  {
-   "source": "Yahoo Finance",
-   "title": "The AI boom brought billions in investment. Tech layoffs still surged in 2026",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcmc0QlpqT1hUYXpLTXlDbzFEVlVCQi1lSGxOX1hDR19IeU5LTmFDRi1qRlFxTVJQbzIzd2JMbTE2VDhUVURYa2tBOFdfeEVKYlJiWFdheVJWMTRJcWFzWEYtT2IweEI4T2VITUFucm1NYmJ1LWR2RExQUUVqbmxhVFBkMm9JcDIzeGN2M0gtVUk5YWJHUzVBUmhiTlp4RnFM?oc=5"
-  },
-  {
-   "source": "FreightWaves",
-   "title": "Over 1,700 transportation, logistics-related workers laid off as 2027 looms",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeGdiZm1oaWdxOGszQnVPdU1FeHUyd29MLTRwZnFTb0R2aHlxOTI5WDBhOFdzRWRfZFlwVm1GZWVBa2U4YXdydlVuRDd2bDJ6dldrWGJyVFV0amdzb1U3aC1OTjNTcXl1ZEpPQjI3WG5PM3ktdWlUdFczTGpRb0IwUTRsVnRPWmFOU0FKbU9BMUpndjBEV0VkUWdCbGhRU2NVUXVqU2FBSldyMUE?oc=5"
-  },
-  {
-   "source": "Fortune",
-   "title": "Sellers outnumber buyers across the U.S. In Orange County, the median earner can afford just 6% of listings",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdTlCbUZYVWlEOEtudE1JSVhVWUlIQTh2M1RaMTc1Q0NNdFVzWjFuNjZ4SlVaWUo2LV9laDJzV1VaWDZHb0t5T3c4TTRYbnVtbzBIM0tFclp1bTZnS3BxUWdCX05JMzlJLWlNaTlMaUswZGRwRWVtWHQ5QkFHX3RtV2tVOGdjcVF2bTVQbExuWQ?oc=5"
-  },
-  {
    "source": "Marketplace",
-   "title": "New year will bring higher minimum wage (in some states)",
-   "url": "https://www.marketplace.org/episode/2026/12/30/new-year-will-bring-higher-minimum-wage-in-some-states"
+   "title": "New year, new tariff",
+   "url": "https://www.marketplace.org/episode/2026/12/31/new-year-new-tariff"
   },
   {
    "source": "Axios",
-   "title": "Trump meets with national security team to weigh fresh strikes on Iran",
-   "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+   "title": "Sick people face stress test from Medicaid work rules",
+   "url": "https://www.axios.com/2027/01/01/medicaid-work-rules-illness-stress-test"
+  },
+  {
+   "source": "Axios",
+   "title": "Virginia is the 5th state this month to declare a cyber emergency",
+   "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia"
+  },
+  {
+   "source": "Axios",
+   "title": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
+   "url": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision"
   }
  ],
  "recap": [
   {
-   "kick": "Fed minutes",
+   "kick": "New tariff",
    "tone": "warning",
-   "hl": "Almost all Fed officials expected further rate increases, December minutes show.",
-   "why": "Most said progress on inflation had stalled; many worried it is becoming entrenched.",
-   "watch": "Jan 26–27: next FOMC meeting.",
+   "hl": "The new year brings a new tariff, Marketplace reports.",
+   "why": "Fed officials already cited new tariffs as a reason inflation pressure will persist.",
    "sources": [
+    {
+     "name": "Marketplace",
+     "title": "New year, new tariff",
+     "url": "https://www.marketplace.org/episode/2026/12/31/new-year-new-tariff"
+    },
     {
      "name": "Federal Reserve",
      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
@@ -190,36 +149,28 @@
    ]
   },
   {
-   "kick": "AI and prices",
+   "kick": "Cyber emergencies",
+   "big": "5",
    "tone": "warning",
-   "hl": "Fed officials say the data center buildout is driving up prices.",
-   "why": "They also list an AI investment pullback as a risk to growth and stocks.",
+   "hl": "Virginia is the fifth state this month to declare a cyber emergency.",
+   "why": "AI-driven hacking is the concern; the Fed lists cyber breaches as an economic risk.",
    "sources": [
+    {
+     "name": "Axios",
+     "title": "Virginia is the 5th state this month to declare a cyber emergency",
+     "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia"
+    },
     {
      "name": "Federal Reserve",
      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
-    }
-   ]
-  },
-  {
-   "kick": "Freight layoffs",
-   "big": "1,700+",
-   "tone": "warning",
-   "hl": "Over 1,700 transportation and logistics workers were laid off as 2027 approached.",
-   "why": "Cuts remain concentrated in freight rather than broad.",
-   "sources": [
-    {
-     "name": "FreightWaves",
-     "title": "Over 1,700 transportation, logistics-related workers laid off as 2027 looms",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeGdiZm1oaWdxOGszQnVPdU1FeHUyd29MLTRwZnFTb0R2aHlxOTI5WDBhOFdzRWRfZFlwVm1GZWVBa2U4YXdydlVuRDd2bDJ6dldrWGJyVFV0amdzb1U3aC1OTjNTcXl1ZEpPQjI3WG5PM3ktdWlUdFczTGpRb0IwUTRsVnRPWmFOU0FKbU9BMUpndjBEV0VkUWdCbGhRU2NVUXVqU2FBSldyMUE?oc=5"
     }
    ]
   }
  ],
  "ai_watch": {
   "summary": "7 of 8 signals are consistent with AI-driven restructuring.",
-  "take": "No scorecard signal had new data, but the Fed's December minutes matter for the trigger: officials credited strong productivity gains, saw low layoffs, and listed a reassessment of AI investment as a risk that could cut investment, stock prices and spending. A pullback of that kind, with the Fed still expecting to raise rates, is the path by which quiet non-backfilling could turn into layoffs. Yahoo Finance reports tech layoffs surged in 2026 despite heavy AI investment. The trigger can't be checked against recent claims while our data feed is down. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
+  "take": "No scorecard signal had new data. The layoff trigger can't be checked against recent claims while our data feed is down. These readings fit AI-driven restructuring; they don't prove AI is the cause.",
   "trigger": false,
   "signals": [
    {
@@ -281,7 +232,7 @@
   ]
  },
  "company_watch": {
-  "take": "No change to start the year: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). Coverage extended the housing company's starter-home report, and Fortune reports sellers now outnumber buyers nationally, keeping housing the most pressured; the shipping company's stock rose nine straight sessions, and retail coverage was routine. FreightWaves' count of 1,700-plus transportation layoffs bears on jobs across delivery.",
+  "take": "No change: the housing & mortgage company 71 (Caution), the shipping company 56 (Watch) and the retailer 49 (Watch). Coverage noted the shipping company's dividend consumes about 90% of its projected adjusted earnings, a point on its financial-strength factor that could push toward cost cuts if earnings slip; housing and retail coverage was routine.",
   "companies": [
    {
     "key": "housing",
@@ -307,38 +258,19 @@
   ],
   "articles": [
    {
-    "company": "housing",
-    "source": "Fortune",
-    "title": "Sellers outnumber buyers across the U.S. In Orange County, the median earner can afford just 6% of listings",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdTlCbUZYVWlEOEtudE1JSVhVWUlIQTh2M1RaMTc1Q0NNdFVzWjFuNjZ4SlVaWUo2LV9laDJzV1VaWDZHb0t5T3c4TTRYbnVtbzBIM0tFclp1bTZnS3BxUWdCX05JMzlJLWlNaTlMaUswZGRwRWVtWHQ5QkFHX3RtV2tVOGdjcVF2bTVQbExuWQ?oc=5",
-    "why": "More sellers than buyers bears on the 'housing market' factor."
-   },
-   {
-    "company": "all",
-    "source": "FreightWaves",
-    "title": "Over 1,700 transportation, logistics-related workers laid off as 2027 looms",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeGdiZm1oaWdxOGszQnVPdU1FeHUyd29MLTRwZnFTb0R2aHlxOTI5WDBhOFdzRWRfZFlwVm1GZWVBa2U4YXdydlVuRDd2bDJ6dldrWGJyVFV0amdzb1U3aC1OTjNTcXl1ZEpPQjI3WG5PM3ktdWlUdFczTGpRb0IwUTRsVnRPWmFOU0FKbU9BMUpndjBEV0VkUWdCbGhRU2NVUXVqU2FBSldyMUE?oc=5",
-    "why": "Transportation layoffs bear on 'jobs across delivery'."
-   },
-   {
-    "company": "all",
-    "source": "The American Bazaar",
-    "title": "Gap to close stores and lay off 215 workers in 2027 as retailer restructures business",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLWZaVjhjRU9YM21uV2FfTnFOeWZnd2Z5RlJRa0xHWGN2N0FZbE1LUXpGRll3V1RWT00tZmY1SS1NTFBQbWR5Q2xBZC1GaWZqS2MwdUVFdEJYdUtnWmRSblp6SDlsQ2dxVWhObmdpMWhFZ3d1aV91c0dycDdacGNEaC1rSlg2d2NmdXB1Q19HZlRLSVZmaHI0dVh3SFQ3c2cxOXFGazdR?oc=5",
-    "why": "Store closures bear on 'jobs across retail'."
+    "company": "shipping",
+    "source": "Yahoo Finance",
+    "title": "[shipping company] Yields Nearly 6% and Its Dividend Eats Up 90% of Projected Adjusted Earnings",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV3c3azFsRmREN0hMQng3UmZoNmp0ZHdRN3RlNXhKME9reXgwc2UyemlySHZCNDU4U0stNkhOZUg2QzJEUkY2NklZSjVjSU9hS3VNdERBOXJpVUxsVV9BV2dsN1lzTUprWFBvOHhhXzZ5bkIzWjFLSjNVSHQtbXdnVEZ5eFowNzJsSGo1d0RmVkRfRWlVZ1ZIRGtuMm42TzVKWS0tbElPUXUzOURpX1J3V2JSOEFZVEVfdmFULUxfSQ?oc=5",
+    "why": "A dividend near 90% of earnings bears on the financial-strength and cost-cutting factors."
    }
   ]
  },
  "sources_used": [
-  "Federal Reserve",
-  "Atlanta Fed",
-  "Cleveland Fed",
-  "Yahoo Finance",
-  "FreightWaves",
-  "The American Bazaar",
-  "Fortune",
-  "RealEstateNews.com",
   "Marketplace",
-  "Axios"
+  "Federal Reserve",
+  "Liberty Street Economics (NY Fed)",
+  "Axios",
+  "Yahoo Finance"
  ]
 }
